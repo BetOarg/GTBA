@@ -1,10 +1,5 @@
 #!/usr/bin/env python3
-"""Descarga reproducible de capas vectoriales desde la API pública de BA Data.
-
-Solo usa la biblioteca estándar. No presupone URLs de archivos: las obtiene de
-package_show y conserva metadatos, licencia declarada, URL, tamaño y SHA-256.
-Ejecutar desde un clon local con conectividad a Internet.
-"""
+"""Descarga selectiva y auditable de recursos GIS oficiales de BA Data."""
 from __future__ import annotations
 
 import argparse
@@ -19,16 +14,18 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 API = "https://data.buenosaires.gob.ar/api/3/action"
-DEFAULT_DATASETS = ("juqdkmgo-30", "manzanas", "espacios-verdes")
-PREFERRED = {".geojson", ".json", ".zip", ".shp", ".gpkg"}
-FORMAT_SUFFIX = {
-    "geojson": ".geojson",
-    "json": ".json",
-    "zip": ".zip",
-    "shp": ".zip",
-    "gpkg": ".gpkg",
+CDN_BASE = "https://cdn.buenosaires.gob.ar/datosabiertos/"
+DEFAULT_RESOURCES = {
+    "juqdkmgo-30": {"2941f731-0a2e-4391-b8c9-a2912a80c081"},  # Callejero GeoJSON
+    "juqdkmgo-138": {"78a97854-6930-4d1c-b345-deb43168d88d"},  # Manzanas GeoJSON
+    "juqdkmgo-96": {"2a9af960-02a3-44bb-b57e-0a8295f6e0e2"},  # Espacios verdes públicos GeoJSON
+    "barrios": {"1c3d185b-fdc9-474b-b41b-9bd960a3806e"},  # Barrios oficiales GeoJSON
 }
-USER_AGENT = "GTBA-open-data-fetcher/1.0 (reproducible research; public data)"
+FORMAT_SUFFIX = {
+    "geojson": ".geojson", "json": ".json", "zip": ".zip",
+    "shp": ".zip", "gpkg": ".gpkg",
+}
+USER_AGENT = "GTBA-open-data-fetcher/1.1 (reproducible public-data research)"
 
 
 def request_bytes(url: str, timeout: int = 45) -> bytes:
@@ -41,13 +38,22 @@ def package_metadata(dataset_id: str) -> dict:
     url = API + "/package_show?" + urllib.parse.urlencode({"id": dataset_id})
     payload = json.loads(request_bytes(url))
     if not payload.get("success"):
-        raise RuntimeError(f"BA Data no devolvió success=true para {dataset_id}: {payload.get('error')}")
+        raise RuntimeError(f"CKAN package_show falló para {dataset_id}: {payload.get('error')}")
     return payload["result"]
 
 
 def safe_name(value: str) -> str:
     value = re.sub(r"[^A-Za-z0-9._-]+", "_", value).strip("._")
     return value[:120] or "resource"
+
+
+def normalize_resource_url(url: str) -> str:
+    parsed = urllib.parse.urlparse(url)
+    if parsed.scheme in {"http", "https"}:
+        return url
+    if url.startswith("/datasets/"):
+        return urllib.parse.urljoin(CDN_BASE, url.lstrip("/"))
+    return urllib.parse.urljoin(CDN_BASE, url)
 
 
 def sha256_file(path: Path) -> str:
@@ -67,7 +73,7 @@ def download(url: str, destination: Path, max_bytes: int) -> tuple[int, str]:
         with urllib.request.urlopen(req, timeout=90) as response, temp.open("wb") as out:
             declared = response.headers.get("Content-Length")
             if declared and int(declared) > max_bytes:
-                raise RuntimeError(f"archivo supera el límite configurado ({declared} bytes)")
+                raise RuntimeError(f"archivo supera el límite ({declared} bytes)")
             while True:
                 chunk = response.read(1024 * 1024)
                 if not chunk:
@@ -87,95 +93,103 @@ def download(url: str, destination: Path, max_bytes: int) -> tuple[int, str]:
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--dataset", action="append", dest="datasets",
-                        help="ID/slug CKAN; puede repetirse. Por defecto: calles, manzanas y espacios verdes.")
+                        help="ID o slug CKAN adicional; puede repetirse")
+    parser.add_argument("--all-resources", action="store_true",
+                        help="descargar todos los recursos vectoriales de los datasets indicados")
     parser.add_argument("--output", type=Path, default=Path("GIS/WorkingData/BAData"))
-    parser.add_argument("--max-mb", type=int, default=700,
-                        help="límite por archivo para evitar descargas accidentales grandes (default: 700 MB)")
-    parser.add_argument("--dry-run", action="store_true", help="consulta metadatos y lista recursos sin descargar")
+    parser.add_argument("--max-mb", type=int, default=700)
+    parser.add_argument("--dry-run", action="store_true")
     args = parser.parse_args()
-
     if args.max_mb < 1:
         parser.error("--max-mb debe ser positivo")
-    datasets = args.datasets or list(DEFAULT_DATASETS)
-    args.output.mkdir(parents=True, exist_ok=True)
+
+    datasets = args.datasets or list(DEFAULT_RESOURCES)
     manifest = {
         "generated_at_utc": datetime.now(timezone.utc).isoformat(),
         "api": API,
-        "tool": "scripts/fetch_badata_resources.py",
+        "tool_version": "1.1",
         "downloads": [],
         "errors": [],
     }
+    args.output.mkdir(parents=True, exist_ok=True)
 
     for dataset_id in datasets:
         try:
             metadata = package_metadata(dataset_id)
             resources = metadata.get("resources", [])
-            print(f"\nDATASET: {metadata.get('title', dataset_id)} | id={metadata.get('id')}")
-            print(f"Licencia declarada: {metadata.get('license_title') or metadata.get('license_id') or 'NO INFORMADA'}")
-            candidates = []
+            wanted = None if args.all_resources else DEFAULT_RESOURCES.get(dataset_id)
+            if wanted is None and not args.all_resources and args.datasets:
+                print(f"AVISO: {dataset_id} no tiene selección predeterminada; use --all-resources para incluir todos.")
+                continue
+            print(f"\nDATASET: {metadata.get('title', dataset_id)} [{metadata.get('id')}]")
             for resource in resources:
+                resource_id = resource.get("id")
+                if wanted is not None and resource_id not in wanted:
+                    continue
                 url = resource.get("url")
                 fmt = (resource.get("format") or "").lower().strip()
-                name = resource.get("name") or resource.get("id") or "resource"
-                url_suffix = Path(urllib.parse.urlparse(url or "").path).suffix.lower()
-                suffix = url_suffix if url_suffix in PREFERRED else FORMAT_SUFFIX.get(fmt, url_suffix)
-                if url and (fmt in FORMAT_SUFFIX or suffix in PREFERRED):
-                    candidates.append((resource, name, suffix))
-            if not candidates:
-                print("  Sin recursos vectoriales descargables detectados.")
-            for resource, name, suffix in candidates:
-                url = resource["url"]
-                print(f"  - {name} | formato={resource.get('format')} | {url}")
+                if not url or fmt not in FORMAT_SUFFIX:
+                    continue
+                url = normalize_resource_url(url)
+                name = resource.get("name") or resource_id or "resource"
+                filename = safe_name(resource.get("fileName") or name)
+                if not Path(filename).suffix:
+                    filename += FORMAT_SUFFIX[fmt]
+                destination = args.output / safe_name(dataset_id) / filename
+                print(f"  {name} | {fmt} | {url}")
                 if args.dry_run:
                     continue
-                filename = safe_name(name)
-                if not Path(filename).suffix:
-                    filename += suffix or ".download"
-                destination = args.output / safe_name(dataset_id) / filename
                 destination.parent.mkdir(parents=True, exist_ok=True)
                 if destination.exists():
-                    print(f"    OMITIDO: ya existe; no se sobrescribe: {destination}")
-                    manifest["downloads"].append({
-                        "dataset_id": dataset_id, "resource_id": resource.get("id"),
-                        "path": str(destination), "status": "already_exists",
-                        "existing_sha256": sha256_file(destination),
-                    })
-                    continue
-                try:
-                    size, digest = download(url, destination, args.max_mb * 1024 * 1024)
-                    print(f"    OK: {size} bytes | SHA-256 {digest}")
-                    manifest["downloads"].append({
-                        "dataset_id": dataset_id,
+                    entry = {
+                        "dataset_id": metadata.get("id"),
                         "dataset_title": metadata.get("title"),
-                        "resource_id": resource.get("id"),
+                        "resource_id": resource_id,
                         "resource_name": name,
-                        "format": resource.get("format"),
-                        "url": url,
-                        "license_title": metadata.get("license_title"),
-                        "license_id": metadata.get("license_id"),
-                        "last_modified": resource.get("last_modified"),
                         "path": str(destination),
-                        "size_bytes": size,
-                        "sha256": digest,
-                        "status": "downloaded",
-                    })
-                except Exception as exc:
-                    message = f"{dataset_id}/{name}: {type(exc).__name__}: {exc}"
-                    print(f"    ERROR: {message}", file=sys.stderr)
-                    manifest["errors"].append(message)
+                        "size_bytes": destination.stat().st_size,
+                        "sha256": sha256_file(destination),
+                        "status": "already_exists",
+                    }
+                else:
+                    try:
+                        size, digest = download(url, destination, args.max_mb * 1024 * 1024)
+                        entry = {
+                            "dataset_id": metadata.get("id"),
+                            "dataset_title": metadata.get("title"),
+                            "resource_id": resource_id,
+                            "resource_name": name,
+                            "format": resource.get("format"),
+                            "url": url,
+                            "dataset_license_id": metadata.get("license_id"),
+                            "dataset_license_title": metadata.get("license_title"),
+                            "resource_license_id": resource.get("license_id"),
+                            "resource_license_title": resource.get("license_title"),
+                            "last_modified": resource.get("last_modified"),
+                            "path": str(destination),
+                            "size_bytes": size,
+                            "sha256": digest,
+                            "status": "downloaded",
+                        }
+                    except Exception as exc:
+                        message = f"{dataset_id}/{resource_id}: {type(exc).__name__}: {exc}"
+                        print(f"  ERROR: {message}", file=sys.stderr)
+                        manifest["errors"].append(message)
+                        continue
+                manifest["downloads"].append(entry)
+                print(f"  {entry['status']}: {entry['size_bytes']} bytes SHA-256={entry['sha256']}")
         except Exception as exc:
             message = f"{dataset_id}: {type(exc).__name__}: {exc}"
             print(f"ERROR: {message}", file=sys.stderr)
             manifest["errors"].append(message)
-        time.sleep(0.4)
+        time.sleep(0.3)
 
     manifest_path = args.output / "download-manifest.json"
     manifest_path.write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"\nManifiesto: {manifest_path}")
     if args.dry_run:
-        print("DRY RUN: no se descargaron archivos.")
-    print(f"Descargas nuevas: {sum(x.get('status') == 'downloaded' for x in manifest['downloads'])}")
-    print(f"Errores: {len(manifest['errors'])}")
+        print("DRY RUN: no se descargó ningún archivo.")
+    print(f"Recursos registrados: {len(manifest['downloads'])}; errores: {len(manifest['errors'])}")
     return 1 if manifest["errors"] else 0
 
 
