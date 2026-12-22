@@ -16,17 +16,17 @@ from pathlib import Path
 API = "https://data.buenosaires.gob.ar/api/3/action"
 CDN_BASE = "https://cdn.buenosaires.gob.ar/datosabiertos/"
 DEFAULT_RESOURCES = {
-    "juqdkmgo-30": {"2941f731-0a2e-4391-b8c9-a2912a80c081"},  # Callejero GeoJSON
-    "juqdkmgo-138": {"78a97854-6930-4d1c-b345-deb43168d88d"},  # Manzanas GeoJSON
-    "juqdkmgo-96": {"2a9af960-02a3-44bb-b57e-0a8295f6e0e2"},  # Espacios verdes públicos GeoJSON
-    "barrios": {"1c3d185b-fdc9-474b-b41b-9bd960a3806e"},  # Barrios oficiales GeoJSON
+    "juqdkmgo-30": {"2941f731-0a2e-4391-b8c9-a2912a80c081"},
+    "juqdkmgo-138": {"78a97854-6930-4d1c-b345-deb43168d88d"},
+    "juqdkmgo-96": {"2a9af960-02a3-44bb-b57e-0a8295f6e0e2"},
+    "barrios": {"1c3d185b-fdc9-474b-b41b-9bd960a3806e"},
 }
 FORMAT_SUFFIX = {
     "geojson": ".geojson", "json": ".json", "zip": ".zip",
     "shp": ".zip", "gpkg": ".gpkg",
 }
 ALLOWED_SUFFIXES = {".geojson", ".json", ".zip", ".gpkg"}
-USER_AGENT = "GTBA-open-data-fetcher/1.2 (reproducible public-data research)"
+USER_AGENT = "GTBA-open-data-fetcher/1.3 (reproducible public-data research)"
 
 
 def request_bytes(url: str, timeout: int = 45) -> bytes:
@@ -103,6 +103,27 @@ def download(url: str, destination: Path, max_bytes: int) -> tuple[int, str]:
         raise
 
 
+def manifest_entry(metadata: dict, resource: dict, url: str, destination: Path,
+                   size: int, digest: str, status: str) -> dict:
+    return {
+        "dataset_id": metadata.get("id"),
+        "dataset_title": metadata.get("title"),
+        "resource_id": resource.get("id"),
+        "resource_name": resource.get("name"),
+        "format": resource.get("format"),
+        "url": url,
+        "dataset_license_id": metadata.get("license_id"),
+        "dataset_license_title": metadata.get("license_title"),
+        "resource_license_id": resource.get("license_id"),
+        "resource_license_title": resource.get("license_title"),
+        "last_modified": resource.get("last_modified"),
+        "path": str(destination),
+        "size_bytes": size,
+        "sha256": digest,
+        "status": status,
+    }
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--dataset", action="append", dest="datasets",
@@ -120,7 +141,7 @@ def main() -> int:
     manifest = {
         "generated_at_utc": datetime.now(timezone.utc).isoformat(),
         "api": API,
-        "tool_version": "1.2",
+        "tool_version": "1.3",
         "downloads": [],
         "errors": [],
     }
@@ -162,36 +183,13 @@ def main() -> int:
                     continue
                 destination.parent.mkdir(parents=True, exist_ok=True)
                 if destination.exists():
-                    entry = {
-                        "dataset_id": metadata.get("id"),
-                        "dataset_title": metadata.get("title"),
-                        "resource_id": resource_id,
-                        "resource_name": name,
-                        "path": str(destination),
-                        "size_bytes": destination.stat().st_size,
-                        "sha256": sha256_file(destination),
-                        "status": "already_exists",
-                    }
+                    size = destination.stat().st_size
+                    digest = sha256_file(destination)
+                    entry = manifest_entry(metadata, resource, url, destination, size, digest, "already_exists")
                 else:
                     try:
                         size, digest = download(url, destination, args.max_mb * 1024 * 1024)
-                        entry = {
-                            "dataset_id": metadata.get("id"),
-                            "dataset_title": metadata.get("title"),
-                            "resource_id": resource_id,
-                            "resource_name": name,
-                            "format": resource.get("format"),
-                            "url": url,
-                            "dataset_license_id": metadata.get("license_id"),
-                            "dataset_license_title": metadata.get("license_title"),
-                            "resource_license_id": resource.get("license_id"),
-                            "resource_license_title": resource.get("license_title"),
-                            "last_modified": resource.get("last_modified"),
-                            "path": str(destination),
-                            "size_bytes": size,
-                            "sha256": digest,
-                            "status": "downloaded",
-                        }
+                        entry = manifest_entry(metadata, resource, url, destination, size, digest, "downloaded")
                     except Exception as exc:
                         message = f"{dataset_id}/{resource_id}: {type(exc).__name__}: {exc}"
                         print(f"  ERROR: {message}", file=sys.stderr)
