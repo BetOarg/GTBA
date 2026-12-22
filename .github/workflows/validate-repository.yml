@@ -1,0 +1,25 @@
+name: Validate repository foundation
+
+on:
+  push:
+    branches: [main, "feat/**", "docs/**", "fix/**"]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate-structure:
+    name: Validate documentation and repository structure
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate foundation
+        run: python scripts/validate_structure.py
