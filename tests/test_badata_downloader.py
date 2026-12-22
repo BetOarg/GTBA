@@ -14,6 +14,10 @@ class DownloaderHelpersTest(unittest.TestCase):
     def test_safe_name_removes_unsafe_characters(self):
         self.assertEqual(MODULE.safe_name("../../Calles de Palermo.geojson"), "Calles_de_Palermo.geojson")
 
+    def test_format_without_url_extension_gets_real_extension(self):
+        self.assertEqual(MODULE.FORMAT_SUFFIX["geojson"], ".geojson")
+        self.assertEqual(MODULE.FORMAT_SUFFIX["shp"], ".zip")
+
     def test_sha256_file_is_stable(self):
         with tempfile.TemporaryDirectory() as directory:
             path = Path(directory) / "sample.txt"
