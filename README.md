@@ -26,7 +26,16 @@ El proyecto busca reconstruir una ciudad históricamente documentada y jugable, 
 
 ## Estado
 
-El repositorio está en etapa de fundación. La documentación define alcance, arquitectura, investigación, políticas de recursos y hoja de ruta. **Todavía no se declara construido ni compilable un proyecto Unreal Engine.**
+El repositorio cuenta con la fundación documental y con scripts reproducibles para adquirir datos oficiales, preparar el piloto GIS de Palermo, generar un proyecto QGIS y exportar geometría local con un origen medido explícitamente. **La descarga y validación de datos reales todavía están pendientes por conectividad; no se declara construido ni compilable un proyecto Unreal Engine.**
+
+## Flujo GIS
+
+1. Descargar recursos oficiales: `python scripts/fetch_badata_resources.py`.
+2. Preparar GeoPackage: `python -m pip install -r requirements-gis.txt` y `python scripts/prepare_palermo_gis.py`.
+3. Crear proyecto QGIS desde su Consola Python: `scripts/create_palermo_qgis_project.py`.
+4. Exportar geometría local solo después de elegir un punto de control y medir el origen: `scripts/export_unreal_local.py`.
+
+Los datos descargados y resultados de trabajo permanecen en `GIS/WorkingData/` y no se suben al repositorio. Las capas actuales sirven como base de referencia y no deben confundirse con la ciudad de 1978.
 
 ## Documentación
 
@@ -37,7 +46,7 @@ El repositorio está en etapa de fundación. La documentación define alcance, a
 - [Investigación cartográfica y aerofotográfica de 1978](docs/investigacion-cartografica-1978.md)
 - [Auditoría de repositorios y fuentes gratuitas](docs/auditoria-recursos-gratuitos.md)
 - [Plan piloto GIS Palermo](docs/plan-piloto-gis-palermo.md)
-- [Descarga reproducible de capas BA Data](docs/descarga-badata-gis.md)
+- [Descarga, procesamiento QGIS y exportación local](docs/descarga-badata-gis.md)
 - [Tecnologías y herramientas](docs/tecnologias.md)
 - [Hoja de ruta](docs/roadmap.md)
 - [Política de recursos y licencias](docs/recursos-y-licencias.md)
