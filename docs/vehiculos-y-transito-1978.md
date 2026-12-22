@@ -19,14 +19,24 @@ No asignar porcentajes de aparición como si fueran estadísticas históricas si
 
 ### Particulares y deportivos
 
+El catálogo detallado se amplía con la lista aportada para GTBA. Se conservan familias y denominaciones, pero cada variante queda sujeta a validación de año y disponibilidad local.
+
 | Familia/modelo | Papel en el mundo | Tratamiento histórico |
 |---|---|---|
-| Ford Falcon sedán | Particular, taxi y flota | Variantes de época; no usar una única versión para todos |
+| Ford Falcon sedán | Particular, taxi y flota | Variantes de época; distinguir generaciones y detalles de año |
+| Chevrolet 400 | Particular y taxi veterano | Modelo anterior que puede sobrevivir en circulación |
+| Fiat 1500 / 1600 / 1100 | Particular | Validar variantes y presencia por año |
+| Peugeot 403 | Particular veterano | Solo como unidad antigua todavía en circulación |
+| Renault 4L / 4S / 6 | Particular y utilitario | Validar variante argentina y año |
+| Citroën 2CV / 3CV / Ami 8 / Méhari | Particular y utilitario | Separar carrocerías y disponibilidad local |
+| Valiant II / III / IV | Particular veterano | Modelos discontinuados; frecuencia baja y evidencia de supervivencia |
+| Fiat 128 IAVA | Deportivo | Diferenciar TV y Europa según fecha exacta |
 | Ford Falcon Rural | Familiar y utilitario liviano | Presencia secundaria |
 | Ford Falcon Sprint | Deportivo de calle | Menor frecuencia que Falcon común |
 | Chevrolet Chevy sedán / Coupé | Particular y deportivo | La Coupé debe ser una variante separada |
 | IKA-Renault Torino sedán / Coupé | Particular y deportivo | Variantes TS/TSX/ZX según evidencia del año |
 | Dodge Polara / Coronado | Sedán mediano/grande | Diferenciar acabados |
+| Torino 380 / TS / GS / Grand Routier | Sedán y coupé | Verificar denominación y año exacto de cada versión |
 | Dodge GTX / RT | Coupé deportiva | Baja frecuencia en tráfico general |
 | Dodge 1500 | Sedán familiar | Modelo argentino de gran presencia potencial |
 | Ford Taunus L/GXL/GT | Sedán y coupé | La coupé SP corresponde a 1979; no colocarla como modelo 1978 |
@@ -42,12 +52,26 @@ No asignar porcentajes de aparición como si fueran estadísticas históricas si
 
 La lista es una selección de producción y circulación plausible, no un ranking cuantitativo del parque automotor. La presencia y variante final se documentarán por evidencia.
 
+### Utilitarios, pick-ups y furgones
+
+- Ford F-100: distinguir las generaciones conocidas como “Punta de Diamante” y “La Loba”; asignar cada una a su período correcto.
+- Chevrolet C-10 “Brava”.
+- Dodge D-100 / D-200.
+- IME Rastrojero Diesel: pick-up y furgón.
+- IKA Estanciera.
+- IKA Gladiator.
+- Citroën 3CV AK y derivados de carga: validar denominación y año local.
+- Peugeot 404 Pick-up T4B.
+- Siam Argenta: tratar como unidad veterana superviviente, no como novedad de 1978.
+- IES Carga: **no incluir como vehículo de 1978 sin evidencia**; la denominación IES corresponde a una etapa posterior. Mantener en lista de exclusión temporal hasta verificar.
+- Utilitarios de reparto, furgones y rurales con variantes argentinas.
+
 ### Taxis
 
 - SIAM Di Tella 1500: incluir como unidad veterana todavía en servicio, no como vehículo nuevo de 1978.
 - Peugeot 404 y 504.
 - Ford Falcon.
-- Otros modelos solo cuando haya evidencia de uso como taxi en el período.
+- Dodge 1500, Chevrolet 400, Fiat 1500, Fiat 125 y otros modelos propuestos, sujetos a evidencia fotográfica o documental de uso como taxi en 1978.
 
 Representar la identidad visual porteña de taxi negro con techo amarillo, reloj/taxímetro, cartel y detalles propios de la época. La proporción de taxis veteranos debe ser menor que la de modelos más recientes.
 
@@ -55,12 +79,15 @@ Representar la identidad visual porteña de taxi negro con techo amarillo, reloj
 
 **Prioridad alta**
 - Mercedes-Benz LO 1114 con varias carrocerías argentinas.
-- Mercedes-Benz LO 1112 como unidad más antigua todavía en servicio cuando la evidencia fotográfica lo justifique.
+- Mercedes-Benz LO 1112 como unidad veterana todavía en servicio cuando la evidencia fotográfica lo justifique.
 
 **Unidades veteranas / frecuencia baja y validación por línea**
-- Mercedes-Benz LO 911.
-- Ford B-600 y otros chasis Ford carrozados.
-- Chevrolet y Bedford carrozados, según evidencia de supervivencia en servicio durante 1978.
+- Mercedes-Benz LO 911: chasis de generación anterior; validar supervivencia en servicio en 1978.
+- Chevrolet C-60 con motorización Bedford: confirmar denominación comercial, chasis y motor de la variante local.
+- Ford B-600 / F-600 carrozados.
+- Bedford y otros chasis antiguos que siguieran en servicio, documentados por fotografías fechadas.
+
+La lista no implica que todos estos chasis tuvieran la misma frecuencia ni que fueran contemporáneos entre sí. En especial, LO 911 y LO 1112 deben aparecer como unidades veteranas frente al LO 1114, que es el chasis emblemático del período.
 
 No tratar LO 1112, Ford o Chevrolet antiguos como si fueran todos colectivos recién incorporados en 1978. Las carrocerías son parte esencial de la identidad del vehículo: documentar fabricante, diseño frontal, ventanillas, luneta, puerta, cartelera, paragolpes, pasarruedas e interior.
 
@@ -73,6 +100,28 @@ Cada colectivo tendrá:
 - Sonido de motor, transmisión, frenos y campanilla cuando corresponda.
 
 No inventar una librea real ni atribuir un coche a una línea sin fuente. Para prototipos se usarán empresas ficticias inspiradas en convenciones visuales de época, claramente marcadas como recreación.
+
+### Camiones de reparto urbano y carga pesada
+
+**Medianos y reparto**
+- Mercedes-Benz L 1114.
+- Mercedes-Benz L 911.
+- Mercedes-Benz L 608 D: confirmar nomenclatura y variante argentina exacta.
+- Ford F-600.
+- Ford F-700 / F-7000.
+- Chevrolet C-60 / C-70.
+- Dodge DP-600 / DP-800.
+- Bedford J6: unidad veterana todavía en servicio, si se documenta.
+
+**Pesados, puerto y larga distancia**
+- Fiat 619 N1 / T1.
+- Fiat 697.
+- Scania L 110 / L 111: validar versiones y nomenclatura local; el L 111 se fabricó en Tucumán desde 1976.
+- Mercedes-Benz L 1514 / L 1517 / L 1521: verificar variante y año de producción local.
+- Deutz A-110 / A-130: validar presencia, versión y configuración.
+- Mack, Leyland e International: unidades importadas antiguas supervivientes, con frecuencia baja y referencias fotográficas.
+
+Camiones y colectivos deben compartir familias de chasis cuando corresponda, pero no reutilizar sin cambios el mismo modelo 3D: cabina, batalla, ejes, ruedas, suspensión, caja, carrocería y proporciones dependen de la aplicación.
 
 ### Otros vehículos de calle
 
@@ -150,6 +199,13 @@ No modelar toda la flota ni construir toda la ciudad antes de comprobar conducci
 ## Investigación y referencias
 
 - ADEFA, Anuario de la Industria Automotriz 1978: https://adefa.org.ar/upload/anuarios/anuarios_old/1978.pdf
+- MECON, reseña estadística de la industria automotriz y evolución de chasis Mercedes-Benz (incluye LO 1112, LO 911 y L 1114): https://cdi.mecon.gob.ar/greenstone/collect/informac/index/assoc/HASH01dd.dir/doc.pdf
+- ADEFA, producción histórica por tipo de vehículo (serie que incluye 1978): https://www.adefa.org.ar/upload/anuarios/anuario2021/4.pdf
+- Scania L 111, primer camión fabricado en Tucumán en 1976: https://www.16valvulas.com.ar/primer-camion-scania-l-111-fabricado-en-argentina-en-1976/
+- Historia del Scania L 111 argentino: https://autohistoria.com.ar/marcas-de-autos/scania/
+- Dodge 1500 argentino y rediseño de 1978: https://especiales.autocosmos.com.ar/autos-clasicos-argentina/noticias/2024/06/06/autos-clasicos-de-argentina-dodgevolkswagen-1500
+- Fiat 128 argentino y llegada del rediseño Europa en 1978: https://especiales.autocosmos.com.ar/autos-clasicos-argentina/noticias/2025/09/12/autos-clasicos-de-argentina-fiat-128
+- Mercedes-Benz LO 1114, período de producción y evolución: https://revistacolectibondi.com.ar/2020/05/26/el-1114-del-futuro-como-deberia-ser-el-colectivo-ideal/
 - Historia de la industria automotriz argentina 1976–2001, investigación académica UBA: https://ojs.economicas.uba.ar/CEEED/article/download/1977/2793/6802?inline=1
 - Mercedes-Benz Argentina, cronología industrial: https://www.daimlerchrysler.com.ar/argentina.html
 - Colectivos de Buenos Aires, chasis y cronología: https://es.wikipedia.org/wiki/Colectivos_de_Buenos_Aires
@@ -164,7 +220,8 @@ Las fuentes secundarias sirven para orientar la investigación; validar datos se
 
 ## Criterios de aceptación
 
-- Ningún modelo posterior a 1978 aparece como vehículo estándar del mundo de 1978, salvo que se documente explícitamente una licencia temporal de diseño.
+- Ningún modelo o variante posterior a 1978 aparece como vehículo estándar del mundo de 1978. IES Carga queda excluido del catálogo de 1978 hasta que una fuente primaria demuestre lo contrario.
+- Los modelos discontinuados antes de 1978 solo aparecen como unidades supervivientes y con frecuencia reducida.
 - Los modelos antiguos que sobreviven en servicio se etiquetan como veteranos, no como unidades nuevas.
 - Variantes y carrocerías se validan con referencias de época.
 - No se publican porcentajes de flota sin evidencia estadística.
