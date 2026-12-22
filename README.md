@@ -23,6 +23,7 @@ El proyecto busca reconstruir una ciudad históricamente documentada y jugable, 
 5. Conservar fuentes editables y procedencia/licencia de cada recurso.
 6. No depender obligatoriamente de servicios pagos ni de una GPU remota.
 7. No incorporar ROMs, marcas, nombres, diseños protegidos ni recursos de terceros sin autorización.
+8. Mantener el presupuesto en cero durante la etapa inicial; no contratar, comprar ni consumir servicios facturables sin aprobación explícita.
 
 ## Estado
 
@@ -35,6 +36,7 @@ El repositorio está en etapa de fundación. La documentación define alcance, a
 - [Arquitectura técnica](docs/arquitectura.md)
 - [Investigación y fuentes históricas](docs/investigacion-historica.md)
 - [Investigación cartográfica y aerofotográfica de 1978](docs/investigacion-cartografica-1978.md)
+- [Auditoría de repositorios y fuentes gratuitas](docs/auditoria-recursos-gratuitos.md)
 - [Tecnologías y herramientas](docs/tecnologias.md)
 - [Hoja de ruta](docs/roadmap.md)
 - [Política de recursos y licencias](docs/recursos-y-licencias.md)
