@@ -51,6 +51,7 @@ Los datos descargados y resultados de trabajo permanecen en `GIS/WorkingData/` y
 - [Hoja de ruta](docs/roadmap.md)
 - [Política de recursos y licencias](docs/recursos-y-licencias.md)
 - [Registro de activos 3D](docs/registro-activos-3d.md)
+- [Investigación de vehículos de emergencia](docs/investigacion-vehiculos-emergencia.md)
 - [Plan de producción de vehículos](docs/plan-produccion-activos.md)
 - [Catálogo maestro de vehículos (CSV)](Assets/Vehicles/catalog.csv)
 - [Registro de fuentes GIS](GIS/Sources/README.md)
