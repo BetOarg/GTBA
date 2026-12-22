@@ -131,6 +131,15 @@ Camiones y colectivos deben compartir familias de chasis cuando corresponda, per
 - Motocicletas y ciclomotores.
 - Bicicletas, carros y peatones.
 
+#### Flota de emergencia a incorporar
+
+- Ford Falcon patrullero: variante policial de época; identificar fuerza, librea y equipamiento antes de fijar diseño.
+- Rambler Classic Cross Country ambulancia: rural adaptada, como unidad veterana; distinguir generación/año y conversión.
+- Camión MAN autobomba: cabina y carrocería de bomberos separadas; modelo, cuartel y decoración de 1978 pendientes de evidencia.
+- Reservar ambulancias, patrulleros y vehículos de apoyo adicionales según documentación local fechada.
+
+Estos vehículos forman parte del catálogo permanente, aunque no entren en el primer prototipo. No asignar una fuerza, cuartel, número de móvil o esquema de pintura sin una fuente verificable.
+
 ## Sistema de tráfico autónomo
 
 El tráfico debe componerse mediante perfiles de zona y horario, no por una selección aleatoria uniforme.
