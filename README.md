@@ -37,6 +37,7 @@ El repositorio está en etapa de fundación. La documentación define alcance, a
 - [Investigación cartográfica y aerofotográfica de 1978](docs/investigacion-cartografica-1978.md)
 - [Auditoría de repositorios y fuentes gratuitas](docs/auditoria-recursos-gratuitos.md)
 - [Plan piloto GIS Palermo](docs/plan-piloto-gis-palermo.md)
+- [Descarga reproducible de capas BA Data](docs/descarga-badata-gis.md)
 - [Tecnologías y herramientas](docs/tecnologias.md)
 - [Hoja de ruta](docs/roadmap.md)
 - [Política de recursos y licencias](docs/recursos-y-licencias.md)
