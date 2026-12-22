@@ -1,129 +1,162 @@
 # Investigación cartográfica y aerofotográfica — Buenos Aires 1978
 
 **Proyecto:** GTBA  
-**Fecha de consulta:** 22-12-2026  
-**Estado:** investigación preliminar; no habilita todavía la incorporación de imágenes al juego.
+**Última verificación:** 22-12-2026  
+**Estado:** investigación documental avanzada; la validación geométrica y los permisos de uso del material de 1978 siguen pendientes.
 
-## Resultado ejecutivo
+## Conclusión ejecutiva
 
-La fuente prioritaria es la **Subsecretaría de Planeamiento / área de información territorial del GCBA**. La Ciudad declara conservar mosaicos aerofotográficos georreferenciados de 1978, además de otros vuelos históricos. El material puede solicitarse en soporte digital mediante el trámite de Información Territorial Georreferenciada.
+El GCBA confirma que conserva mosaicos aerofotográficos históricos, incluido **1978**, elaborados mediante georreferenciación de fotogramas. También ofrece fotos y mosaicos georreferenciados históricos en soporte digital o papel mediante un trámite oficial.
 
-Hay dos límites importantes:
+Esto confirma que la fuente existe, pero no demuestra por sí solo que cada sector del corredor esté cubierto por el mosaico 1978 ni que el archivo pueda redistribuirse comercialmente dentro de un videojuego. La cobertura por año, los metadatos técnicos y los derechos específicos del producto 1978 deben ser confirmados por escrito.
 
-1. La disponibilidad del mosaico no implica que exista un servicio público de tiles históricos ni que el archivo pueda descargarse libremente.
-2. Las condiciones específicas publicadas por la USIG para la información geográfica indican uso personal e intransferible y prohíben el aprovechamiento o explotación comercial. Esto entra en conflicto con la necesidad de distribuir un videojuego; por prudencia, no se copiará, transformará ni empaquetará ese material sin autorización escrita que cubra expresamente el uso comercial y la redistribución dentro de un videojuego.
+Se identificó además un dataset público de **tiles de fotografía aérea de 2017** cuya ficha indica licencia **CC-BY-2.5-AR**. Es útil como referencia contemporánea y para probar el pipeline GIS, pero no representa la ciudad de 1978 y no debe confundirse con el mosaico histórico.
 
-No se encontró en la documentación pública consultada un endpoint XYZ/TMS para el mosaico de 1978. La API del GCBA enumera tiles del mapa y fotografía aérea de 2017, no un servicio histórico de 1978.
+## 1. Existencia y cobertura de fotografías aéreas de 1978
 
-## 1. Localizar mosaicos/fotografías aéreas de 1978 y comprobar cobertura
+**Resultado: EXISTENCIA CONFIRMADA; COBERTURA POR SECTOR PENDIENTE.**
 
-**Resultado: PARCIALMENTE CONFIRMADO.**
+- La página oficial de Fotogrametría Digital del GCBA enumera mosaicos elaborados con fotogramas de vuelos de 1929, 1937, 1940, 1965, **1978**, 1989, 1997 y 2002. En otro apartado enumera años históricos adicionales; se debe solicitar el índice del producto concreto para resolver las diferencias de inventario.
+- El trámite oficial indica que se suministran fotos y mosaicos georreferenciados históricos con cobertura de toda la Ciudad, desde 1929 hasta 2017. Esa descripción general no acredita que cada año tenga cobertura completa en todos los sectores.
+- No se obtuvo el índice de fotogramas ni una hoja de cobertura del vuelo de 1978 para San Telmo, Microcentro, Retiro, Recoleta, Palermo, Costanera Norte, Belgrano y Núñez.
+- El producto puede solicitarse en soporte digital o papel mediante Información Territorial Georreferenciada.
 
-- El GCBA informa que conserva mosaicos georreferenciados de vuelos de 1929, 1937, 1940, 1965, **1978**, 1989, 1997 y 2002.
-- El trámite oficial indica que se suministran fotos y mosaicos históricos desde 1929 hasta 2017.
-- La documentación tarifaria consultada advierte que algunos años históricos —incluido 1978— tienen imágenes faltantes en ciertos sectores. Por lo tanto, no se puede afirmar cobertura completa del corredor San Telmo–Núñez.
-- El trámite ofrece suministro digital o papel. No es una descarga abierta inmediata.
+**Acción necesaria:** pedir al área responsable el índice de mosaicos/fotogramas de 1978, cobertura por polígono, sectores sin datos y muestra de metadatos antes de contratar el material.
 
-**Pendiente para cerrar:** solicitar al GCBA un índice de fotogramas/mosaicos del vuelo 1978 que cubra los sectores del juego, con límites, huecos, escala, resolución, sistema de referencia y presupuesto.
+## 2. Servicios de mapas y esquemas XYZ/TMS
 
-## 2. Verificar servicios de mapas, formatos y esquemas XYZ/TMS
+**Resultado: SERVICIO PÚBLICO 2017 IDENTIFICADO; SERVICIO 1978 NO VERIFICADO.**
 
-**Resultado: PARCIALMENTE CONFIRMADO.**
+- El catálogo de APIs del GCBA enumera tiles del Mapa BA y tiles de fotografía aérea tomada en 2017.
+- El dataset “Tiles Fotografía Aérea” de Buenos Aires Data identifica un servicio de tiles de 2017 y declara licencia CC-BY-2.5-AR.
+- La ficha pública consultada no acredita un servicio XYZ/TMS del mosaico histórico 1978.
+- No se debe construir una URL de tiles por conjetura ni extraer tiles de una interfaz visual sin verificar condiciones técnicas y de licencia.
 
-- La USIG publica capas geográficas descargables y una API de mapa.
-- La página de APIs del GCBA identifica tiles del Mapa Interactivo y tiles de fotografía aérea de **2017**.
-- No se encontró documentación pública que identifique un endpoint XYZ o TMS para el mosaico histórico de 1978.
-- No se debe construir una URL de tiles por conjetura ni usar un endpoint de visualización como fuente de assets para Unreal.
+**Decisión técnica:** el servicio de 2017 puede servir para pruebas de visualización, georreferenciación comparativa y control del pipeline. Para la reconstrucción histórica se necesita el producto 1978 o fuentes históricas independientes.
 
-**Decisión técnica:** tratar el mosaico de 1978 como un posible insumo de referencia sujeto a solicitud y autorización. Para producción, preferir vectores y geometrías reconstruidas a partir de fuentes reutilizables, con exportación GIS controlada a Unreal.
+## 3. Institución, URL, fecha, CRS, resolución, precio y licencia
 
-## 3. Registrar institución, URL, fecha, CRS, resolución y licencia
+**Resultado: METADATOS PARCIALES; LICENCIA DEL MOSAICO 1978 PENDIENTE.**
 
-**Resultado: PARCIALMENTE DOCUMENTADO.**
-
-| Fuente | Fecha / cobertura declarada | CRS y resolución | Uso y limitaciones |
+| Fuente | Cobertura/fecha | CRS y resolución | Licencia, precio y límites |
 |---|---|---|---|
-| GCBA — Fotogrametría digital | Mosaicos históricos, incluido 1978 | La página consultada no publica resolución ni CRS específicos del mosaico 1978 | Solicitar ficha técnica y condiciones aplicables al producto |
-| GCBA — Información Territorial Georreferenciada | Fotografías y mosaicos históricos 1929–2017 | No detalla en la página el CRS/resolución del producto 1978 | Suministro por trámite; puede tener costo |
-| GCBA / USIG — Acceso a información geográfica | Capas actuales de barrios, calles, catastro, espacios verdes y otras | Sistema Gauss-Krüger Buenos Aires; también ofrece CSV con coordenadas WGS84 | Condiciones específicas publicadas: uso personal e intransferible; prohibición de explotación comercial |
-| GCBA — APIs | Mapa interactivo y fotografía aérea 2017 | La documentación consultada no acredita un servicio histórico 1978 | No usar como sustituto del vuelo 1978 |
-| Archivo General de la Nación — Cartografía histórica | Colección cartográfica desde mediados del siglo XVIII hasta últimas décadas del siglo XX | Cada mapa requiere inspección individual | Útil para contexto histórico; verificar derechos del documento concreto |
-| DiFilm — filmación aérea de Buenos Aires | Material audiovisual identificado como 1978 | No es ortofoto ni cartografía georreferenciada | Archivo con copyright declarado; solo referencia visual, no reutilizar metraje o fotogramas sin licencia |
+| GCBA — Fotogrametría Digital | Mosaicos históricos, incluido 1978 | La página pública no detalla CRS, GSD, escala ni precisión del mosaico 1978 | Solicitar ficha técnica y condiciones del producto concreto |
+| GCBA — Información Territorial Georreferenciada | Fotos y mosaicos históricos ofrecidos para la Ciudad, 1929–2017 | No publica en la ficha del trámite el CRS ni resolución del producto 1978 | Trámite con costo; al 22-12-2026 la página mostraba $70 por m² de mosaico y $41.360 por fotograma. Verificar tarifa al iniciar el expediente |
+| Buenos Aires Data — Tiles Fotografía Aérea | Fotografía aérea 2017 | La ficha de dataset no especifica aquí el CRS/GSD; consultar documentación del recurso | Licencia declarada CC-BY-2.5-AR. Atribuir fuente y modificaciones conforme a la licencia |
+| GCBA — APIs | Tiles del mapa y fotografía aérea 2017 | La documentación de APIs no acredita un servicio 1978 | No sustituye el producto histórico |
+| AGN — Cartografía Histórica Argentina | Selección de mapas desde mediados del siglo XVIII hasta 1979; incluye piezas de Buenos Aires de otros años | Cada mapa requiere inspección individual | La colección es un recurso documental; verificar derechos y condiciones de reproducción de cada pieza |
+| DiFilm — filmación aérea 1978 | Referencia audiovisual de sectores de Buenos Aires | No es ortofoto ni cartografía georreferenciada | Material protegido; no reutilizar fotogramas, metraje ni audio sin autorización |
 
-**Regla de licencia:** el pie general de un portal no reemplaza las condiciones específicas del dataset o producto. Ante una contradicción o ambigüedad, aplicar el criterio más restrictivo hasta recibir aclaración escrita del titular.
+**Aclaración importante sobre licencias:** la licencia CC-BY-2.5-AR corresponde al dataset público de tiles de fotografía aérea 2017; no se debe extender automáticamente al mosaico histórico 1978 solicitado por trámite. Tampoco se afirma aquí que todos los datos de USIG tengan una prohibición comercial uniforme: cada dataset y producto debe revisarse por separado. Hasta recibir condiciones escritas del mosaico 1978, su reutilización comercial y redistribución dentro del juego se consideran **no autorizadas/no verificadas**.
 
-**Metadatos obligatorios antes de importar cualquier raster:** institución y custodio; identificador de vuelo/fotograma; fecha exacta o rango; escala; tamaño de píxel/GSD; CRS y datum; método de georreferenciación/ortorrectificación; cobertura y huecos; formato; licencia; permiso de modificación; permiso de uso comercial; permiso de redistribución en el juego; atribución exigida.
+**Metadatos obligatorios para aceptar el mosaico 1978:**
+- Institución, custodio e identificador del vuelo/fotograma.
+- Fecha de captura, escala y tamaño de píxel/GSD.
+- CRS, datum, unidades y parámetros de georreferenciación.
+- Método de ortorrectificación y precisión/residuales.
+- Cobertura geográfica, huecos y solapes.
+- Formato, dimensiones y checksum del archivo.
+- Licencia y permisos explícitos para modificación, uso comercial y redistribución dentro de un videojuego, además de atribución requerida.
 
-## 4. Identificar cambios históricos de costa, trazado vial, parques y edificios
+## 4. Cambios históricos de costa, calles, parques y edificios
 
-**Resultado: PENDIENTE DE COMPARACIÓN CARTOGRÁFICA.**
+**Resultado: MÉTODO Y FUENTES DEFINIDOS; ANÁLISIS COMPARATIVO PENDIENTE.**
 
-Fuentes y método:
+Fuentes a cruzar:
+- Mosaico 1978 del GCBA, sujeto a obtención y permiso.
+- Planos y mapas fechados del AGN y otros archivos públicos.
+- Fotografías fechadas y documentos institucionales.
+- Capas actuales de GCBA/USIG y OSM solo como referencia contemporánea.
 
-- Usar el mosaico 1978 —solo si se obtiene con derechos suficientes— como referencia primaria para la morfología visible.
-- Usar cartografía histórica del AGN para contexto y evolución territorial, verificando cada plano y su fecha.
-- Usar las capas actuales de USIG/GCBA únicamente como comparación contemporánea, nunca como evidencia de que una calle, parque, costa o edificio ya existía en 1978.
-- El material audiovisual de DiFilm identificado como filmación aérea de 1978 aporta referencias visuales de sectores como Avenida del Libertador, Bosques de Palermo, Planetario, Plaza de Mayo y Retiro; es material protegido y no sustituye una fuente métrica.
+La comparación debe separar:
+1. Línea de ribera, rellenos y modificaciones de Costanera Norte.
+2. Apertura, cierre o modificación de calles y avenidas.
+3. Trazado de parques, lagos, Rosedal y espacios verdes.
+4. Huella y altura aproximada de edificios.
+5. Ferrocarriles, estaciones, pasos y grandes infraestructuras.
+6. Aeroparque, Ciudad Universitaria y relación con la costa.
 
-La comparación debe registrar por separado: línea de ribera/rellenos; apertura, cierre o modificación de calles; trazado de parques y lagos; huella de edificios; infraestructura ferroviaria y vial; y cambios de Aeroparque/Costanera Norte. No se completará esta sección con supuestos basados en el mapa actual.
+No se atribuirán cambios concretos a 1978 sin una fuente fechada que los respalde. La página del AGN confirma que su selección de cartografía incluye documentos desde mediados del siglo XVIII hasta 1979 y que los mapas son construcciones históricas con contexto y limitaciones propios.
 
-## 5. Comparar fuentes con cartografía actual sin tratarla como evidencia histórica
+## 5. Comparación con cartografía actual
 
-**Resultado: CRITERIO DEFINIDO; SUPERPOSICIÓN PENDIENTE.**
+**Resultado: PROTOCOLO DEFINIDO; SUPERPOSICIÓN AÚN NO EJECUTADA.**
 
-- Fuente contemporánea: capas USIG/GCBA y OSM, con fecha de descarga y licencia registradas.
-- Fuente histórica: mosaico 1978 y planos/fuentes fechadas, una vez obtenidos y verificados.
-- La comparación se hará en GIS, manteniendo cada fuente en su CRS original y registrando las transformaciones.
-- El proyecto conservará geometría histórica reconstruida como dataset propio, con procedencia por entidad y nivel de confianza.
-- No se derivará geometría histórica de OSM actual sin corroboración independiente.
+- Registrar fecha de descarga, fuente, licencia y CRS de cada capa actual.
+- Mantener cada dataset en su CRS original y documentar las transformaciones.
+- Usar la cartografía actual para identificar referencias persistentes y contrastar geometría, nunca para inferir automáticamente el estado de 1978.
+- Crear capas históricas propias, con procedencia y nivel de confianza por entidad.
+- Separar evidencia confirmada, probable, hipótesis y decisiones artísticas.
 
-## 6. Proponer un sector piloto y puntos de control geográficos
+## 6. Sector piloto y puntos de control
 
-**Resultado: PROPUESTA PRELIMINAR.**
+**Resultado: PROPUESTA PRELIMINAR; COORDENADAS Y ERROR PENDIENTES.**
 
-**Sector piloto propuesto:** Palermo — eje Planetario Galileo Galilei, Rosedal, lagos de Palermo y Avenida del Libertador. Motivos: ofrece una zona acotada con espacios abiertos, elementos urbanos reconocibles y referencias visuales en la filmación aérea de 1978. La elección queda condicionada a que el índice del vuelo confirme cobertura y calidad suficiente.
+**Sector propuesto:** Palermo — Planetario, Rosedal, lagos y Avenida del Libertador. Es un piloto acotado con espacios abiertos y referencias urbanas reconocibles. Su selección definitiva depende de confirmar cobertura del vuelo 1978 y disponibilidad de controles estables.
 
-**Puntos de control candidatos (no son todavía puntos topográficos validados):**
+**Candidatos a puntos de control (todavía no validados):**
+1. Centro o punto estructural estable del Planetario Galileo Galilei.
+2. Intersección de Avenida del Libertador con una avenida transversal identificable en el plano de 1978.
+3. Puente o cruce estable de los lagos de Palermo.
+4. Elemento estructural persistente del Rosedal.
+5. Esquina o edificio cuya permanencia entre 1978 y la actualidad pueda demostrarse.
 
-1. Centro del Planetario Galileo Galilei.
-2. Intersección del eje de Avenida del Libertador con una avenida transversal identificable en la cartografía de época.
-3. Puente o cruce estable del sistema de lagos de Palermo.
-4. Punto identificable del Rosedal (preferentemente un elemento estructural persistente).
-5. Esquina o edificio histórico cuya permanencia entre 1978 y la actualidad pueda demostrarse.
+Para cada control se registrará: coordenada observada, CRS y datum, fuente histórica, fuente actual, método de correspondencia, error residual y precisión estimada. No asignar coordenadas definitivas antes de inspeccionar los datos fuente.
 
-Para cada punto se deberá registrar coordenada de origen, CRS, coordenada transformada, método de identificación, error residual y fuente. No fijar coordenadas definitivas hasta comprobar la correspondencia entre el elemento de 1978 y el actual.
+## Pipeline GIS → Unreal
 
-## Arquitectura GIS → Unreal
+1. Descargar solo datos cuya licencia permita el uso previsto.
+2. Preservar originales, checksums y metadatos.
+3. Procesar en QGIS u otra herramienta libre, guardando proyectos y operaciones reproducibles.
+4. Mantener CRS original y documentar transformaciones.
+5. Transformar a coordenadas métricas locales antes de importar a Unreal; nunca usar grados como unidades del mundo 3D.
+6. Definir origen local, orientación, escala, unidades y puntos de control del mundo.
+7. Exportar geometría propia y assets derivados únicamente cuando los derechos de las fuentes lo permitan.
+8. Mantener separados los insumos de referencia que no puedan redistribuirse.
 
-- Conservar los datos fuente sin alterarlos y registrar checksums.
-- Trabajar en QGIS u otra herramienta GIS libre; documentar versión y operaciones.
-- Conservar CRS de origen. La USIG informa uso de Gauss-Krüger Buenos Aires para sus capas y exportación CSV WGS84; no asumir un EPSG concreto para el mosaico histórico sin metadatos.
-- Transformar a un sistema métrico local adecuado para el área de trabajo antes de llevar geometría a Unreal. No usar grados de latitud/longitud como unidades del mundo 3D.
-- Documentar origen local, orientación, escala, unidades y puntos de control del mundo Unreal.
-- Separar datos de referencia no redistribuibles de geometría propia reconstruida y assets con licencia compatible.
+## Fuentes verificadas
 
-## Registro de fuentes consultadas
+1. **GCBA — Fotogrametría Digital:** https://buenosaires.gob.ar/gcaba_historico/herramientas-para-la-generacion-de-datos-territoriales/fotogrametria-digital  
+   Confirma mosaicos históricos, incluido 1978, y explica productos fotogramétricos.
+2. **GCBA — Información Territorial Georreferenciada:** https://buenosaires.gob.ar/tramites/informacion-territorial-georreferenciada  
+   Describe el trámite, formatos de suministro, cobertura histórica general, costos publicados y contacto responsable.
+3. **GCBA — APIs:** https://buenosaires.gob.ar/innovacionytransformaciondigital/datos-abiertos-de-buenos-aires/apis  
+   Enumera tiles de Mapa BA y fotografía aérea 2017.
+4. **Buenos Aires Data — Tiles Fotografía Aérea:** https://data.buenosaires.gob.ar/ne/dataset/tiles-fotografia-aerea  
+   Dataset de tiles 2017, licencia declarada CC-BY-2.5-AR.
+5. **AGN — Cartografía Histórica Argentina:** https://www.argentina.gob.ar/interior/archivo-general/cartografia-historica  
+   Selección documental histórica; incluye mapas de Buenos Aires y piezas hasta 1979.
+6. **AGN — Consulta de documentación en sala:** https://www.argentina.gob.ar/interior/archivo-general/consulta-de-documentacion-en-sala  
+   Procedimiento de consulta de documentos públicos y audiovisuales.
+7. **DiFilm — Tomas aéreas de Buenos Aires 1978:** https://www.youtube.com/watch?v=cvUIdehOLqI  
+   Referencia audiovisual; no es insumo geoespacial ni recurso reutilizable sin licencia.
 
-1. GCBA, Fotogrametría digital: https://buenosaires.gob.ar/gcaba_historico/herramientas-para-la-generacion-de-datos-territoriales/fotogrametria-digital
-2. GCBA, Acceso a la Información Geográfica BA: https://buenosaires.gob.ar/gcaba_historico/innovacion/ciudadinteligente/gestiondigital/mapas/acceso-a-la-informacion-geografica
-3. GCBA, APIs de datos abiertos: https://buenosaires.gob.ar/gcaba_historico/innovacionytransformaciondigital/datos-abiertos-de-buenos-aires/apis
-4. GCBA, Información Territorial Georreferenciada: https://buenosaires.gob.ar/tramites/informacion-territorial-georreferenciada
-5. AGN, Cartografía histórica argentina: https://www.argentina.gob.ar/interior/archivo-general/cartografia-historica
-6. DiFilm, “Tomas aéreas de la ciudad de Buenos Aires 1978” (referencia audiovisual protegida): https://www.youtube.com/watch?v=cvUIdehOLqI
+## Solicitud pendiente al GCBA
 
-## Próximas acciones para cerrar la investigación
+Organismo: Dirección General de Antropología Urbana (DGAUR).  
+Correo: dgaur@buenosaires.gob.ar  
+Teléfono: 5030-9100/9400.
 
-1. Consultar formalmente al GCBA (DGAUR: dgaur@buenosaires.gob.ar; teléfono 5030-9100/9400) por cobertura exacta del vuelo 1978 en el corredor y condiciones de licencia para uso comercial y redistribución dentro de un videojuego.
-2. Solicitar ficha técnica y muestra de metadatos antes de comprar o pedir el mosaico completo.
-3. Consultar si existe un índice descargable de fotogramas o un servicio histórico no publicado en la documentación de APIs.
-4. Inspeccionar los mapas individuales del AGN que resulten pertinentes y registrar derechos de cada pieza.
-5. No cerrar el issue hasta contar con cobertura, metadatos y autorización de uso o hasta documentar una alternativa libre verificable.
+Solicitar:
+- Índice de fotogramas y mosaicos de 1978.
+- Cobertura exacta para el corredor San Telmo–Núñez y los sectores de interés.
+- Sectores faltantes, escala, resolución/GSD, CRS/datum, precisión y formato.
+- Precio final, procedimiento y muestra de archivo/metadatos.
+- Existencia de servicio de tiles o descarga pública para 1978.
+- Texto de licencia y autorización explícita para modificar, usar comercialmente e incluir/redistribuir datos o derivados dentro de un videojuego para PC.
+- Requisitos de atribución y restricciones de publicación.
 
-## Referencias de consulta
+No se solicitará ni comprará el mosaico completo hasta recibir respuesta técnica y de derechos.
 
-- GCBA, Fotogrametría digital y mosaicos históricos.
-- GCBA, Acceso a la Información Geográfica y condiciones de uso.
-- GCBA, APIs de datos abiertos.
-- GCBA, trámite de Información Territorial Georreferenciada.
-- Archivo General de la Nación, Cartografía histórica argentina.
-- DiFilm, filmación aérea identificada como 1978.
+## Estado final de la investigación
+
+| Punto | Estado |
+|---|---|
+| 1. Existencia de mosaicos 1978 | **VERDE** — existencia documentada; cobertura detallada pendiente |
+| 2. Servicios XYZ/TMS | **PARCIAL** — tiles 2017 identificados; endpoint 1978 no verificado |
+| 3. Metadatos y licencias | **PARCIAL** — licencia 2017 identificada; derechos/metadatos 1978 pendientes |
+| 4. Cambios históricos | **PENDIENTE** — requiere fuentes 1978 y comparación |
+| 5. Comparación con cartografía actual | **PENDIENTE DE EJECUCIÓN** — protocolo definido |
+| 6. Sector piloto y controles | **PARCIAL** — sector propuesto; controles sin coordenadas validadas |
+
+El issue no debe cerrarse mientras los puntos 4 y 5 no tengan evidencia cartográfica y los permisos del mosaico 1978 no estén claros. Si la autorización no se obtiene, se deberá construir la geometría con fuentes alternativas de licencia compatible y documentar las incertidumbres.
