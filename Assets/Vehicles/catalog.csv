@@ -1,0 +1,92 @@
+asset_id,category,base_model,variant_or_configuration,1978_presence,role,priority,production_status,evidence_status,notes
+CAR-001,car,Ford Falcon,sedan,contemporary,player_and_traffic,P0,backlog,needs_variant_validation,First player vehicle candidate
+CAR-002,car,Ford Falcon,Rural,contemporary,traffic_and_utility,P2,backlog,needs_variant_validation,Separate body variant
+CAR-003,car,Ford Falcon,Sprint,contemporary,traffic_and_sport,P2,backlog,needs_variant_validation,Year-specific trim
+CAR-004,car,Chevrolet 400,sedan,veteran_survivor,traffic_and_taxi,P2,backlog,needs_1978_evidence,Do not imply new in 1978
+CAR-005,car,Chevrolet Chevy,sedan,contemporary,traffic,P1,backlog,needs_variant_validation,Separate from coupe
+CAR-006,car,Chevrolet Chevy,Coupe,contemporary,traffic_and_sport,P1,backlog,needs_variant_validation,Separate asset
+CAR-007,car,IKA-Renault Torino,380_TS_GS_Grand_Routier_by_year,contemporary_or_veteran,traffic_and_sport,P1,backlog,needs_exact_year,Split each verified body/trim
+CAR-008,car,Dodge Polara,sedan,contemporary_or_veteran,traffic,P2,backlog,needs_variant_validation,Argentina-specific details
+CAR-009,car,Dodge Coronado,sedan,contemporary_or_veteran,traffic,P2,backlog,needs_variant_validation,Separate trim
+CAR-010,car,Dodge GTX,Coupe,contemporary_or_veteran,traffic_and_sport,P2,backlog,needs_variant_validation,Separate coupe
+CAR-011,car,Dodge RT,Coupe,contemporary_or_veteran,traffic_and_sport,P2,backlog,needs_variant_validation,Exact version/year
+CAR-012,car,Dodge 1500,sedan_1978_redesign,contemporary,traffic,P1,backlog,needs_1978_variant_confirmation,Use local 1978 details
+CAR-013,car,Dodge 1500,Rural,contemporary_if_confirmed,traffic_and_utility,P2,backlog,needs_1978_variant_confirmation,Verify launch and actual circulation
+CAR-014,car,Fiat 600,E_R_S_by_year,contemporary_or_veteran,traffic,P2,backlog,needs_variant_validation,Separate year-specific variants
+CAR-015,car,Fiat 128,first_series,contemporary,traffic,P1,backlog,needs_variant_validation,Local production details
+CAR-016,car,Fiat 128,Europa,contemporary_from_1978,traffic,P1,backlog,needs_1978_variant_confirmation,Do not merge with earlier fascia
+CAR-017,car,Fiat 128 IAVA,TV_or_Europa_by_year,contemporary_or_veteran,traffic_and_sport,P2,backlog,needs_exact_year,Validate IAVA trim chronology
+CAR-018,car,Fiat 1500,sedan,veteran_or_contemporary_by_variant,traffic,P2,backlog,needs_1978_evidence,Variant-specific
+CAR-019,car,Fiat 1600,sedan,veteran_or_contemporary_by_variant,traffic,P2,backlog,needs_1978_evidence,Validate local production
+CAR-020,car,Fiat 125,sedan,contemporary_or_veteran,traffic,P2,backlog,needs_variant_validation,Argentina-specific trim
+CAR-021,car,Fiat 1100,sedan,veteran_survivor,traffic,P3,backlog,needs_1978_evidence,Low-frequency veteran
+CAR-022,car,Renault 12,sedan,contemporary,traffic,P1,backlog,needs_variant_validation,Local 1978 details
+CAR-023,car,Renault 4,4L_or_4S,contemporary_or_veteran,traffic,P2,backlog,needs_variant_validation,Local variants
+CAR-024,car,Renault 6,sedan,contemporary_or_veteran,traffic,P3,backlog,needs_1978_evidence,Confirm local presence
+CAR-025,car,Peugeot 404,sedan,contemporary_or_veteran,traffic_and_taxi,P1,backlog,needs_variant_validation,Taxi configuration derived asset
+CAR-026,car,Peugeot 504,sedan,contemporary,traffic_and_taxi,P1,backlog,needs_variant_validation,High-priority traffic
+CAR-027,car,Peugeot 403,sedan,veteran_survivor,traffic,P3,backlog,needs_1978_evidence,Low-frequency veteran
+CAR-028,car,Citroen 2CV,sedan,contemporary_or_veteran,traffic,P2,backlog,needs_variant_validation,Local variant
+CAR-029,car,Citroen 3CV,sedan,contemporary,traffic,P2,backlog,needs_variant_validation,Local variant
+CAR-030,car,Citroen Ami 8,sedan,contemporary_or_veteran,traffic,P3,backlog,needs_1978_evidence,Confirm local presence
+CAR-031,car,Citroen Mehari,utility,contemporary_or_veteran,traffic,P3,backlog,needs_1978_evidence,Confirm local presence
+CAR-032,car,Opel K-180,sedan,contemporary,traffic,P2,backlog,needs_variant_validation,Local model details
+CAR-033,car,Valiant II_III_IV,sedan,veteran_survivor,traffic,P3,backlog,needs_1978_evidence,Keep separate year variants
+CAR-034,car,Ford Taunus,L_GXL_GT,contemporary,traffic,P2,backlog,needs_variant_validation,Do not use 1979 coupe SP as 1978
+CAR-035,car,Ford Fairlane,sedan,contemporary_or_veteran,traffic,P3,backlog,needs_1978_evidence,Low-frequency
+CAR-036,car,Fiat 133,sedan,contemporary,traffic,P2,backlog,needs_variant_validation,Local 1978 detail
+CAR-037,car,SIAM Di Tella 1500,sedan,taxi_veteran_survivor,traffic_and_taxi,P3,backlog,needs_1978_evidence,Preserve taxi configuration
+CAR-038,car,SIAM Argenta,sedan,veteran_survivor,traffic_and_utility,P3,backlog,needs_1978_evidence,Not a new 1978 model
+TAX-001,taxi,Peugeot 404,black_body_yellow_roof_taxi,needs_1978_fleet_evidence,taxi,P1,backlog,needs_local_photo_or_record,Taximeter roof sign interior
+TAX-002,taxi,Peugeot 504,black_body_yellow_roof_taxi,needs_1978_fleet_evidence,taxi,P1,backlog,needs_local_photo_or_record,Taximeter roof sign interior
+TAX-003,taxi,Ford Falcon,black_body_yellow_roof_taxi,needs_1978_fleet_evidence,taxi,P2,backlog,needs_local_photo_or_record,Separate service setup
+TAX-004,taxi,SIAM Di Tella 1500,black_body_yellow_roof_taxi,veteran_survivor,taxi,P3,backlog,needs_local_photo_or_record,Low-frequency veteran
+TAX-005,taxi,Chevrolet 400,black_body_yellow_roof_taxi,veteran_survivor,taxi,P3,backlog,needs_local_photo_or_record,Needs evidence
+TAX-006,taxi,Dodge 1500,black_body_yellow_roof_taxi,needs_1978_fleet_evidence,taxi,P3,backlog,needs_local_photo_or_record,Needs evidence
+TAX-007,taxi,Fiat 1500_or_125,black_body_yellow_roof_taxi,needs_1978_fleet_evidence,taxi,P3,backlog,needs_local_photo_or_record,Needs evidence
+BUS-001,bus_chassis,Mercedes-Benz LO 1114,local_chassis_variants,contemporary,bus,P0,backlog,needs_variant_and_dimension_validation,First bus family
+BUS-002,bus_body,El Detalle,LO1114_compatible_variants,needs_specific_photo_confirmation,bus_body,P1,backlog,needs_bodybuilder_year_validation,Do not assume every chassis pairing
+BUS-003,bus_body,La Favorita,LO1114_compatible_variants,needs_specific_photo_confirmation,bus_body,P1,backlog,needs_bodybuilder_year_validation,Do not assume every chassis pairing
+BUS-004,bus_body,ALA,LO1114_compatible_variants,needs_specific_photo_confirmation,bus_body,P1,backlog,needs_bodybuilder_year_validation,Do not assume every chassis pairing
+BUS-005,bus_body,La Union,LO1114_compatible_variants,needs_specific_photo_confirmation,bus_body,P1,backlog,needs_bodybuilder_year_validation,Do not assume every chassis pairing
+BUS-006,bus_body,San Juan,LO1114_compatible_variants,needs_specific_photo_confirmation,bus_body,P1,backlog,needs_bodybuilder_year_validation,Existing dated example cited for 1979; not automatically 1978
+BUS-007,bus_body,El Indio,LO1114_compatible_variants,needs_specific_photo_confirmation,bus_body,P1,backlog,needs_bodybuilder_year_validation,Do not assume every chassis pairing
+BUS-008,bus_body,DIC,LO1114_compatible_variants,needs_specific_photo_confirmation,bus_body,P1,backlog,needs_bodybuilder_year_validation,Do not assume every chassis pairing
+BUS-009,bus_chassis,Mercedes-Benz LO 1112,period_body_variants,veteran_survivor,bus,P2,backlog,needs_1978_survival_evidence,Production ended earlier
+BUS-010,bus_chassis,Mercedes-Benz LO 911,period_body_variants,veteran_survivor,bus,P3,backlog,needs_1978_survival_evidence,Older survivor
+BUS-011,bus_chassis,Chevrolet C-60 Bedford,local_body_variants,contemporary_or_veteran,bus,P2,backlog,needs_exact_chassis_and_body,Do not merge chassis/body identity
+BUS-012,bus_chassis,Ford B-600_or_F-600,local_body_variants,needs_1978_evidence,bus,P3,backlog,needs_exact_model_confirmation,Confirm local fleet
+TRK-001,truck,Mercedes-Benz L 1114,box_flatbed_or_tipper,contemporary,truck_and_delivery,P1,backlog,needs_variant_validation,Separate cargo bodies
+TRK-002,truck,Mercedes-Benz L 911,rigid_truck,veteran_or_contemporary_by_variant,truck,P2,backlog,needs_1978_evidence,Confirm exact variant
+TRK-003,truck,Mercedes-Benz L 608 D,light_delivery,contemporary_or_veteran,truck_and_delivery,P2,backlog,needs_local_variant_confirmation,Confirm nomenclature and dimensions
+TRK-004,truck,Mercedes-Benz L 1514_L1517_L1521,rigid_or_tractor,needs_exact_year_validation,heavy_truck,P3,backlog,needs_model_year_validation,Split models after evidence
+TRK-005,truck,Ford F-600,box_tipper_or_recovery,contemporary_or_veteran,truck,P2,backlog,needs_variant_validation,Separate body configurations
+TRK-006,truck,Ford F-700_F-7000,cargo_body,needs_exact_year_validation,truck,P3,backlog,needs_model_year_validation,Confirm local designation
+TRK-007,truck,Chevrolet C-60_C-70,cargo_body,contemporary_or_veteran,truck,P2,backlog,needs_variant_validation,Separate chassis variants
+TRK-008,truck,Dodge DP-600_DP-800,cargo_body,needs_exact_year_validation,truck,P3,backlog,needs_model_year_validation,Confirm local model
+TRK-009,truck,Bedford J6,rigid_truck,veteran_survivor,truck,P3,backlog,needs_1978_evidence,Older fleet remnant
+TRK-010,truck,Fiat 619,N1_T1_rigid_or_tractor,contemporary_or_veteran,port_and_heavy_truck,P2,backlog,needs_exact_variant_validation,Do not conflate N1/T1
+TRK-011,truck,Fiat 697,heavy_rigid_or_tractor,needs_exact_year_validation,heavy_truck,P3,backlog,needs_model_year_validation,Confirm local variant
+TRK-012,truck,Scania L 110,tractor_or_rigid,needs_exact_year_validation,heavy_truck,P3,backlog,needs_model_year_validation,Confirm local production/variant
+TRK-013,truck,Scania L 111,tractor_or_rigid,contemporary_from_1976,heavy_truck,P2,backlog,needs_variant_validation,Confirm body and cab details
+TRK-014,truck,Deutz A-110_A-130,truck_variant,needs_exact_year_validation,heavy_truck,P3,backlog,needs_model_year_validation,Confirm local availability
+TRK-015,truck,Mack,imported_older_models,veteran_survivor,heavy_truck,P3,backlog,needs_specific_unit_evidence,No generic modern model
+TRK-016,truck,Leyland,imported_older_models,veteran_survivor,heavy_truck,P3,backlog,needs_specific_unit_evidence,No generic modern model
+TRK-017,truck,International,imported_older_models,veteran_survivor,heavy_truck,P3,backlog,needs_specific_unit_evidence,No generic modern model
+UTL-001,pickup,Ford F-100,Punta_de_Diamante,period_variant_pending,utility_and_traffic,P2,backlog,needs_year_confirmation,Separate generation
+UTL-002,pickup,Ford F-100,La Loba,period_variant_pending,utility_and_traffic,P2,backlog,needs_year_confirmation,Separate generation
+UTL-003,pickup,Chevrolet C-10 Brava,local_pickup,contemporary_or_veteran,utility_and_traffic,P2,backlog,needs_variant_validation,Argentina-specific
+UTL-004,pickup,Dodge D-100_D-200,local_pickup,needs_exact_year_validation,utility_and_traffic,P3,backlog,needs_model_year_validation,Separate models
+UTL-005,utility,IME Rastrojero Diesel,pickup,contemporary_or_veteran,utility_and_traffic,P2,backlog,needs_variant_validation,Separate from van
+UTL-006,utility,IME Rastrojero Diesel,van,contemporary_or_veteran,utility_and_traffic,P2,backlog,needs_variant_validation,Separate body
+UTL-007,utility,IKA Estanciera,rural_or_van,contemporary_or_veteran,utility_and_traffic,P3,backlog,needs_variant_validation,Confirm exact body
+UTL-008,pickup,IKA Gladiator,pickup,contemporary_or_veteran,utility_and_traffic,P3,backlog,needs_variant_validation,Confirm exact year
+UTL-009,utility,Citroen 3CV AK,AK400_cargo_van,period_variant_pending,utility_and_traffic,P2,backlog,needs_exact_local_name,Do not label as IES Carga in 1978
+UTL-010,pickup,Peugeot 404 Pick-up T4B,local_pickup,needs_1978_evidence,utility_and_traffic,P3,backlog,needs_year_confirmation,Validate local configuration
+UTL-011,utility,IES Carga,post_1983_model,not_valid_for_1978,excluded_from_1978_scope,PX,excluded,confirmed_later_than_period,Retain record to prevent accidental inclusion
+EMG-001,emergency,Ford Falcon,police_patrol_variant,service_vehicle,police_patrol,P1,backlog,needs_force_and_livery_evidence,Identify Federal vs Provincial police; equipment and markings unresolved
+EMG-002,emergency,Rambler Classic Cross Country,ambulance_conversion_vintage,service_vehicle,ambulance,P2,backlog,needs_specific_unit_and_livery_evidence,Argentine ambulance use documented; Buenos Aires 1978 unit not yet confirmed
+EMG-003,emergency,MAN,fire_engine_pumper,service_vehicle,fire_service,P2,backlog,needs_exact_model_body_and_fire_department_evidence,Separate chassis and fire body; no invented livery
+EMG-004,emergency,other_fire_support,period_vehicle_if_documented,service_vehicle,fire_support,P3,backlog,needs_local_evidence,Optional support unit
+EMG-005,emergency,other_ambulance,period_vehicle_if_documented,service_vehicle,ambulance,P3,backlog,needs_local_evidence,Only after period photo/record
+EMG-006,emergency,other_police_vehicle,period_vehicle_if_documented,service_vehicle,police_patrol,P3,backlog,needs_local_evidence,Only after period photo/record
