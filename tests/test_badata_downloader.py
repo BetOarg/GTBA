@@ -20,7 +20,7 @@ class DownloaderHelpersTest(unittest.TestCase):
             path.write_bytes(b"GTBA")
             self.assertEqual(
                 MODULE.sha256_file(path),
-                "f7c9e6f0f5fba6f4f0f4f4f6e3e5d6f4c3d8e7c5f1f9d6c7e4f3a2b1c0d9e8f7",
+                "7939f76c82f653f97e97dcb4b8d57507a7963c3117850d2b3aedca90e41b5e38",
             )
 
     def test_package_metadata_rejects_unsuccessful_api_response(self):
