@@ -202,6 +202,10 @@ No modelar toda la flota ni construir toda la ciudad antes de comprobar conducci
 - MECON, reseña estadística de la industria automotriz y evolución de chasis Mercedes-Benz (incluye LO 1112, LO 911 y L 1114): https://cdi.mecon.gob.ar/greenstone/collect/informac/index/assoc/HASH01dd.dir/doc.pdf
 - ADEFA, producción histórica por tipo de vehículo (serie que incluye 1978): https://www.adefa.org.ar/upload/anuarios/anuario2021/4.pdf
 - Scania L 111, primer camión fabricado en Tucumán en 1976: https://www.16valvulas.com.ar/primer-camion-scania-l-111-fabricado-en-argentina-en-1976/
+- Chevrolet C/60 colectivo con motor Bedford 350H, introducido en 1973: https://www.busesrosarinos.com.ar/historia/Chevrolet/Chevrolet.htm
+- IES Carga presentado el 7 de octubre de 1983 (por lo tanto, excluir de 1978; investigar en cambio Citroën AK 400): https://archivodeautos.wordpress.com/2025/10/07/automeride-7-octubre-1983/
+- SIAM Argenta / Pick-up Argenta: producción finalizada en 1966; solo unidad veterana superviviente: https://cai.org.ar/wp-content/uploads/actividades/2018/201801_SIDERURG.pdf
+- Mercedes-Benz L 608 D fabricado localmente desde 1969: https://www.daimlerchrysler.com.ar/argentina.html
 - Historia del Scania L 111 argentino: https://autohistoria.com.ar/marcas-de-autos/scania/
 - Dodge 1500 argentino y rediseño de 1978: https://especiales.autocosmos.com.ar/autos-clasicos-argentina/noticias/2024/06/06/autos-clasicos-de-argentina-dodgevolkswagen-1500
 - Fiat 128 argentino y llegada del rediseño Europa en 1978: https://especiales.autocosmos.com.ar/autos-clasicos-argentina/noticias/2025/09/12/autos-clasicos-de-argentina-fiat-128
