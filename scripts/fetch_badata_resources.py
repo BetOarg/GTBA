@@ -13,7 +13,6 @@ import json
 import re
 import sys
 import time
-import urllib.error
 import urllib.parse
 import urllib.request
 from datetime import datetime, timezone
@@ -22,6 +21,13 @@ from pathlib import Path
 API = "https://data.buenosaires.gob.ar/api/3/action"
 DEFAULT_DATASETS = ("juqdkmgo-30", "manzanas", "espacios-verdes")
 PREFERRED = {".geojson", ".json", ".zip", ".shp", ".gpkg"}
+FORMAT_SUFFIX = {
+    "geojson": ".geojson",
+    "json": ".json",
+    "zip": ".zip",
+    "shp": ".zip",
+    "gpkg": ".gpkg",
+}
 USER_AGENT = "GTBA-open-data-fetcher/1.0 (reproducible research; public data)"
 
 
@@ -111,8 +117,9 @@ def main() -> int:
                 url = resource.get("url")
                 fmt = (resource.get("format") or "").lower().strip()
                 name = resource.get("name") or resource.get("id") or "resource"
-                suffix = Path(urllib.parse.urlparse(url or "").path).suffix.lower()
-                if url and (fmt in {"geojson", "json", "shp", "gpkg", "zip"} or suffix in PREFERRED):
+                url_suffix = Path(urllib.parse.urlparse(url or "").path).suffix.lower()
+                suffix = url_suffix if url_suffix in PREFERRED else FORMAT_SUFFIX.get(fmt, url_suffix)
+                if url and (fmt in FORMAT_SUFFIX or suffix in PREFERRED):
                     candidates.append((resource, name, suffix))
             if not candidates:
                 print("  Sin recursos vectoriales descargables detectados.")
@@ -122,10 +129,8 @@ def main() -> int:
                 if args.dry_run:
                     continue
                 filename = safe_name(name)
-                if not Path(filename).suffix and suffix:
-                    filename += suffix
                 if not Path(filename).suffix:
-                    filename += ".download"
+                    filename += suffix or ".download"
                 destination = args.output / safe_name(dataset_id) / filename
                 destination.parent.mkdir(parents=True, exist_ok=True)
                 if destination.exists():
