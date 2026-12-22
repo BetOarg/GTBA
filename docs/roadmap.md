@@ -10,20 +10,27 @@ Los estados iniciales son **PENDIENTE**. No hay funcionalidades de juego impleme
 - [ ] Verificar Git LFS desde un clon limpio.
 
 ## Fase 1 — Investigación y prueba GIS
-- [ ] Reunir fuentes históricas para San Telmo–Microcentro–Retiro.
-- [ ] Identificar mosaicos aéreos históricos y condiciones de uso.
-- [ ] Definir CRS de trabajo y origen local Unreal.
-- [ ] Preparar un sector de prueba con calles, manzanas y puntos de control.
-- [ ] Validar escala y alineación.
+- [x] Identificar fuentes gratuitas iniciales de calles, manzanas, parcelas y espacios verdes.
+- [x] Definir el sector piloto conceptual de Palermo.
+- [x] Documentar estructura GIS, registro de fuentes y procedimiento QGIS.
+- [ ] Descargar archivos originales y registrar SHA-256.
+- [ ] Validar CRS, geometrías, cobertura y atributos de las capas.
+- [ ] Obtener planos históricos de alta resolución con derechos de uso verificados.
+- [ ] Definir CRS métrico de trabajo, origen local Unreal y puntos de control.
+- [ ] Preparar AOI real con calles, manzanas, espacios verdes y puntos de control.
+- [ ] Validar escala, alineación y error residual.
+- [ ] Probar exportación reproducible a Unreal.
 
-**Aceptación:** datos con procedencia/licencia registrada, coordenadas verificadas y exportación reproducible.
+**Aceptación:** datos con procedencia/licencia registrada, coordenadas verificadas y exportación reproducible. La documentación y el diseño del procedimiento no equivalen a ejecución; los ítems de descarga y validación siguen pendientes.
 
 ## Fase 2 — Vertical slice de conducción
 - [ ] Crear proyecto Unreal real.
+- [ ] Fijar versión de Unreal y toolchain.
 - [ ] Implementar vehículo original y controles arcade.
+- [ ] Comparar Chaos Vehicles y KinetiForge.
 - [ ] Añadir cámara, colisiones y recorrido de prueba.
 - [ ] Integrar un sector urbano pequeño.
-- [ ] Crear estados día y noche.
+- [ ] Añadir estados día y noche.
 
 **Aceptación:** build Windows ejecutable y prueba de conducción documentada.
 
@@ -37,8 +44,9 @@ Los estados iniciales son **PENDIENTE**. No hay funcionalidades de juego impleme
 **Aceptación:** recorrido continuo entre sectores implementados, con rendimiento medido.
 
 ## Fase 4 — Mundo vivo
-- [ ] Tráfico y rutas.
-- [ ] Peatones.
+- [ ] Simular flujos de tráfico offline con SUMO.
+- [ ] Implementar tráfico NPC dentro de Unreal.
+- [ ] Implementar peatones y navegación peatonal.
 - [ ] Semáforos y reglas de circulación.
 - [ ] Ciclo día/noche y clima.
 - [ ] Audio ambiental de época.
