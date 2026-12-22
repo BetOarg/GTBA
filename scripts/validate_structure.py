@@ -17,6 +17,7 @@ REQUIRED_FILES = [
     "docs/recursos-y-licencias.md",
     "docs/registro-activos-3d.md",
     "docs/plan-produccion-activos.md",
+    "docs/investigacion-vehiculos-emergencia.md",
     "Assets/Vehicles/catalog.csv",
     "scripts/validate_vehicle_catalog.py",
     "tests/test_vehicle_catalog.py",
