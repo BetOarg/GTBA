@@ -65,6 +65,8 @@ Los estados iniciales son **PENDIENTE**. No hay funcionalidades de juego impleme
 
 **Especificación de vehículos y tráfico:** [Vehículos y tránsito — Buenos Aires, 1978](vehiculos-y-transito-1978.md).
 
+**Producción de modelos 3D:** [Registro de activos 3D](registro-activos-3d.md).
+
 ## Fase 5 — Gameplay
 - [ ] Misiones y checkpoints.
 - [ ] Desafíos contrarreloj.
