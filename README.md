@@ -11,7 +11,6 @@ El proyecto busca reconstruir una ciudad históricamente documentada y jugable, 
 - **Zonas destacadas:** San Telmo, Microcentro, Retiro, Recoleta, Palermo, Bosques de Palermo, lagos, Rosedal, Costanera Norte, Belgrano y Núñez.
 - **Motor previsto:** Unreal Engine 5.
 - **Herramientas de creación:** Blender y herramientas GIS.
-- **Asistencia de producción:** Higgsfield MCP/Bridge y GPU remota, únicamente cuando aporten valor y con control de costos.
 - **Plataforma inicial prevista:** Windows PC.
 
 ## Principios
@@ -37,10 +36,11 @@ El repositorio está en etapa de fundación. La documentación define alcance, a
 - [Investigación y fuentes históricas](docs/investigacion-historica.md)
 - [Investigación cartográfica y aerofotográfica de 1978](docs/investigacion-cartografica-1978.md)
 - [Auditoría de repositorios y fuentes gratuitas](docs/auditoria-recursos-gratuitos.md)
+- [Plan piloto GIS Palermo](docs/plan-piloto-gis-palermo.md)
 - [Tecnologías y herramientas](docs/tecnologias.md)
 - [Hoja de ruta](docs/roadmap.md)
 - [Política de recursos y licencias](docs/recursos-y-licencias.md)
-- [Registro de decisiones](docs/decisiones/README.md)
+- [Registro de fuentes GIS](GIS/Sources/README.md)
 - [Contribución](CONTRIBUTING.md)
 
 ## Desarrollo
