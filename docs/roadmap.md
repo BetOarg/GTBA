@@ -13,7 +13,8 @@ Los estados iniciales son **PENDIENTE**. No hay funcionalidades de juego impleme
 - [x] Identificar fuentes gratuitas iniciales de calles, manzanas, parcelas y espacios verdes.
 - [x] Definir el sector piloto conceptual de Palermo.
 - [x] Documentar estructura GIS, registro de fuentes y procedimiento QGIS.
-- [ ] Descargar archivos originales y registrar SHA-256.
+- [x] Crear herramienta de descarga BA Data con manifiesto SHA-256 y modo dry-run.
+- [ ] Ejecutar descarga local de archivos originales y verificar los checksums.
 - [ ] Validar CRS, geometrías, cobertura y atributos de las capas.
 - [ ] Obtener planos históricos de alta resolución con derechos de uso verificados.
 - [ ] Definir CRS métrico de trabajo, origen local Unreal y puntos de control.
@@ -21,7 +22,7 @@ Los estados iniciales son **PENDIENTE**. No hay funcionalidades de juego impleme
 - [ ] Validar escala, alineación y error residual.
 - [ ] Probar exportación reproducible a Unreal.
 
-**Aceptación:** datos con procedencia/licencia registrada, coordenadas verificadas y exportación reproducible. La documentación y el diseño del procedimiento no equivalen a ejecución; los ítems de descarga y validación siguen pendientes.
+**Aceptación:** datos con procedencia/licencia registrada, coordenadas verificadas y exportación reproducible. La herramienta de descarga y el diseño del procedimiento no equivalen a descarga/validación ejecutadas.
 
 ## Fase 2 — Vertical slice de conducción
 - [ ] Crear proyecto Unreal real.
