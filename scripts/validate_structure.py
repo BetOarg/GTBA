@@ -1,0 +1,34 @@
+from pathlib import Path
+import sys
+
+ROOT = Path(__file__).resolve().parents[1]
+REQUIRED_FILES = [
+    "README.md",
+    "CONTRIBUTING.md",
+    ".gitignore",
+    ".gitattributes",
+    "docs/vision-del-juego.md",
+    "docs/mapa-buenos-aires-1978.md",
+    "docs/arquitectura.md",
+    "docs/investigacion-historica.md",
+    "docs/tecnologias.md",
+    "docs/roadmap.md",
+    "docs/recursos-y-licencias.md",
+    "UnrealProject/README.md",
+    "Blender/README.md",
+    "GIS/README.md",
+]
+
+missing = [path for path in REQUIRED_FILES if not (ROOT / path).is_file()]
+if missing:
+    print("ROJO: faltan archivos requeridos:")
+    for path in missing:
+        print(f" - {path}")
+    sys.exit(1)
+
+readme = (ROOT / "README.md").read_text(encoding="utf-8")
+if "Todavía no se declara construido" not in readme:
+    print("ROJO: README debe distinguir la fundación documental de un proyecto Unreal compilable.")
+    sys.exit(1)
+
+print(f"VERDE: estructura documental válida ({len(REQUIRED_FILES)} archivos comprobados).")
