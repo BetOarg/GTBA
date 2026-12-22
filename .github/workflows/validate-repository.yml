@@ -12,7 +12,7 @@ permissions:
 
 jobs:
   validate-structure:
-    name: Validate documentation, scripts and repository structure
+    name: Validate repository and GIS pipeline
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
@@ -21,6 +21,10 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements-gis.txt
+      - name: Install free local GIS dependencies
+        run: python -m pip install -r requirements-gis.txt
       - name: Validate foundation
         run: python scripts/validate_structure.py
       - name: Compile Python scripts
