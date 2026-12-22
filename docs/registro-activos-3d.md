@@ -152,6 +152,10 @@ La primera escena de prueba será un tramo compacto de Palermo/Libertador con un
 
 No usar estos packs para representar Falcon, Chevy, Torino, colectivos argentinos ni camiones históricos. Sirven únicamente como prototipos temporales. Para el juego final, modelado propio o activos con licencia compatible y correspondencia histórica demostrable.
 
+## Investigación complementaria de flota especial
+
+Consultar [Investigación de vehículos de emergencia](investigacion-vehiculos-emergencia.md). La evidencia disponible confirma antecedentes de Falcon patrullero en Buenos Aires, Rambler Cross Country ambulancia en Argentina y autobombas MAN-Metz en el entorno metropolitano; no confirma por sí sola las variantes exactas en servicio durante 1978.
+
 ## Criterios de aceptación de un activo
 
 - Variante y año aprobados por evidencia.
