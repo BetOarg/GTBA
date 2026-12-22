@@ -25,7 +25,8 @@ FORMAT_SUFFIX = {
     "geojson": ".geojson", "json": ".json", "zip": ".zip",
     "shp": ".zip", "gpkg": ".gpkg",
 }
-USER_AGENT = "GTBA-open-data-fetcher/1.1 (reproducible public-data research)"
+ALLOWED_SUFFIXES = {".geojson", ".json", ".zip", ".gpkg"}
+USER_AGENT = "GTBA-open-data-fetcher/1.2 (reproducible public-data research)"
 
 
 def request_bytes(url: str, timeout: int = 45) -> bytes:
@@ -54,6 +55,18 @@ def normalize_resource_url(url: str) -> str:
     if url.startswith("/datasets/"):
         return urllib.parse.urljoin(CDN_BASE, url.lstrip("/"))
     return urllib.parse.urljoin(CDN_BASE, url)
+
+
+def resource_suffix(resource: dict) -> str | None:
+    fmt = (resource.get("format") or "").lower().strip()
+    filename = resource.get("fileName") or ""
+    url = resource.get("url") or ""
+    candidates = [
+        Path(urllib.parse.urlparse(url).path).suffix.lower(),
+        Path(filename).suffix.lower(),
+        FORMAT_SUFFIX.get(fmt, ""),
+    ]
+    return next((suffix for suffix in candidates if suffix in ALLOWED_SUFFIXES), None)
 
 
 def sha256_file(path: Path) -> str:
@@ -107,7 +120,7 @@ def main() -> int:
     manifest = {
         "generated_at_utc": datetime.now(timezone.utc).isoformat(),
         "api": API,
-        "tool_version": "1.1",
+        "tool_version": "1.2",
         "downloads": [],
         "errors": [],
     }
@@ -121,22 +134,30 @@ def main() -> int:
             if wanted is None and not args.all_resources and args.datasets:
                 print(f"AVISO: {dataset_id} no tiene selección predeterminada; use --all-resources para incluir todos.")
                 continue
+            found_ids = set()
             print(f"\nDATASET: {metadata.get('title', dataset_id)} [{metadata.get('id')}]")
             for resource in resources:
                 resource_id = resource.get("id")
                 if wanted is not None and resource_id not in wanted:
                     continue
+                if wanted is not None:
+                    found_ids.add(resource_id)
                 url = resource.get("url")
-                fmt = (resource.get("format") or "").lower().strip()
-                if not url or fmt not in FORMAT_SUFFIX:
+                suffix = resource_suffix(resource)
+                if not url or suffix is None:
+                    if wanted is None:
+                        continue
+                    message = f"{dataset_id}/{resource_id}: recurso seleccionado sin URL o formato vectorial admitido."
+                    manifest["errors"].append(message)
+                    print(f"  ERROR: {message}", file=sys.stderr)
                     continue
                 url = normalize_resource_url(url)
                 name = resource.get("name") or resource_id or "resource"
                 filename = safe_name(resource.get("fileName") or name)
-                if not Path(filename).suffix:
-                    filename += FORMAT_SUFFIX[fmt]
+                if Path(filename).suffix.lower() not in ALLOWED_SUFFIXES:
+                    filename += suffix
                 destination = args.output / safe_name(dataset_id) / filename
-                print(f"  {name} | {fmt} | {url}")
+                print(f"  {name} | {suffix} | {url}")
                 if args.dry_run:
                     continue
                 destination.parent.mkdir(parents=True, exist_ok=True)
@@ -178,6 +199,12 @@ def main() -> int:
                         continue
                 manifest["downloads"].append(entry)
                 print(f"  {entry['status']}: {entry['size_bytes']} bytes SHA-256={entry['sha256']}")
+            if wanted:
+                missing = wanted - found_ids
+                if missing:
+                    message = f"{dataset_id}: no se encontraron resource IDs seleccionados: {sorted(missing)}"
+                    manifest["errors"].append(message)
+                    print(f"  ERROR: {message}", file=sys.stderr)
         except Exception as exc:
             message = f"{dataset_id}: {type(exc).__name__}: {exc}"
             print(f"ERROR: {message}", file=sys.stderr)
