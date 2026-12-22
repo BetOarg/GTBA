@@ -1,146 +1,93 @@
 # Plan piloto GIS — Palermo (GTBA)
 
-**Estado:** DISEÑADO / EJECUCIÓN PENDIENTE  
-**Presupuesto:** ARS 0 — únicamente herramientas y fuentes gratuitas.  
-**Objetivo:** producir una primera zona geográfica verificable para el futuro mapa de Buenos Aires 1978, sin confundir cartografía actual con evidencia histórica.
+**Estado:** pipeline automatizado incorporado; ejecución con datos reales pendiente.  
+**Presupuesto:** ARS 0; fuentes y herramientas gratuitas.  
+**Objetivo:** preparar una base geográfica actual, verificable y trazable como soporte de una futura reconstrucción de Buenos Aires 1978, sin confundir épocas.
 
-## 1. Sector piloto
+## 1. Alcance
 
-Área conceptual: **Planetario – Rosedal – lagos – Av. del Libertador – Hipódromo**, con conexión hacia la Costanera Norte como siguiente extensión.
+El área de trabajo inicial es el barrio administrativo actual de Palermo, usado como AOI reproducible. La zona jugable prioritaria dentro del barrio será Planetario – Rosedal – lagos – Av. del Libertador – Hipódromo; la extensión posterior contempla Costanera Norte.
 
-La delimitación final debe dibujarse o seleccionarse en QGIS usando referencias geográficas oficiales y quedar guardada como polígono de trabajo. No se fijan coordenadas manuales sin un polígono de referencia validado.
+El polígono administrativo actual no demuestra el límite histórico del barrio en 1978. La delimitación fina del sector jugable deberá ajustarse con aerofotografía, planos y puntos de control.
 
-### Por qué Palermo
+## 2. Recursos oficiales identificados
 
-- Contiene parques, lagos, avenidas, ferrocarril, equipamientos y tejido urbano diverso.
-- Permite probar geometría vial, espacios verdes, cuerpos de agua y conexiones.
-- Es un sector relevante para la identidad del juego y una buena prueba de importación a Unreal.
-
-## 2. Fuentes iniciales gratuitas
-
-| Capa | Fuente | Licencia/condición | Uso | Estado |
+| Capa | Recurso | Licencia publicada | Función | Estado |
 |---|---|---|---|---|
-| Ejes de calles | [BA Data — Calles](https://data.buenosaires.gob.ar/dataset/juqdkmgo-30) | CC-BY-2.5-AR declarada en la ficha | Red vial de referencia actual | VERDE para referencia |
-| Manzanas | [BA Data — Manzanas](https://data.buenosaires.gob.ar/dataset/manzanas) | CC-BY-2.5-AR declarada | Bloques urbanos actuales | VERDE para referencia |
-| Parcelas | [BA Data — Parcelas GeoJSON](https://data.buenosaires.gob.ar/dataset/juqdkmgo-156/resource/8d8ffe66-9eb9-4f12-8f23-e1586a2d888d) | Página institucional; conservar ficha y confirmar metadatos del dataset | Parcelario y volumetría futura | PENDIENTE: descarga falló/503 |
-| Espacios verdes | [BA Data — Espacios verdes](https://data.buenosaires.gob.ar/dataset/espacios-verdes) | CC-BY-2.5-AR declarada | Parques y polígonos verdes actuales | VERDE para referencia |
-| Plano de Palermo | [GCBA — Mapa de Palermo PDF](https://buenosaires.gob.ar/sites/default/files/2024-01/A3_Palermo_0.pdf) | La cartografía base declara vuelos 1997 y actualización; verificar términos del PDF antes de redistribuir | Orientación, hitos y control visual | AMARILLO |
-| Historia aérea | [GCBA — Fotogrametría Digital](https://buenosaires.gob.ar/gcaba_historico/herramientas-para-la-generacion-de-datos-territoriales/fotogrametria-digital) | Condiciones del mosaico 1978 sin confirmar | Corroborar forma y ocupación histórica | PENDIENTE |
-| OSM | [OpenStreetMap](https://www.openstreetmap.org/copyright) | ODbL 1.0; atribución y obligaciones sobre bases derivadas | Completar/contrastar geometría actual | AMARILLO |
+| Calles | [Callejero GeoJSON](https://data.buenosaires.gob.ar/dataset/calles/resource/2941f731-0a2e-4391-b8c9-a2912a80c081) | CC-BY-4.0 a nivel de recurso | Red vial actual | Descarga pendiente |
+| Manzanas | [Manzanas Catastrales GeoJSON](https://data.buenosaires.gob.ar/dataset/juqdkmgo-138/resource/78a97854-6930-4d1c-b345-deb43168d88d) | CC-BY-4.0 a nivel de recurso | Tejido urbano actual | Descarga pendiente |
+| Espacios verdes públicos | [GeoJSON](https://data.buenosaires.gob.ar/dataset/espacios-verdes/resource/2a9af960-02a3-44bb-b57e-0a8295f6e0e2) | Dataset CC-BY-2.5-AR; recurso `cc-by`, versión exacta a confirmar | Parques, plazas y espacios verdes | Descarga/licencia pendiente |
+| Barrios | [Barrios GeoJSON](https://data.buenosaires.gob.ar/dataset/barrios/resource/1c3d185b-fdc9-474b-b41b-9bd960a3806e) | CC-BY-2.5-AR a nivel de dataset | AOI administrativo actual | Descarga pendiente |
+| Fotogrametría 1978 | [GCBA Fotogrametría Digital](https://buenosaires.gob.ar/gcaba_historico/herramientas-para-la-generacion-de-datos-territoriales/fotogrametria-digital) | Derechos del producto 1978 por confirmar | Evidencia histórica | Pendiente |
+| OSM | [OpenStreetMap](https://www.openstreetmap.org/copyright) | ODbL 1.0 | Contraste actual complementario | Opcional |
 
-**Licencia y procedencia:** las páginas de BA Data muestran CC-BY-2.5-AR para los conjuntos citados de calles y manzanas; la página de parcelas indica que el archivo es grande y la vista previa devuelve 503. No se debe extrapolar la licencia de una ficha a datos externos ni a imágenes históricas de otros fondos.
+Las licencias se registran por dataset y por recurso. No se presume que la licencia de la ficha general cubra de la misma manera a todos los recursos o derivados.
 
-## 3. Descarga y organización
+## 3. Automatización incorporada
 
-No versionar datasets completos grandes dentro del repositorio Git normal. Mantener:
-- manifiestos y metadatos en Git;
-- datos de trabajo en carpeta local ignorada por Git;
-- archivos pequeños y legalmente redistribuibles en Git LFS solo si hace falta;
-- derivados exportables separados de los originales.
+- `scripts/fetch_badata_resources.py`: descarga solo los cuatro resource IDs seleccionados; conserva URL, tamaño, SHA-256 y licencias de dataset/recurso.
+- `scripts/prepare_palermo_gis.py`: valida presencia de archivos, CRS y geometrías; selecciona el polígono Palermo; reproyecta a EPSG:32721 y recorta calles, manzanas y espacios verdes.
+- `scripts/create_palermo_qgis_project.py`: crea un proyecto QGIS con simbología básica desde el GeoPackage.
+- `scripts/export_unreal_local.py`: genera coordenadas locales en metros, pero exige coordenadas de origen medidas explícitamente en QGIS.
+- `requirements-gis.txt`: dependencias libres para procesamiento local.
+- `tests/`: pruebas offline de utilidades y procesamiento sintético.
 
-Estructura propuesta:
+Los resultados se guardan en `GIS/WorkingData/`, ignorado por Git. No se suben datos voluminosos al repositorio.
 
-```text
-GIS/
-  Sources/
-    sources.csv
-    README.md
-  Projects/
-    Palermo/
-      README.md
-      AOI/
-      QGIS/
-      Exports/
-  Processing/
-    README.md
-  WorkingData/        # local; no versionar por defecto
+## 4. Ejecución local
+
+Desde la raíz del repositorio:
+
+```bash
+python scripts/fetch_badata_resources.py --dry-run
+python scripts/fetch_badata_resources.py
+python -m pip install -r requirements-gis.txt
+python scripts/prepare_palermo_gis.py
 ```
 
-Registrar para cada descarga:
-- URL de ficha y URL directa del archivo;
-- fecha y hora de descarga;
-- licencia y atribución;
-- formato y tamaño;
-- CRS declarado en metadatos;
-- extensión geográfica;
-- campos y geometría;
-- SHA-256 del archivo original;
-- transformaciones realizadas y versión de herramienta.
+Después abrir QGIS y ejecutar `scripts/create_palermo_qgis_project.py` desde su Consola Python. Las instrucciones completas están en [Descarga, procesamiento y exportación](descarga-badata-gis.md).
 
-## 4. Procedimiento QGIS
+## 5. CRS y exportación
 
-1. Instalar QGIS desde https://qgis.org/ (software gratuito).
-2. Crear proyecto `GTBA_Palermo.qgz`.
-3. Configurar idioma y unidades métricas; no asumir el CRS de las fuentes.
-4. Cargar primero calles y manzanas desde BA Data. Si un enlace falla, registrar el error y reintentar más tarde; no sustituir silenciosamente por un archivo de procedencia desconocida.
-5. Inspeccionar metadatos de cada capa: CRS, extensión, tipo geométrico, cantidad de entidades, campos y geometrías inválidas.
-6. Añadir el plano oficial GCBA de Palermo como referencia visual, sin tratarlo como evidencia de 1978: su ficha indica cartografía base elaborada sobre vuelos aerofotogramétricos de 1997 y actualización.
-7. Dibujar un polígono de área de interés (AOI) para el piloto. Guardarlo en GeoPackage con identificador y fecha.
-8. Recortar calles, manzanas y espacios verdes por el AOI.
-9. Corregir geometrías inválidas y documentar cada corrección.
-10. Crear capas separadas:
-    - `current_roads`: calles actuales;
-    - `current_blocks`: manzanas actuales;
-    - `current_green_spaces`: espacios verdes actuales;
-    - `historical_confirmed`: elementos históricos con evidencia;
-    - `historical_hypothesis`: elementos a verificar;
-    - `game_design`: decisiones de diseño del mapa.
-11. Guardar el proyecto, el AOI y los estilos.
-12. Exportar una copia de prueba a GeoPackage/GeoJSON; no exportar a Unreal hasta fijar CRS métrico, origen local y puntos de control.
+CRS métrico preliminar: EPSG:32721 (WGS 84 / UTM 21S), apropiado para mediciones locales en CABA. Se debe verificar que cada fuente se interprete correctamente antes de transformar.
 
-## 5. Reglas de coordenadas para Unreal
+El origen Unreal no está fijado. Se seleccionará un punto físico identificable y se medirán coordenadas Este/Norte en QGIS. El exportador:
+- comprueba que el origen esté dentro del AOI;
+- produce metros relativos al origen;
+- usa X=Este, Y=Norte, Z=0;
+- documenta la conversión de 1 metro GIS a 100 centímetros Unreal.
 
-- Conservar el archivo original sin modificar.
-- Leer y registrar el CRS de cada fuente; si falta, dejarlo como desconocido hasta determinarlo.
-- Transformar las capas a un CRS proyectado métrico adecuado para Buenos Aires.
-- Definir un origen local estable mediante un punto de control elegido y documentado.
-- Convertir metros GIS a centímetros Unreal con factor 100, una vez definida la convención de ejes.
-- Documentar transformación de ejes GIS/Unreal, rotación, escala, origen, puntos de control y error residual.
-- No usar latitud/longitud en grados como unidades de geometría 3D.
-- No afirmar precisión métrica sin puntos de control y error residual medido.
+El JSON resultante es un formato intermedio; no constituye por sí solo una malla ni una importación nativa terminada en Unreal. Se requiere una prueba de integración posterior.
 
-## 6. Preparación para RoadForge / OpenDRIVE
+## 6. Separación temporal
 
-La primera prueba de Unreal debe limitarse a un bloque o tramo corto:
-- importar una red vial local y recortada;
-- generar calzadas, veredas y bordillos;
-- revisar intersecciones y continuidad;
-- inspeccionar elevaciones y cruces;
-- comparar el resultado contra QGIS;
-- registrar tiempo de importación, cantidad de segmentos y errores.
+Mantener categorías distintas:
+- `current_*`: cartografía actual.
+- `historical_confirmed`: elementos corroborados por fuentes de época.
+- `historical_hypothesis`: elementos plausibles aún no verificados.
+- `game_design`: decisiones artísticas o de jugabilidad.
 
-RoadForge y OpenDRIVE son candidatos, no dependencias aprobadas para el juego hasta compilar y probarlos con una versión de Unreal fijada. No enviar coordenadas ni geometría del proyecto a APIs externas; priorizar procesamiento local.
+No proyectar calles, manzanas, lagos, costas, edificios o infraestructura actual sobre 1978 sin contrastar fuentes.
 
-## 7. Criterios de aceptación del piloto
+## 7. Criterios de aceptación
 
-El piloto solo pasa a VERDE cuando:
-- se descargan los archivos originales y se conserva su checksum;
-- cada fuente tiene licencia, fecha, CRS y cobertura registrados;
-- las geometrías se abren sin errores en QGIS;
-- calles, manzanas y espacios verdes quedan recortados al AOI;
-- se valida la conectividad de la red vial y se documentan anomalías;
-- la separación actual/histórico/hipótesis/diseño está implementada;
-- la transformación a coordenadas locales se valida con puntos de control;
-- una exportación de prueba llega a Unreal y coincide con QGIS dentro de una tolerancia declarada.
+El piloto GIS solo será VERDE cuando:
+1. Los cuatro archivos originales se descarguen y sus checksums queden registrados.
+2. Licencias y atribuciones de cada recurso estén verificadas para el uso previsto.
+3. CRS, extensión, campos, geometrías y cantidad de entidades estén documentados.
+4. El GeoPackage se abra correctamente en QGIS.
+5. El recorte de Palermo se revise visualmente y no tenga errores topológicos relevantes.
+6. Se establezcan puntos de control independientes y se mida error residual.
+7. La geometría local se importe mediante un flujo reproducible en Unreal y coincida con QGIS dentro de una tolerancia definida.
+8. Las capas históricas estén separadas de las actuales y sustentadas por fuentes de época.
 
-## 8. Bloqueos y pendientes reales
+## 8. Bloqueos actuales
 
-- La descarga directa del callejero no pudo completarse en la sesión de trabajo; la fuente oficial sigue disponible en la ficha de BA Data.
-- La vista previa del archivo de parcelas devuelve HTTP 503; no se descargó ni validó su integridad.
-- No se ha ejecutado QGIS ni creado un proyecto `.qgz`.
-- No se han calculado CRS, AOI, coordenadas de control ni error residual.
-- No se ha compilado RoadForge ni OpenDRIVE.
-- No existe todavía un proyecto Unreal compilable.
+- La sesión de ejecución no pudo resolver DNS de BA Data ni de su CDN; no se descargaron datos reales.
+- No existe todavía GeoPackage ni proyecto QGIS generado con datos reales.
+- No se midió origen Unreal ni error residual.
+- No se ha comprobado el uso comercial/redistribución del recurso de espacios verdes.
+- La cobertura y licencia del mosaico aerofotográfico de 1978 siguen pendientes.
+- No hay proyecto Unreal compilable.
 
-**Estado global: PENDIENTE.** Este documento define el procedimiento y los criterios; no declara la ejecución de los pasos anteriores.
-
-## 9. Fuentes y referencias
-
-- BA Data — Calles: https://data.buenosaires.gob.ar/dataset/juqdkmgo-30
-- BA Data — Manzanas: https://data.buenosaires.gob.ar/dataset/manzanas
-- BA Data — Parcelas: https://data.buenosaires.gob.ar/dataset/juqdkmgo-156/resource/8d8ffe66-9eb9-4f12-8f23-e1586a2d888d
-- BA Data — Espacios verdes: https://data.buenosaires.gob.ar/dataset/espacios-verdes
-- GCBA — Plano Palermo: https://buenosaires.gob.ar/sites/default/files/2024-01/A3_Palermo_0.pdf
-- GCBA — Fotogrametría: https://buenosaires.gob.ar/gcaba_historico/herramientas-para-la-generacion-de-datos-territoriales/fotogrametria-digital
-- QGIS: https://qgis.org/
-- OSM Copyright: https://www.openstreetmap.org/copyright
+**Estado global: PENDIENTE.** Los scripts y procedimientos están versionados, pero no equivalen a una ejecución con datos reales.
