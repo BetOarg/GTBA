@@ -18,6 +18,23 @@ class DownloaderHelpersTest(unittest.TestCase):
         self.assertEqual(MODULE.FORMAT_SUFFIX["geojson"], ".geojson")
         self.assertEqual(MODULE.FORMAT_SUFFIX["shp"], ".zip")
 
+    def test_default_resource_ids_are_pinned(self):
+        self.assertEqual(
+            MODULE.DEFAULT_RESOURCES["juqdkmgo-30"],
+            {"2941f731-0a2e-4391-b8c9-a2912a80c081"},
+        )
+        self.assertEqual(len(MODULE.DEFAULT_RESOURCES), 4)
+
+    def test_relative_cdn_url_is_normalized(self):
+        self.assertEqual(
+            MODULE.normalize_resource_url("/datasets/example/layer.geojson"),
+            "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/example/layer.geojson",
+        )
+
+    def test_absolute_url_is_preserved(self):
+        url = "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/example/layer.geojson"
+        self.assertEqual(MODULE.normalize_resource_url(url), url)
+
     def test_sha256_file_is_stable(self):
         with tempfile.TemporaryDirectory() as directory:
             path = Path(directory) / "sample.txt"
