@@ -38,8 +38,10 @@ Los estados iniciales son **PENDIENTE**. No hay funcionalidades de juego impleme
 - [ ] Añadir cámara, colisiones y recorrido de prueba.
 - [ ] Integrar un sector urbano pequeño.
 - [ ] Añadir estados día y noche.
+- [ ] Modelar y validar el primer vehículo jugable con ficha histórica.
+- [ ] Incorporar primer vehículo de tráfico y primer colectivo con carrocería documentada.
 
-**Aceptación:** build Windows ejecutable y prueba de conducción documentada.
+**Aceptación:** build Windows ejecutable y prueba de conducción documentada. El primer corte visual debe incluir tránsito reconocible de 1978, no solo un auto aislado.
 
 ## Fase 3 — Corredor urbano
 - [ ] Extender hacia Recoleta y Palermo.
@@ -55,8 +57,13 @@ Los estados iniciales son **PENDIENTE**. No hay funcionalidades de juego impleme
 - [ ] Implementar tráfico NPC dentro de Unreal.
 - [ ] Implementar peatones y navegación peatonal.
 - [ ] Semáforos y reglas de circulación.
+- [ ] Colectivos con rutas, paradas, puertas y ascenso/descenso.
+- [ ] Taxis con detención y recogida/descenso de pasajeros.
+- [ ] Perfiles de densidad por zona y horario.
 - [ ] Ciclo día/noche y clima.
 - [ ] Audio ambiental de época.
+
+**Especificación de vehículos y tráfico:** [Vehículos y tránsito — Buenos Aires, 1978](vehiculos-y-transito-1978.md).
 
 ## Fase 5 — Gameplay
 - [ ] Misiones y checkpoints.
