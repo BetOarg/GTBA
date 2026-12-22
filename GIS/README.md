@@ -1,32 +1,42 @@
 # GIS
 
-Carpeta de trabajo geoespacial de GTBA. La estructura separa fuentes originales, metadatos, proyectos QGIS y datos derivados.
+Carpeta geoespacial de GTBA. Separa fuentes originales, metadatos, proyectos QGIS y datos derivados.
 
 ## Estructura
 
-- `Sources/README.md`: registro de fuentes, licencias y estado de validación.
-- `Projects/Palermo/README.md`: piloto Planetario–Rosedal–lagos–Libertador–Hipódromo.
+- `Sources/README.md`: registro de recursos exactos, licencias y estado.
+- `Projects/Palermo/README.md`: estado del piloto y salidas locales previstas.
 - `Processing/README.md`: reglas de procesamiento reproducible.
-- `WorkingData/`: carpeta local de datos descargados; excluida de Git.
-- `HistoricalMaps/`: solo planos/imágenes cuyo uso esté autorizado.
-- `GeoJSON/` y `Roads/`: derivados livianos y documentados.
+- `WorkingData/`: originales descargados, GeoPackage, proyecto QGIS e intercambios locales; excluida de Git.
+- `HistoricalMaps/`: planos/imágenes solo cuando el uso esté autorizado.
+- `GeoJSON/` y `Roads/`: derivados livianos y documentados, si procede.
+
+## Flujo automatizado
+
+1. `python scripts/fetch_badata_resources.py`: descarga cuatro recursos oficiales seleccionados por resource ID, con manifiesto SHA-256 y licencias separadas.
+2. `python -m pip install -r requirements-gis.txt`.
+3. `python scripts/prepare_palermo_gis.py`: valida capas, recorta al límite administrativo actual de Palermo y crea GeoPackage.
+4. Desde QGIS Desktop, ejecutar `scripts/create_palermo_qgis_project.py` en la Consola Python.
+5. Medir un punto de control en EPSG:32721 y ejecutar `scripts/export_unreal_local.py` con Este/Norte explícitos.
 
 ## Documentación
 
 - [Plan piloto GIS Palermo](../docs/plan-piloto-gis-palermo.md)
-- [Descarga reproducible desde BA Data](../docs/descarga-badata-gis.md)
-- [Auditoría de repositorios y fuentes gratuitas](../docs/auditoria-recursos-gratuitos.md)
+- [Descarga, procesamiento QGIS y exportación local](../docs/descarga-badata-gis.md)
+- [Auditoría de recursos gratuitos](../docs/auditoria-recursos-gratuitos.md)
 - [Investigación cartográfica 1978](../docs/investigacion-cartografica-1978.md)
-
-## Herramienta de descarga
-
-`scripts/fetch_badata_resources.py` consulta la API CKAN oficial, descubre URLs de recursos vectoriales, descarga en bloques y genera un manifiesto con SHA-256. No requiere dependencias Python externas ni credenciales. La ejecución real debe hacerse desde un equipo con conectividad al portal; no se han descargado capas desde el entorno de esta sesión.
 
 ## Reglas
 
-- Registrar fuente, fecha, licencia, CRS, escala/resolución, cobertura y confianza.
 - Mantener originales intactos y calcular SHA-256.
-- No asumir que datos actuales representan 1978.
-- No subir datasets grandes o de licencia incierta.
-- No transformar a Unreal hasta fijar CRS métrico, origen local y puntos de control.
-- Procesar localmente; no depender de APIs pagas ni servicios remotos.
+- Registrar licencia del dataset y del recurso por separado.
+- No asumir que cartografía actual representa 1978.
+- No subir datasets grandes ni proyectos QGIS con rutas locales.
+- No fijar origen Unreal por intuición; medirlo en QGIS.
+- CRS métrico preliminar: EPSG:32721; verificar fuentes antes de reproyectar.
+- No enviar datos del proyecto a APIs pagas o servicios remotos.
+- El JSON local de Unreal es intercambio geométrico 2D; no es una escena ni una malla importada.
+
+## Estado
+
+Scripts y pruebas incorporados. La ejecución con datos reales está pendiente porque el entorno de esta sesión no pudo resolver DNS de BA Data/CDN. No existe todavía un GeoPackage real ni un proyecto QGIS generado con esas fuentes.
