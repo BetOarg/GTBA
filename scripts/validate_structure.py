@@ -36,7 +36,7 @@ if missing:
     sys.exit(1)
 
 readme = (ROOT / "README.md").read_text(encoding="utf-8")
-if "Todavía no se declara construido" not in readme:
+if "no se declara construido ni compilable un proyecto Unreal Engine" not in readme:
     print("ROJO: README debe distinguir la fundación documental de un proyecto Unreal compilable.")
     sys.exit(1)
 
