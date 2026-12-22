@@ -1,12 +1,27 @@
 # GIS
 
-Carpeta reservada para datos geoespaciales y procesos reproducibles.
+Carpeta de trabajo geoespacial de GTBA. La estructura separa fuentes originales, metadatos, proyectos QGIS y datos derivados.
 
-Estructura prevista:
-- `Sources/`: índices y metadatos de fuentes, no necesariamente los archivos originales.
-- `HistoricalMaps/`: mapas y ortofotos cuyo uso esté autorizado.
-- `GeoJSON/`: capas vectoriales livianas.
-- `Roads/`: ejes y atributos de calles.
-- `Processing/`: scripts y parámetros reproducibles.
+## Estructura
 
-Para cada dataset registrar fuente, fecha, licencia, CRS, escala/resolución, cobertura y nivel de confianza. No subir datos restringidos ni archivos grandes sin revisar licencia y estrategia de almacenamiento.
+- `Sources/README.md`: registro de fuentes, licencias y estado de validación.
+- `Projects/Palermo/README.md`: piloto Planetario–Rosedal–lagos–Libertador–Hipódromo.
+- `Processing/README.md`: reglas de procesamiento reproducible.
+- `WorkingData/`: carpeta local de datos descargados; no versionar por defecto.
+- `HistoricalMaps/`: solo planos/imágenes cuyo uso esté autorizado.
+- `GeoJSON/` y `Roads/`: derivados livianos y documentados.
+
+## Documentación
+
+- [Plan piloto GIS Palermo](../docs/plan-piloto-gis-palermo.md)
+- [Auditoría de repositorios y fuentes gratuitas](../docs/auditoria-recursos-gratuitos.md)
+- [Investigación cartográfica 1978](../docs/investigacion-cartografica-1978.md)
+
+## Reglas
+
+- Registrar fuente, fecha, licencia, CRS, escala/resolución, cobertura y confianza.
+- Mantener originales intactos y calcular SHA-256.
+- No asumir que datos actuales representan 1978.
+- No subir datasets grandes o de licencia incierta.
+- No transformar a Unreal hasta fijar CRS métrico, origen local y puntos de control.
+- Procesar localmente; no depender de APIs pagas ni servicios remotos.
