@@ -8,7 +8,7 @@ El flujo consulta la API pública oficial de BA Data (CKAN), descarga recursos v
 - Python 3.10 o posterior.
 - Conexión HTTPS a `data.buenosaires.gob.ar` y `cdn.buenosaires.gob.ar`.
 - Espacio libre suficiente.
-- Para el procesamiento: instalar `requirements-gis.txt`.
+- Para procesamiento y exportación: instalar `requirements-gis.txt`.
 - Para crear el proyecto QGIS: QGIS Desktop 3.34 o posterior instalado.
 
 ## 1. Consultar recursos sin descargar
@@ -75,7 +75,23 @@ exec(open("scripts/create_palermo_qgis_project.py", encoding="utf-8").read())
 
 El script carga las capas del GeoPackage, aplica simbología básica y guarda `GTBA_Palermo_actual.qgz` en la carpeta de trabajo local. No se versiona el proyecto con rutas locales ni los datos descargados.
 
-## 5. Validación GIS obligatoria
+## 5. Exportar geometría local para Unreal
+
+El origen no se inventa ni se fija en el centroide del barrio. Primero se debe elegir en QGIS un punto de control físico identificable y medir sus coordenadas Este/Norte en EPSG:32721. Después:
+
+```bash
+python scripts/export_unreal_local.py --origin-easting ESTE_UTM_METROS --origin-northing NORTE_UTM_METROS
+```
+
+El script comprueba que el origen caiga dentro del AOI y genera `unreal_local_geometry.json`. El esquema usa coordenadas locales en metros relativas al origen:
+- Unreal X = Este.
+- Unreal Y = Norte.
+- Unreal Z = 0 (sin datos de elevación).
+- Escala de importación: 1 m = 100 cm.
+
+La exportación es geometría 2D de referencia; no crea calzadas con ancho, edificios 3D, terreno ni una escena Unreal. No importar al juego hasta validar el origen, la alineación y la escala en una prueba de control.
+
+## 6. Validación GIS obligatoria
 
 La salida del proceso es una preparación técnica, no una validación histórica ni una aprobación automática. En QGIS revisar:
 - CRS de origen y de destino.
@@ -88,7 +104,7 @@ La salida del proceso es una preparación técnica, no una validación históric
 
 No exportar a Unreal hasta revisar estas comprobaciones y fijar un punto de origen real medido en el proyecto.
 
-## 6. Fuentes y licencias
+## 7. Fuentes y licencias
 
 - Portal: https://data.buenosaires.gob.ar/
 - API CKAN: https://data.buenosaires.gob.ar/api/3/action/
