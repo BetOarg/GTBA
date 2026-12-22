@@ -13,16 +13,22 @@ Los estados iniciales son **PENDIENTE**. No hay funcionalidades de juego impleme
 - [x] Identificar fuentes gratuitas iniciales de calles, manzanas, parcelas y espacios verdes.
 - [x] Definir el sector piloto conceptual de Palermo.
 - [x] Documentar estructura GIS, registro de fuentes y procedimiento QGIS.
-- [x] Crear herramienta de descarga BA Data con manifiesto SHA-256 y modo dry-run.
-- [ ] Ejecutar descarga local de archivos originales y verificar los checksums.
-- [ ] Validar CRS, geometrías, cobertura y atributos de las capas.
-- [ ] Obtener planos históricos de alta resolución con derechos de uso verificados.
-- [ ] Definir CRS métrico de trabajo, origen local Unreal y puntos de control.
-- [ ] Preparar AOI real con calles, manzanas, espacios verdes y puntos de control.
-- [ ] Validar escala, alineación y error residual.
-- [ ] Probar exportación reproducible a Unreal.
+- [x] Identificar IDs exactos de cuatro recursos oficiales: calles, manzanas, espacios verdes públicos y barrios.
+- [x] Crear descargador selectivo con manifiesto SHA-256 y licencias de dataset/recurso separadas.
+- [x] Crear pipeline de validación, reproyección métrica y recorte al polígono administrativo actual de Palermo.
+- [x] Crear generador de proyecto QGIS desde GeoPackage.
+- [x] Crear exportador de coordenadas locales para Unreal que exige un origen medido explícitamente.
+- [x] Definir CRS métrico de trabajo preliminar: EPSG:32721 (WGS 84 / UTM 21S).
+- [ ] Ejecutar descarga local de archivos originales y verificar checksums.
+- [ ] Ejecutar el pipeline y generar GeoPackage con datos reales.
+- [ ] Abrir/revisar el proyecto QGIS y validar geometrías, cobertura y atributos.
+- [ ] Confirmar licencias de recursos concretos y permisos de uso comercial/redistribución.
+- [ ] Definir origen local Unreal y puntos de control físicos identificables.
+- [ ] Comparar la base contemporánea con aerofotografía/planos de 1978.
+- [ ] Medir alineación y error residual.
+- [ ] Ejecutar exportación local y prueba de escala en Unreal.
 
-**Aceptación:** datos con procedencia/licencia registrada, coordenadas verificadas y exportación reproducible. La herramienta de descarga y el diseño del procedimiento no equivalen a descarga/validación ejecutadas.
+**Aceptación:** datos reales con procedencia/licencia registrada, CRS verificado, geometrías revisadas, origen medido y exportación reproducible. Los scripts incorporados no equivalen a una ejecución ni a validación histórica.
 
 ## Fase 2 — Vertical slice de conducción
 - [ ] Crear proyecto Unreal real.
