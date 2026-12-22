@@ -42,7 +42,7 @@ Las filas son unidades de trabajo. Cada una debe convertirse en una ficha indivi
 | UTL-001 | Ford F-100 | Punta de Diamante / La Loba, años por validar | P1 | Media |
 | UTL-002 | Rastrojero Diesel | pick-up y furgón | P2 | Media |
 | UTL-003 | Chevrolet C-10 Brava | versiones de época | P2 | Media |
-| CAR-003 | Chevrolet Chevy | sedán y Coupé como activos separados | P1 | Alta |
+| CAR-010 | Chevrolet Chevy | sedán y Coupé como activos separados | P1 | Alta |
 | CAR-004 | Torino | sedán y coupé; 380/TS/GS/Grand Routier según año | P1 | Alta |
 | CAR-005 | Dodge | Polara/Coronado/GTX/RT como variantes separadas | P1/P2 | Alta |
 | CAR-006 | Fiat 600 | E/R/S según año | P2 | Media |
@@ -312,3 +312,14 @@ No se da por confirmada ninguna combinación chasis/carrocería/línea/interno s
 5. El catálogo es una lista de producción escalonada, no una afirmación estadística sobre el parque automotor.
 6. Actualizar este registro antes de comenzar una nueva familia de modelado, para evitar pérdidas de requisitos.
 
+
+
+### Fuentes adicionales de investigación — emergencias
+
+- Rambler Classic Cross Country 660, ficha y uso como ambulancia/carroza fúnebre en Argentina: https://archivodeautos.blogspot.com/2012/03/rambler-classic-cross-country-660-1967.html
+- Historia de Rambler Cross Country y su uso como ambulancia: https://archivodeautos.blogspot.com/2013/10/la-rural-de-rambler.html
+- Testimonio histórico local sobre una Rambler Cross Country utilizada como ambulancia comunitaria antes de 1978: https://www.avataresletras.com/marta-mutti/huellas-vivencias.pdf#page=81
+- Registro de identificación de camiones MAN y antecedentes de unidades en el cuerpo de Bomberos de la Policía de la Provincia de Buenos Aires; requiere contrastar el modelo exacto y la fecha de cada unidad: https://cidepasoc.wordpress.com/wp-content/uploads/2016/10/automotores-su-identificacion-1928-1997-1c2ba-parte1.pdf#page=71
+- Referencia técnica de una autobomba MAN argentina (moderna; útil solo para entender la arquitectura funcional de una autobomba, no como modelo visual de 1978): https://rephip.unr.edu.ar/server/api/core/bitstreams/9c400ee1-fc66-43ec-9ebe-70e0b5d00ef2/content#page=55
+
+**Nota de verificación:** la evidencia disponible respalda el uso argentino de Rambler Cross Country como ambulancia y la existencia de camiones MAN vinculados a cuerpos de bomberos. Todavía no alcanza para fijar la unidad exacta, carrocería, insignias ni cuartel de Buenos Aires en 1978.
