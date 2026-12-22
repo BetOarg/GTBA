@@ -13,6 +13,10 @@ Reconstruir Buenos Aires alrededor de 1978 con evidencia fechada y trazable. No 
 - Fuentes institucionales sobre modificaciones de la Costanera, parques y trazado vial.
 - OpenStreetMap como referencia de datos actuales, nunca como fuente histórica suficiente.
 
+## Investigación específica del vuelo de 1978
+
+Consultar el [informe de cartografía y aerofotografía de Buenos Aires 1978](investigacion-cartografica-1978.md), que registra la disponibilidad declarada de mosaicos del GCBA, las limitaciones de cobertura, las condiciones de uso, las fuentes complementarias y la propuesta de sector piloto.
+
 ## Ficha obligatoria por fuente
 
 Registrar:
