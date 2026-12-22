@@ -26,6 +26,7 @@ __pycache__/
 *.py[cod]
 
 # GIS temporary and cache data
+GIS/WorkingData/
 **/.qgis/
 **/qgis.db
 *.gpkg-wal
