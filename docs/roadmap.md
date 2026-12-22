@@ -39,6 +39,9 @@ Los estados iniciales son **PENDIENTE**. No hay funcionalidades de juego impleme
 - [ ] Integrar un sector urbano pequeño.
 - [ ] Añadir estados día y noche.
 - [ ] Modelar y validar el primer vehículo jugable con ficha histórica.
+- [x] Inventariar permanentemente modelos y variantes en Assets/Vehicles/catalog.csv.
+- [x] Definir estados de producción, evidencia y criterios de aceptación.
+- [x] Añadir validación automática del catálogo al CI.
 - [ ] Incorporar primer vehículo de tráfico y primer colectivo con carrocería documentada.
 
 **Aceptación:** build Windows ejecutable y prueba de conducción documentada. El primer corte visual debe incluir tránsito reconocible de 1978, no solo un auto aislado.
