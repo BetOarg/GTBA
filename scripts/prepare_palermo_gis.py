@@ -50,12 +50,16 @@ def read_layer(path: Path) -> tuple[gpd.GeoDataFrame, str]:
     if layer.empty:
         raise ValueError(f"La capa está vacía: {path}")
     crs_note = "declarado_en_archivo"
-    if layer.crs is None:
-        if path.suffix.lower() in {".geojson", ".json"}:
+    if path.suffix.lower() in {".geojson", ".json"}:
+        if layer.crs is None:
             layer = layer.set_crs("EPSG:4326", allow_override=True)
             crs_note = "asumido_EPSG:4326_por_formato_GeoJSON_sin_CRS"
-        else:
-            raise ValueError(f"CRS ausente en {path}; no se asignará uno por conjetura.")
+        elif layer.crs.to_epsg() == 4326:
+            # GDAL/GeoPandas may infer RFC 7946's WGS84 CRS even when the file
+            # has no explicit legacy "crs" member. Keep this provenance explicit.
+            crs_note = "EPSG:4326_reconocido_por_GDAL_o_RFC7946;_validar_metadatos_fuente"
+    elif layer.crs is None:
+        raise ValueError(f"CRS ausente en {path}; no se asignará uno por conjetura.")
     if layer.geometry.name not in layer.columns:
         raise ValueError(f"No hay columna geométrica en {path}")
     layer = layer[layer.geometry.notna()].copy()
