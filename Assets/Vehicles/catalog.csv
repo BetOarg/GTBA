@@ -84,9 +84,9 @@ UTL-008,pickup,IKA Gladiator,pickup,contemporary_or_veteran,utility_and_traffic,
 UTL-009,utility,Citroen 3CV AK,AK400_cargo_van,period_variant_pending,utility_and_traffic,P2,backlog,needs_exact_local_name,Do not label as IES Carga in 1978
 UTL-010,pickup,Peugeot 404 Pick-up T4B,local_pickup,needs_1978_evidence,utility_and_traffic,P3,backlog,needs_year_confirmation,Validate local configuration
 UTL-011,utility,IES Carga,post_1983_model,not_valid_for_1978,excluded_from_1978_scope,PX,excluded,confirmed_later_than_period,Retain record to prevent accidental inclusion
-EMG-001,emergency,Ford Falcon,police_patrol_variant,service_vehicle,police_patrol,P1,backlog,needs_force_and_livery_evidence,Identify Federal vs Provincial police; equipment and markings unresolved
-EMG-002,emergency,Rambler Classic Cross Country,ambulance_conversion_vintage,service_vehicle,ambulance,P2,backlog,needs_specific_unit_and_livery_evidence,Argentine ambulance use documented; Buenos Aires 1978 unit not yet confirmed
-EMG-003,emergency,MAN,fire_engine_pumper,service_vehicle,fire_service,P2,backlog,needs_exact_model_body_and_fire_department_evidence,Separate chassis and fire body; no invented livery
+EMG-001,emergency,Ford Falcon,police_patrol_variant,service_vehicle,police_patrol,P1,backlog,needs_force_and_livery_evidence,DiFilm documents a PFA Falcon patrol car in 1967; exact 1978 variant and livery unresolved
+EMG-002,emergency,Rambler Classic Cross Country,ambulance_conversion_vintage,service_vehicle,ambulance,P2,backlog,needs_specific_unit_and_livery_evidence,Argentine ambulance use documented for the model family; Buenos Aires 1978 unit not confirmed
+EMG-003,emergency,MAN-Metz,fire_engine_pumper,service_vehicle,fire_service,P2,backlog,needs_exact_model_body_and_fire_department_evidence,Buenos Aires MAN-Metz fire-service history and Puerto de Buenos Aires reference found; exact 1978 unit unresolved
 EMG-004,emergency,other_fire_support,period_vehicle_if_documented,service_vehicle,fire_support,P3,backlog,needs_local_evidence,Optional support unit
 EMG-005,emergency,other_ambulance,period_vehicle_if_documented,service_vehicle,ambulance,P3,backlog,needs_local_evidence,Only after period photo/record
 EMG-006,emergency,other_police_vehicle,period_vehicle_if_documented,service_vehicle,police_patrol,P3,backlog,needs_local_evidence,Only after period photo/record
