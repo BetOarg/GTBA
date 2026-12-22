@@ -18,6 +18,10 @@ class DownloaderHelpersTest(unittest.TestCase):
         self.assertEqual(MODULE.FORMAT_SUFFIX["geojson"], ".geojson")
         self.assertEqual(MODULE.FORMAT_SUFFIX["shp"], ".zip")
 
+    def test_generic_ckan_format_uses_geojson_filename_extension(self):
+        resource = {"format": "otro", "fileName": "espacios_verdes.geojson", "url": "/datasets/ev/data"}
+        self.assertEqual(MODULE.resource_suffix(resource), ".geojson")
+
     def test_default_resource_ids_are_pinned(self):
         self.assertEqual(
             MODULE.DEFAULT_RESOURCES["juqdkmgo-30"],
