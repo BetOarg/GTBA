@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import math
 import sys
 from datetime import datetime, timezone
 from pathlib import Path
@@ -15,7 +16,6 @@ from pathlib import Path
 import geopandas as gpd
 from shapely.affinity import translate
 from shapely.geometry import Point, mapping
-from pyproj import Transformer
 
 EXPECTED_CRS = "EPSG:32721"
 LAYERS = {
@@ -33,7 +33,7 @@ def python_value(value):
             value = value.item()
         except (ValueError, TypeError):
             pass
-    if isinstance(value, float) and value != value:
+    if isinstance(value, float) and not math.isfinite(value):
         return None
     return value
 
@@ -48,6 +48,8 @@ def main() -> int:
     parser.add_argument("--output", type=Path, default=Path("GIS/WorkingData/Palermo/unreal_local_geometry.json"))
     args = parser.parse_args()
 
+    if not math.isfinite(args.origin_easting) or not math.isfinite(args.origin_northing):
+        raise ValueError("Las coordenadas del origen deben ser números finitos.")
     if not args.gpkg.is_file():
         raise FileNotFoundError(args.gpkg)
 
@@ -108,7 +110,10 @@ def main() -> int:
             })
         result["layers"][role] = {"feature_count": len(features), "features": features}
 
-    args.output.write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    args.output.write_text(
+        json.dumps(result, ensure_ascii=False, indent=2, default=str) + "\n",
+        encoding="utf-8",
+    )
     print(f"Export local generado: {args.output}")
     print("Coordenadas en metros relativos; convertir a centímetros al importar en Unreal.")
     return 0
