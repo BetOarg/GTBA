@@ -34,6 +34,7 @@ El repositorio está en etapa de fundación. La documentación define alcance, a
 - [Mapa y sectores de Buenos Aires 1978](docs/mapa-buenos-aires-1978.md)
 - [Arquitectura técnica](docs/arquitectura.md)
 - [Investigación y fuentes históricas](docs/investigacion-historica.md)
+- [Investigación cartográfica y aerofotográfica de 1978](docs/investigacion-cartografica-1978.md)
 - [Tecnologías y herramientas](docs/tecnologias.md)
 - [Hoja de ruta](docs/roadmap.md)
 - [Política de recursos y licencias](docs/recursos-y-licencias.md)
