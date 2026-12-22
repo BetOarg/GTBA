@@ -11,10 +11,32 @@ El flujo consulta la API pública oficial de BA Data (CKAN), descarga recursos v
 - Para procesamiento y exportación: instalar `requirements-gis.txt`.
 - Para crear el proyecto QGIS: QGIS Desktop 3.34 o posterior instalado.
 
+## Preparación recomendada en Windows 10/11 (PowerShell)
+
+Desde PowerShell, entrar a la carpeta donde se clonó GTBA:
+
+```powershell
+cd C:\RUTA\A\GTBA
+py -3 --version
+py -3 -m venv .venv
+.\.venv\Scripts\python.exe -m pip install --upgrade pip
+```
+
+No hace falta activar el entorno virtual; llamar directamente a su intérprete evita problemas con las políticas de ejecución de PowerShell. Las dependencias GIS se instalan en el paso 3.
+
+Comprobar conectividad HTTPS antes de iniciar descargas:
+
+```powershell
+Test-NetConnection data.buenosaires.gob.ar -Port 443
+Test-NetConnection cdn.buenosaires.gob.ar -Port 443
+```
+
+Si alguno falla, no cambiar DNS ni desactivar el firewall como solución automática: probar otra conexión de confianza o revisar proxy/firewall de la red.
+
 ## 1. Consultar recursos sin descargar
 
-```bash
-python scripts/fetch_badata_resources.py --dry-run
+```powershell
+.\.venv\Scripts\python.exe scripts/fetch_badata_resources.py --dry-run
 ```
 
 Por defecto se consultan cuatro recursos específicos:
@@ -27,8 +49,8 @@ La selección evita descargar indiscriminadamente versiones SHP, XLSX, datos pri
 
 ## 2. Descargar
 
-```bash
-python scripts/fetch_badata_resources.py
+```powershell
+.\.venv\Scripts\python.exe scripts/fetch_badata_resources.py
 ```
 
 Los originales se guardan en `GIS/WorkingData/BAData/`, excluida de Git. Cada descarga genera un manifiesto con dataset/resource IDs, URL, formato, licencia de dataset y recurso por separado, fecha de modificación, tamaño y SHA-256. Los archivos existentes no se sobrescriben.
@@ -41,14 +63,14 @@ Para consultar datasets adicionales, pasar el slug/ID con `--dataset` y `--all-r
 
 Instalar dependencias GIS gratuitas:
 
-```bash
-python -m pip install -r requirements-gis.txt
+```powershell
+.\.venv\Scripts\python.exe -m pip install -r requirements-gis.txt
 ```
 
 Ejecutar:
 
-```bash
-python scripts/prepare_palermo_gis.py
+```powershell
+.\.venv\Scripts\python.exe scripts/prepare_palermo_gis.py
 ```
 
 El proceso:
@@ -79,8 +101,8 @@ El script carga las capas del GeoPackage, aplica simbología básica y guarda `G
 
 El origen no se inventa ni se fija en el centroide del barrio. Primero se debe elegir en QGIS un punto de control físico identificable y medir sus coordenadas Este/Norte en EPSG:32721. Después:
 
-```bash
-python scripts/export_unreal_local.py --origin-easting ESTE_UTM_METROS --origin-northing NORTE_UTM_METROS
+```powershell
+.\.venv\Scripts\python.exe scripts/export_unreal_local.py --origin-easting ESTE_UTM_METROS --origin-northing NORTE_UTM_METROS
 ```
 
 El script comprueba que el origen caiga dentro del AOI y genera `unreal_local_geometry.json`. El esquema usa coordenadas locales en metros relativas al origen:
