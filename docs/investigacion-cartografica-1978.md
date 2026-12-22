@@ -148,6 +148,28 @@ Solicitar:
 
 No se solicitará ni comprará el mosaico completo hasta recibir respuesta técnica y de derechos.
 
+
+
+## Muestras aéreas históricas reutilizables localizadas
+
+Se identificaron imágenes individuales procedentes del sitio del GCBA y publicadas en Wikimedia Commons bajo **CC BY 2.5 Argentina**, según las fichas individuales. Son referencias puntuales, no sustituyen el mosaico georreferenciado completo y no permiten inferir cobertura del corredor.
+
+| Imagen | Sector/objeto | Dimensiones publicadas | Licencia declarada en Commons | Uso en GTBA |
+|---|---|---:|---|---|
+| [Pasaje Seaver y Plaza Tedín vistos desde el aire (1978)](https://commons.wikimedia.org/wiki/File:Pasaje_Seaver_y_Plaza_Ted%C3%ADn_vistos_desde_el_aire_(1978).png) | Retiro | 2164 × 2025 px | CC BY 2.5 AR | Referencia visual y morfológica local; verificar correspondencia y escala antes de georreferenciar |
+| [Empalme Norte (1978)](https://commons.wikimedia.org/wiki/File:Empalme_Norte_(1978).png) | Infraestructura ferroviaria/portuaria en Retiro | 287 × 594 px | CC BY 2.5 AR | Referencia de infraestructura ferroviaria; resolución limitada |
+| [Estación Villa Luro (1978)](https://commons.wikimedia.org/wiki/File:Estaci%C3%B3n_Villa_Luro_(1978).png) | Villa Luro, fuera del corredor piloto | 904 × 540 px | CC BY 2.5 AR | Evidencia de que hay otras vistas aéreas puntuales; no aporta cobertura al piloto Palermo |
+
+**Atribución recomendada para las dos primeras:** “Gobierno de la Ciudad Autónoma de Buenos Aires, imagen aérea de 1978, vía Wikimedia Commons, CC BY 2.5 AR”, con enlace a la ficha y a la licencia; indicar toda modificación o georreferenciación derivada. La licencia indicada por Commons debe conservarse junto con una copia de la ficha y fecha de consulta. No asumir que una imagen individual equivale a licencia de todo el mosaico de origen.
+
+La imagen de Pasaje Seaver/Plaza Tedín documenta una zona concreta de Retiro y ofrece un recurso reutilizable con atribución. No cubre Palermo, San Telmo ni el corredor completo. Por eso no cambia el estado de cobertura general del mosaico 1978.
+
+## Evidencia complementaria para comparación temporal
+
+- El catálogo de AGN publica una selección de mapas históricos que llega hasta 1979 e incluye piezas de Buenos Aires de otras fechas; es útil como contexto, no como plano completo de 1978.
+- Un estudio del Instituto de Estadística y Censos de la Ciudad documenta el hallazgo de planos de distritos escolares y fracciones censales de Capital Federal para el Censo 1970, con nombres de calles y numeración de manzanas. Es un posible insumo para reconstrucción del tejido urbano previo a 1978, sujeto a obtener el documento y verificar su uso.
+- El Mapa Oficial de CABA de 2009 informa que la versión anterior databa de 1970; es una pista de búsqueda para obtener y comparar la cartografía oficial de 1970, pero no se ha localizado aún un archivo digital verificable de esa edición anterior.
+
 ## Estado final de la investigación
 
 | Punto | Estado |
