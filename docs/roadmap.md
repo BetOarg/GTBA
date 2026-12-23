@@ -103,6 +103,15 @@ Los estados iniciales son **PENDIENTE**. No hay funcionalidades de juego impleme
 
 **Flota especial:** [Investigación de vehículos de emergencia](investigacion-vehiculos-emergencia.md).
 
+### Producción 3D — lote 00
+- [x] Definir diez módulos de blockout de entorno.
+- [x] Incorporar generador procedural Blender y convención de exportación GLB.
+- [x] Registrar los diez activos como SCRIPT_READY, sin afirmar que estén generados.
+- [ ] Ejecutar Blender y generar el archivo maestro y diez GLB.
+- [ ] Revisar geometría, escala, pivotes y manifiesto.
+- [ ] Importar los módulos a Unreal y verificar colisiones/rendimiento.
+- [ ] Aprobar referencias históricas antes de sustituir placeholders por modelos de época.
+
 ## Fase 5 — Gameplay
 - [ ] Misiones y checkpoints.
 - [ ] Desafíos contrarreloj.
