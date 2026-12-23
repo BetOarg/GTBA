@@ -30,11 +30,16 @@ Los estados iniciales son **PENDIENTE**. No hay funcionalidades de juego impleme
 
 **Aceptación:** datos reales con procedencia/licencia registrada, CRS verificado, geometrías revisadas, origen medido y exportación reproducible. Los scripts incorporados no equivalen a una ejecución ni a validación histórica.
 
-## Fase 2 — Vertical slice de conducción
-- [ ] Crear proyecto Unreal real.
-- [ ] Fijar versión de Unreal y toolchain.
+## Fase 2 — Validación de motor y vertical slice de conducción
+- [x] Documentar los requisitos oficiales de hardware y la prueba local de compatibilidad.
+- [ ] Ejecutar diagnóstico de CPU, RAM, GPU, VRAM, disco y versiones instaladas.
+- [ ] Abrir un proyecto vacío en la versión de Unreal instalada, si existe.
+- [ ] Medir una escena mínima y compilar una build Windows de prueba.
+- [ ] Si Unreal no es viable, comparar Godot con el mismo prototipo mínimo antes de cambiar de motor.
+- [ ] Aprobar motor y versión con evidencia de ejecución local.
+- [ ] Crear proyecto de juego real.
 - [ ] Implementar vehículo original y controles arcade.
-- [ ] Comparar Chaos Vehicles y KinetiForge.
+- [ ] Comparar Chaos Vehicles y KinetiForge si Unreal queda aprobado.
 - [ ] Añadir cámara, colisiones y recorrido de prueba.
 - [ ] Integrar un sector urbano pequeño.
 - [ ] Añadir estados día y noche.
@@ -57,7 +62,7 @@ Los estados iniciales son **PENDIENTE**. No hay funcionalidades de juego impleme
 
 ## Fase 4 — Mundo vivo
 - [ ] Simular flujos de tráfico offline con SUMO.
-- [ ] Implementar tráfico NPC dentro de Unreal.
+- [ ] Implementar tráfico NPC dentro del motor aprobado.
 - [ ] Implementar peatones y navegación peatonal.
 - [ ] Semáforos y reglas de circulación.
 - [ ] Colectivos con rutas, paradas, puertas y ascenso/descenso.
