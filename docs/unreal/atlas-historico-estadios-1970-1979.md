@@ -1,0 +1,69 @@
+# Atlas histórico de estadios — GTBA (1970–1979)
+
+**Motor:** Unreal Engine 5  
+**Estado:** investigación documental inicial; no constituye geometría aprobada.  
+**Criterio temporal:** seleccionar un año o estado de escena concreto. No mezclar configuraciones de 1970, 1975, 1977 y 1978.
+
+## 1. Estadio Monumental — River Plate (Núñez)
+
+### Secuencia histórica comprobada
+
+- **1970:** existe una fotografía catalogada en Wikimedia Commons como *Estadio monumental antes 78*, fechada en 1970. La vista muestra el estado previo a la ampliación final de la tribuna Sívori. La ficha Commons declara dominio público en Argentina por vencimiento del plazo fotográfico; el autor es desconocido y la procedencia original debe verificarse antes de reutilizar el archivo.
+- **1975:** *Viejo Monumental* figura en Commons con fecha 1975 y fuente atribuida al Museo River. La ficha declara PD-AR; mantener la atribución y comprobar la procedencia institucional.
+- **1977–mayo de 1978:** el estadio fue remodelado para la Copa Mundial. Una nota de investigación publicada por Deportea recoge que las obras comenzaron en febrero de 1977 y finalizaron en mayo de 1978, incluyendo la finalización de la tribuna Sívori alta/tercera bandeja, instalaciones de prensa, iluminación y otras reformas.
+- **1 de junio de 1978:** hay una fotografía catalogada de la ceremonia inaugural del Mundial en el Monumental.
+- **25 de junio de 1978:** otra fotografía catalogada documenta el estadio durante la final de la Copa Mundial.
+
+### Decisión de modelado
+
+No construir una única versión del Monumental para toda la década:
+- Para una escena de 1970–1976, utilizar la configuración previa al completamiento de 1978 y verificar con imágenes de ese año.
+- Para 1977, representar obra en curso solo si el diseño incluye ese momento histórico.
+- Para 1978–1979, representar la configuración posterior a la remodelación mundialista, incluyendo la tribuna Sívori alta terminada.
+
+El dato de que el estadio fue sede de la final de 1978 no basta para validar medidas, accesos, cartelería, estacionamientos, luminarias o calles perimetrales. Esos componentes requieren evidencia específica.
+
+## 2. La Bombonera — Boca Juniors (La Boca)
+
+### Evidencia visual encontrada
+
+- **6 de septiembre de 1977:** fotografía catalogada en Wikimedia Commons de Boca–Cruzeiro, con la descripción de una jugada dentro de La Bombonera. Fuente declarada: *El Gráfico Extra*. La ficha Commons la marca como dominio público en Argentina por vencimiento del plazo fotográfico; autor desconocido.
+- **28 de noviembre de 1978:** fotografía catalogada de la hinchada en La Bombonera, fuente declarada *El Gráfico*. La ficha Commons declara PD-AR; autor desconocido.
+- **Vuelta de Rocha, circa 1970:** Buenos Aires Historia / Asociación Civil Rumbo Sur publica una fotografía acreditada a Foto Weiner. La página no informa una licencia de reutilización. Es evidencia visual de consulta, no un asset autorizado.
+
+### Decisión de modelado
+
+La forma general en D y las tres bandejas curvas con el cuarto lado vertical están descritas por la reseña histórica del GCBA. La reseña también confirma que el nombre oficial Alberto J. Armando es posterior al período: fue adoptado en 2000. En 1970–1979 no rotular el estadio con ese nombre oficial posterior; usar «Estadio de Boca Juniors» o «La Bombonera» en la documentación y señalética diegética que corresponda.
+
+Las fotografías de 1977 y 1978 son principalmente vistas interiores/de partido: sirven para tribunas, ambiente y estado del estadio, pero no resuelven fachadas, manzanas, accesos ni relación con Caminito. Esos elementos siguen pendientes de fotos exteriores y planos fechados.
+
+## 3. La Boca — Vuelta de Rocha y Caminito
+
+- Existe una fotografía de Caminito fechada en 1960 y atribuida a Juan Di Sandro. Es anterior a 1970 y solo funciona como antecedente; no debe presentarse como prueba de la década.
+- Existe una fotografía de Vuelta de Rocha catalogada circa 1970, de Foto Weiner. No se encontró licencia abierta explícita en la página consultada; no copiar ni redistribuir sin permiso.
+- La geometría del borde portuario, calles, galpones, frentes y trazas ferroviarias permanece pendiente de evidencia reutilizable.
+
+## 4. Fuentes y condiciones de uso
+
+| ID | Fuente | Fecha | Uso documental | Condición |
+|---|---|---:|---|---|
+| RIV-PH-1970 | [Wikimedia: Estadio monumental antes 78](https://commons.wikimedia.org/wiki/File:Estadio_monumental_antes_78.jpg) | 1970 | Estado previo al Mundial | Commons declara PD-AR; autor/procedencia por verificar |
+| RIV-PH-1975 | [Wikimedia: Viejo Monumental](https://commons.wikimedia.org/wiki/File:Viejo_Monumental.jpg) | 1975 | Estado previo a remodelación | Commons declara PD-AR; fuente atribuida a Museo River |
+| RIV-PH-1978-FINAL | [Wikimedia: Estadio Monumental 2, 1978](https://commons.wikimedia.org/wiki/File:Estadio_Monumental_2,_1978.jpg) | 1978 | Estado mundialista | Commons declara PD-AR; autor desconocido |
+| RIV-PH-1978-OPENING | [Wikimedia: Estadio Monumental Mundial 78](https://commons.wikimedia.org/wiki/File:Estadio_Monumental_Mundial_78.jpg) | 1978 | Ceremonia inaugural | Commons declara PD-AR; autor desconocido |
+| BOC-PH-1977 | [Wikimedia: Boca v Cruzeiro Bombonera](https://commons.wikimedia.org/wiki/File:Boca_v_cruzeiro_bombonera.jpg) | 1977 | Interior del estadio | Commons declara PD-AR; fuente El Gráfico Extra |
+| BOC-PH-1978 | [Wikimedia: Hinchada de Boca celebrando Libertadores](https://commons.wikimedia.org/wiki/File:Hinchada_de_boca_celebrando_libertadores.jpg) | 1978 | Interior/ambiente del estadio | Commons declara PD-AR; fuente El Gráfico |
+| BOC-PH-VUELTA-1970 | [Buenos Aires Historia: Vuelta de Rocha](https://buenosaireshistoria.org/fotografias/vuelta-de-rocha/) | c.1970 | Paisaje ribereño | Derechos no indicados; solo consulta |
+
+Las etiquetas de dominio público de Wikimedia Commons son metadatos de cada ficha, no una garantía universal para todos los países ni una validación independiente de la cadena de titularidad. Antes de distribuir un asset comercial, conservar la ficha, procedencia y fundamento jurídico de reutilización.
+
+## 5. Pendientes de levantamiento
+
+1. Fotos exteriores del Monumental y accesos por Figueroa Alcorta, Udaondo y Libertador, diferenciadas por año.
+2. Planos o fotografías de la Bombonera desde Brandsen, Iberlucea, Del Valle Iberlucea y calles inmediatas.
+3. Fotos de Caminito y Vuelta de Rocha entre 1970 y 1979 con licencia reutilizable o permiso expreso.
+4. Configuración histórica de veredas, pavimentos, iluminación, señalización y arbolado.
+5. Cartografía abierta y georreferenciable para ubicar ambos estadios y conectarlos con el corredor vial.
+6. Confirmar los cambios de nombre oficial del estadio de Boca y evitar rotulación anacrónica.
+
+**No aprobado todavía:** geometría métrica de ninguno de los dos estadios, malla vial histórica de los entornos, fachadas, accesos, circulación, mobiliario o señalización.
