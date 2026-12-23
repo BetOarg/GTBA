@@ -99,4 +99,13 @@ La referencia es un testimonio retrospectivo de foro, no un documento municipal,
 
 - [CamionesClásicos — hilo “Dodge's argentinos”, mensajes de marzo de 2010](https://www.camionesclasicos.com/FORO/viewtopic.php?f=80&sid=d391e8826e9103f663564b38b9bfcd42&start=15&t=16436).
 
-**Estado:** pista de investigación no validada; sin alta nueva en el catálogo.
+
+## Evidencia municipal nueva: compactador Sucken (1978)
+
+La **Disposición 166-DTOV-78**, fechada el 20 de septiembre de 1978 y publicada en el Boletín Oficial porteño del 16 de noviembre de 1978, aprobó para su uso un compactador de residuos marca **Sucken**, fabricado en Argentina por Carlos Manuel Casal. Es evidencia primaria de que un equipo compactador Sucken fue habilitado en la Ciudad durante el período del juego.
+
+La disposición no identifica el camión portador, su chasis, capacidad, sistema de carga, carrocería, colores, operador ni si el equipo llegó a integrar una flota municipal o concesionada concreta. Tampoco demuestra que los Dodge compactadores históricos fueran Sucken. Mantener el registro como **equipo carrozador/compactador candidato**, separado del modelo de camión base.
+
+- [Boletín Oficial de la Ciudad, página 39.484, 16-11-1978, Disposición 166-DTOV-78](https://boletinoficialpdf.buenosaires.gob.ar/util/imagen.php?idf=1&idn=315037#page=3).
+
+**Estado:** evidencia primaria de homologación del equipo en 1978; asociación con un chasis, operador y unidad porteña concreta pendiente. No se crea un nuevo ID de camión hasta identificar el vehículo portador.
