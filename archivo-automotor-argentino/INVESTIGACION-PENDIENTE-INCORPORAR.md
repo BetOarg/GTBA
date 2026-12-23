@@ -29,6 +29,35 @@ Estos modelos se incorporan al plan de trabajo con fichas separadas. La presenci
 
 **Criterio de modelado:** cada coupé debe tener carrocería, cristales, puertas, interior, tablero, butacas, paneles y tren motriz propios según versión. No generar un sedán convertido quitando puertas. Para 1978, la 125 Sport es contemporánea; 1500/1600 Sport, 800 y 1100 son veteranos/supervivientes cuya densidad de tráfico queda pendiente de evidencia.
 
+## Cotejo documental: Peugeot 403 y Fiat clásicos (23-12-2026)
+
+Esta sección registra hechos comprobados en fuentes de fábrica o fuentes históricas consultadas. No equivale a prueba de circulación de cada unidad en CABA durante 1978.
+
+### Peugeot 403
+- I.A.F.A. comenzó el ensamblaje argentino en 1958 y la fabricación local en Berazategui en 1960. La producción continuó bajo SAFRA/SAFRAR hasta 1965, cuando fue reemplazado por el 404.
+- La fuente consultada estima unas 22.000 unidades 403 argentinas. La cifra de 15.878 corresponde a la pick-up T4B y no debe sumarse o atribuirse al sedán.
+- Mecánica de referencia de la versión argentina: 1.5 litros, 58 CV, caja manual de cuatro marchas con palanca al volante. Confirmar cambios de serie antes de modelar.
+- Fuentes: https://especiales.autocosmos.com.ar/autos-clasicos-argentina/noticias/2025/10/02/autos-clasicos-de-argentina-peugeot-403 ; https://www.media.stellantis.com/ar-es/peugeot/press/planta-palomar-su-historia
+
+### Fiat 1100 D
+- La tabla histórica oficial de Fiat Argentina registra 23.152 unidades entre 1960 y 1963. Se adopta 1960–1963 como cronología de producción local; la referencia 1960–1964 de algunas fuentes secundarias puede incluir ventas, matriculación o redondeos.
+- La variante argentina era 1100 D sedán de cuatro puertas, motor 1.089 cm³ y 43 CV, tracción trasera y caja de cuatro marchas con palanca al volante.
+- Fuentes: https://www.media.stellantis.com/ar-es/fiat/press/fiat-celebra-sus-100-anos-de-historia-en-el-pais ; https://especiales.autocosmos.com.ar/autos-clasicos-argentina/noticias/2024/12/19/autos-clasicos-de-argentina-fiat-1100
+
+### Coupés y spider Fiat
+- **1500 Coupé Vignale:** producción 1966–1970, 5.228 unidades según registro histórico especializado. La carrocería tiene frente, puertas, techo, laterales y cola propios. En 1968 aparece el restyling fastback; en 1969 adopta el motor 1.6 y luego la denominación 1600 Sport.
+- **1600 Sport:** fastback de desarrollo local, lanzado en 1970; no es la carrocería del 1500 Coupé Vignale ni un 1600 sedán con dos puertas menos.
+- **125 Sport:** evolución comercial de la 1600 Sport desde 1972. La fuente AUTOWEB estima casi 10.000 coupés producidas hasta 1978. Se debe resolver con fuentes de época el año exacto de cierre y los cambios por serie.
+- **770/800 Coupé y Spider:** Fiat registra estos modelos en la gama nacional entre 1965 y 1970, con 7.807 unidades agregadas para la familia 700/800 Coupé y Spider. Se separan los tipos de carrocería y las cilindradas para la biblioteca 3D; la cifra agregada no permite inferir cuántas fueron 770, 800, coupé o spider.
+- Fuentes: https://www.media.stellantis.com/ar-es/fiat/press/fiat-celebra-sus-100-anos-de-historia-en-el-pais ; https://www.media.stellantis.com/ar-es/fiat/press/60-anos-del-fiat-1500 ; https://www.autoweb.com.ar/2022/09/01/el-fiat-125-cumple-50-anos-en-la-argentina/ ; https://test.autoweb.com.ar/2021/10/25/ocho-coupes-historicas-fabricadas-en-la-argentina/ ; https://especiales.autocosmos.com.ar/autos-clasicos-argentina/noticias/2024/10/31/autos-clasicos-de-argentina-fiat-1500
+
+### Pendiente antes de producción 3D
+1. Reunir folletos/manuales y fotos de época de cada versión argentina, priorizando vistas frontal, trasera, lateral, interior, tablero, vano motor y detalles de llantas/insignias.
+2. Resolver diferencias anuales de Fiat 1500 Coupé, 1600 Sport y 125 Sport.
+3. Confirmar presencia y frecuencia de 403, 1100, 1500/1600/125 Sport y 770/800 en CABA/AMBA en 1978 mediante fotos fechadas, registros de flota o prensa local.
+4. No usar una única malla para 1500 Vignale y 1600/125 Sport: sus carrocerías y paneles son diferentes.
+5. No asignar cantidad de 770 frente a 800 ni de coupés frente a spiders con el total agrupado de Fiat.
+
 ## Motocicletas y motonetas
 
 ### Zanella

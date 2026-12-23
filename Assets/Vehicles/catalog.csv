@@ -19,13 +19,13 @@ CAR-017,car,Fiat 128 IAVA,TV_or_Europa_by_year,contemporary_or_veteran,traffic_a
 CAR-018,car,Fiat 1500,sedan,veteran_or_contemporary_by_variant,traffic,P2,backlog,needs_1978_evidence,Variant-specific
 CAR-019,car,Fiat 1600,sedan,veteran_or_contemporary_by_variant,traffic,P2,backlog,needs_1978_evidence,Validate local production
 CAR-020,car,Fiat 125,sedan,contemporary_or_veteran,traffic,P2,backlog,needs_variant_validation,Argentina-specific trim
-CAR-021,car,Fiat 1100,sedan,veteran_survivor,traffic,P3,backlog,needs_1978_evidence,Low-frequency veteran
+CAR-021,car,Fiat 1100 D,sedan_1960_1963,veteran_survivor,traffic,P3,research,local_production_23152_units_1960_1963_1978_presence_pending,Fiat historical production table gives 1960-1963; period survivor for 1978.
 CAR-022,car,Renault 12,sedan,contemporary,traffic,P1,backlog,needs_variant_validation,Local 1978 details
 CAR-023,car,Renault 4,4L_or_4S,contemporary_or_veteran,traffic,P2,backlog,needs_variant_validation,Local variants
 CAR-024,car,Renault 6,sedan,contemporary_or_veteran,traffic,P3,backlog,needs_1978_evidence,Confirm local presence
 CAR-025,car,Peugeot 404,sedan,contemporary_or_veteran,traffic_and_taxi,P1,backlog,needs_variant_validation,Taxi configuration derived asset
 CAR-026,car,Peugeot 504,sedan,contemporary,traffic_and_taxi,P1,backlog,needs_variant_validation,High-priority traffic
-CAR-027,car,Peugeot 403,sedan,veteran_survivor,traffic,P3,backlog,needs_1978_evidence,Low-frequency veteran
+CAR-027,car,Peugeot 403,sedan_Argentina_1958_1965,veteran_survivor,traffic,P2,research,assembly_1958_local_manufacture_1960_to_1965_1978_presence_pending,Argentine I.A.F.A./SAFRA production; distinguish imported units and locally assembled/manufactured examples.
 CAR-028,car,Citroen 2CV,sedan,contemporary_or_veteran,traffic,P2,backlog,needs_variant_validation,Local variant
 CAR-029,car,Citroen 3CV,sedan,contemporary,traffic,P2,backlog,needs_variant_validation,Local variant
 CAR-030,car,Citroen Ami 8,sedan,contemporary_or_veteran,traffic,P3,backlog,needs_1978_evidence,Confirm local presence
@@ -226,7 +226,9 @@ BUS-037,bus_body,Crovara,period_LO1114_variants,period_candidate_needs_unit_date
 BUS-038,bus_body,Biglia,Mercedes_Benz_LO1114_1978_AMBA,documented_1978_AMBA,bus_body,P2,research,period_unit_1978_and_AMBA_operator_history,Unidad LO 1114 carrozada por Biglia y vinculada a Expreso Merlo Norte; confirmar su configuración original y frecuencia.
 TRK-028,truck,Dodge DP-500,1978_cistern_tanker_Argentine_Navy_inventory,contemporary_1978_service_fleet_candidate,heavy_service_and_tanker,P2,research,1998_Official_Bulletin_Argentine_Navy_vehicle_auction,Modelo año 1978 identificado como cisterna en inventario de la Armada Argentina publicado en remate oficial; confirma una unidad de flota estatal pero no su circulación en CABA ni su decoración.
 CAR-095,car,Fiat 1500,Coupe_Vignale_Argentina_1966_1970,historical_survivor,traffic_and_sport,P2,research,model_identity_and_period_production_documented_1978_presence_pending,Distinct Argentine Vignale coupe body; do not reuse sedan geometry.
-CAR-096,car,Fiat 1600 Sport,Coupe_fastback_1970_1972,historical_survivor,traffic_and_sport,P1,research,model_identity_and_period_production_documented_1978_presence_pending,Separate from Fiat 1600 sedan and Fiat 1600 Multicarga; verify trim and engine year.
-CAR-097,car,Fiat 125 Sport,Coupe_fastback_1973_1978,contemporary_to_1978,traffic_and_sport,P1,research,model_identity_and_period_production_documented_local_frequency_pending,Successor to 1600 Sport; Argentine-specific coupe, separate body and interior.
+CAR-096,car,Fiat 1600 Sport,Coupe_fastback_1970_1972,historical_survivor,traffic_and_sport,P1,research,Argentine_fastback_development_documented_local_1978_presence_pending,Successor to Fiat 1500 Coupe Vignale; separate body and trim from 125 Sport.
+CAR-097,car,Fiat 125 Sport,Coupe_fastback_1972_1978,contemporary_to_1978,traffic_and_sport,P1,research,Argentine_only_coupe_nearly_10000_produced_through_1978,Successor/rebadged evolution of 1600 Sport; verify year-specific engine/interior details.
 CAR-098,car,Fiat 800 Coupe,Argentina_1965_1970,historical_survivor,traffic_and_sport,P2,research,model_family_documented_1978_presence_pending,Distinct coupe body; verify exact production years and trim.
 CAR-099,car,Fiat 800 Spider,Argentina_1965_1970,historical_survivor,traffic_and_sport,P2,research,model_family_documented_1978_presence_pending,Open-body spider; do not combine with coupe geometry.
+CAR-100,car,Fiat 770 Coupe,Argentina_1965_1970,historical_survivor,traffic_and_sport,P3,research,grouped_factory_production_770_800_coupe_spider_7807_units,Separate lower-displacement 770 coupe variant; verify local trim and year details.
+CAR-101,car,Fiat 770 Spider,Argentina_1965_1970,historical_survivor,traffic_and_sport,P3,research,grouped_factory_production_770_800_coupe_spider_7807_units,Separate open-body 770 spider variant; verify local trim and year details.
