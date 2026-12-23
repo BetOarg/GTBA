@@ -147,3 +147,27 @@ No se autoriza aún convertir el atlas conceptual en una malla de calles «hist�
 ## Plantilla de registro
 
 El registro operativo inicial está en [Data/Templates/historical-evidence-register.csv](../Data/Templates/historical-evidence-register.csv). Cada fila representa una observación documentada de una entidad, no una afirmación genérica sobre un barrio. Mantener una fila por fuente/observación y completar las condiciones de uso antes de derivar geometría o contenido distribuible.
+
+## 11. Extensión sur: La Boca
+
+El límite sur del corredor jugable se amplía hasta **La Boca**, manteniendo la continuidad territorial hacia San Telmo, Centro, Retiro, Recoleta, Palermo, Costanera Norte, Belgrano y Núñez. El alcance no implica reconstruir Isla Maciel ni Avellaneda como barrios jugables; ambas márgenes pueden aparecer como contexto visual del Riachuelo cuando las referencias lo permitan.
+
+### Subsectores de La Boca
+
+- **Vuelta de Rocha y Av. Pedro de Mendoza:** ribera, actividad portuaria, frentes edilicios y relación visual con el Riachuelo.
+- **Caminito:** recorrido peatonal y entorno inmediato. La fotografía catalogada como «Caminito 1960» es una referencia anterior a la década; sirve como antecedente, no como prueba directa del estado 1970–1979. La fecha y licencia deben conservarse por archivo individual.
+- **Estadio de Boca Juniors / Brandsen:** hito urbano y volumetría de referencia; la forma exacta, ampliaciones y entorno se documentarán por año.
+- **Puente Transbordador Nicolás Avellaneda:** estructura patrimonial existente, pero **fuera de servicio desde 1960**. En la década de 1970 debe representarse como estructura fija inactiva, nunca con la barquilla funcionando ni con tránsito vehicular sobre el transbordador.
+- **Puente Nicolás Avellaneda (carretero):** puente inaugurado en 1940 y conexión vial activa del borde sur; verificar configuración y accesos con fuentes fechadas antes de definir carriles.
+- **Borde portuario y ferroviario:** depósitos, instalaciones y trazas requieren inventario fechado; no completar con infraestructura actual sin comprobar persistencia histórica.
+
+### Evidencia inicial y límites
+
+- La ficha oficial nacional del Transbordador confirma su inauguración en 1914 y cese de funcionamiento en 1960: [Argentina.gob.ar — Puente Transbordador Nicolás Avellaneda](https://www.argentina.gob.ar/puente-transbordador-nicolas-avellaneda).
+- Turismo oficial de la Ciudad describe el puente carretero inaugurado en 1940 y su conexión entre La Boca y Dock Sud: [Buenos Aires Turismo — Puente Transbordador](https://turismo.buenosaires.gob.ar/es/otros-establecimientos/puente-transbordador).
+- FIUBA documenta el inicio de obras en 1937 y la inauguración del puente carretero el 5 de octubre de 1940: [FIUBA — Puente Nicolás Avellaneda](https://www.fi.uba.ar/institucional/secretarias/secretaria-de-relaciones-institucionales/museo-de-ciencia-y-tecnica/hitos-y-personalidades/puente-nicolas-avellaneda).
+- Wikimedia Commons cataloga una fotografía de Caminito fechada en 1960, atribuida a Juan Di Sandro y marcada como dominio público en Argentina por vencimiento del plazo fotográfico: [File:Caminito 1960.png](https://commons.wikimedia.org/wiki/File:Caminito_1960.png). Es anterior a nuestro período y no demuestra por sí sola el aspecto de Caminito durante los setenta.
+- Fundación Proa ofrece contexto histórico del paisaje portuario, los puentes y el tejido de La Boca: [Entre Nos: Crónicas de La Boca](https://proa.org/esp/exhibicion-entre-nos-cronicas-de-la-boca-textos.php). Usar como fuente secundaria; verificar cada dato temporal con documentos contemporáneos.
+
+**Pendiente prioritario:** localizar fotografías gratuitas fechadas entre 1970 y 1979 de Vuelta de Rocha, Caminito, Brandsen/Bombonera, Pedro de Mendoza y los dos puentes. No aprobar todavía fachadas, pavimentos, señalización, vehículos portuarios ni circulación histórica de La Boca.
+
