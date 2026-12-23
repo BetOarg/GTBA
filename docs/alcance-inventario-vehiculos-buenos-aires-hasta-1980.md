@@ -1,0 +1,45 @@
+# Alcance ampliado del inventario de vehículos de Buenos Aires (hasta 1980)
+
+## Objetivo
+Registrar los vehículos terrestres motorizados que circularon en la Ciudad de Buenos Aires y el área metropolitana entre los primeros años documentables y el 31 de diciembre de 1980. El catálogo sirve para la biblioteca histórica y para seleccionar el parque móvil del escenario de GTBA.
+
+## Categorías obligatorias
+- Automóviles, rurales, cupés y deportivos.
+- Taxis, remises históricos si se documentan, coches oficiales y de alquiler.
+- Colectivos urbanos, ómnibus, trolebuses y micros de media/larga distancia.
+- Chasis, carrocerías y combinaciones de colectivos: registrar por separado cuando la carrocería cambie sustancialmente la geometría.
+- Camiones livianos, medianos y pesados; rígidos, volcadores, playos, cisterna, grúas, auxilio y tractores de carretera.
+- Pick-ups, furgones, rurales utilitarias, multicargas, motocargas y vehículos de reparto.
+- Motocicletas, motonetas/scooters, ciclomotores y triciclos motorizados.
+- Ambulancias, patrulleros, autobombas, vehículos municipales, sanitarios, militares y de servicios.
+- Tractores y maquinaria vial/industrial cuando haya evidencia de circulación urbana o metropolitana.
+
+## Campos y niveles de evidencia
+El catálogo diferencia:
+1. Existencia/fabricación o importación del modelo.
+2. Evidencia de presencia en Buenos Aires (foto fechada, registro de flota, documento oficial, prensa de época, matrícula o testimonio corroborado).
+3. Frecuencia estimada: habitual, ocasional, raro o superviviente.
+4. Estado temporal: contemporáneo, superviviente de parque antiguo, histórico fuera de servicio o posterior al corte.
+
+La existencia en el mercado argentino no demuestra circulación en Buenos Aires. Los registros sin evidencia local concreta permanecen en investigación y no deben alimentar automáticamente el tráfico.
+
+## Reglas temporales
+- Corte inclusivo: 31-12-1980.
+- La ambientación jugable principal de 1978 usa un subconjunto específico; el catálogo general conserva vehículos que circularon en años anteriores del período.
+- Un modelo discontinuado antes de 1978 solo puede aparecer como superviviente, unidad de servicio excepcional, vehículo estático o elemento histórico si se documenta su permanencia.
+- Un modelo lanzado en 1979–1980 no se debe colocar en escenas fechadas en 1978.
+- No proyectar hacia atrás modelos de 1981 en adelante.
+
+## Transporte público
+Separar colectivo convencional, ómnibus integral y trolebús. No considerar intercambiables un chasis y una carrocería: documentar fabricante, modelo de chasis, carrocero, año aproximado, línea/empresa y localidad cuando sea posible. Las combinaciones no confirmadas permanecen como hipótesis.
+
+## Fuentes iniciales consultadas
+- Bus América, historia de las líneas 30 y 31: documenta la incorporación de ómnibus Leyland Olympic y Royal Tiger a Transportes Saavedra en 1962.
+- Devoto Historia, historia de líneas de ómnibus/trolebuses: documenta trolebuses MAN en líneas porteñas desde 1953.
+- Galería Bus América: documenta un trolebús Henschel con carrocería Drauz en la línea 303 de Buenos Aires en 1964.
+- El Siambrettista, *1.000 horas en motoneta*: enumera Siambretta, Puma, Gilera, Alpino Guizzo, Garelli, Guizzo Vicentina, Iso Diva, Lambretta, Legnano, NSU Prima, Puch, Rumi y Vespa comercializadas en Argentina.
+- Archivo de autos, Zanella: documenta la familia Ceccato y los modelos Sapucai, Chacarera, Surumpio y Andina; la Andina Electrónica 15-5 fue presentada en 1978.
+- Fuentes de época, registros de flota, archivos de empresas y fotografías porteñas deben completar la validación de circulación local.
+
+## Estado
+Esta ampliación incorpora candidatos adicionales al CSV. No constituye un inventario exhaustivo ni prueba por sí sola la presencia de cada motocicleta/motoneta en CABA. La siguiente auditoría debe priorizar flotas de colectivos y carroceros, parque de camiones, vehículos de reparto, motos y motonetas, vehículos de emergencia y municipales.
