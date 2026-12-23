@@ -1,88 +1,99 @@
 # CAR-006 — Chevrolet Chevy Coupé Serie 2, gama Opus 78
 
-**Estado histórico:** variante identificada; documentación secundaria contrastada. **Frecuencia en CABA en 1978:** pendiente.
-**Estado de producción:** research. No existe todavía un modelo 3D histórico de producción confirmado.
+**Estado histórico:** variante identificada; datos mecánicos y cotas contrastados con una prueba técnica publicada por Test del Ayer y fuentes secundarias. **Frecuencia en CABA en 1978:** pendiente.
+**Estado de producción:** research / preproducción. No existe todavía un modelo 3D de producción confirmado.
 
 ## Identidad
 
 - Fabricante: General Motors de Argentina.
-- Vehículo: Chevrolet Chevy Coupé Serie 2, año-modelo 1978.
-- «Opus 78» identifica la campaña/gama presentada para 1978; no debe tratarse como un modelo mecánicamente distinto ni confundirse con un emblema oficial independiente.
-- Presentación pública de la gama: octubre de 1977; la revista Corsa N.º 595 (noviembre de 1977) describió la línea 1978.
+- Vehículo objetivo: Chevrolet Chevy Coupé Serie 2, configuración final comercializada como Opus 78.
+- La gama Opus 78 fue presentada en el último trimestre de 1977 para el año-modelo 1978.
 - Carrocería: coupé hardtop de dos puertas.
-- Separar visualmente esta configuración de las primeras SS/Serie 2, de los sedanes Super/Malibú y de variantes de otros años.
+- No mezclar con las primeras SS/Serie 2, los sedanes Super/Malibú ni piezas de años anteriores.
+- La evidencia de una unidad restaurada o sobreviviente sirve para estudiar detalles, pero no prueba que cada accesorio fuese estándar de fábrica.
 
-## Mecánica de referencia
+## Mecánica y chasis
 
-| Elemento | Configuración documentada para Serie 2 |
-|---|---|
-| Motor | Chevrolet 250, seis cilindros en línea |
-| Cilindrada | 4.097 cm³ |
-| Potencia publicada | 170 HP/CV según fuente; norma y unidad deben cotejarse con manual de fábrica |
-| Caja | Manual de 4 velocidades como configuración base de trabajo |
-| Tracción | Trasera |
-| Opcionales | Caja automática, dirección de potencia, aire acondicionado y antena eléctrica; confirmar por unidad patrón |
-
-No convertir un opcional en equipamiento universal. El motor 250 Plus de siete bancadas y el carburador de doble cuerpo aparecen asociados a la Serie 2 en fuentes secundarias; validar el conjunto exacto con el manual correspondiente a la unidad patrón.
-
-## Dimensiones de referencia para blockout
-
-Las siguientes cotas aparecen publicadas en fichas secundarias y son aptas para iniciar un blockout provisional, no para cerrar tolerancias de producción:
-
-| Cota | Valor publicado | Estado |
+| Elemento | Dato publicado | Estado / observación |
 |---|---:|---|
-| Largo | 4.860 mm | Secundario; cotejo primario pendiente |
-| Ancho | 1.843 mm | Secundario; cotejo primario pendiente |
-| Alto | 1.400 mm | Secundario; cotejo primario pendiente |
-| Batalla | 2.820 mm | Secundario; cotejo primario pendiente |
-| Trocha delantera | 1.512 mm | Secundario; cotejo primario pendiente |
-| Trocha trasera | 1.509 mm | Secundario; cotejo primario pendiente |
-| Peso | 1.495 kg | Secundario; confirmar versión y condición |
+| Motor | Chevrolet 250 7B | Test del Ayer; seis cilindros en línea |
+| Cilindrada | 4.097 cm³ | Publicado |
+| Diámetro x carrera | 98,43 x 89,66 mm | Publicado |
+| Relación de compresión | 8,1:1 | Publicado |
+| Potencia máxima | 170 HP SAE a 4.400 rpm | No convertir a CV sin explicitar la unidad |
+| Par máximo | 33,3 kgm SAE a 2.200 rpm | Publicado |
+| Carburador | Holley RX 7214-A, tiro descendente | Test del Ayer |
+| Caja | Manual, 4 velocidades | Configuración de la prueba |
+| Tracción | Trasera | Publicado / arquitectura del modelo |
+| Suspensión delantera | Independiente, resortes helicoidales, amortiguadores telescópicos y barra estabilizadora | Publicado |
+| Suspensión trasera | Eje rígido Salisbury, elásticos semielípticos y amortiguadores telescópicos | Publicado |
+| Frenos | Discos delanteros de 277,6 mm; tambores traseros | Publicado |
+| Llantas | Disco perforado, 10 x 6 pulgadas | Test del Ayer |
+| Neumáticos | 7.34 x 14 | Fuente secundaria; validar contra manual de la unidad patrón |
 
-**Control de calidad:** una ficha consultada presenta «13.980 mm» de altura, un error tipográfico evidente frente a las demás referencias. Se descarta ese valor; no se promedia ni se incorpora al modelo.
+Opcionales como dirección asistida, aire acondicionado, antena eléctrica y caja automática deben representarse como configuraciones separadas. No convertirlos en equipo universal.
 
-## Rasgos específicos de la gama 1978
+## Dimensiones de referencia
 
-- Nueva combinación de franjas inferiores y decoración lateral propia de la última evolución.
-- Faros auxiliares de iodo como equipamiento estándar de la Coupé Serie 2 según la nota de época reproducida por Test del Ayer.
-- Butacas delanteras anatómicas/reclinables, tapizados renovados y asientos traseros rediseñados.
-- Apoyabrazos laterales redimensionados.
-- Tablero y consola rediseñados para incorporar equipo de audio/casete.
-- Antena eléctrica, dirección de potencia, aire acondicionado y caja automática: opcionales descritos por la prensa de época; no asumirlos en todas las unidades.
+Se priorizan las cifras de la prueba técnica de Test del Ayer, que ofrece más precisión que fichas secundarias redondeadas:
 
-## Despiece que deberá producirse
+| Cota | Valor de referencia | Estado |
+|---|---:|---|
+| Largo máximo | 4.860 mm | Test del Ayer |
+| Ancho máximo | 1.843 mm | Test del Ayer |
+| Alto máximo descargado | 1.398 mm | Test del Ayer |
+| Alto cargado | 1.388 mm | Test del Ayer |
+| Batalla | 2.819 mm | Test del Ayer |
+| Trocha delantera | 1.511,6 mm | Test del Ayer |
+| Trocha trasera | 1.509 mm | Test del Ayer |
+| Despeje | 172 mm | Test del Ayer |
+| Peso en seco | 1.495 kg | Test del Ayer; confirmar configuración exacta |
+| Capacidad de tanque | 68 l | Test del Ayer |
 
-1. Carrocería exterior, techo, puertas, capó, baúl, guardabarros y paneles.
+**Corrección de calidad:** una ficha secundaria muestra «13.980 mm» de altura, evidentemente erróneo. Se descarta. Otra ficha redondea la altura a 1.400 mm, batalla a 2.820 mm y trocha delantera a 1.512 mm; para el blockout se conservarán los valores más precisos de Test del Ayer, sin confundir precisión publicada con validación primaria de fábrica.
+
+## Identidad visual Opus 78
+
+- Última evolución de la Serie 2, presentada a fines de 1977.
+- Franjas laterales inferiores más anchas, sobre zócalos y paneles bajos.
+- Faros auxiliares de iodo señalados por fuentes históricas de la versión.
+- Butacas delanteras de mayor tamaño y reclinables; tapizados y paneles interiores renovados.
+- Consola central que asciende hacia el tablero, nuevo diseño de instrumental y alojamiento de equipo de audio/casete.
+- El equipamiento de confort visible en unidades supervivientes debe comprobarse contra la ficha de la unidad patrón; algunas fueron restauradas o equipadas con opcionales.
+
+## Despiece de producción
+
+1. Carrocería exterior, techo, puertas, capó, baúl, guardabarros, bajos y paneles.
 2. Marcos, cristales, burletes y mecanismos de ventanillas.
 3. Parrilla, paragolpes, ópticas, faros auxiliares, molduras, manijas y emblemas.
-4. Motor Chevrolet 250, vano motor y periféricos visibles.
+4. Motor Chevrolet 250 7B, vano motor y periféricos visibles.
 5. Caja, embrague, cardán, diferencial y escape.
 6. Tren delantero, eje trasero, suspensión, dirección y frenos.
-7. Cuatro ruedas con pivotes independientes.
+7. Ruedas, llantas y neumáticos.
 8. Habitáculo completo: butacas, plazas traseras, tablero, instrumental, volante, consola, palanca, pedales, paneles y tapizados.
-9. Componentes animables separados cuando corresponda: ruedas, dirección, puertas, capó, baúl, pedales y agujas/instrumentos.
+9. Piezas móviles separadas: ruedas, dirección, puertas, capó, baúl, pedales e instrumental.
 
-## Fuentes consultadas
+## Fuentes
 
-- Test del Ayer, «Presentación de la línea Chevy 1978», transcripción de Corsa N.º 595, noviembre de 1977: https://testdelayer.blogspot.com/2025/04/noticias-de-ayer-presentacion-de-la.html
-- Archivo de autos, «Presentación de la gama Chevy 1978 en Argentina», con referencia al recorte de Clarín del 12/10/1977: https://archivodeautos.wordpress.com/2025/09/22/presentacion-de-la-gama-chevy-1978-en-argentina/
-- Archivo de autos, «La línea Chevrolet Chevy… para el año 1978»: https://archivodeautos.wordpress.com/2021/05/03/la-linea-chevrolet-chevy-de-general-motors-argentina-para-el-ano-1978/
-- Carburando, historia de la Chevy SS/Serie 2 y motor 250 Plus: https://www.carburando.com/notas/chevy-ss-coupe-serie-2-el-emblema-del-mono
-- Monkey Motor, ficha técnica de Chevy Serie 2 (fuente secundaria para cotas): https://www.monkeymotor.net/2021/11/ficha-tecnica-chevrolet-chevy-serie-2.html
+- Test del Ayer, prueba técnica Chevrolet Chevy 250 Serie 2: https://www.testdelayer.com.ar/chevyserie2.htm — fuente técnica para motor, tren rodante, frenos y cotas.
+- Carburando, historia de la Chevy SS/Serie 2 y lanzamiento de la última versión Opus: https://www.carburando.com/notas/chevy-ss-coupe-serie-2-el-emblema-del-mono
 - Auto Archivo, ficha Chevy Serie 2 1978: https://autoarchivo.com/chevrolet-chevy-serie-2-1978/
-- Test del Ayer, historia del Chevy: https://www.testdelayer.com.ar/historia/historia-chevrolet-chevy.htm
+- Monkey Motor, ficha técnica y diferencias de unidades 1977–78: https://www.monkeymotor.net/2021/11/ficha-tecnica-chevrolet-chevy-serie-2.html
+- Oldtimer Car Garage, informe visual de una unidad Opus 78 turquesa boreal: https://www.youtube.com/watch?v=8HAZixnIvTI — referencia visual contemporánea de una unidad superviviente, no plano de fábrica ni prueba de configuración universal.
+- Test del Ayer, unidad Opus 78 documentada por su propietario: https://testdelayer.blogspot.com/2016/05/chevy-serie-2-opus-78-de-gaston-amato.html — fotos de unidad sobreviviente; verificar originalidad de cada pieza.
+- Leiva, registro visual/sonoro de Opus 78: https://leivag1991vehicles.blogspot.com/2021/12/1053-chevrolet-chevy-coupe-serie-2.html — referencia secundaria, no fuente primaria.
 
-Las fuentes web y fotografías se utilizan como referencias de investigación. No se ha confirmado permiso para redistribuir fotografías, escaneos, logotipos o material publicitario. No copiarlos a texturas ni al repositorio sin licencia compatible.
+Las fotografías y videos se utilizan como referencias de inspección. No se confirmó permiso de redistribución ni de uso como texturas. No copiarlos al repositorio ni a materiales del juego sin licencia compatible.
 
-## Pendientes históricos
+## Pendientes
 
-- [ ] Cotejar dimensiones y peso contra manual/ficha de fábrica original.
-- [ ] Confirmar potencia y norma de medición; distinguir HP de CV.
-- [ ] Conseguir vistas ortogonales de una unidad Opus 78 original y registrar procedencia/fecha.
-- [ ] Seleccionar una unidad patrón concreta para evitar mezclar llantas, franjas, emblemas y tapizados de distintas unidades.
-- [ ] Confirmar si la unidad patrón equipa opcionales.
-- [ ] Aportar evidencia de presencia y frecuencia en CABA/AMBA en 1978.
+- [ ] Cotejar las cotas con manual o ficha de fábrica original; Test del Ayer aporta cifras técnicas precisas pero no sustituye el plano de carrocería.
+- [ ] Confirmar una unidad patrón y registrar qué opcionales equipa.
+- [ ] Obtener vistas ortogonales no perspectivadas o planos de carrocería con permiso/licencia.
+- [ ] Medir centros de rueda, diámetros, voladizos, línea de cintura y puntos de vidrio desde referencias calibradas.
+- [ ] Confirmar llantas/neumáticos de la unidad patrón y variantes de montaje.
+- [ ] Aportar evidencia de presencia/frecuencia en CABA/AMBA en 1978.
 
 ## Estado 3D
 
-Blender maestro, blockout, geometría final, UV/materiales, rig, colisiones, LOD, exportación e importación Unreal: **pendientes**. Esta ficha no implica que exista un activo 3D terminado.
+Archivo Blender maestro, blockout, geometría final, UV/materiales, rig, colisiones, LOD, exportación e importación Unreal: **pendientes**. La ficha y sus referencias no implican que exista un activo 3D.

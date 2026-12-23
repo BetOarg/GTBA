@@ -1,61 +1,85 @@
 # CAR-006 — Brief de construcción 3D
 
-Este brief convierte la ficha histórica en instrucciones de producción. No sustituye la evidencia de fábrica ni autoriza a completar huecos con piezas de otros años.
+## Propósito y límite
 
-## Objetivo de la primera entrega
+Construir un activo fiel a la Chevrolet Chevy Coupé Serie 2, gama Opus 78. La primera entrega es un blockout de proporciones; no debe presentarse como modelo histórico terminado. No reconstruir zonas no documentadas por intuición ni mezclar accesorios de distintas unidades.
 
-Un blockout dimensional reproducible de la Chevrolet Chevy Coupé Serie 2, gama 1978 (Opus 78), con proporciones verificables y nomenclatura final. No modelar aún cromados pequeños, insignias, tapizados finos ni texturas fotográficas.
+## Configuración de escena
 
-## Configuración Blender
-
-- Unidades: métricas; escala de escena 1.0.
+- Blender, unidades métricas, escala 1.0.
 - Ejes locales: X transversal, Y longitudinal hacia el frente, Z arriba.
 - Origen: centro del eje trasero sobre el plano del suelo.
-- Simetría: construir media carrocería cuando sea conveniente y conservar el plano central exacto.
-- Nombres: VEH_CAR006_Chevy_Serie2_Opus78.
-- Colecciones iniciales: REF_GUIDES, BODY_BLOCKOUT, GLASS_BLOCKOUT, WHEELS, CHASSIS_REFERENCE, INTERIOR_BLOCKOUT, LIGHTS_BLOCKOUT, COLLISION_PROXY.
+- Escala de trabajo: 1 unidad Blender = 1 metro.
+- Nombre raíz: VEH_CAR006_Chevy_Serie2_Opus78.
+- Colecciones: REF_GUIDES, BODY_BLOCKOUT, GLASS_BLOCKOUT, WHEELS, CHASSIS, INTERIOR_BLOCKOUT, LIGHTS, COLLISION_PROXY.
+- Mantener una mitad de carrocería editable y simetría en X hasta aprobar la silueta; aplicar simetría solo cuando el diseño lo requiera.
 
-## Envolvente provisional
+## Envolvente dimensional de partida
 
-Usar solo para iniciar el blockout; las cotas son secundarias y deben cotejarse antes de aprobar dimensiones:
+| Parámetro | Metros | Milímetros | Fuente/estado |
+|---|---:|---:|---|
+| Largo máximo | 4,860 | 4.860 | Test del Ayer |
+| Ancho máximo | 1,843 | 1.843 | Test del Ayer |
+| Alto descargado | 1,398 | 1.398 | Test del Ayer |
+| Batalla | 2,819 | 2.819 | Test del Ayer |
+| Trocha delantera | 1,5116 | 1.511,6 | Test del Ayer |
+| Trocha trasera | 1,509 | 1.509 | Test del Ayer |
+| Despeje | 0,172 | 172 | Test del Ayer |
 
-- Largo total: 4.860 m.
-- Ancho total: 1.843 m.
-- Alto total: 1.400 m.
-- Batalla: 2.820 m.
-- Trocha delantera: 1.512 m.
-- Trocha trasera: 1.509 m.
+Estas dimensiones definen la envolvente general, no la posición de cada panel. No inventar voladizos, centros de ruedas, diámetro de neumáticos ni coordenadas de parabrisas. Obtenerlos de planos o vistas calibradas y registrar incertidumbre.
 
-No inferir voladizos, diámetro de rueda, altura libre, posición de ejes ni coordenadas de puntos de carrocería a partir de estas seis cotas. Deben medirse de referencias ortogonales o conseguirse en documentación primaria. Si faltan, etiquetar cada valor como estimación y conservar su margen de error.
+## Referencias visuales y calibración
 
-## Orden de construcción
+1. Usar como primera referencia visual el informe de Oldtimer de una unidad Opus 78 turquesa boreal: https://www.youtube.com/watch?v=8HAZixnIvTI. Revisar frontal, lateral, trasera, vano motor, ruedas, interior y asientos traseros en los segmentos indicados en la descripción.
+2. Usar la publicación de Test del Ayer sobre otra unidad Opus 78 como contraste: https://testdelayer.blogspot.com/2016/05/chevy-serie-2-opus-78-de-gaston-amato.html.
+3. Registrar cada captura en References/manifest.csv con autor, URL, fecha de consulta, variante observada, vista, perspectiva/distorsión y estado de derechos.
+4. No usar capturas de video como ortofotos sin corregir perspectiva; son referencias visuales para identificar formas y piezas.
+5. Si las referencias difieren, no promediar: registrar discrepancia y elegir unidad patrón con justificación.
 
-1. Preparar referencias frontal, trasera, lateral, superior, tres cuartos, interior y vano motor. Cada archivo debe registrar URL, autor, fecha, licencia y variante observada.
-2. Calibrar las vistas con las cotas disponibles; registrar distorsión de perspectiva y puntos de control.
-3. Bloquear ruedas y ejes solo cuando sus centros puedan justificarse por referencia; no fijarlos por intuición.
-4. Construir envolvente de carrocería: capó, frente, parabrisas, techo, luneta, puertas, cuarto trasero, baúl y bajos.
-5. Revisar silueta en vistas ortogonales y tres cuartos antes de subdividir/refinar superficies.
-6. Bloquear habitáculo y vano motor con volúmenes correctos; no añadir piezas mecánicas no visibles sin fuente.
-7. Validar rasgos Opus 78: frente, faros auxiliares, franjas bajas, llantas, butacas, tablero/consola y emblemas.
-8. Congelar el blockout aprobado; registrar dimensiones medidas, estimadas y pendientes.
-9. Recién entonces avanzar a superficies finales y detalle.
+## Orden de modelado
 
-## Lista de comprobación del blockout
+1. Bloquear envolvente general, suelo y cuatro ruedas con posición de ejes respaldada por referencia.
+2. Construir carrocería exterior: bajos, frente, capó, guardabarros, puertas, techo hardtop, parabrisas, luneta, cuarto trasero y baúl.
+3. Revisar frontal, trasera, ambos laterales, superior y tres cuartos antes de subdividir.
+4. Añadir cristales, marcos, burletes, parrilla, paragolpes y ópticas.
+5. Crear interior de volúmenes completos: tablero, consola, butacas, plazas traseras, paneles, volante y pedales.
+6. Modelar mecánica visible: motor 250 7B, caja, cardán, diferencial, suspensión, frenos y escape; priorizar las partes que puedan verse en juego.
+7. Incorporar rasgos Opus 78 confirmados: franjas bajas, faros auxiliares, tapizados/tablero y emblemas de la unidad patrón.
+8. Separar piezas móviles y preparar pivotes; mantener componentes no animados unidos para reducir draw calls.
+9. Revisar escala, normales, topología, nombres, origen, colisiones y exportación de prueba.
 
-- [ ] La unidad patrón está identificada y no mezcla años/versiones.
-- [ ] Las seis vistas de referencia tienen procedencia y derechos documentados.
-- [ ] Largo/ancho/alto/batalla/trochas cotejados o claramente marcados como provisionales.
-- [ ] La silueta coincide en frontal, trasera, lateral y tres cuartos.
-- [ ] Línea de cintura, techo, parabrisas, luneta, capó y voladizos revisados.
-- [ ] Centros de rueda y diámetros respaldados por referencias.
-- [ ] No se añadieron franjas, llantas o emblemas de otra variante.
-- [ ] Se conserva archivo .blend editable y registro de versión.
+## Pautas de fidelidad
 
-## Entregables esperados
+- Motor de referencia: Chevrolet 250 7B, 4.097 cm³, seis cilindros en línea; 170 HP SAE a 4.400 rpm según Test del Ayer.
+- Llantas publicadas: disco perforado 10 x 6 pulgadas. Neumático 7.34 x 14 aparece en fuente secundaria; verificar la unidad patrón.
+- Frenos: disco delantero de 277,6 mm y tambor trasero.
+- Suspensión delantera independiente con resortes helicoidales; trasera de eje rígido con elásticos semielípticos.
+- No añadir dirección asistida, A/A, antena eléctrica o transmisión automática como estándar; deben ser variantes configurables.
+
+## Rendimiento objetivo
+
+- Conservar un maestro de alta calidad independiente del asset de juego.
+- Crear LODs y colisiones simples para el juego; no usar la geometría de motor/interior en todos los niveles de distancia.
+- Separar interior detallado para cámara cercana y variante simplificada para tráfico lejano.
+- Materiales compartidos y texturas optimizadas; no basar el realismo en texturas fotográficas sin licencia.
+- Validar en el hardware objetivo modesto; medir antes de aumentar polígonos, sombras o materiales.
+
+## Criterios de aceptación del blockout
+
+- [ ] La unidad patrón y su configuración están identificadas.
+- [ ] Cotas globales introducidas en metros sin errores de conversión.
+- [ ] Centros de ejes, ruedas y diámetro de rodado respaldados por referencias.
+- [ ] Silueta coincide en seis vistas y tres cuartos.
+- [ ] Frente, techo, línea de cintura, puertas, luneta y cola corresponden a Opus 78.
+- [ ] No hay mezcla con piezas de años anteriores o posteriores.
+- [ ] Se documentan todas las estimaciones y discrepancias.
+- [ ] Archivo .blend abre correctamente y se conserva editable.
+
+## Entregables previstos
 
 - Source/VEH_CAR006_Chevy_Serie2_Opus78_Blockout.blend
 - References/manifest.csv
-- README.md actualizado con cotas y discrepancias.
-- Capturas ortogonales de control (frente, lateral, trasera, superior y 3/4).
+- README.md con evidencia, cotas y discrepancias.
+- Capturas de control: frontal, trasera, ambos laterales, superior y tres cuartos.
 
-Los nombres anteriores son destinos futuros, no archivos existentes. No declarar blockout hasta inspeccionar el .blend y las capturas.
+Estos son destinos esperados, no archivos ya creados. El blockout solo podrá marcarse como existente después de inspeccionar el .blend y las vistas de control.
