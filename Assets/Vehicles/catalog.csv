@@ -11,7 +11,7 @@ CAR-009,car,Dodge Coronado,sedan,contemporary_or_veteran,traffic,P2,backlog,need
 CAR-010,car,Dodge GTX,Coupe,contemporary_or_veteran,traffic_and_sport,P2,backlog,needs_variant_validation,Separate coupe
 CAR-011,car,Dodge RT,Coupe,contemporary_or_veteran,traffic_and_sport,P2,backlog,needs_variant_validation,Exact version/year
 CAR-012,car,Dodge 1500,sedan_1978_redesign,contemporary,traffic,P1,backlog,needs_1978_variant_confirmation,Use local 1978 details
-CAR-013,car,Dodge 1500,Rural,contemporary,traffic_and_utility,P1,backlog,1978_period_test_confirmed_local_frequency_pending,Corsa Nro 643 Sept 1978 prueba contemporanea confirma la variante M 1.8 Rural; circulacion y frecuencia especifica en CABA aun requieren evidencia local
+CAR-013,car,Dodge 1500,Rural,contemporary,traffic_and_utility,P1,backlog,1978_period_test_confirmed_local_frequency_pending,Corsa Nro 643 Sept 1978 confirma la variante M 1.8 Rural; folleto Chrysler 1978 transcrito aporta cotas preliminares 4267x1588x1365 mm batalla 2489 mm; frecuencia en CABA pendiente
 CAR-014,car,Fiat 600,E_R_S_by_year,contemporary_or_veteran,traffic,P2,backlog,needs_variant_validation,Separate year-specific variants
 CAR-015,car,Fiat 128,first_series,contemporary,traffic,P1,backlog,needs_variant_validation,Local production details
 CAR-016,car,Fiat 128,Europa,contemporary_from_1978,traffic,P1,backlog,needs_1978_variant_confirmation,Do not merge with earlier fascia

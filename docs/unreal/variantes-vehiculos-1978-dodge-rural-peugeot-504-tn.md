@@ -46,6 +46,33 @@ Datos publicados:
 
 **Límite:** la prueba acredita una versión comercializada y ensayada en Argentina en 1978, no su cuota de circulación en CABA ni el porcentaje de unidades TN en el parque automotor.
 
+## CAR-013 — revisión dimensional y cronología
+
+Una transcripción del folleto de Chrysler Fevre Argentina de 1978, publicada por Archivo de autos, identifica el lanzamiento de la Rural en mayo de 1978 y aporta una ficha dimensional. Otra transcripción del mismo archivo publica una longitud diferente:
+
+| Fuente secundaria que transcribe folleto Chrysler Fevre | Largo | Ancho | Alto | Batalla |
+|---|---:|---:|---:|---:|
+| Archivo de autos, ficha Dodge 1500 Rural 1978 (2014) | 4.267 mm | 1.588 mm | 1.365 mm | 2.489 mm |
+| Archivo de autos, ficha Dodge 1500 M 1.8 1978 (2021) | 4.189 mm | 1.588 mm | 1.350 mm | 2.489 mm |
+
+Referencias:
+- https://archivodeautos.wordpress.com/2014/12/17/dodge-1500-rural-1978/
+- https://archivodeautos.blogspot.com/2021/02/dodge-1500-m-18-1978.html
+- https://www.clarin.com/autos/dodge-1500-clasico-clase-media-argentina-cumple-50-anos_0_L9uAWcGZ6.html
+
+La segunda ficha de 2021 describe el **sedán M 1.8**, no la Rural, por lo que sus cotas no deben utilizarse como dimensiones de la carrocería familiar. Para el blockout de la Rural, la referencia dimensional preferida es 4.267 × 1.588 × 1.365 m con batalla 2.489 m, atribuida al folleto Chrysler. Se conserva como evidencia secundaria transcrita y debe cotejarse con el folleto original antes de congelar la geometría. La nota periodística de Clarín corrobora que la Rural medía aproximadamente 10 cm más que el sedán y que se presentó en 1978; no reemplaza el folleto.
+
+Rasgos documentados por la prueba de *Corsa* N.º 643:
+- Techo prolongado que remata en la luneta trasera.
+- Quinta puerta/portón trasero; el test muestra el portón abierto y el baúl.
+- Limpia-lavaparabrisas trasero y desempañador de luneta.
+- Nueva parrilla y faros integrados en el rediseño M 1.8 de 1978.
+- Faros traseros integrados en la línea de cola.
+- En la unidad probada: tapizado interior negro símil pana, alfombras buclé y tablero iluminado en tono verdoso.
+- El test menciona ausencia de ventiletes delanteros.
+
+No inventar forma exacta del portón, radios de vidrio, molduras, manijas ni sección de techo a partir de la descripción textual. La página identifica fotografías de Antonio Capria; consultar las imágenes solo como referencia y no extraerlas al juego sin autorización.
+
 ## Reglas de producción comunes
 
 1. Las dimensiones publicadas sirven como envolvente inicial, no sustituyen planos de carrocería.
