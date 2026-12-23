@@ -110,6 +110,21 @@ Fuente de las reproducciones y atribución a los diarios: https://archivodeautos
 
 **Resultado práctico:** la imagen de *La Nación* permite un cotejo lateral histórico adicional; el collage de *La Prensa* aporta evidencia visual del habitáculo y del frente. Aún faltan una vista lateral ortogonal calibrada, una trasera específica de la coupé y cotas de centros de rueda/voladizos.
 
+## Documentación técnica GM/Nova 1968 localizada
+
+La búsqueda documental permitió identificar tres publicaciones GM distintas para Nova/Chevy II 1968. Son referencias de la generación de origen, no documentación específica de la adaptación argentina:
+
+- **Factory Assembly Instruction Manual 1968** (OEM/reimpresión identificada como 3918850): la ficha comercial describe 381 páginas con despieces e ilustraciones de montaje de carrocería al bastidor, chasis, suspensión, frenos, dirección, ruedas/neumáticos, chapa, radiador/parrilla, paragolpes, electricidad y opciones. Es la fuente con mayor potencial para entender cómo se ensamblaba la arquitectura base. La ficha localizada es una reimpresión comercial; no se inspeccionó el contenido ni se confirmó acceso gratuito.
+- **Chassis Service Shop Manual 1968**: la ficha comercial indica procedimientos de servicio, desmontaje/montaje de conjuntos, dimensiones del bastidor y esquemas eléctricos. Puede ayudar con la arquitectura inferior y referencias mecánicas, pero sus cotas corresponden al Nova/Chevy II estadounidense y requieren validación local antes de transferirlas.
+- **Fisher Body Service Manual 1968**: la ficha comercial confirma procedimientos de alineación y tolerancias de carrocería, puertas, cristales, molduras e interior. Es la referencia más pertinente para uniones, ajustes y mecanismos de carrocería, pero no debe suponerse que reproduce todas las modificaciones de GM Argentina.
+
+Fuentes comerciales consultadas:
+- Factory Assembly Manual 1968, reimpresión de 381 páginas: https://www.faxonautoliterature.com/1968-Chevy-II-Nova-Bound-Factory-Assembly-Manual-Reprint.
+- Chassis Service Manual 1968, con dimensiones de bastidor: https://www.classicnova.ca/holiday-gifts/books-manuals-dvd-3086/service-shop-manuals-3094/nova-chevy-ii-chassis-service-shop-manual-1968.
+- Fisher Body Service Manual 1968: https://www.ecklers.com/nova-fisher-body-service-manual-1968-85-181544-1.html.
+
+**Decisión de producción:** no comprar ni incorporar reproducciones sin autorización expresa del usuario. No se encontró en esta búsqueda una copia gratuita de estos manuales con derechos de redistribución claros. Las fichas comerciales sirven para identificar título, alcance y utilidad potencial, no para citar procedimientos o extraer medidas. El manual local anunciado como Opus 78 continúa sin resolver: su página visible declara «Fecha Edición: 1972» y no muestra enlace directo al PDF ni evidencia de que el archivo corresponda a 1978.
+
 ## Despiece de producción
 
 1. Carrocería exterior, techo, puertas, capó, baúl, guardabarros, bajos y paneles.

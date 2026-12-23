@@ -60,6 +60,16 @@ Archivo de autos atribuye reproducciones de tres diarios porteños: *Clarín* (1
 
 Jerarquía de uso: La Nación aporta la silueta lateral histórica más útil; Clarín sirve para comparar la presentación de la gama; La Prensa ayuda a identificar disposición del habitáculo y faros. Todas son reproducciones pequeñas/tramadas, con perspectiva y marca de agua; no son planos ortogonales ni están calibradas. No medir proporciones ni escalarlas. No descargar, quitar marcas de agua, redistribuir ni usar como texturas: los derechos no están aclarados. Se necesita consultar originales de diario o conseguir material con permiso.
 
+## Nuevas pistas de documentación GM/Nova 1968
+
+Se identificaron tres manuales complementarios en fichas comerciales; ninguno fue inspeccionado y ninguno constituye documentación local de GM Argentina:
+
+- **Factory Assembly Instruction Manual 1968**, reimpresión identificada como OEM 3918850, 381 páginas. La descripción enumera montaje de carrocería al bastidor, frame, suspensión, frenos, dirección, ruedas/neumáticos, chapa, parrilla/radiador, paragolpes, electricidad y opciones. Potencialmente útil para despiece y relaciones entre conjuntos. Fuente: https://www.faxonautoliterature.com/1968-Chevy-II-Nova-Bound-Factory-Assembly-Manual-Reprint.
+- **Chassis Service Shop Manual 1968**. La ficha anuncia dimensiones de bastidor, procedimientos de servicio y esquemas eléctricos. Útil como referencia de arquitectura inferior del Nova 1968, no para transferir cotas al Chevy argentino sin corroboración. Fuente: https://www.classicnova.ca/holiday-gifts/books-manuals-dvd-3086/service-shop-manuals-3094/nova-chevy-ii-chassis-service-shop-manual-1968.
+- **Fisher Body Service Manual 1968**. La ficha anuncia alineación/tolerancias de carrocería, puertas, cristales, molduras e interior. Potencialmente útil para mecanismos y ensamblaje, pero no demuestra identidad completa con la carrocería local. Fuente: https://www.ecklers.com/nova-fisher-body-service-manual-1968-85-181544-1.html.
+
+Las tres referencias son comerciales/reimpresiones; no se adquirieron ni inspeccionaron. No se localizaron copias gratuitas con derechos claros. No comprar ni incorporar sin autorización del usuario. Sus descripciones no permiten derivar medidas ni procedimientos específicos. El manual local anunciado como Opus 78 sigue sin validación: la ficha visible declara fecha de edición 1972 y no muestra un enlace directo al PDF.
+
 ## Orden de modelado
 
 1. Bloquear envolvente general, suelo y cuatro ruedas con posición de ejes respaldada por referencia.
