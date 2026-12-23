@@ -117,3 +117,8 @@ CAR-001 (Ford Falcon) y BUS-001 (Mercedes-Benz LO 1114) continúan siendo los ob
 Se generó un concepto GLB low-poly a partir de las cotas publicadas de un folleto Ford Motor Argentina y de descripciones específicas de la línea 1978. Se incorporó una ficha de producción y un generador reproducible en `scripts/generate_falcon_1978_standard.py`. El registro de evidencia incorpora cuatro fuentes con su validez temporal y condiciones de uso.
 
 Estado: `blockout` / `APPROXIMATED`. Es un modelo conceptual, no una réplica final. El ancho publicado corresponde a carrocería; los espejos amplían los bounds visuales. No se han validado colisiones, UV, LOD, rig de ruedas ni importación Unreal.
+
+ 
+## Interior de cabina — CAR-001
+
+Se añadió un GLB derivado con interior de blockout para probar cámara de conducción: asientos delanteros y traseros, tablero, volante, palanca, consola, paneles de puertas y pedales. El interior es provisional y no representa el acabado original de fábrica. Requiere referencias visuales de cabina 1978 antes de cualquier refinamiento histórico.
