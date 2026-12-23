@@ -162,3 +162,35 @@ Estas cifras no identifican por sí solas fabricante, chasis compatible, ciudad 
 - No usar estas cifras como distribución exacta de modelos por barrio.
 
 **Aplicación recomendada:** utilizar estas series para priorizar el catálogo, validar que los modelos seleccionados pertenecen al contexto productivo de 1978 y construir hipótesis iniciales claramente etiquetadas. La composición visual definitiva del tráfico requiere registros de flota, fotografías porteñas fechadas y documentación de líneas.
+
+
+## Archivos visuales históricos complementarios
+
+### Atlas/Archivo — repositorio de imágenes urbanas
+
+https://atlasarchivo.com.ar/?page=archivo
+
+El archivo declara un catálogo de aproximadamente **4.808 contenidos** y permite filtrar por zonas, décadas, temas y medios. La cobertura temática incluye el corredor norte: Núñez, Costanera Norte, Palermo y Bajo Belgrano; también Puerto Nuevo, Retiro, Puerto Madero y otras zonas.
+
+Ejemplos localizados durante la búsqueda:
+- **Ciudad Universitaria**, fotografía publicada en *Summa* n.º 19, octubre de 1969: https://atlasarchivo.com.ar/?id=2084&page=archivo
+- **Construcción de la Avenida Costanera Norte**, crédito al Archivo General de la Nación: https://atlasarchivo.com.ar/?id=3580&page=archivo
+- **Vista aérea de Aeroparque Jorge Newbery**, con referencias al Club de Pescadores, Costanera Norte y Retiro: https://atlasarchivo.com.ar/?id=3682&page=archivo
+- **Pista de aterrizaje del Aeroparque**, con crédito al Archivo General de la Nación: https://atlasarchivo.com.ar/?id=3686&page=archivo
+- **Palermo**, fotografía con crédito al Archivo General de la Nación, sin fecha identificada en la ficha: https://atlasarchivo.com.ar/?id=2794&page=archivo
+
+El proyecto explica que sus materiales proceden de archivos/bibliotecas públicas, colecciones privadas, anticuarios, álbumes familiares y producción propia. **No se encontró una licencia abierta general que habilite descargar y redistribuir todas las imágenes.** Es una herramienta de localización y documentación visual; cada ficha requiere verificar autoría, archivo custodio y permiso antes de incorporarse a assets.
+
+### Biblioteca FADU-UBA — planchetas catastrales
+
+El Atlas/Archivo cartográfico enlaza la plataforma de visualización y descarga de planchetas del plano catastral de Buenos Aires de 1940, cuyo relevamiento aerofotográfico se realizó en 1938:
+https://biblioteca.fadu.uba.ar/
+
+La colección puede servir para estudiar la morfología anterior a 1978 y localizar cambios de manzanas, trazados y edificios. No es sustituto de una fuente 1978 y sus derechos/condiciones de descarga deben verificarse en la propia biblioteca.
+
+### Valor para el proyecto
+
+- Priorizar las fichas con fecha entre 1965 y 1980 y ubicación identificable dentro del corredor San Telmo–Núñez.
+- Usar imágenes sin fecha solo como contexto visual, nunca para declarar un elemento como verificado en 1978.
+- Registrar crédito y archivo custodio de cada fotografía.
+- No descargar masivamente ni incluir material protegido en el videojuego sin autorización explícita.
