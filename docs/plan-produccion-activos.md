@@ -110,3 +110,10 @@ Estado real: SCRIPT_READY. No se marca ningún activo como modelado, exportado, 
 Se generaron dos proxies GLB: sedán genérico y colectivo genérico. El generador reproducible está en `scripts/generate_vehicle_proxies.py`; el protocolo y limitaciones están en [produccion-3d-lote-01-vehiculos.md](unreal/produccion-3d-lote-01-vehiculos.md).
 
 CAR-001 (Ford Falcon) y BUS-001 (Mercedes-Benz LO 1114) continúan siendo los objetivos históricos de modelado, pero sus registros se marcan como `proxy_generated` / `ARTISTICO` únicamente para señalar que hay un proxy de escala asociado. Los proxies no son esos vehículos ni sus dimensiones de fábrica.
+
+
+## Concepto CAR-001 — Ford Falcon Standard 1978
+
+Se generó un concepto GLB low-poly a partir de las cotas publicadas de un folleto Ford Motor Argentina y de descripciones específicas de la línea 1978. Se incorporó una ficha de producción y un generador reproducible en `scripts/generate_falcon_1978_standard.py`. El registro de evidencia incorpora cuatro fuentes con su validez temporal y condiciones de uso.
+
+Estado: `concept_generated` / `APPROXIMATED`. Es un modelo conceptual, no una réplica final. El ancho publicado corresponde a carrocería; los espejos amplían los bounds visuales. No se han validado colisiones, UV, LOD, rig de ruedas ni importación Unreal.
