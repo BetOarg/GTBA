@@ -78,6 +78,7 @@ Las capas descargadas son contemporáneas y sirven como referencia espacial, no 
 - [Blockout Palermo/Libertador](docs/unreal/blockout-palermo-libertador.md)
 - [Investigación y fuentes históricas](docs/investigacion-historica.md)
 - [Investigación cartográfica y aerofotográfica de 1978](docs/investigacion-cartografica-1978.md)
+- [Hallazgos adicionales de fuentes históricas (diciembre de 2026)](docs/hallazgos-fuentes-historicas-dic-2026.md)
 - [Auditoría de repositorios y fuentes gratuitas](docs/auditoria-recursos-gratuitos.md)
 - [Plan piloto GIS Palermo](docs/plan-piloto-gis-palermo.md)
 - [Descarga, procesamiento QGIS y exportación local](docs/descarga-badata-gis.md)
