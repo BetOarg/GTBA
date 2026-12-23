@@ -135,3 +135,11 @@ No pasar una fase a VERDE por documentación escrita. Exigir artefacto, prueba r
 - [x] Reabrir los dos GLB, verificar geometría, bounds y manifiesto.
 - [ ] Importar en Unreal y comprobar escala, ejes, cámara y colisiones.
 - [ ] Reemplazar proxies por modelos históricos solo con referencias, cotas y licencias verificadas.
+
+### Producción 3D — Falcon Standard 1978
+- [x] Identificar la variante Standard y separar sus rasgos de Deluxe/Futura/Sprint.
+- [x] Incorporar dimensiones de folleto de Ford Motor Argentina transcritas y fuentes de diseño de la línea 1978.
+- [x] Generar concepto GLB low-poly con 62 componentes y bounds comprobados.
+- [ ] Refinar superficies, puertas, paneles, cristales, UV y materiales.
+- [ ] Validar escala, pivotes, colisiones y visualización en Unreal.
+- [ ] Crear variantes taxi y patrullero solo después de documentar su equipamiento y librea.
