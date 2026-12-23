@@ -14,6 +14,14 @@
 - **1 de junio de 1978:** hay una fotografía catalogada de la ceremonia inaugural del Mundial en el Monumental.
 - **25 de junio de 1978:** otra fotografía catalogada documenta el estadio durante la final de la Copa Mundial.
 
+### Remodelación para el Mundial: cronología y componentes (1977–1978)
+
+El Club Atlético River Plate publica una cronología institucional que sitúa en **1978** la construcción de la Sívori Alta y el cierre del anillo de tribunas. La reseña histórica de GCBA también afirma que la tribuna Sívori terminó de construirse en 1978. Una reconstrucción periodística de Deportea, basada en el testimonio de un responsable de la obra, sitúa la remodelación entre febrero de 1977 y mayo de 1978. Enumera la finalización de la tercera bandeja Sívori, instalaciones para prensa, autotrol, vestuarios, iluminación interior y exterior, circulación en planta baja, cambio de calderas, renovación de capas del campo y riego automático; informa una capacidad de 74.650 espectadores.
+
+Referencias: [River Plate — historia oficial del Monumental](https://www.riverplate.com/estadio-monumental/); [GCBA — Historias de mi Comuna: Estadio Monumental](https://buenosaires.gob.ar/gcaba_historico/noticias/historias-de-mi-comuna-estadio-monumental); [Deportea — Hallazgo Mundial, marzo de 2019](https://elequipo-deportea.com/wp-content/uploads/papers/EAM78.pdf#page=60).
+
+**Nivel de uso:** la cronología y el estado general son utilizables como base documental. Las dimensiones de la tribuna, alturas, estructura exacta, materiales, accesos exteriores y geometría de calles siguen pendientes de planos/fotos medibles. No convertir la capacidad publicada en una medida geométrica.
+
 ### Decisión de modelado
 
 No construir una única versión del Monumental para toda la década:
@@ -30,6 +38,12 @@ El dato de que el estadio fue sede de la final de 1978 no basta para validar med
 - **6 de septiembre de 1977:** fotografía catalogada en Wikimedia Commons de Boca–Cruzeiro, con la descripción de una jugada dentro de La Bombonera. Fuente declarada: *El Gráfico Extra*. La ficha Commons la marca como dominio público en Argentina por vencimiento del plazo fotográfico; autor desconocido.
 - **28 de noviembre de 1978:** fotografía catalogada de la hinchada en La Bombonera, fuente declarada *El Gráfico*. La ficha Commons declara PD-AR; autor desconocido.
 - **Vuelta de Rocha, circa 1970:** Buenos Aires Historia / Asociación Civil Rumbo Sur publica una fotografía acreditada a Foto Weiner. La página no informa una licencia de reutilización. Es evidencia visual de consulta, no un asset autorizado.
+
+### Estado arquitectónico y cambios de 1970–1979
+
+La fuente oficial del GCBA describe la Bombonera como una planta en D: tres lados con bandejas curvas y un cuarto lado vertical. Un estudio tipológico universitario alojado por la UPV afirma que entre 1970 y 1973 se agregaron palcos y plateas sobre Del Valle Iberlucea; sin embargo, otras síntesis históricas consultadas atribuyen las reformas visibles de palcos sobre esa calle a 1996 y afirman que no hubo reformas importantes entre 1953 y 1997. La afirmación 1970–1973 queda **DISPUTADA** y no se debe modelar como hecho hasta cotejarla con fotografías fechadas, planos o documentación del club.
+
+Referencias: [GCBA — Historias de mi Comuna: La Bombonera](https://buenosaires.gob.ar/gcaba_historico/noticias/historias-de-mi-comuna-la-bombonera); [UPV — Estudio tipológico y estructural del estadio, cronología](https://riunet.upv.es/server/api/core/bitstreams/91ae53e1-186f-4f3b-bbbc-cf629a8f7a62/content#page=17); [TyC Sports — historia de La Bombonera](https://www.tycsports.com/al-angulo/boca-de-fiesta-82-anos-de-latidos-un-mito-llamado-la-bombonera-id437706.html).
 
 ### Decisión de modelado
 
@@ -75,6 +89,8 @@ Las etiquetas de dominio público de Wikimedia Commons son metadatos de cada fic
 Aunque el uso popular dice «Monumental de Núñez», el sitio oficial de Turismo de Buenos Aires aclara que el estadio está ubicado entre Belgrano y Núñez y que técnicamente corresponde a Belgrano. El inventario lo denomina **Belgrano / Bajo Belgrano, límite con Núñez** para evitar asignación barrial incorrecta. «Monumental de Núñez» puede conservarse como nombre coloquial, no como dato administrativo.
 
 ## 6. Pendientes de levantamiento
+
+- Resolver la discrepancia sobre supuestos palcos/plateas de Del Valle Iberlucea en 1970–1973 frente a la cronología que ubica reformas importantes en 1996. Mantener el detalle arquitectónico de esa fachada como PENDIENTE/DISPUTADO.
 
 1. Fotos exteriores del Monumental y accesos por Figueroa Alcorta, Udaondo y Libertador, diferenciadas por año.
 2. Planos o fotografías de la Bombonera desde Brandsen, Iberlucea, Del Valle Iberlucea y calles inmediatas.
