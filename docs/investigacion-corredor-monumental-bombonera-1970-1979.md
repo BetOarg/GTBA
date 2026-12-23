@@ -227,3 +227,16 @@ Estas fuentes se agregaron al registro histórico y a la cronología de estadios
 - [Archivo IIAC — reportaje River / Boca](https://archivoiiac.untref.edu.ar/reportaje-fotografico-river-boca).
 - [GCBA — Archivo Histórico Documental Fotográfico Alberto Aquilino López](https://buenosaires.gob.ar/movilidad-e-infraestructura/planeamiento-urbano/archivo-historico-documental-fotografico-alberto-0).
 - [GCBA — Archivo fotográfico](https://buenosaires.gob.ar/gcaba_historico/jefaturadegabinete/desarrollo-urbano/archivo-fotografico).
+
+
+## 8. Acceso al Archivo Histórico Fotográfico GCBA
+
+La página oficial del Archivo Histórico Documental Fotográfico “Alberto Aquilino López” informa que conserva 35.820 negativos y que el acervo incluye obras viales, puentes, edificios, proyectos y transformaciones urbanas. Para consultas externas, el GCBA indica que se pueden solicitar copias digitales mediante TAD; la solicitud debe especificar el uso previsto, el tema y datos que faciliten la búsqueda. El Archivo responde mediante el expediente iniciado. La página consultada no publica una garantía de gratuidad ni una licencia general de reutilización: pedir por escrito condiciones, costos, atribución y permiso para un videojuego distribuido.
+
+**Consulta recomendada para GTBA:** solicitar inventario o copias de fotografías fechadas entre 1970 y 1979 de los siguientes sectores: Monumental/Figueroa Alcorta; Belgrano y Núñez; Bosques de Palermo, Lagos y Planetario; Costanera Norte, Aeroparque y Ciudad Universitaria; Plaza Francia/Recoleta; Plaza San Martín/Retiro; Centro, 9 de Julio y Constitución; San Telmo/Independencia; La Boca, Pedro de Mendoza y Vuelta de Rocha. Priorizar vistas aéreas, esquinas, ensanches, obras viales, puentes, frentes portuarios y equipamiento urbano.
+
+**Procedimiento publicado por GCBA:** en TAD buscar “Presentación ciudadana al poder ejecutivo”, iniciar el trámite, seleccionar “PETICIÓN CIUDADANA” y detallar la solicitud a la Dirección General de Planeamiento Urbano. Adjuntar un documento con datos del solicitante, institución si corresponde, uso previsto (personal, publicación o exhibición), tema y datos de localización. Conservar el número de expediente. Antes de usar cualquier copia en GTBA, solicitar confirmación expresa de derechos de reproducción, adaptación y distribución en videojuego.
+
+Fuentes:
+- [GCBA — descripción del Archivo Alberto Aquilino López](https://buenosaires.gob.ar/movilidad-e-infraestructura/planeamiento-urbano/archivo-historico-documental-fotografico-alberto-0).
+- [GCBA — Consultas externas y condiciones de uso](https://buenosaires.gob.ar/movilidad-e-infraestructura/planeamiento-urbano/consultas).
