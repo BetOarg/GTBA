@@ -48,7 +48,7 @@ La fotografía Commons se atribuye a su autor según la ficha individual y la li
 - Generador: `scripts/generate_falcon_1978_standard.py`
 - Dependencia: Python 3.10+ y `trimesh`.
 - Salida: `Build/3D/Vehicles/CAR-001_Ford_Falcon_1978_Standard_Concept.glb`
-- Unidad: metros; X hacia delante, Y transversal, Z vertical.
+- Unidad: metros. El generador trabaja con X hacia delante y Z arriba; `scripts/vehicle_glb.py` convierte a los ejes de glTF (Y arriba, frente en +Z).
 - Malla: 62 componentes low-poly separados por nombre.
 - Materiales: colores planos; no hay texturas ni logotipos.
 
@@ -81,6 +81,6 @@ Se añadió un segundo GLB derivado que conserva el exterior y agrega un interio
 - Consola central, paneles interiores de puertas y pedales.
 - 90 componentes geométricos en total y 1.152 vértices en la escena exportada.
 
-Generador: `scripts/generate_falcon_1978_interior.py`. Se ejecuta después del generador exterior y produce `CAR-001_Ford_Falcon_1978_Standard_Interior_Concept.glb`.
+Generador: `scripts/generate_falcon_1978_interior.py`. Reconstruye el exterior por su cuenta y produce `CAR-001_Ford_Falcon_1978_Standard_Interior_Concept.glb`.
 
 **Límite histórico:** no se dispone todavía de un plano de cabina o un conjunto de fotografías de interior de la variante Standard 1978 con permiso de reutilización. La distribución y las formas del interior son un blockout funcional para cámara en primera persona, no una reconstrucción de fábrica. No se deben atribuir al modelo materiales, instrumentos, tapicería ni cotas originales.

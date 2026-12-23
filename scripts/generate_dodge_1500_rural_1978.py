@@ -9,8 +9,10 @@ Published Rural envelope used as target: 4.267 x 1.588 x 1.365 m; wheelbase 2.48
 from pathlib import Path
 import trimesh
 
+from vehicle_glb import export_vehicle
+
 ROOT = Path(__file__).resolve().parents[1]
-OUT = ROOT / "Assets" / "Vehicles" / "CAR-013_Dodge_1500_M18_Rural_1978_Blockout.glb"
+OUT = ROOT / "Build" / "3D" / "Vehicles" / "CAR-013_Dodge_1500_M18_Rural_1978_Blockout.glb"
 OUT.parent.mkdir(parents=True, exist_ok=True)
 COL = {
     "paint": [0.62, 0.19, 0.12, 255], "glass": [0.12, 0.20, 0.24, 210],
@@ -91,10 +93,7 @@ for axle, x in [("front", 1.2445), ("rear", -1.2445)]:
         cylinder(f"{axle}_tyre_{side}", 0.285, 0.15, [x, y, 0.305], "rubber")
         cylinder(f"{axle}_hub_{side}", 0.145, 0.16, [x, y+side*0.008, 0.305], "hub", 16)
 
-scene = trimesh.Scene()
-for name, geom in parts:
-    scene.add_geometry(geom, node_name=name)
-scene.metadata.update({
+metadata = {
     "asset_id": "CAR-013-DODGE-1500-M18-RURAL-1978-BLOCKOUT",
     "vehicle": "Dodge 1500 M 1.8 Rural, Argentina, 1978",
     "evidence_status": "DIMENSIONAL_ENVELOPE_SECONDARY_TRANSCRIPTION; BODY_SHAPE_APPROXIMATED",
@@ -103,6 +102,6 @@ scene.metadata.update({
     "track_m": "PLACEHOLDER_NOT_VERIFIED",
     "geometry_status": "LOW_POLY_BLOCKOUT_NOT_FINAL_REPLICA",
     "source_note": "Chrysler Fevre brochure dimensions transcribed by Archivo de autos; 1978 Corsa test supports variant cues. No source images copied.",
-})
-scene.export(OUT)
+}
+export_vehicle(parts, OUT, metadata)
 print(f"Exported {len(parts)} separate components to {OUT}")

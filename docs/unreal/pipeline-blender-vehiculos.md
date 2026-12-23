@@ -8,6 +8,8 @@ Crear vehículos originales en Blender, editables y optimizados para Unreal Engi
 
 El estándar completo está en [estandar-produccion-vehiculos-3d.md](estandar-produccion-vehiculos-3d.md).
 
+> Auditoría con ejecución real: [auditoria-pipeline-2026-12-23.md](auditoria-pipeline-2026-12-23.md). Hay dos decisiones abiertas: el eje frontal en Blender y los nombres de estado.
+
 ## 2. Orden de producción acordado
 
 Primera tanda de automóviles emblemáticos:

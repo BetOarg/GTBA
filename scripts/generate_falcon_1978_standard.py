@@ -9,6 +9,8 @@ The exterior geometry is an evidence-informed artistic reconstruction.
 from pathlib import Path
 import trimesh
 
+from vehicle_glb import export_vehicle
+
 OUT = Path(__file__).resolve().parent.parent / "Build" / "3D" / "Vehicles"
 OUT.mkdir(parents=True, exist_ok=True)
 C = {
@@ -69,9 +71,7 @@ for axle,x,track in [('front',1.39,1.410),('rear',-1.39,1.380)]:
         cylinder(f'{axle}_tyre_{side}',0.325,0.16,[x,y,0.335],'rubber',20)
         cylinder(f'{axle}_hub_{side}',0.17,0.17,[x,y+side*0.008,0.335],'hub',16)
 
-scene=trimesh.Scene()
-for name,m in parts: scene.add_geometry(m,node_name=name)
-scene.metadata.update({
+metadata={
     'asset_id':'CAR-001-FALCON-1978-STANDARD-CONCEPT',
     'vehicle':'Argentine Ford Falcon Standard, model year 1978',
     'evidence_status':'APPROXIMATED',
@@ -79,6 +79,6 @@ scene.metadata.update({
     'wheelbase_m':2.78,'front_track_m':1.41,'rear_track_m':1.38,
     'geometry_status':'LOW_POLY_CONCEPT_NOT_FINAL_REPLICA',
     'historical_claim':'Major trim cues are source-informed; exact surface geometry is an artistic reconstruction.'
-})
-scene.export(OUT/'CAR-001_Ford_Falcon_1978_Standard_Concept.glb')
+}
+export_vehicle(parts, OUT/'CAR-001_Ford_Falcon_1978_Standard_Concept.glb', metadata)
 print(f'Exported {len(parts)} components to {OUT}')

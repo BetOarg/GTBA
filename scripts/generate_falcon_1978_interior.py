@@ -1,21 +1,20 @@
 #!/usr/bin/env python3
 """Add a simple, original low-poly cabin interior to the Falcon 1978 concept GLB.
 
-Requires Python 3.10+ and trimesh. Run after generate_falcon_1978_standard.py.
+Requires Python 3.10+ and trimesh. Rebuilds the exterior from generate_falcon_1978_standard.py.
 This is an interior blockout, not a factory-exact reproduction.
 """
 from pathlib import Path
+import runpy
 import trimesh
+
+from vehicle_glb import export_vehicle
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "Build" / "3D" / "Vehicles"
-SOURCE = OUT / "CAR-001_Ford_Falcon_1978_Standard_Concept.glb"
 TARGET = OUT / "CAR-001_Ford_Falcon_1978_Standard_Interior_Concept.glb"
 
-if not SOURCE.exists():
-    raise SystemExit("Generate the exterior concept first: scripts/generate_falcon_1978_standard.py")
-
-scene = trimesh.load(SOURCE, force="scene")
+parts = runpy.run_path(str(Path(__file__).with_name("generate_falcon_1978_standard.py")))["parts"]
 COLORS = {
     "vinyl": [0.16, 0.15, 0.14, 255],
     "seat": [0.24, 0.22, 0.19, 255],
@@ -29,7 +28,7 @@ def add_box(name, size, center, material):
     mesh = trimesh.creation.box(extents=size)
     mesh.apply_translation(center)
     mesh.visual.face_colors = COLORS[material]
-    scene.add_geometry(mesh, node_name=name)
+    parts.append((name, mesh))
 
 def add_cylinder(name, radius, depth, center, material, sections=12, axis="z"):
     mesh = trimesh.creation.cylinder(radius=radius, height=depth, sections=sections)
@@ -39,14 +38,14 @@ def add_cylinder(name, radius, depth, center, material, sections=12, axis="z"):
         mesh.apply_transform(trimesh.transformations.rotation_matrix(1.57079632679, [1, 0, 0]))
     mesh.apply_translation(center)
     mesh.visual.face_colors = COLORS[material]
-    scene.add_geometry(mesh, node_name=name)
+    parts.append((name, mesh))
 
 def add_torus(name, major, minor, center, material):
     mesh = trimesh.creation.torus(major_radius=major, minor_radius=minor, major_sections=20, minor_sections=6)
     mesh.apply_transform(trimesh.transformations.rotation_matrix(1.57079632679, [0, 1, 0]))
     mesh.apply_translation(center)
     mesh.visual.face_colors = COLORS[material]
-    scene.add_geometry(mesh, node_name=name)
+    parts.append((name, mesh))
 
 # Dashboard and instrument panel; forward is +X.
 add_box("Interior_Dashboard_Main", [0.34, 1.48, 0.20], [0.77, 0, 0.98], "dash")
@@ -81,11 +80,11 @@ for side, y in [("Left", -0.79), ("Right", 0.79)]:
 add_box("Brake_Pedal", [0.06, 0.12, 0.035], [0.57, -0.57, 0.65], "metal")
 add_box("Accelerator_Pedal", [0.06, 0.07, 0.035], [0.60, -0.39, 0.65], "metal")
 
-scene.metadata.update({
+metadata = {
     "asset_id": "CAR-001-FALCON-1978-STANDARD-INTERIOR-CONCEPT",
     "vehicle": "Argentine Ford Falcon Standard 1978",
     "interior_status": "ARTISTIC_BLOCKOUT",
     "historical_claim": "No factory interior trim or dimensions claimed; layout is a gameplay blockout.",
-})
-scene.export(TARGET)
+}
+export_vehicle(parts, TARGET, metadata)
 print(f"Exported interior concept: {TARGET}")

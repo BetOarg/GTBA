@@ -7,6 +7,8 @@ All dimensions are artistic gameplay placeholders, not historical or factory dat
 from pathlib import Path
 import trimesh
 
+from vehicle_glb import export_vehicle
+
 OUT = Path(__file__).resolve().parent.parent / "Build" / "3D" / "Vehicles"
 OUT.mkdir(parents=True, exist_ok=True)
 
@@ -43,17 +45,15 @@ def export_sedan():
             parts.append(wheel(0.32, 0.18, [x, y, 0.34]))
     for y in (-0.58, 0.58):
         parts.append(box([0.10, 0.12, 0.16], [2.38, y, 0.73], LAMP))
-    scene = trimesh.Scene()
-    for i, part in enumerate(parts):
-        scene.add_geometry(part, node_name=f"SedanProxyPart_{i:02d}")
-    scene.metadata.update({
+    named = [(f"SedanProxyPart_{i:02d}", part) for i, part in enumerate(parts)]
+    metadata = {
         "asset_id": "VEH-PROXY-001",
         "type": "generic_sedan_proxy",
         "evidence_status": "ARTISTICO",
         "dimensions_m_placeholder": [4.70, 1.82, 1.48],
         "historical_claim": "NONE",
-    })
-    scene.export(OUT / "VEH-PROXY-001_Generic_Sedan.glb")
+    }
+    export_vehicle(named, OUT / "VEH-PROXY-001_Generic_Sedan.glb", metadata)
 
 def export_bus():
     # Generic city-bus volume. This is NOT a Mercedes-Benz LO 1114 body.
@@ -69,17 +69,15 @@ def export_bus():
             parts.append(wheel(0.48, 0.24, [x, y, 0.50]))
     for y in (-0.78, 0.78):
         parts.append(box([0.08, 0.12, 0.18], [5.31, y, 1.25], LAMP))
-    scene = trimesh.Scene()
-    for i, part in enumerate(parts):
-        scene.add_geometry(part, node_name=f"BusProxyPart_{i:02d}")
-    scene.metadata.update({
+    named = [(f"BusProxyPart_{i:02d}", part) for i, part in enumerate(parts)]
+    metadata = {
         "asset_id": "VEH-PROXY-002",
         "type": "generic_city_bus_proxy",
         "evidence_status": "ARTISTICO",
         "dimensions_m_placeholder": [10.50, 2.48, 3.10],
         "historical_claim": "NONE",
-    })
-    scene.export(OUT / "VEH-PROXY-002_Generic_City_Bus.glb")
+    }
+    export_vehicle(named, OUT / "VEH-PROXY-002_Generic_City_Bus.glb", metadata)
 
 if __name__ == "__main__":
     export_sedan()
