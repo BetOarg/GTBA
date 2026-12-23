@@ -63,3 +63,25 @@ El registro especializado BOS-Fahrzeuge identifica una MAN 16.168 de Bomberos de
 El Decreto 4549/1978 de la Municipalidad de Buenos Aires confirma que existía una flota municipal de máquinas viales y automotores, con unidades de diversas marcas y modelos, y que se evaluaba su renovación parcial. La norma crea una comisión técnica para determinar tipos, marcas y unidades de producción. No enumera los modelos finalmente seleccionados ni permite asignar una marca o decoración concreta a un vehículo municipal de 1978.
 
 - [Boletín Oficial de la Ciudad — Decreto 4549/1978, publicado el 28-07-1978](https://boletinoficial.buenosaires.gob.ar/normativaba/norma/59601).
+
+
+## Evidencia institucional: coordinación de ambulancias en Buenos Aires
+
+La historia institucional del Gobierno de la Ciudad sitúa en **1963** la creación del Centro Informativo Permanente para Emergencias y Catástrofes (CIPEC), dependiente de la Secretaría de Salud, para coordinar las comunicaciones del funcionamiento de las ambulancias y la atención de emergencias. En **1969**, tras la desactivación de la Asistencia Pública, el CIPEC incorporó funciones adicionales. Esto confirma que en 1978 existía una estructura institucional de coordinación de ambulancias en la ciudad; **no identifica marcas, modelos, carrocerías, libreas ni cantidad de unidades**. No se debe proyectar retrospectivamente la flota del SAME moderno.
+
+- [Buenos Aires Ciudad — Historia del S.A.M.E.](https://buenosaires.gob.ar/gcaba_historico/salud/informacion-para-los-ciudadanos/same/historia-same).
+
+## Archivo fotográfico policial: referencias de década, no de año exacto
+
+El Catálogo del Archivo Nacional de la Memoria registra en la colección Carlos Pesce fotografías de patrulleros, motocicletas y vehículos de fuerzas de seguridad en Plaza de Mayo, con rango de datación **1970–1980**. Son referencias visuales de vehículos policiales en CABA durante esa década, pero el rango no permite afirmar que la toma corresponda a 1978 ni identificar variantes sin inspeccionar cada original y su ficha archivística. El catálogo se conserva como fuente de consulta; no implica permiso de descarga, edición o redistribución de las fotografías.
+
+- [ANM — Colección Carlos Pesce: patrulleros y fuerzas de seguridad en Plaza de Mayo](https://catalogo.jus.gob.ar/index.php/plaza-de-mayo?listLimit=20&listPage=2&sf_culture=es&sort=referenceCode&sortDir=asc&subjects=5039).
+- [ANM — Registros de la colección con objetos digitales](https://catalogo.jus.gob.ar/index.php/informationobject/browse?collection=2624&onlyMedia=1&places=685&sf_culture=es&sort=alphabetic&sortDir=desc&subjects=682&topLod=0&view=table).
+
+## Transporte de personal de la Policía Federal: pista de investigación
+
+Una reseña fotográfica de una exposición de patrulleros menciona un **Mercedes-Benz O-140 carrozado por D.I.C. en Rosario**, de mediados de los años setenta, utilizado para transporte de personal policial. Es un candidato plausible para investigar el parque auxiliar de la PFA, pero la fuente secundaria no demuestra por sí sola una unidad en CABA en 1978, ni su interno, departamento asignado o configuración exacta. No se agrega al catálogo hasta localizar una fotografía fechada o documento de flota que permita confirmar esos datos.
+
+- [Revista Colectibondi — Exposición de patrulleros de la Policía Federal](https://revistacolectibondi.com.ar/2019/07/05/la-exposicion-de-patrulleros-de-la-policia-federal-en-20-fotos-y-colectivos/).
+
+**Decisión de catálogo:** no se crea una nueva fila de vehículo por los hallazgos CIPEC/ANM; el primero documenta coordinación institucional y los segundos requieren fechar e identificar las unidades. El O-140 D.I.C. queda como pista, no como alta confirmada.
