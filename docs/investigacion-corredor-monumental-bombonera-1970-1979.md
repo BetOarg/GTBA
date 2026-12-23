@@ -279,3 +279,56 @@ Fuente: [DiFilm B-08102 — fachadas y conventillo de La Boca, 1973](https://www
 ### 9.5 Próxima extracción archivística
 
 La siguiente tarea no es dibujar calles, sino abrir fichas individuales de IIAC con prioridad en “Imágenes aéreas del puerto desde la vuelta de Rocha”, “Retiro”, “Retiro, Constitución”, “Palermo/San Telmo” y “Descartes. Costanera Sur y Norte”. Para cada ficha se debe capturar únicamente metadato: código, fecha exacta, descripción, autor, localización, acceso y derechos. Si no hay fecha exacta o ubicación comprobable, queda como pista de archivo, no como evidencia de escena. Después se contrastarán las fichas con las anclas de la matriz GCP de la sección 8.
+
+
+## 11. Matriz preliminar de puntos de control geográfico (GCP)
+
+**Propósito:** preparar una futura georreferenciación y un blockout aproximado del corredor sin presentar ubicaciones nominales como coordenadas medidas. Los elementos de esta tabla son *candidatos de control* y referencias de reconocimiento; ninguno tiene todavía coordenadas verificadas, precisión instrumental ni ajuste fotogramétrico aprobado.
+
+| ID | Ancla candidata | Sector | Evidencia disponible | Estado para georreferenciación |
+|---|---|---|---|---|
+| GCP-01 | Estadio Monumental, perímetro y tribunas | RIV-00 | Fotografías 1970/1975/1978; DiFilm 1978 | Referencia visual; puntos homólogos y escala pendientes |
+| GCP-02 | Aproximación por Figueroa Alcorta al Monumental | RIV-00 | DiFilm B-00096, 1978 | Tránsito descrito; bordes de calzada y coordenadas pendientes |
+| GCP-03 | Barrancas de Belgrano | COR-04 | Cartografía base y fuentes históricas por localizar | Candidato; evidencia específica de 1978 pendiente |
+| GCP-04 | Corredor Libertador–Sarmiento en Palermo | PAL-00 | DiFilm 1977/1978; cartografía auxiliar contemporánea | Reconocimiento visual; alineación histórica pendiente |
+| GCP-05 | Planetario Galileo Galilei | PAL-03 | DiFilm C-00243, 1978; INDEC 1970 | Hito temporalmente corroborado; puntos de fachada pendientes |
+| GCP-06 | Lago de Regatas / Bosques de Palermo | PAL-01 | DiFilm 1977/1978; INDEC 1970 | Hito y paisaje corroborados; costa exacta pendiente |
+| GCP-07 | Rosedal de Palermo | PAL-02 | INDEC 1970; fuentes visuales por ampliar | Candidato; estado de elementos de 1978 pendiente |
+| GCP-08 | Hipódromo Argentino de Palermo | PAL-04 | INDEC 1970 y referencias audiovisuales | Hito corroborado; perímetro y fachadas pendientes |
+| GCP-09 | Aeroparque y borde de Costanera Norte | PAL-06 | Fuentes de evolución 1970–1979; serie IIAC por inspeccionar | Costa y terminal históricas pendientes de fecha/medición |
+| GCP-10 | Facultad de Derecho y entorno de Av. Figueroa Alcorta | COR-03 | DiFilm BG-0214, 1973; otras fuentes por localizar | Referencia audiovisual; no es control métrico |
+| GCP-11 | Plaza Francia / Plaza del Pilar | COR-03 | Fotografía IIAC Daniel Merle, 23-08-1977 (metadato) | Ficha archivística conocida; imagen y derechos pendientes |
+| GCP-12 | Torre de los Ingleses / Plaza Britania | COR-02 | DiFilm BG-0214, 1973; cartografía auxiliar | Referencia visual; puntos homólogos pendientes |
+| GCP-13 | Estación Retiro y playas ferroviarias | COR-02 | DiFilm 1973/1978; IIAC por inspeccionar | Gran hito reconocible; trazas y bordes exactos pendientes |
+| GCP-14 | Plaza de Mayo / eje cívico central | COR-01 | DiFilm BG-0214, 1973; fuentes adicionales por localizar | Referencia visual; no valida la red vial intermedia |
+| GCP-15 | Plaza Dorrego / Humberto Primo | COR-01 | DiFilm B-01800, 1977 | Observación de calle protegida; geometría y derechos pendientes |
+| GCP-16 | Vuelta de Rocha / Pedro de Mendoza | BOC-00 | DiFilm C-01889, 1973; fotografía Michel Marcu 1971 | Evidencia visual descriptiva; escala y derechos pendientes |
+| GCP-17 | Caminito y entorno inmediato | BOC-01 | DiFilm D-00620, 1973; serie MBQM 1954–1959 | Peatonalidad documentada; no es corredor vehicular |
+| GCP-18 | Bombonera, perímetro y accesos exteriores | BOC-01 | Fotografías 1971/1977/1978; reportaje IIAC 1979 catalogado | Estados visuales separados; revisión de imágenes y accesos pendientes |
+
+### Reglas de medición y aceptación
+
+1. **No asignar latitud/longitud ni coordenadas locales por intuición.** Registrar coordenadas solo a partir de una fuente georreferenciada o de una medición reproducible.
+2. Para georreferenciar una imagen, identificar puntos homólogos inequívocos, documentar su fuente y CRS, usar una transformación adecuada a la imagen y registrar residuos/errores. Una imagen oblicua no se trata como ortofoto.
+3. Separar control horizontal, control vertical y simples hitos visuales. No utilizar el centro aproximado de un estadio o plaza como punto de control si no existe definición física reproducible.
+4. Una fotografía de 1973 o 1977 puede apoyar una reconstrucción de 1978 solo si se documenta que el elemento no cambió en el intervalo; de lo contrario, mantener su validez temporal propia.
+5. La cartografía actual de BA Data/USIG sirve para orientación y topología de referencia, no para probar alineaciones, anchos, sentidos o costa de 1978.
+6. El plano mural FADU-UBA de 1968 y el Censo INDEC 1970 son antecedentes cartográficos; no copiar ni vectorizar sus escaneos para un producto distribuido sin autorización.
+7. DiFilm, IIAC, MBQM y otras colecciones con derechos pendientes se mantienen como referencias de investigación. No extraer fotogramas ni reproducir imágenes hasta contar con permisos adecuados.
+8. Caminito es peatonal en la evidencia de 1973: no introducir tránsito vehicular dentro de su traza.
+9. El Transbordador Nicolás Avellaneda se representa como estructura inactiva en el período: no crear barquilla operativa ni ruta de tráfico.
+10. Solo pasar de candidato a GCP_VALIDADO cuando haya fuente, fecha, localización, método, CRS, coordenada, incertidumbre, licencia/permiso y revisión independiente documentados.
+
+### Ficha mínima por punto validado
+
+Campos requeridos: gcp_id, sector_id, feature_name, source_id, source_date, source_url, source_license, permission_status, coordinate_x, coordinate_y, crs, measurement_method, horizontal_uncertainty_m, image_pixel_xy, transform_model, residual_rmse, temporal_validity, reviewer, validation_status.
+
+Los campos de coordenadas y precisión deben permanecer vacíos hasta disponer de evidencia medible. No crear valores de ejemplo que puedan confundirse con datos reales.
+
+### Próximo trabajo bloqueante
+
+- Abrir fichas individuales del IIAC para Retiro, Puerto/Vuelta de Rocha, Costanera y Palermo; capturar metadatos y fechas exactas.
+- Solicitar al GCBA copias y condiciones de reutilización del Archivo Alberto Aquilino López, priorizando aerofotografías y obras viales del corredor.
+- Identificar fuentes abiertas y licenciables para puntos homólogos en Belgrano/Núñez, Recoleta y La Boca.
+- Comparar imágenes aéreas CC BY 2.5 AR de 1978 con capas contemporáneas únicamente como ayuda de localización, manteniendo las diferencias temporales.
+- Publicar un primer GeoPackage solo después de validar CRS, cobertura, licencias y puntos de control; no generar todavía la red de carriles.
