@@ -43,3 +43,8 @@ Separar colectivo convencional, ómnibus integral y trolebús. No considerar int
 
 ## Estado
 Esta ampliación incorpora candidatos adicionales al CSV. No constituye un inventario exhaustivo ni prueba por sí sola la presencia de cada motocicleta/motoneta en CABA. La siguiente auditoría debe priorizar flotas de colectivos y carroceros, parque de camiones, vehículos de reparto, motos y motonetas, vehículos de emergencia y municipales.
+
+## Ampliación de carrocerías y vehículos 1979–1980
+Se incorporan carroceras con establecimientos registrados en Capital Federal y el conurbano: CEAP, Ottaviano, Eivar, Splendid, González, Bi-Met, Bus Carrocerías, Suyai, La Buena Estrella, Limetal, Industrias Alcar y El Diseño. El registro oficial de terminales de carrocerías del DNRPA permite localizar fabricantes y distinguirlos de las terminales de chasis. No demuestra por sí solo que una variante determinada haya circulado en CABA: cada modelo queda pendiente de fotografía fechada o registro de flota.
+También se registran el Ford B-7000 carrozado por El Detalle en 1979 y el Mercedes-Benz OC 1214 introducido en 1979; no se trasladan automáticamente al escenario de 1978.
+Se agrega la pick-up Mercedes-Benz 220 D con carrocería El Detalle (1971; dos y cuatro puertas), un caso de vehículo comercial desarrollado durante las restricciones a la importación.

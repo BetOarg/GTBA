@@ -19,6 +19,9 @@
 | BUS-019 | Henschel | trolebús Drauz, línea 303, 1964 | P3 | `research` | `CABA_line_303_unit_documented_1964` |
 | BUS-020 | Mercedes-Benz O-6600 | ómnibus de época; servicio por verificar | P3 | `research` | `period_unit_documented_needs_route_history` |
 
+| BUS-033 | Ford B-7000 | chasis colectivo 1979 | P2 | `research` | `period_transport_history_1979_example` |
+| BUS-034 | Mercedes-Benz OC 1214 | chasis frontal 1979–1980 | P2 | `research` | `period_transport_history_1979_launch` |
+
 ## Carpeta individual
 
 Al iniciar el modelado, crear `<ID>_<modelo>_<año>/` y su ficha `README.md`. Mantener dentro `Source/`, `Exports/GLB/`, `Exports/Unreal/` y `References/` cuando existan archivos reales.
