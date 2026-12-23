@@ -4,6 +4,31 @@
 **Estado:** pistas recopiladas en conversaciones de investigación; no todas fueron cotejadas directamente contra sus documentos originales ni incorporadas al catálogo.  
 **Regla:** no convertir esta lista en nuevas filas CSV sin revisar el catálogo y validar las fuentes.
 
+## Modelos clásicos solicitados para ampliar la biblioteca (23-12-2026)
+
+Estos modelos se incorporan al plan de trabajo con fichas separadas. La presencia concreta y frecuencia en CABA/AMBA durante 1978 debe documentarse por separado: fabricación o comercialización nacional no prueba por sí sola circulación habitual en Buenos Aires.
+
+### Peugeot
+- **Peugeot 403 sedán** (CAR-027 ya existente): modelo histórico prioritario. Ensamblaje argentino iniciado en 1958 y fabricación local desde 1960; continuidad hasta 1965. Para GTBA 1978 tratarlo como veterano superviviente, no como producción contemporánea. No duplicar el registro.
+- Investigar familiar, furgoneta y pick-up como carrocerías distintas. La **T4B** es una pick-up argentina derivada, no un 403 sedán con caja agregada; cotejar contra el registro UTL existente.
+- Fuentes: https://www.media.stellantis.com/ar-es/peugeot/press/el-peugeot-403-festejo-sus-70-anos-en-autoclasica-2025 ; https://especiales.autocosmos.com.ar/autos-clasicos-argentina/noticias/2025/10/02/autos-clasicos-de-argentina-peugeot-403 ; https://www.media.stellantis.com/ar-es/peugeot/press/planta-palomar-su-historia
+
+### Fiat
+- **Fiat 1100 D sedán** (CAR-021 ya existente): producido localmente desde 1960. Las fuentes secundarias consultadas discrepan sobre el año final (1963/1964); resolver con ADEFA y documentación de fábrica. En 1978, veterano superviviente. No duplicar el registro.
+  - https://especiales.autocosmos.com.ar/autos-clasicos-argentina/noticias/2024/12/19/autos-clasicos-de-argentina-fiat-1100
+  - https://www.media.stellantis.com/ar-es/fiat/press/60-anos-del-fiat-1500
+- **Fiat 1500 Coupé Vignale** (CAR-095): carrocería argentina de dos puertas, distinta del sedán, familiar y Multicarga. Documentar primera silueta coupé y evolución fastback/restyling como variantes visuales; periodo aproximado 1966–1970.
+  - https://www.autoweb.com.ar/2023/09/01/fiat-festeja-los-60-anos-del-1500-en-la-argentina/
+  - https://especiales.autocosmos.com.ar/autos-clasicos-argentina/noticias/2024/10/31/autos-clasicos-de-argentina-fiat-1500
+- **Fiat 1600 Sport** (CAR-096): coupé fastback sucesora de la 1500 Coupé; periodo inicial 1970–1972. Diferenciar de Fiat 1600 sedán (CAR-019) y Fiat 1600 Multicarga (UTL-026).
+- **Fiat 125 Sport** (CAR-097): evolución de la 1600 Sport, comercializada hasta 1978 según fuente especializada. Prioridad alta para el parque de época; verificar series, interiores y presencia local.
+  - https://www.autoweb.com.ar/2022/09/01/el-fiat-125-cumple-50-anos-en-la-argentina/
+  - https://test.autoweb.com.ar/2021/10/25/ocho-coupes-historicas-fabricadas-en-la-argentina/
+- **Fiat 800 Coupé** (CAR-098) y **Fiat 800 Spider** (CAR-099): registrar carrocerías separadas, ambas de la gama argentina de los años sesenta. No confundir con Fiat 850 europeo ni con Fiat 600.
+  - https://noticias.autocosmos.com.ar/2019/05/23/asi-fueron-los-100-anos-de-fiat-en-argentina
+
+**Criterio de modelado:** cada coupé debe tener carrocería, cristales, puertas, interior, tablero, butacas, paneles y tren motriz propios según versión. No generar un sedán convertido quitando puertas. Para 1978, la 125 Sport es contemporánea; 1500/1600 Sport, 800 y 1100 son veteranos/supervivientes cuya densidad de tráfico queda pendiente de evidencia.
+
 ## Motocicletas y motonetas
 
 ### Zanella
