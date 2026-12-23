@@ -83,3 +83,21 @@ Estas dimensiones definen la envolvente general, no la posición de cada panel. 
 - Capturas de control: frontal, trasera, ambos laterales, superior y tres cuartos.
 
 Estos son destinos esperados, no archivos ya creados. El blockout solo podrá marcarse como existente después de inspeccionar el .blend y las vistas de control.
+
+## Preparación de escena — script de referencias
+
+Script disponible: scripts/blender/setup_chevy_opus78_reference_scene.py.
+
+El script prepara una colección no destructiva con:
+- unidades métricas y escala 1:1;
+- datum longitudinal en la estación del eje trasero (Y=0);
+- estación delantera a la batalla publicada de 2,819 m;
+- marcadores de trocha delantera y trasera según las cifras publicadas;
+- línea central y líneas de estación de ejes;
+- propiedades de escena con cotas generales publicadas.
+
+**Límites deliberados:** los marcadores son de vista en planta. Su Z=0 es un plano de dibujo, no la altura real de los cubos. El script no asigna radio de neumático, altura de cubos, voladizos, ubicación longitudinal de la carrocería ni contorno de paneles. Tampoco crea geometría del vehículo. Es un andamiaje de medición para no inventar proporciones.
+
+Ejecución: abrir Blender, pestaña Scripting, cargar el archivo .py, ejecutar y revisar la colección CAR006_REFERENCE_DATUMS. Guardar manualmente el archivo como Source/VEH_CAR006_Chevy_Serie2_Opus78_ReferenceSetup.blend solo después de inspeccionar la escena. El nombre es una ruta prevista, no un archivo existente.
+
+Validación pendiente: ejecutar en una versión de Blender disponible, comprobar que los objetos se crean sin errores, guardar y reabrir el .blend, y revisar las vistas ortográficas. La sintaxis del script puede validarse fuera de Blender, pero eso no demuestra compatibilidad de ejecución con la API bpy.

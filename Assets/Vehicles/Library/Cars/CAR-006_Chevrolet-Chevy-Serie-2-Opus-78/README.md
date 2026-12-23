@@ -69,6 +69,15 @@ Se priorizan las cifras de la prueba técnica de Test del Ayer, que ofrece más 
 - Las fuentes secundarias no son uniformes al describir cuáles de esos elementos eran estándar en cada modelo o unidad. Hasta disponer de folleto/lista de precios y ficha de fábrica específicos de la Coupé Serie 2, mantenerlos como opciones configurables y no fijarlos en el modelo base.
 - La denominación comercial y los detalles de equipamiento deben documentarse por separado: año de presentación (1977), año-modelo (1978), fecha de fabricación de la unidad patrón y fecha de matriculación no son equivalentes.
 
+## Referencia publicitaria de época
+
+Se localizó una reproducción de la publicidad a doble página de la revista *Gente* del 27/10/1977, que muestra la Coupé Chevy Serie 2 y los sedanes Super y Malibú dentro de la gama Opus 78:
+
+- Autoblog Argentina / Motor1, reproducción de la publicidad: https://ar.motor1.com/news/628279/autos-historicos-argentinos-chevrolet-chevy/ — la imagen es una ilustración publicitaria de época, no una fotografía ortogonal ni un plano de carrocería.
+- Archivo de autos identifica la publicidad como publicada en *Gente* el 27/10/1977: https://archivodeautos.blogspot.com/2014/08/el-opus-78-de-chevrolet.html.
+
+Uso en esta investigación: observar decoración, colores promocionales y presentación comercial. No escalar ni medir la ilustración para deducir cotas, proporciones de paneles o posición de ejes. Derechos de la reproducción no aclarados; no copiar la imagen al repositorio ni usarla como textura.
+
 ## Despiece de producción
 
 1. Carrocería exterior, techo, puertas, capó, baúl, guardabarros, bajos y paneles.
@@ -103,11 +112,11 @@ Las fotografías y videos se utilizan como referencias de inspección. No se con
 - [ ] Inspeccionar el PDF del manual anunciado como 1978 y aclarar la discrepancia de fecha de edición 1972.
 - [ ] Obtener folleto/lista de precios de la gama Opus 78 y confirmar equipamiento estándar/opcional específico de la Coupé Serie 2.
 - [ ] Confirmar una unidad patrón y registrar qué opcionales equipa.
-- [ ] Obtener vistas ortogonales no perspectivadas o planos de carrocería con permiso/licencia.
+- [ ] Obtener vistas ortogonales no perspectivadas o planos de carrocería con permiso/licencia. La ilustración publicitaria localizada no satisface este requisito.
 - [ ] Medir centros de rueda, diámetros, voladizos, línea de cintura y puntos de vidrio desde referencias calibradas.
 - [ ] Confirmar llantas/neumáticos de la unidad patrón y variantes de montaje.
 - [ ] Aportar evidencia de presencia/frecuencia en CABA/AMBA en 1978.
 
 ## Estado 3D
 
-Archivo Blender maestro, blockout, geometría final, UV/materiales, rig, colisiones, LOD, exportación e importación Unreal: **pendientes**. La ficha y sus referencias no implican que exista un activo 3D.
+Se incorporó un script de preparación de referencias en scripts/blender/setup_chevy_opus78_reference_scene.py. Crea únicamente marcadores de batalla y trochas en planta; no genera carrocería, ruedas ni blockout. No se ejecutó en Blender ni se inspeccionó un .blend resultante. Archivo Blender maestro, geometría, UV/materiales, rig, colisiones, LOD, exportación e importación Unreal: **pendientes**. La ficha y el script no implican que exista un activo 3D.
