@@ -11,7 +11,7 @@ CAR-009,car,Dodge Coronado,sedan,contemporary_or_veteran,traffic,P2,backlog,need
 CAR-010,car,Dodge GTX,Coupe,contemporary_or_veteran,traffic_and_sport,P2,backlog,needs_variant_validation,Separate coupe
 CAR-011,car,Dodge RT,Coupe,contemporary_or_veteran,traffic_and_sport,P2,backlog,needs_variant_validation,Exact version/year
 CAR-012,car,Dodge 1500,sedan_1978_redesign,contemporary,traffic,P1,backlog,needs_1978_variant_confirmation,Use local 1978 details
-CAR-013,car,Dodge 1500,Rural,contemporary_if_confirmed,traffic_and_utility,P2,backlog,needs_1978_variant_confirmation,Verify launch and actual circulation
+CAR-013,car,Dodge 1500,Rural,contemporary,traffic_and_utility,P1,backlog,1978_period_test_confirmed_local_frequency_pending,Corsa Nro 643 Sept 1978 prueba contemporanea confirma la variante M 1.8 Rural; circulacion y frecuencia especifica en CABA aun requieren evidencia local
 CAR-014,car,Fiat 600,E_R_S_by_year,contemporary_or_veteran,traffic,P2,backlog,needs_variant_validation,Separate year-specific variants
 CAR-015,car,Fiat 128,first_series,contemporary,traffic,P1,backlog,needs_variant_validation,Local production details
 CAR-016,car,Fiat 128,Europa,contemporary_from_1978,traffic,P1,backlog,needs_1978_variant_confirmation,Do not merge with earlier fascia
@@ -37,6 +37,7 @@ CAR-035,car,Ford Fairlane,sedan,contemporary_or_veteran,traffic,P3,backlog,needs
 CAR-036,car,Fiat 133,sedan,contemporary,traffic,P2,backlog,needs_variant_validation,Local 1978 detail
 CAR-037,car,SIAM Di Tella 1500,sedan,taxi_veteran_survivor,traffic_and_taxi,P3,backlog,needs_1978_evidence,Preserve taxi configuration
 CAR-038,car,SIAM Argenta,sedan,veteran_survivor,traffic_and_utility,P3,backlog,needs_1978_evidence,Not a new 1978 model
+CAR-039,car,Peugeot 504,TN_1978,contemporary,traffic_and_sport,P1,backlog,1978_period_test_confirmed_local_frequency_pending,Aire y Sol Nro 70 julio 1978 documenta la variante TN; mantener separada del 504 estandar; presencia especifica y frecuencia en CABA requieren evidencia local
 TAX-001,taxi,Peugeot 404,black_body_yellow_roof_taxi,needs_1978_fleet_evidence,taxi,P1,backlog,needs_local_photo_or_record,Taximeter roof sign interior
 TAX-002,taxi,Peugeot 504,black_body_yellow_roof_taxi,needs_1978_fleet_evidence,taxi,P1,backlog,needs_local_photo_or_record,Taximeter roof sign interior
 TAX-003,taxi,Ford Falcon,black_body_yellow_roof_taxi,needs_1978_fleet_evidence,taxi,P2,backlog,needs_local_photo_or_record,Separate service setup
