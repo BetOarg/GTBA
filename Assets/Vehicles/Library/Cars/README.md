@@ -46,9 +46,9 @@
 | CAR-040 | IKA Torino | 380 W Coupé 1966–1970 | P1 | `research` | `model_documented_1978_survival_pending` |
 | CAR-041 | Kaiser Carabela | sedan_1958_1961 | P3 | `backlog` | `needs_1978_survival_evidence` |
 | CAR-042 | Kaiser Bergantin | sedan_1960_1962 | P3 | `backlog` | `needs_1978_survival_evidence` |
-| CAR-043 | IKA Rambler Classic | sedan_1962_1972 | P3 | `backlog` | `needs_1978_variant_and_survival_evidence` |
-| CAR-044 | IKA Rambler Ambassador | sedan_1962_1972 | P3 | `backlog` | `needs_1978_variant_and_survival_evidence` |
-| CAR-045 | IKA Rambler Cross Country | station_wagon_1962_1972 | P2 | `backlog` | `needs_1978_unit_evidence` |
+| CAR-043 | IKA Rambler Classic | sedán, generaciones 1962–1972 | P3 | `research` | `needs_1978_unit_and_generation_evidence` |
+| CAR-044 | IKA Rambler Ambassador | sedán de lujo 1962–1975 | P3 | `research` | `needs_1978_unit_and_generation_evidence` |
+| CAR-045 | IKA Rambler Cross Country | rural 1962–1972 | P2 | `research` | `needs_1978_unit_and_conversion_evidence` |
 | CAR-046 | IKA Renault Dauphine | sedan_1960_1970 | P3 | `backlog` | `needs_1978_survival_evidence` |
 | CAR-047 | IKA Renault Gordini | sedan_1963_1970 | P3 | `backlog` | `needs_1978_survival_evidence` |
 | CAR-048 | IKA Torino | 380_coupe_1966_1970 | P2 | `backlog` | `needs_1978_survival_evidence` |
@@ -64,6 +64,14 @@
 | CAR-058 | IKA Torino | S / Flotillero sedán 1970–1974 | P3 | `backlog` | `needs_1978_survival_evidence` |
 | CAR-059 | IKA-Renault Torino | SE sedán 1974–1978 | P2 | `backlog` | `needs_1978_variant_confirmation` |
 | CAR-060 | Renault Torino | ZX Coupé 1979–1981 | P3 | `backlog` | `not_present_in_1978` |
+
+## Fichas individuales — familia Rambler
+
+- [CAR-043 — IKA Rambler Classic](CAR-043_IKA-Rambler-Classic/README.md)
+- [CAR-044 — IKA Rambler Ambassador](CAR-044_IKA-Rambler-Ambassador/README.md)
+- [CAR-045 — IKA Rambler Cross Country](CAR-045_IKA-Rambler-Cross-Country/README.md)
+
+La Cross Country se mantiene como carrocería rural independiente. La conversión ambulancia está separada en EMG-002 y no se presume de fábrica.
 
 ## Otras fichas en investigación
 

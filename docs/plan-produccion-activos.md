@@ -189,3 +189,10 @@ El catálogo conserva el Torino Grand Routier 1978–1981 y el ZX 1979–1981 co
 ## IKA — descomposición de utilitarios
 
 Se preparan dossiers independientes para UTL-007 Estanciera, UTL-008 Gladiator, UTL-012 Jeep IKA corto, UTL-013 Jeep IKA largo, UTL-014 Baqueano y UTL-015 Estanciera Utilitario. Corrección: el Furgón Utilitario pertenece a Estanciera, no a Jeep. JA-3UA/UB/CB y JA-2PA/PB se separan por chasis y tracción. Gladiator primera serie, T80 y T-1000 se tratan como generaciones visuales diferentes. La documentación basta para separar familias, pero no para cerrar presencia, frecuencia, cotas completas ni unidad patrón de CABA 1978. No se generaron modelos 3D en esta actualización.
+
+
+## Investigación Rambler — estado y criterio para 1978
+
+Se desarrollan fichas separadas para CAR-043 Classic, CAR-044 Ambassador y CAR-045 Cross Country, además del candidato de servicio EMG-002. La documentación disponible confirma tres carrocerías/familias comerciales y una larga evolución por generaciones; no permite asumir circulación habitual en Buenos Aires en 1978. Classic y Cross Country quedan como supervivientes de baja frecuencia o estáticos hasta localizar evidencia porteña fechada. Ambassador tuvo continuidad de producción más tardía (hasta 1975 según fuentes consultadas), pero también requiere evidencia de unidad superviviente.
+
+La Cross Country fue utilizada históricamente como ambulancia y carroza fúnebre según fuentes secundarias; se toma como base de investigación la Classic Cross Country 660 de 1967, cuya ficha técnica y dimensiones aparecen en una reproducción de prueba de época. Esto no demuestra que fuera ambulancia de fábrica ni que una unidad concreta circulara en CABA en 1978. EMG-002 permanece en research, no en producción 3D.
