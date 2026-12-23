@@ -178,3 +178,8 @@ No se fijan FPS ni consumo de memoria sin mediciones sobre el equipo objetivo.
 La referencia histórica del proyecto abarca toda la década de 1970. Cada entidad urbana debe tener una fecha o intervalo de vigencia; no se debe asumir que una imagen de 1970 representa 1978 ni que una imagen de 1978 representa todo el período. La cartografía contemporánea abierta puede servir como base auxiliar, nunca como evidencia histórica automática.
 
 Se adopta el protocolo de [investigación geográfica e histórica 1970–1979](../investigacion-geografica-historica-1970-1979.md), que establece jerarquía de fuentes, revisión individual de licencias, niveles de confianza, registro por entidad y criterios para aprobar un sector. Hasta completar ese procedimiento, la geometría histórica del atlas permanece PENDIENTE y el blockout se considera exclusivamente conceptual.
+
+
+## Extensión territorial del corredor
+
+El corredor de GTBA se extiende hacia el sur hasta **La Boca**. El recorrido territorial completo queda: La Boca → San Telmo → Centro/Microcentro → Retiro → Recoleta → Palermo → Costanera Norte/Aeroparque/Ciudad Universitaria → Belgrano → Núñez. Este atlas sigue siendo una referencia sectorial de Palermo; el sector La Boca se documenta en el marco histórico general y en el inventario de sectores. La inclusión territorial no significa que su geometría esté validada: fachadas, trazas históricas, accesos, circulación y estado de infraestructura siguen PENDIENTES hasta obtener evidencia 1970–1979.
