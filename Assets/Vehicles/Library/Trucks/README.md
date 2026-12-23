@@ -89,3 +89,14 @@ Para 1978, registrar Dodge compactadores como familia histórica porteña, pero 
 
 - [Ministerio de Educación de la Ciudad — Mabel Sampaolo, “El Corralón”](https://buenosaires.gob.ar/areas/educacion/cepa/ensayos_seleccionados.pdf#page=16).
 - [Transcripción digital del trabajo de investigación](https://studylib.es/doc/3351325/trabajo-de-investigaci%C3%B3n-realizado-por-mabel-sampaolo-sob...).
+
+
+## Pista de investigación: Dodge 800 y compactadoras Wyne
+
+Un hilo de aficionados a camiones clásicos atribuye a la Municipalidad de Buenos Aires la importación de camiones Dodge 800 en 1960, equipados con motores V8 nafteros y compactadoras mencionadas como **Wyne**, para reemplazar carros de recolección. En el mismo intercambio se advierte que algunas fotografías de Dodge 800/900 pueden corresponder a vehículos distintos y que la identificación visual no es segura.
+
+La referencia es un testimonio retrospectivo de foro, no un documento municipal, catálogo del fabricante ni fotografía archivística con ficha técnica. Se registra exclusivamente como pista para localizar órdenes de compra, fotografías originales, manuales de la compactadora y datos de chasis. **No confirma que los mismos Dodge 800 siguieran en servicio en 1978**, ni su cantidad, carrocería exacta, librea o empresa operadora. No crear un modelo Dodge 800 compactador para el juego hasta conseguir corroboración independiente.
+
+- [CamionesClásicos — hilo “Dodge's argentinos”, mensajes de marzo de 2010](https://www.camionesclasicos.com/FORO/viewtopic.php?f=80&sid=d391e8826e9103f663564b38b9bfcd42&start=15&t=16436).
+
+**Estado:** pista de investigación no validada; sin alta nueva en el catálogo.
