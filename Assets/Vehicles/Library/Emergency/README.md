@@ -85,3 +85,19 @@ Una reseña fotográfica de una exposición de patrulleros menciona un **Mercede
 - [Revista Colectibondi — Exposición de patrulleros de la Policía Federal](https://revistacolectibondi.com.ar/2019/07/05/la-exposicion-de-patrulleros-de-la-policia-federal-en-20-fotos-y-colectivos/).
 
 **Decisión de catálogo:** no se crea una nueva fila de vehículo por los hallazgos CIPEC/ANM; el primero documenta coordinación institucional y los segundos requieren fechar e identificar las unidades. El O-140 D.I.C. queda como pista, no como alta confirmada.
+
+
+## Ambulancias en el Hospital Churruca: evidencia audiovisual de 1973
+
+Un registro de DiFilm fechado en **1973** muestra la llegada de una ambulancia al Hospital Médico Policial Churruca, en Buenos Aires. Es evidencia directa de actividad de ambulancia en un hospital policial porteño cinco años antes del escenario principal del juego. La descripción pública del archivo no identifica marca, modelo, carrocería, matrícula ni organismo propietario. Hasta inspeccionar fotogramas y hallar una segunda fuente, no se debe asignar esa unidad a Ford, Chevrolet, Rambler u otra marca ni copiar una librea concreta a 1978.
+
+- [DiFilm — Imágenes del Hospital Médico Policial Churruca, 1973](https://www.youtube.com/watch?v=bi0rpwtrknE).
+- Código de archivo indicado por DiFilm: B-15950. El material tiene derechos de archivo; el enlace se utiliza como referencia de investigación, no como autorización de redistribución.
+
+## CIPEC: material visual posterior al período (1987)
+
+Un aviso institucional publicado en una edición de 1987 de *Gaceta Psicológica* presenta el CIPEC municipal, su sala de comunicaciones y una fila de ambulancias/vehículos de emergencia. El documento aporta referencias visuales útiles para estudiar la evolución posterior del servicio y su identidad institucional, pero está fechado **nueve años después de 1978**. No utilizar sus furgones, colores, rotulación, equipamiento ni disposición de flota como prueba del aspecto de las ambulancias de 1978.
+
+- [Universidad de Buenos Aires — aviso institucional del CIPEC, publicación de 1987, página 3](https://www.psi.uba.ar/institucional/historia/psicologia/30_aniversario_facultad/descargas/revistas_inauguracion_edificio_1987.pdf#page=3).
+
+**Conclusión de investigación:** queda documentada una ambulancia llegando al Churruca en 1973, pero su identidad técnica sigue sin resolver. El material visual del CIPEC de 1987 queda separado como referencia posterior. No se agrega un modelo al catálogo ni se modifica la selección de vehículos 1978.
