@@ -81,6 +81,7 @@ Las capas descargadas son contemporáneas y sirven como referencia espacial, no 
 - [Hallazgos adicionales de fuentes históricas (diciembre de 2026)](docs/hallazgos-fuentes-historicas-dic-2026.md)
 - [Fuentes visuales históricas 1970–1978 y descarga local](docs/fuentes-visuales-historicas-1978.md)
 - [Catálogo CSV de referencias visuales](GIS/Sources/historical-reference-images.csv)
+- [Descargador integral de GIS y referencias históricas](scripts/download_all_research_data.ps1)
 - [Descargador PowerShell de imágenes históricas con licencia abierta](scripts/download_historical_references.ps1)
 - [Auditoría de repositorios y fuentes gratuitas](docs/auditoria-recursos-gratuitos.md)
 - [Plan piloto GIS Palermo](docs/plan-piloto-gis-palermo.md)
