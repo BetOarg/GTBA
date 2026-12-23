@@ -18,7 +18,7 @@ Unreal Engine será responsable del runtime y del gameplay. Blender será herram
 
 ## Unreal Engine
 
-Evaluar Unreal Engine 5 con World Partition o una estrategia de streaming por sectores según el tamaño real del mapa y las necesidades de memoria. No activar todas las tecnologías de renderizado de alta exigencia por defecto: el perfil de hardware objetivo debe determinar Nanite, Lumen, sombras, distancia de dibujado y calidad.
+Unreal Engine 5 es el motor elegido. Para el primer vertical slice se utilizará un mapa pequeño y modular. Evaluar World Partition solo cuando el tamaño real del mundo y las mediciones de memoria lo justifiquen; no es un requisito inicial. No activar todas las tecnologías de renderizado de alta exigencia por defecto: el perfil de hardware objetivo debe determinar Nanite, Lumen, sombras, distancia de dibujado y calidad.
 
 El repositorio todavía no contiene un proyecto Unreal generado. No crear archivos binarios ficticios ni afirmar que existe una compilación.
 
@@ -45,3 +45,12 @@ El flujo debe funcionar con herramientas locales gratuitas y recursos públicos 
 ## Restricción de hardware
 
 Diseñar primero una escena pequeña y medible. Limitar la simulación física completa al vehículo del jugador y a los NPC cercanos; utilizar movimiento simplificado, pooling, LOD y actualización escalonada para el tráfico lejano. La calidad gráfica y el tamaño de los sectores se decidirán mediante mediciones, no por valores supuestos.
+
+
+## Especificaciones del vertical slice Unreal
+
+- [Plan de implementación](unreal/plan-implementacion-vertical-slice.md)
+- [Pipeline de vehículos Blender → Unreal](unreal/pipeline-blender-vehiculos.md)
+- [Arquitectura de tráfico y circulación](unreal/arquitectura-trafico.md)
+
+La versión exacta del motor y los nombres de APIs se fijarán al confirmar el entorno local. La arquitectura se mantiene independiente de una versión concreta hasta ese momento.
