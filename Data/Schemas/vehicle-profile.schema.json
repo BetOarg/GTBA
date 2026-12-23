@@ -7,7 +7,7 @@
   "required": ["schema_version", "asset_id", "identity", "simulation", "handling", "evidence"],
   "properties": {
     "schema_version": { "type": "string", "const": "1.0" },
-    "asset_id": { "type": "string", "pattern": "^(CAR|TAX|BUS|TRK|UTL|EMG|MOT)-[0-9]{3}$" },
+    "asset_id": { "type": "string", "pattern": "^(CAR|TAX|BUS|TRK|UTL|EMG|MOT|AGR)-[0-9]{3}$" },
     "identity": {
       "type": "object",
       "additionalProperties": false,
