@@ -239,3 +239,17 @@ Esta sección registra hechos comprobados en fuentes de fábrica o fuentes hist�
 - Dossiers: CAR-078 y UTL-028.
 
 **Límite de uso GTBA:** ninguno de estos modelos se considera circulación habitual de Buenos Aires en 1978. Se conservan como supervivientes potenciales de baja frecuencia, pendientes de evidencia porteña fechada. La documentación no incluye geometría 3D ni derechos de redistribución de fotografías.
+
+
+## Investigación de motocicletas — ampliación cotejada (23-12-2026)
+
+Se amplió el catálogo sin abordar carroceros de pequeña escala. Nuevas fichas: Tehuelche 75 Sport/Super Sport; Gilera Giubileo 175, Extra 200, Gran Turismo 200, 185 Spring Country, 215 SP, Macho 200 S/L y B-300; IAME Puma quinta serie 200; SIAM Siambretta 48. Los rangos Gilera proceden de una recopilación secundaria y quedan pendientes de cotejo con folletos/manuales de época.
+
+Hallazgos:
+- **Puma:** la UNC documenta cinco series; la tercera no pasó de prototipo, la cuarta tuvo 98 y 125 cm³, y la quinta 200 cm³ con pocas unidades. https://fcefyn.unc.edu.ar/facultad/general/museos-fcefyn/museo-cientifico-tecnologico/colecciones/motores-automotrices/moto-puma-cuarta-serie/
+- **Tehuelche:** diseño argentino; 75 cm³ 4T con árbol de levas a la cabeza; producción 1957–1964; Sport y Super Sport. Presencia porteña 1978 no demostrada. https://www.lanueva.com/nota/2014-6-29-0-13-0-moto-tehuelche
+- **Gilera:** la historia oficial respalda producción local desde los años cincuenta y cambio de gestión a Libertador Motors en 1978; cronologías exactas de modelos se mantienen como evidencia secundaria. https://gilera.com.ar/conocenos/ ; https://motosantiguas-javier.blogspot.com/p/gilera.html
+- **Siambretta:** producción bajo licencia, planta de Avellaneda; 125 D/LD, 175 TV, 150 LD, 48 y Motofurgón con tres carrocerías. https://www.clarin.com/autos/siam-famosa-marca-heladeras-creo-di-tella-1500-continua-legado-motos_0_TwTTEq28LR.html ; https://www.elsiambrettista.com.ar/nota/historia-de-la-siambretta
+- **Zanella:** Andina 15-5 Electrónica presentada en enero de 1978; ficha de folleto: 123,48 cm³, 15 HP SAE, cinco marchas, 105 kg. https://archivodeautos.wordpress.com/2025/02/17/zanella-andina-15-5-presentada-en-el-ano-1978/
+
+El detalle técnico, los niveles de certeza y la lista de tareas de documentación 3D están en `motocicletas/INVESTIGACION-MOTOCICLETAS-1950-1980.md`. No se considera probado el uso frecuente en Buenos Aires en 1978 sin evidencia fechada.

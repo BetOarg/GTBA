@@ -1,6 +1,6 @@
 # Motocicletas y motonetas — Biblioteca GTBA
 
-**Registros actuales:** 20. Fuente de verdad: [catálogo maestro](../../catalog.csv).
+**Registros actuales:** 32. Fuente de verdad: [catálogo maestro](../../catalog.csv).
 
 Esta carpeta separa motocicletas, motonetas/scooters y vehículos motorizados de carga liviana. La presencia comercial en Argentina no demuestra por sí sola circulación en Buenos Aires: cada registro conserva esa verificación como pendiente cuando no hay evidencia local fechada.
 
@@ -22,6 +22,19 @@ Esta carpeta separa motocicletas, motonetas/scooters y vehículos motorizados de
 | MOT-014 | NSU Prima | D_150_1959_onward | `research` | `argentina_market_presence_local_circulation_pending` |
 | MOT-015 | Puch SRA | 150_1959_onward | `research` | `argentina_market_presence_local_circulation_pending` |
 | MOT-016 | Rumi Formichino | 125_1956_onward | `research` | `argentina_market_presence_local_circulation_pending` |
+
+| MOT-021 | Tehuelche 75 Sport | OHV_75cc_1957_1964 | `research` | `argentina_design_and_production_documented_local_circulation_pending` |
+| MOT-022 | Tehuelche 75 Super Sport | OHV_75cc_1957_1964_with_speedometer | `research` | `argentina_design_and_production_documented_local_circulation_pending` |
+| MOT-023 | Gilera Giubileo 175 | 175cc_1963_1965 | `research` | `secondary_model_history_local_circulation_pending` |
+| MOT-024 | Gilera Extra 200 | 200cc_1964_1967 | `research` | `secondary_model_history_local_circulation_pending` |
+| MOT-025 | Gilera Gran Turismo 200 | 200cc_1965_1972 | `research` | `secondary_model_history_local_circulation_pending` |
+| MOT-026 | Gilera 185 Spring Country | 185cc_1967_1974 | `research` | `secondary_model_history_local_circulation_pending` |
+| MOT-027 | Gilera 215 SP | 215cc_1970_1972 | `research` | `secondary_model_history_local_circulation_pending` |
+| MOT-028 | Gilera Macho 200 S | 200cc_standard_1974_1976 | `research` | `secondary_model_history_local_circulation_pending` |
+| MOT-029 | Gilera Macho 200 L | 200cc_luxury_1974_1978 | `research` | `secondary_model_history_local_circulation_pending` |
+| MOT-030 | Gilera B-300 | 300cc_national_1966_1974 | `research` | `secondary_model_history_local_circulation_pending` |
+| MOT-031 | IAME Puma Super Sport 200 | series_5_200cc_1963_1966 | `research` | `university_collection_and_factory_history_documented` |
+| MOT-032 | SIAM Siambretta 48 | 48cc_moped_1960s | `research` | `secondary_model_history_local_circulation_pending` |
 
 ## Reglas de modelado
 - No fusionar motocicletas y scooters en una sola geometría.
