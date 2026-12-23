@@ -30,6 +30,30 @@ La primera escena debe ser compacta y permitir completar un circuito de conducci
 
 La incorporación de Bosques, lagos, Rosedal, Hipódromo y Costanera queda para expansiones posteriores del sector; no deben bloquear el primer circuito.
 
+## Fuentes cartográficas gratuitas identificadas
+
+### BA Data — Callejero (GeoJSON)
+
+- Ficha del conjunto: https://data.buenosaires.gob.ar/dataset/calles
+- Recurso GeoJSON: https://data.buenosaires.gob.ar/dataset/calles/resource/2941f731-0a2e-4391-b8c9-a2912a80c081
+- La ficha del recurso informa geometría WKT, nombre oficial, tipo de calle, longitud, barrio, jerarquía vial y atributo de sentido de circulación.
+- La ficha del conjunto declara licencia CC-BY-2.5-AR.
+- **Uso previsto:** base contemporánea para orientar el blockout, contrastar nombres, trazas y sentidos actuales. No demuestra la configuración de 1978 ni se debe importar directamente como carriles jugables.
+- Antes de descargar e integrar, conservar el archivo original, fecha de descarga, metadatos y atribución exigida por la licencia.
+
+### BA Data — Manzanas catastrales
+
+- Ficha: https://data.buenosaires.gob.ar/dataset/manzanas
+- Recurso GeoJSON: https://data.buenosaires.gob.ar/dataset/juqdkmgo-138/resource/78a97854-6930-4d1c-b345-deb43168d88d
+- Proporciona límites y ubicación de manzanas; la ficha consultada declara CC-BY-2.5-AR.
+- **Uso previsto:** proporciones de manzanas y blockout de parcelas, no geometría histórica de edificios ni líneas de carril.
+
+### OpenStreetMap — alternativa abierta
+
+- Licencia y atribución: https://www.openstreetmap.org/copyright
+- Los datos están bajo ODbL. Requiere atribución; una base de datos derivada distribuida debe cumplir las condiciones share-alike de ODbL.
+- **Uso previsto:** fuente complementaria si BA Data no cubre algún atributo o tramo. No depender de los tiles del servidor público como servicio gratuito de producción; obtener los datos mediante una fuente/proceso permitido y respetar sus políticas.
+
 ## Procedimiento de levantamiento
 
 ### A. Identificar la geometría base
@@ -111,6 +135,7 @@ El sector puede convertirse en fixture de red vial cuando:
 
 - No se ha creado una red real de Palermo.
 - No se han medido calles ni carriles.
+- Las fuentes BA Data identificadas son contemporáneas, no históricas.
 - No se ha confirmado una fuente abierta histórica con cobertura suficiente para este sector.
 - El fixture sintético existente sigue siendo exclusivamente de pruebas.
 - La integración con Unreal y las pruebas de conducción quedan pendientes hasta disponer del motor y equipo.
