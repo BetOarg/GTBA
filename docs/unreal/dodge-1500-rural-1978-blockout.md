@@ -34,7 +34,7 @@ python -m pip install trimesh
 python scripts/generate_dodge_1500_rural_1978.py
 ```
 
-Salida: `Assets/Vehicles/CAR-013_Dodge_1500_M18_Rural_1978_Blockout.glb`.
+Salida: `Build/3D/Vehicles/CAR-013_Dodge_1500_M18_Rural_1978_Blockout.glb (directorio ignorado por Git)`.
 
 El generador crea 58 componentes independientes. Validación local: GLB reabierto con trimesh, 58 mallas, 740 vértices, bounds finitos; dimensiones visuales aproximadas **4.275 × 1.800 × 1.330 m** (incluye elementos exteriores; no deben confundirse con las cotas nominales de carrocería). El ZIP del lote pasó la prueba de integridad.
 
