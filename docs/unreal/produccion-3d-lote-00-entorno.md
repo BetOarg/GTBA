@@ -82,3 +82,10 @@ Los binarios generados son locales y no se incorporan al repositorio automática
 
 Cuando el lote 00 esté generado y revisado en Blender, el siguiente activo será un **proxy vehicular de escala** para comprobar dimensiones relativas y cámara. El Ford Falcon 1978 de producción solo pasa a modelado histórico cuando se disponga de referencias frontal, lateral, trasera y tres cuartos con variante identificada y derechos compatibles. No se sustituirá esa evidencia por un modelo genérico presentado como Falcon.
 
+
+
+## Resultado de generación — paquete GLB de blockout
+
+Se generó fuera del repositorio un paquete de previsualización con diez GLB low-poly y un manifiesto CSV. Los diez GLB se reabrieron con un lector glTF, se comprobó que contienen geometría y que sus bounds son finitos; el ZIP pasó la prueba de integridad. La geometría se generó con primitivas programáticas para poder entregar modelos 3D de inmediato.
+
+**Importante:** estos GLB son un primer blockout geométrico, no un archivo maestro Blender editable. No tienen colisiones dedicadas, LODs, UVs de producción ni integración Unreal verificada. El script Blender del repositorio sigue siendo el camino para generar el archivo maestro `.blend` y repetir las exportaciones desde Blender. El paquete de previsualización no está versionado en GitHub; se entrega como archivo descargable en la conversación.
