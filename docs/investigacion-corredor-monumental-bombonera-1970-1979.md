@@ -240,3 +240,42 @@ La página oficial del Archivo Histórico Documental Fotográfico “Alberto Aqu
 Fuentes:
 - [GCBA — descripción del Archivo Alberto Aquilino López](https://buenosaires.gob.ar/movilidad-e-infraestructura/planeamiento-urbano/archivo-historico-documental-fotografico-alberto-0).
 - [GCBA — Consultas externas y condiciones de uso](https://buenosaires.gob.ar/movilidad-e-infraestructura/planeamiento-urbano/consultas).
+
+
+## 9. Nuevos índices de imágenes y fuentes para inspección — diciembre de 2026
+
+### 9.1 Archivo Buenos Aires / FADU-UBA: álbum georreferenciado
+
+La Cátedra Lombardi de Morfología, FADU-UBA, publica un “Álbum de imágenes históricas” que asocia fotografías y registros pictóricos de Buenos Aires con su posición en un mapa georreferenciado. La página enlaza, entre otras, la Colección Witcomb del AGN, un mapa de esa colección, Atlas/Archivo, AID FADU-UBA, Histarmar y Biblioteca Nacional. Es un índice de descubrimiento y una ayuda para localizar vistas, no una base de datos con licencia abierta para videojuegos: el propio proyecto declara uso sin fines de lucro para formación e investigación y pide contactar a sus responsables ante cuestiones de propiedad intelectual.
+
+**Decisión GTBA:** usar el índice para localizar la fuente primaria, autor, fecha y ficha de cada imagen. No descargar en lote, copiar el mapa georreferenciado ni importar sus imágenes al proyecto. Antes de reutilizar cualquier imagen, revisar derechos en la institución de origen y solicitar autorización comercial/adaptación cuando corresponda.
+
+Fuente: [Archivo Buenos Aires — Álbum de imágenes históricas](https://sites.google.com/view/ba-imagenes-historicas/inicio).
+
+### 9.2 Archivo IIAC — serie Daniel Merle: nuevas pistas específicas
+
+La descripción archivística de la serie de Daniel Merle cubre la década de 1970–2004, 268 sobres de negativos/positivos en 35 mm y 6×6 cm, con acceso digital. El inventario visible lista 75 resultados e incluye títulos útiles para el corredor, como “Retiro”, “Retiro, Constitución”, “Transporte colectivo”, “Puerto desde La Nación”, “Imágenes aéreas del puerto desde la vuelta de Rocha”, “Zona portuaria (vista aérea desde La Nación)”, “Descartes. Costanera Sur y Norte”, “Palermo/San Telmo” y “Gente tomando sol en Plaza Francia”.
+
+**Límite importante:** la fecha general de la serie no asigna automáticamente 1970–1979 a cada título. No dar por probada la fecha, ubicación exacta ni contenido de una toma hasta abrir su ficha individual y confirmar metadatos. La custodia digital no transfiere derechos de autor; el Archivo IIAC indica que el autor conserva los derechos bajo Ley 11.723 y que se debe gestionar permiso por archivoiiac@untref.edu.ar.
+
+Fuente: [Archivo IIAC — Serie 06, fotografías de personas y lugares en Buenos Aires](https://archivoiiac.untref.edu.ar/index.php/fotografias-de-personas-y-lugares-en-la-ciudad-de-buenos-aires-callejeras).
+
+### 9.3 DiFilm BG-0214 — Retiro y corredor urbano, 16-02-1973
+
+El catálogo de DiFilm identifica el registro BG-0214, fechado el 16 de febrero de 1973. La descripción incluye tomas aéreas y de calle de Retiro (estación terminal, Plaza Britania/Torre de los Ingleses y entorno), avenida Huergo, Kavanagh, Facultad de Derecho, Palermo, Planetario, lagos, Libertador, Figueroa Alcorta, Plaza de Mayo, Diagonal Norte, Obelisco, Congreso y Florida peatonal. La amplitud temática lo vuelve un índice de observación para varios sectores del corredor.
+
+**Uso:** consulta de continuidad visual y de hitos en 1973; no es una fuente métrica ni una licencia de reutilización. No extraer fotogramas ni usar el material como textura sin autorización expresa de DiFilm.
+
+Fuente: [DiFilm BG-0214 — Terminal de Retiro / City Porteña 1973](https://www.youtube.com/watch?v=yjEzH9Do5kI).
+
+### 9.4 DiFilm B-08102 — fachadas y conventillos de La Boca, 1973
+
+El catálogo describe primeros planos de viviendas de La Boca con rejas, mayólicas, esculturas, fachada de chapa de un conventillo y patios; el mismo registro menciona elementos de los Bosques de Palermo. Es útil para crear una lista de detalles a verificar en La Boca y Palermo, pero la descripción no identifica cada inmueble ni prueba que todos los elementos pertenezcan a la misma localización.
+
+**Uso:** referencia visual de consulta; no copiar fachadas ni props a partir del texto del catálogo. Verificar edificios y derechos antes de diseñar assets específicos.
+
+Fuente: [DiFilm B-08102 — fachadas y conventillo de La Boca, 1973](https://www.youtube.com/watch?v=V8Wbrnvuti0).
+
+### 9.5 Próxima extracción archivística
+
+La siguiente tarea no es dibujar calles, sino abrir fichas individuales de IIAC con prioridad en “Imágenes aéreas del puerto desde la vuelta de Rocha”, “Retiro”, “Retiro, Constitución”, “Palermo/San Telmo” y “Descartes. Costanera Sur y Norte”. Para cada ficha se debe capturar únicamente metadato: código, fecha exacta, descripción, autor, localización, acceso y derechos. Si no hay fecha exacta o ubicación comprobable, queda como pista de archivo, no como evidencia de escena. Después se contrastarán las fichas con las anclas de la matriz GCP de la sección 7.
