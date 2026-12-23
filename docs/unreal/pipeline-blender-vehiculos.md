@@ -1,135 +1,156 @@
 # Pipeline Blender → Unreal para vehículos de GTBA
 
-**Estado:** especificación de producción. Los modelos 3D todavía no están construidos.
+**Estado:** especificación de producción. Los modelos de producción de la primera tanda todavía no están construidos.
 
 ## 1. Objetivo
 
-Crear vehículos originales en Blender, editables y optimizados para Unreal Engine 5. El mismo modelo base podrá generar variantes visuales, pero las diferencias de carrocería, parrilla, ópticas, paragolpes, ruedas e interiores deben conservarse por versión histórica.
+Crear vehículos originales en Blender, editables y optimizados para Unreal Engine 5. Cada vehículo tendrá un **maestro histórico detallado** y, a partir de este, exportaciones optimizadas para el juego. Las diferencias de carrocería, parrilla, ópticas, paragolpes, ruedas e interiores deben conservarse por versión histórica.
 
-## 2. Orden de producción
+El estándar completo está en [estandar-produccion-vehiculos-3d.md](estandar-produccion-vehiculos-3d.md).
 
-1. Ford Falcon sedán: vehículo del jugador.
-2. Peugeot 504: taxi y tráfico; compartir geometría base solo si la variante documentada coincide.
-3. Fiat 128: tráfico.
-4. Chevrolet Chevy: tráfico.
-5. Mercedes-Benz LO 1114: colectivo completo con carrocería porteña documentada.
-6. Elementos de entorno y vehículos adicionales.
+## 2. Orden de producción acordado
 
-No iniciar todos los vehículos simultáneamente. Cerrar el pipeline con el Falcon antes de multiplicar activos.
+Primera tanda de automóviles emblemáticos:
 
-## 3. Unidades y ejes
+1. Chevrolet Chevy Coupé Serie 2 Opus 78 — CAR-006.
+2. Dodge GTX Coupé V8 318, 1978 — CAR-010.
+3. IKA-Renault Torino TSX Coupé, 1978 — CAR-007.
+4. Ford Falcon Sprint, modelo 1973 — CAR-003.
 
-- Trabajar en Blender con unidades métricas.
+La prioridad es producir primero una unidad patrón de la Chevy y cerrar con ella el flujo de investigación, medición, modelado, materiales, exportación y QA. Los demás vehículos reutilizarán el método, no geometría incompatible.
+
+El Ford Falcon Standard CAR-001 y los proxies previos son antecedentes técnicos. No sustituyen al Falcon Sprint solicitado ni cambian el orden anterior. El Dodge 1500 no forma parte de esta primera tanda.
+
+## 3. Unidades, ejes y origen
+
+- Trabajar en Blender con unidades métricas y registrar las cotas fuente en milímetros/metros.
+- Convención local Blender: Z arriba, Y longitudinal hacia el frente, X transversal; documentar el lado izquierdo/derecho de cada componente.
+- Origen del vehículo: centro del eje trasero en el plano del suelo. Mantenerlo estable en todas las variantes de la misma plataforma.
+- Las ruedas tendrán origen/pivote individual en el centro geométrico de su eje.
 - Aplicar transformaciones antes de exportar.
-- Mantener el origen del vehículo en el centro del eje trasero o en un origen de chasis documentado; escoger uno y no cambiarlo entre variantes.
-- Definir eje longitudinal, lateral y vertical de manera consistente.
-- Exportar FBX con escala/unidades comprobadas en una escena de prueba.
-- No usar dimensiones inventadas: registrar las dimensiones de referencia y marcar como aproximadas las que no tengan fuente.
+- La conversión de ejes Blender → Unreal debe quedar fijada en un preset reproducible y comprobarse con una pieza de prueba; no corregir importaciones mediante escalas arbitrarias.
+- No usar dimensiones inventadas: registrar la fuente, variante exacta, método y margen de error. Las cotas preliminares no se consideran definitivas.
 
 ## 4. Colecciones y objetos
 
-Ejemplo de organización para un auto:
+Estructura orientativa para un automóvil:
 
 ```text
-VEH_Falcon_1978
-├── BODY
-├── CHASSIS
+VEH_CAR006_Chevy_Serie2_Opus78
+├── BODY_SHELL
+├── BODY_DOORS
+├── BODY_HOOD
+├── BODY_TRUNK
 ├── GLASS
-├── INTERIOR
-├── DASHBOARD
-├── BUMPER_FRONT
-├── BUMPER_REAR
+├── GRILLE
+├── BUMPERS
 ├── LIGHTS_FRONT
 ├── LIGHTS_REAR
-├── WHEEL_FL_FL
-├── WHEEL_FL_FR
-├── WHEEL_RL_RL
-├── WHEEL_RL_RR
-├── STEERING_WHEEL
-├── DOORS
-└── COLLISION_PROXY
+├── ENGINE_ASSEMBLY
+├── TRANSMISSION
+├── DRIVELINE
+├── SUSPENSION_FRONT
+├── SUSPENSION_REAR
+├── BRAKES
+├── EXHAUST
+├── INTERIOR
+│   ├── DASHBOARD
+│   ├── INSTRUMENTS
+│   ├── STEERING
+│   ├── SEATS_FRONT
+│   ├── SEATS_REAR
+│   ├── DOOR_CARDS
+│   └── CONTROLS
+├── WHEEL_FL
+├── WHEEL_FR
+├── WHEEL_RL
+├── WHEEL_RR
+└── COLLISION
 ```
 
-La nomenclatura final debe distinguir claramente las cuatro ruedas. No separar piezas sin motivo técnico; usar materiales y piezas independientes cuando se necesite animación, variantes o sustitución.
+La estructura concreta puede variar por vehículo. Separar piezas cuando necesiten animación, material propio, sustitución, variante o control técnico; evitar fragmentar sin motivo.
 
-## 5. Geometría y LOD
+## 5. Geometría, superficies y detalle
 
-- Silueta y proporciones correctas antes de detalles.
-- Mantener geometría limpia, normales coherentes y sin caras internas innecesarias.
-- Crear colisión simple independiente del modelo visual.
-- LOD0 para vehículo cercano; LOD1/LOD2 para distancias medias/lejos.
-- Reducir interior y detalles no visibles según distancia.
-- No modelar tornillos, textos minúsculos ni mecanismos internos que no se vean.
+- Bloquear primero envolvente, batalla, trochas, voladizos, altura, línea de cintura, techo, parabrisas y proporciones.
+- Aprobar silueta en vistas ortogonales y tres cuartos antes de añadir detalles.
+- Construir superficies de carrocería con continuidad y reflejos controlados; evitar aspecto facetado en paneles principales.
+- Modelar huecos, espesores visibles, juntas, marcos, burletes, cromados, molduras, ópticas, manijas, espejos y paragolpes según la unidad patrón.
+- Modelar el interior completo que pueda verse: butacas, plazas traseras, tablero, instrumental, volante, consola, palanca, pedales, paneles, techo y alfombras.
+- Incorporar vano motor y conjuntos mecánicos con el nivel de detalle necesario para inspección, apertura de capó y tomas cercanas.
+- No modelar tornillos o mecanismos ocultos que no aporten al uso o a una inspección prevista.
+- Mantener geometría limpia, normales coherentes, espesores razonables y sin caras internas innecesarias.
+- Las superficies no documentadas deben quedar como hipótesis de modelado, no como hechos históricos.
+
+## 6. Materiales, UV y texturas
+
+- Separar pintura, vidrio, goma, metal, cromados, plásticos, tapizados y superficies interiores.
+- Crear nombres de materiales estables y reutilizables.
+- Preparar UV sin solapamientos no intencionales; reservar atlas compartidos para componentes compatibles.
+- No hornear ni copiar fotografías protegidas como texturas.
+- No incorporar logos, emblemas o libreas reales si no se confirmó el derecho de uso. Se puede modelar la forma física sin reproducir marcas protegidas cuando sea necesario.
+- Mantener versiones de color configurables, sin presentar un color artístico como color de fábrica verificado.
+
+## 7. Piezas funcionales y preparación para juego
+
+Para cada automóvil:
+
+- Cuatro ruedas independientes con pivotes correctos.
+- Dirección en ruedas delanteras.
+- Rotación de ruedas y frenos visuales si corresponden.
+- Luces delanteras, posición, giro, freno, cola y reversa separadas.
+- Volante y pedales preparados para animación cuando la función lo requiera.
+- Puertas, capó y baúl separados si habrá interacción o inspección.
+- Sockets/puntos de referencia para cámara, audio, escape y efectos.
+- Malla visual separada de colisiones simples.
+- No simular físicamente cada pieza mecánica en tiempo real: la mecánica detallada es principalmente visual; la física de conducción se implementa con componentes simplificados en Unreal.
+
+## 8. LOD, colisiones y rendimiento
+
+- Conservar un maestro de alta calidad en Blender.
+- Derivar LOD0/LOD1/LOD2 según pruebas reales de distancia y plataforma.
+- Reducir interior y piezas no visibles en niveles lejanos.
+- Usar colisiones simples y separadas de la malla visual; no convertir el motor o el interior detallado en colisión compleja.
 - Compartir materiales y texturas donde sea razonable.
-- No usar Nanite como solución automática para vehículos; evaluar la versión y el presupuesto de GPU.
+- No usar Nanite como solución automática para vehículos; evaluar versión de Unreal, GPU y mediciones.
+- Para el equipo objetivo modesto (Ryzen 3 3200, 8 GB RAM y GPU AMD de 3 GB), priorizar mallas eficientes, materiales simples, texturas moderadas, culling y pooling. No fijar presupuestos de polígonos/FPS sin una prueba medida en el hardware real.
 
-## 6. Piezas funcionales
+## 9. Exportación e integración
 
-Para el Falcon del jugador:
-- cuatro ruedas separadas y pivotes correctos;
-- dirección en ruedas delanteras;
-- luces delanteras y traseras;
-- luces de freno;
-- reversa;
-- volante opcional animado;
-- puertas y capó solo si el gameplay lo necesita;
-- colisión de carrocería y colisiones simplificadas;
-- sockets para cámara, audio y efectos.
+- Conservar el .blend maestro editable y exportaciones identificadas por versión.
+- Exportar malla visual, colisiones y componentes móviles con nombres estables.
+- Registrar preset, escala, orientación, unidades, versión de Blender y formato.
+- Importar primero en una escena de prueba Unreal; verificar escala, ejes, pivotes, normales, materiales y jerarquía.
+- No dar por integrada una exportación hasta comprobarla en la versión real de Unreal elegida.
+- Registrar hashes de los archivos entregados y no guardar cachés ni temporales.
 
-Para tráfico NPC:
-- priorizar ruedas, luces y silueta;
-- simplificar interior;
-- evitar animaciones costosas si no son visibles.
+## 10. Control de calidad por vehículo
 
-Para el LO 1114:
-- chasis, ejes, ruedas y carrocería como componentes separados;
-- puertas, cartelera, ventanas y luces;
-- pivotes de ruedas y puerta de pasajeros;
-- interior simplificado visible desde ventanillas;
-- colisión de carrocería y colisión de ruedas separadas;
-- altura de piso, batalla y voladizos documentados cuando haya fuentes.
+- [ ] Variante histórica y unidad patrón identificadas.
+- [ ] Referencias frontal, trasera, ambos laterales, 3/4, interior y vano motor.
+- [ ] Procedencia, fecha, derechos y licencias documentados.
+- [ ] Dimensiones principales cotejadas y método registrado.
+- [ ] Blockout aprobado en vistas ortogonales.
+- [ ] Silueta y paneles exteriores revisados.
+- [ ] Interior y tablero modelados.
+- [ ] Motor y conjuntos mecánicos visibles modelados.
+- [ ] Materiales y UV revisados.
+- [ ] Piezas móviles y pivotes comprobados.
+- [ ] Colisiones simples independientes.
+- [ ] LOD generados y revisados.
+- [ ] Exportación de prueba reabierta correctamente.
+- [ ] Importación Unreal y escala comprobadas.
+- [ ] Rendimiento medido en el hardware objetivo o perfil representativo.
+- [ ] Estado del catálogo actualizado con evidencia real.
 
-## 7. Materiales y texturas
+## 11. Estados de producción
 
-- Pinturas de carrocería separadas de vidrio, goma, metal y cromados.
-- Evitar reflectividad excesiva; reproducir materiales de la época con moderación.
-- Usar texturas empaquetadas cuando convenga.
-- Mantener atlas compartidos para variantes compatibles.
-- No incluir marcas, logotipos, insignias o libreas reales si no se ha comprobado el derecho de uso.
-- Para empresas de colectivo, usar diseños ficticios de inspiración histórica si no hay permiso/documentación suficiente; identificarlos como recreación.
+Usar estados separados y verificables: `research`, `reference_ready`, `dimensions_ready`, `blockout`, `modeling`, `source_complete`, `exported`, `unreal_imported`, `qa_passed`. No adelantar un estado por tener solo documentación o un proxy.
 
-## 8. Exportación
-
-- Exportar cada activo o conjunto de piezas con preset documentado.
-- Incluir malla visual y colisión por separado.
-- Verificar escala, orientación, pivotes, nombres y materiales en una escena de importación.
-- No aplicar cambios de escala después de importar sin actualizar documentación.
-- Conservar el .blend fuente y el archivo exportado con hashes en el registro de activos.
-- La licencia del modelo propio debe quedar clara; las referencias fotográficas no se incorporan como texturas sin permiso.
-
-## 9. Control de calidad por activo
-
-- [ ] Ficha histórica y variante exacta.
-- [ ] Referencias frontal, trasera, lateral y tres cuartos.
-- [ ] Dimensiones o proporciones justificadas.
-- [ ] Licencia y procedencia registradas.
-- [ ] Archivo Blender editable.
-- [ ] Transformaciones aplicadas.
-- [ ] Pivotes y ruedas revisados.
-- [ ] Colisiones simples.
-- [ ] Materiales nombrados.
-- [ ] Exportación de prueba.
-- [ ] Importación Unreal y escala comprobada.
-- [ ] LOD y rendimiento revisados.
-- [ ] Estado actualizado en `Assets/Vehicles/catalog.csv`.
-
-## 10. Fuentes y licencias
+## 12. Fuentes y licencias
 
 Los documentos y fotografías de referencia sirven para investigación; no se copian a modelos, texturas ni materiales sin autorización. Priorizar modelado propio y referencias con licencias compatibles con el uso final.
 
+## 13. Producción de entorno — lote 00
 
-## 11. Producción de entorno — lote 00
-
-El primer lote procedural de entorno está especificado en [produccion-3d-lote-00-entorno.md](produccion-3d-lote-00-entorno.md). El generador `scripts/generate_environment_blockout_blender.py` crea diez módulos genéricos, guarda un archivo maestro Blender y exporta un GLB por módulo.
-
-Este lote valida el flujo de geometría modular; no es un levantamiento histórico. Las dimensiones son placeholders de diseño, y los modelos de semáforo, lámpara, árbol y refugio no se presentan como diseños porteños de 1978. La ejecución requiere Blender 3.6+ y debe verificarse en la máquina local. La importación Unreal y las colisiones siguen pendientes.
+El primer lote procedural de entorno está especificado en [produccion-3d-lote-00-entorno.md](produccion-3d-lote-00-entorno.md). El generador crea módulos genéricos para validar el flujo; no son un levantamiento histórico. Sus dimensiones son placeholders y la ejecución/importación deben verificarse localmente.
