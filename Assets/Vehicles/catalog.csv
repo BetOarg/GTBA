@@ -1,5 +1,5 @@
 asset_id,category,base_model,variant_or_configuration,1978_presence,role,priority,production_status,evidence_status,notes
-CAR-001,car,Ford Falcon,sedan,contemporary,player_and_traffic,P0,proxy_generated,ARTISTICO,First player vehicle candidate Generic scale proxy GLB generated; not a historical vehicle model; dimensions are placeholders.
+CAR-001,car,Ford Falcon,sedan,contemporary,player_and_traffic,P0,concept_generated,APPROXIMATED,First player vehicle candidate Generic scale proxy GLB generated; not a historical vehicle model; dimensions are placeholders. 1978 Standard low-poly concept GLB generated from documented envelope and trim cues; exact surfaces remain artistic.
 CAR-002,car,Ford Falcon,Rural,contemporary,traffic_and_utility,P2,backlog,needs_variant_validation,Separate body variant
 CAR-003,car,Ford Falcon,Sprint,contemporary,traffic_and_sport,P2,backlog,needs_variant_validation,Year-specific trim
 CAR-004,car,Chevrolet 400,sedan,veteran_survivor,traffic_and_taxi,P2,backlog,needs_1978_evidence,Do not imply new in 1978
