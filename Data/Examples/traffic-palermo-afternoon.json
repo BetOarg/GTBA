@@ -1,0 +1,16 @@
+{
+  "schema_version": "1.0",
+  "profile_id": "palermo-afternoon-prototype",
+  "sector_id": "palermo-libertador-pilot",
+  "time_band": "afternoon",
+  "weight_basis": "artistic_tuning",
+  "evidence_status": "unverified",
+  "vehicles": [
+    { "asset_id": "CAR-001", "weight": 0.35, "role": "vehículo jugador y referencia visual" },
+    { "asset_id": "CAR-005", "weight": 0.25, "role": "tráfico cercano; Chevy sedán" },
+    { "asset_id": "TAX-002", "weight": 0.25, "role": "taxi Peugeot 504; configuración histórica pendiente" },
+    { "asset_id": "CAR-016", "weight": 0.15, "role": "Fiat 128 Europa; variante desde 1978 pendiente de evidencia" }
+  ],
+  "notes": "Pesos ficticios de prueba para comprobar el contrato y poblar un prototipo. No representan porcentajes históricos ni composición censal de Buenos Aires.",
+  "methodology": "Distribución provisional elegida exclusivamente para validar el pipeline de datos y asegurar variedad mínima en el vertical slice."
+}
