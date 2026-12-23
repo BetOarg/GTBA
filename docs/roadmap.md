@@ -107,8 +107,8 @@ Los estados iniciales son **PENDIENTE**. No hay funcionalidades de juego impleme
 - [x] Definir diez módulos de blockout de entorno.
 - [x] Incorporar generador procedural Blender y convención de exportación GLB.
 - [x] Registrar los diez activos como SCRIPT_READY, sin afirmar que estén generados.
-- [ ] Ejecutar Blender y generar el archivo maestro y diez GLB.
-- [ ] Revisar geometría, escala, pivotes y manifiesto.
+- [x] Generar diez GLB de blockout geométrico y validar estructura/ZIP.
+- [ ] Ejecutar Blender y generar archivo maestro .blend; revisar pivotes y escena editable.
 - [ ] Importar los módulos a Unreal y verificar colisiones/rendimiento.
 - [ ] Aprobar referencias históricas antes de sustituir placeholders por modelos de época.
 
@@ -129,3 +129,9 @@ Los estados iniciales son **PENDIENTE**. No hay funcionalidades de juego impleme
 ## Criterio de avance
 
 No pasar una fase a VERDE por documentación escrita. Exigir artefacto, prueba reproducible y evidencia.
+
+### Producción 3D — lote 01: vehículos proxy
+- [x] Generar proxy genérico de sedán y colectivo en GLB.
+- [x] Reabrir los dos GLB, verificar geometría, bounds y manifiesto.
+- [ ] Importar en Unreal y comprobar escala, ejes, cámara y colisiones.
+- [ ] Reemplazar proxies por modelos históricos solo con referencias, cotas y licencias verificadas.
