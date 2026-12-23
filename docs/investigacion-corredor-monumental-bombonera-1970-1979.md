@@ -168,7 +168,7 @@ Estas fuentes se agregaron al registro histórico y a la cronología de estadios
 - El catálogo municipal “La Boca según Quinquela” reproduce una fotografía identificada como **La Boca 1971**, de Michel Marcu, con barcos amarrados y calle portuaria. Se incorpora como referencia visual fechada para BOC-00; el permiso de reproducción no está establecido y no se usa para medir anchos ni alineaciones. [Catálogo municipal, página 8](https://buenosaires.gob.ar/sites/default/files/media/document/2016/07/20/48eaa6637d22daaf2eaed6c80f38007946303d06.pdf#page=8).
 
 
-## 7. Matriz de puntos de control geográfico — versión 1
+## 8. Matriz de puntos de control geográfico — versión 1
 
 **Propósito:** organizar referencias espaciales estables para reconstruir un corredor continuo en Unreal Engine. Esta matriz no contiene coordenadas, no define una ruta de conducción y no autoriza a calcar cartografía o fotografías protegidas. Los puntos son anclas de identificación visual; su posición métrica se incorporará solo después de obtener una fuente con escala/CRS o un procedimiento de georreferenciación reproducible.
 
@@ -229,7 +229,7 @@ Estas fuentes se agregaron al registro histórico y a la cronología de estadios
 - [GCBA — Archivo fotográfico](https://buenosaires.gob.ar/gcaba_historico/jefaturadegabinete/desarrollo-urbano/archivo-fotografico).
 
 
-## 8. Acceso al Archivo Histórico Fotográfico GCBA
+## 9. Acceso al Archivo Histórico Fotográfico GCBA
 
 La página oficial del Archivo Histórico Documental Fotográfico “Alberto Aquilino López” informa que conserva 35.820 negativos y que el acervo incluye obras viales, puentes, edificios, proyectos y transformaciones urbanas. Para consultas externas, el GCBA indica que se pueden solicitar copias digitales mediante TAD; la solicitud debe especificar el uso previsto, el tema y datos que faciliten la búsqueda. El Archivo responde mediante el expediente iniciado. La página consultada no publica una garantía de gratuidad ni una licencia general de reutilización: pedir por escrito condiciones, costos, atribución y permiso para un videojuego distribuido.
 
@@ -242,7 +242,7 @@ Fuentes:
 - [GCBA — Consultas externas y condiciones de uso](https://buenosaires.gob.ar/movilidad-e-infraestructura/planeamiento-urbano/consultas).
 
 
-## 9. Nuevos índices de imágenes y fuentes para inspección — diciembre de 2026
+## 10. Nuevos índices de imágenes y fuentes para inspección — diciembre de 2026
 
 ### 9.1 Archivo Buenos Aires / FADU-UBA: álbum georreferenciado
 
@@ -278,4 +278,4 @@ Fuente: [DiFilm B-08102 — fachadas y conventillo de La Boca, 1973](https://www
 
 ### 9.5 Próxima extracción archivística
 
-La siguiente tarea no es dibujar calles, sino abrir fichas individuales de IIAC con prioridad en “Imágenes aéreas del puerto desde la vuelta de Rocha”, “Retiro”, “Retiro, Constitución”, “Palermo/San Telmo” y “Descartes. Costanera Sur y Norte”. Para cada ficha se debe capturar únicamente metadato: código, fecha exacta, descripción, autor, localización, acceso y derechos. Si no hay fecha exacta o ubicación comprobable, queda como pista de archivo, no como evidencia de escena. Después se contrastarán las fichas con las anclas de la matriz GCP de la sección 7.
+La siguiente tarea no es dibujar calles, sino abrir fichas individuales de IIAC con prioridad en “Imágenes aéreas del puerto desde la vuelta de Rocha”, “Retiro”, “Retiro, Constitución”, “Palermo/San Telmo” y “Descartes. Costanera Sur y Norte”. Para cada ficha se debe capturar únicamente metadato: código, fecha exacta, descripción, autor, localización, acceso y derechos. Si no hay fecha exacta o ubicación comprobable, queda como pista de archivo, no como evidencia de escena. Después se contrastarán las fichas con las anclas de la matriz GCP de la sección 8.
