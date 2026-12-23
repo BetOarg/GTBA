@@ -21,6 +21,8 @@ REQUIRED_FILES = [
     "docs/investigacion-vehiculos-emergencia.md",
     "docs/unreal/perfiles-configurables-vehiculos-trafico.md",
     "docs/unreal/contrato-red-vial-carriles.md",
+    "docs/unreal/levantamiento-red-vial-palermo.md",
+    "Data/Templates/palermo-lane-survey.csv",
     "Data/Schemas/vehicle-profile.schema.json",
     "Data/Schemas/traffic-profile.schema.json",
     "Data/Schemas/lane-network.schema.json",
@@ -55,7 +57,7 @@ if missing:
     sys.exit(1)
 
 readme = (ROOT / "README.md").read_text(encoding="utf-8")
-if "no se declara construido ni compilable un proyecto Unreal Engine" not in readme:
+if "no existe un proyecto Unreal .uproject" not in readme:
     print("ROJO: README debe distinguir la fundación documental de un proyecto Unreal compilable.")
     sys.exit(1)
 
