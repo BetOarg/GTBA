@@ -7,7 +7,7 @@ El proyecto busca reconstruir una ciudad históricamente documentada y jugable, 
 ## Dirección del proyecto
 
 - **Escenario:** Buenos Aires, Argentina, alrededor de 1978.
-- **Eje geográfico:** desde San Telmo hacia el norte, conectando el centro con el corredor de Avenida del Libertador hasta Núñez.
+- **Eje geográfico:** mundo urbano continuo entre el Estadio Monumental (Belgrano/Bajo Belgrano, límite con Núñez) y La Bombonera, incluyendo Caminito y Vuelta de Rocha; conecta Belgrano, Palermo, Costanera Norte, Recoleta, Retiro, Centro y San Telmo.
 - **Zonas destacadas:** San Telmo, Microcentro, Retiro, Recoleta, Palermo, Bosques de Palermo, lagos, Rosedal, Costanera Norte, Belgrano y Núñez.
 - **Motor elegido:** Unreal Engine 5.
 - **Herramientas de creación:** Blender y herramientas GIS.
@@ -78,6 +78,8 @@ Las capas descargadas son contemporáneas y sirven como referencia espacial, no 
 - [Blockout Palermo/Libertador](docs/unreal/blockout-palermo-libertador.md)
 - [Investigación y fuentes históricas](docs/investigacion-historica.md)
 - [Investigación cartográfica y aerofotográfica de 1978](docs/investigacion-cartografica-1978.md)
+- [Investigación del corredor Monumental–Bombonera (1970–1979)](docs/investigacion-corredor-monumental-bombonera-1970-1979.md)
+- [Atlas histórico de estadios y entornos (1970–1979)](docs/unreal/atlas-historico-estadios-1970-1979.md)
 - [Hallazgos adicionales de fuentes históricas (diciembre de 2026)](docs/hallazgos-fuentes-historicas-dic-2026.md)
 - [Fuentes visuales históricas 1970–1978 y descarga local](docs/fuentes-visuales-historicas-1978.md)
 - [Catálogo CSV de referencias visuales](GIS/Sources/historical-reference-images.csv)
