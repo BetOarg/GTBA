@@ -1,6 +1,6 @@
 # Carrocerías de colectivos — Biblioteca GTBA
 
-**Registros actuales:** 23. Fuente de verdad: [catálogo maestro](../../catalog.csv).
+**Registros actuales:** 23. Fuente de verdad: [catálogo maestro](../../../catalog.csv).
 
 | ID | Modelo | Variante/configuración | Prioridad | Estado | Evidencia |
 |---|---|---|---|---|---|

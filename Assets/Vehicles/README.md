@@ -4,14 +4,16 @@ Biblioteca central de modelos históricos del proyecto. El catálogo maestro sig
 
 ## Familias
 
-- [Automóviles](Library/Cars/README.md) — 60 registros
+- [Automóviles](Library/Cars/README.md) — 105 registros
 - [Taxis y configuraciones de servicio](Library/Taxis/README.md) — 7 registros
-- [Chasis de colectivos](Library/Buses/Chassis/README.md) — 5 registros
-- [Carrocerías de colectivos](Library/Buses/Bodies/README.md) — 7 registros
-- [Camiones](Library/Trucks/README.md) — 18 registros
-- [Pick-ups](Library/Utility/Pickups/README.md) — 9 registros
-- [Utilitarios](Library/Utility/Specialized/README.md) — 6 registros
+- [Chasis de colectivos](Library/Buses/Chassis/README.md) — 15 registros
+- [Carrocerías de colectivos](Library/Buses/Bodies/README.md) — 23 registros
+- [Camiones](Library/Trucks/README.md) — 28 registros
+- [Pick-ups](Library/Utility/Pickups/README.md) — 13 registros
+- [Utilitarios](Library/Utility/Specialized/README.md) — 18 registros
 - [Emergencias](Library/Emergency/README.md) — 6 registros
+- [Motocicletas, motonetas y ciclomotores](Library/Motorcycles/README.md) — 20 registros
+- [Tractores y maquinaria agrícola](Library/Agricultural/README.md) — 2 registros
 
 ## Archivos por vehículo
 

@@ -1,6 +1,6 @@
 # Automóviles — Biblioteca GTBA
 
-**Registros actuales:** 94. Fuente de verdad: [catálogo maestro](../../catalog.csv).
+**Registros actuales:** 105. Fuente de verdad: [catálogo maestro](../../catalog.csv).
 
 | ID | Modelo | Variante/configuración | Prioridad | Estado | Evidencia |
 |---|---|---|---|---|---|
@@ -10,13 +10,13 @@
 | CAR-004 | Chevrolet 400 | sedan | P2 | `backlog` | `needs_1978_evidence` |
 | CAR-005 | Chevrolet Chevy | sedan | P1 | `backlog` | `needs_variant_validation` |
 | CAR-006 | Chevrolet Chevy | Coupé Serie 2 Opus 78 | P1 | `research` | `1978_variant_documented_local_frequency_pending` |
-| CAR-007 | IKA-Renault Torino | TSX coupé 1978 | P1 | `research` | `1978_variant_documented_local_frequency_pending` |
+| CAR-007 | IKA-Renault Torino | TSX coupé 1978 | P1 | `research` | `1978_series_visual_and_frequency_pending` |
 | CAR-008 | Dodge Polara | sedan | P2 | `backlog` | `needs_variant_validation` |
 | CAR-009 | Dodge Coronado | sedan | P2 | `backlog` | `needs_variant_validation` |
 | CAR-010 | Dodge GTX | Coupé V8 318 1978 | P1 | `research` | `1978_variant_documented_local_frequency_pending` |
 | CAR-011 | Dodge RT | Coupe | P2 | `backlog` | `needs_variant_validation` |
 | CAR-012 | Dodge 1500 | sedan_1978_redesign | P1 | `backlog` | `needs_1978_variant_confirmation` |
-| CAR-013 | Dodge 1500 | Rural | P1 | `backlog` | `1978_period_test_confirmed_local_frequency_pending` |
+| CAR-013 | Dodge 1500 | Rural | P1 | `research` | `1978_period_test_confirmed_local_frequency_pending` |
 | CAR-014 | Fiat 600 | E_R_S_by_year | P2 | `backlog` | `needs_variant_validation` |
 | CAR-015 | Fiat 128 | first_series | P1 | `backlog` | `needs_variant_validation` |
 | CAR-016 | Fiat 128 | Europa | P1 | `backlog` | `needs_1978_variant_confirmation` |
@@ -24,13 +24,13 @@
 | CAR-018 | Fiat 1500 | sedan | P2 | `backlog` | `needs_1978_evidence` |
 | CAR-019 | Fiat 1600 | sedan | P2 | `backlog` | `needs_1978_evidence` |
 | CAR-020 | Fiat 125 | sedan | P2 | `backlog` | `needs_variant_validation` |
-| CAR-021 | Fiat 1100 | sedan | P3 | `backlog` | `needs_1978_evidence` |
+| CAR-021 | Fiat 1100 | sedan | P3 | `research` | `local_production_23152_units_1960_1963_1978_presence_pending` |
 | CAR-022 | Renault 12 | sedan | P1 | `backlog` | `needs_variant_validation` |
 | CAR-023 | Renault 4 | 4L_or_4S | P2 | `backlog` | `needs_variant_validation` |
 | CAR-024 | Renault 6 | sedan | P3 | `backlog` | `needs_1978_evidence` |
 | CAR-025 | Peugeot 404 | sedan | P1 | `backlog` | `needs_variant_validation` |
 | CAR-026 | Peugeot 504 | sedan | P1 | `backlog` | `needs_variant_validation` |
-| CAR-027 | Peugeot 403 | sedan | P3 | `backlog` | `needs_1978_evidence` |
+| CAR-027 | Peugeot 403 | sedan | P3 | `research` | `assembly_1958_local_manufacture_1960_to_1965_1978_presence_pending` |
 | CAR-028 | Citroen 2CV | sedan | P2 | `backlog` | `needs_variant_validation` |
 | CAR-029 | Citroen 3CV | sedan | P2 | `backlog` | `needs_variant_validation` |
 | CAR-030 | Citroen Ami 8 | sedan | P3 | `backlog` | `needs_1978_evidence` |
@@ -42,7 +42,7 @@
 | CAR-036 | Fiat 133 | sedan | P2 | `backlog` | `needs_variant_validation` |
 | CAR-037 | SIAM Di Tella 1500 | sedan | P3 | `backlog` | `needs_1978_evidence` |
 | CAR-038 | SIAM Argenta | sedan | P3 | `backlog` | `needs_1978_evidence` |
-| CAR-039 | Peugeot 504 | TN_1978 | P1 | `backlog` | `1978_period_test_confirmed_local_frequency_pending` |
+| CAR-039 | Peugeot 504 | TN_1978 | P1 | `research` | `1978_period_test_confirmed_local_frequency_pending` |
 | CAR-040 | IKA Torino | 380 W Coupé 1966–1970 | P1 | `research` | `model_documented_1978_survival_pending` |
 | CAR-041 | Kaiser Carabela | sedan_1958_1961 | P3 | `backlog` | `needs_1978_survival_evidence` |
 | CAR-042 | Kaiser Bergantin | sedan_1960_1962 | P3 | `backlog` | `needs_1978_survival_evidence` |
@@ -57,12 +57,12 @@
 | CAR-051 | IKA Torino | GS 200 Coupé 1973 | P3 | `backlog` | `needs_1978_survival_evidence` |
 | CAR-052 | IKA Torino | TS Coupé 1970–1977 | P2 | `backlog` | `needs_1978_survival_evidence` |
 | CAR-053 | IKA Torino | L sedán 1966–1970 | P3 | `backlog` | `needs_1978_survival_evidence` |
-| CAR-054 | IKA-Renault Torino | Grand Routier sedán 1978–1981 | P3 | `backlog` | `needs_year_specific_visual_validation` |
+| CAR-054 | IKA-Renault Torino | Grand Routier sedán 1978–1981 | P3 | `research` | `late_1978_visual_and_unit_confirmation_pending` |
 | CAR-055 | IKA Renault Gordini | TC_competition_1966 | PX | `backlog` | `needs_racing_reference_validation` |
 | CAR-056 | IKA Torino | 380W_Nurburgring_competition_1969 | PX | `backlog` | `needs_racing_reference_validation` |
 | CAR-057 | Renault 850 | sedán 1967–1970 | P3 | `backlog` | `needs_1978_survival_evidence` |
 | CAR-058 | IKA Torino | S / Flotillero sedán 1970–1974 | P3 | `backlog` | `needs_1978_survival_evidence` |
-| CAR-059 | IKA-Renault Torino | SE sedán 1974–1978 | P2 | `backlog` | `needs_1978_variant_confirmation` |
+| CAR-059 | IKA-Renault Torino | SE sedán 1974–1978 | P2 | `research` | `1978_exact_trim_and_unit_confirmation_pending` |
 | CAR-060 | Renault Torino | ZX Coupé 1979–1981 | P3 | `backlog` | `not_present_in_1978` |
 
 | CAR-061 | IAME Institec | sedán 1952–1955 | P3 | `research` | `local_series_documented` |
@@ -99,6 +99,17 @@
 | CAR-092 | CIDASA Morris Traveller | rural 1966–1967 | P3 | `research` | `production_documented` |
 | CAR-093 | CIDASA Riley Pick-up | utilitario 1966–1967 | P3 | `research` | `production_documented` |
 | CAR-094 | Auto Union 1000 Fissore Spyder | deportivo abierto, producción pendiente | P3 | `research` | `production_scope_pending` |
+| CAR-095 | Fiat 1500 | coupé Vignale 1966–1970 | P2 | `research` | `model_identity_and_period_production_documented_1978_presence_pending` |
+| CAR-096 | Fiat 1600 Sport | coupé fastback 1970–1972 | P1 | `research` | `Argentine_fastback_development_documented_local_1978_presence_pending` |
+| CAR-097 | Fiat 125 Sport | coupé fastback 1972–1978 | P1 | `research` | `Argentine_only_coupe_nearly_10000_produced_through_1978` |
+| CAR-098 | Fiat 800 Coupe | coupé 1965–1970 | P2 | `research` | `model_family_documented_1978_presence_pending` |
+| CAR-099 | Fiat 800 Spider | spider 1965–1970 | P2 | `research` | `model_family_documented_1978_presence_pending` |
+| CAR-100 | Fiat 770 Coupe | coupé 1965–1970 | P3 | `research` | `grouped_factory_production_770_800_coupe_spider_7807_units` |
+| CAR-101 | Fiat 770 Spider | spider 1965–1970 | P3 | `research` | `grouped_factory_production_770_800_coupe_spider_7807_units` |
+| CAR-102 | Ford Taunus Coupe GT | coupé fastback, desde 1975 | P1 | `research` | `local_coupe_production_documented_1978_series_pending` |
+| CAR-103 | Dodge Polara Coupe | coupé, desde 1970 | P2 | `research` | `local_coupe_variant_documented_1978_survival_pending` |
+| CAR-104 | Chevrolet 400 Super Sport | sedán deportivo 1968–1969 | P2 | `research` | `variant_documented_1978_survival_pending` |
+| CAR-105 | Chevrolet 400 Rally Sport | sedán deportivo 1969–1972 | P3 | `research` | `variant_documented_1978_survival_pending` |
 
 ## Inventario histórico nacional
 
@@ -164,6 +175,6 @@ Fuentes iniciales: [Autohistoria — IKA](https://autohistoria.com.ar/marcas-de-
 
 ## Investigación de la familia IKA
 
-- [Matriz histórica y guía de referencias IKA / IKA-Renault](../../../docs/investigacion-vehiculos-ika.md)
+- [Matriz histórica y guía de referencias IKA / IKA-Renault](../../../../docs/investigacion-vehiculos-ika.md)
 
 La matriz separa generaciones, carrocerías y variantes mecánicas; no implica que todos los vehículos estuvieran en circulación habitual en Buenos Aires en 1978. Las variantes de competición y posteriores a 1978 quedan fuera del tráfico ordinario del escenario.

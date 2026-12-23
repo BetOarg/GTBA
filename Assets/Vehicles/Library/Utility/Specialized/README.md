@@ -1,6 +1,6 @@
 # Utilitarios — Biblioteca GTBA
 
-**Registros actuales:** 7. Fuente de verdad: [catálogo maestro](../../catalog.csv).
+**Registros actuales:** 18. Fuente de verdad: [catálogo maestro](../../../catalog.csv).
 
 | ID | Modelo | Variante/configuración | Prioridad | Estado | Evidencia |
 |---|---|---|---|---|---|
@@ -10,6 +10,17 @@
 | UTL-009 | Citroen 3CV AK | AK400_cargo_van | P2 | `backlog` | `needs_exact_local_name` |
 | UTL-011 | IES Carga | post_1983_model | PX | `excluded` | `confirmed_later_than_period` |
 | UTL-015 | IKA Estanciera | Utilitario panel van | P3 | `backlog` | `needs_1978_survival_and_body_evidence` |
+| UTL-016 | IAME Justicialista Chatita | pick-up 1953–1955 | P3 | `research` | `official_iame_family_documented` |
+| UTL-017 | IAME Justicialista Multicarga | furgón/panel 1953–1955 | P3 | `research` | `official_iame_family_documented` |
+| UTL-018 | DINFIA Rastrojero Rural R-63 | rural 1963 | P3 | `research` | `period_reference_secondary` |
+| UTL-019 | IME Rastrojero Gauchita | rural, años 70 | P3 | `research` | `secondary_model_reference` |
+| UTL-020 | IME Rastrojero X-78 | chasis con cabina 1974–1979 | P2 | `research` | `production_years_documented` |
+| UTL-021 | Autoar Micropanoramico | minibús 1958–1962 | P3 | `research` | `secondary_history_only` |
+| UTL-022 | Autoar Pickup and Rural | pick-up y rural, años 50 | P3 | `research` | `secondary_history_only` |
+| UTL-023 | Auto Union F-1000 | furgón, pick-up y minibús | P2 | `research` | `period_model_family_documented` |
+| UTL-028 | Bambi Pick-up | pick-up 1960–1963 | P3 | `research` | `approx_500_total_secondary` |
+| UTL-029 | Citroen AZU and AK | furgones 2CV/3CV 1960–1979 | P2 | `research` | `adefa_model_table` |
+| UTL-030 | Zanella Motocarga | triciclo de carga, años 70 | P3 | `research` | `argentina_product_line_documented_local_circulation_pending` |
 
 | UTL-031 | Mercedes-Benz 220 D Pick-up | El Detalle 2/4 puertas, 1971 | P2 | `research` | `manufacturer_history_1971` |
 

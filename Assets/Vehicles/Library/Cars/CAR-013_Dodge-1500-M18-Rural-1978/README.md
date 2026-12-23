@@ -8,7 +8,7 @@
 - Fuente dimensional secundaria: folleto Chrysler Fevre transcrito por Archivo de autos; cotejo con original pendiente.
 - Prueba contemporánea: *Corsa* N.º 643, septiembre de 1978.
 - Rasgos a cotejar: techo extendido, portón trasero, luneta con desempañador/limpialuneta, grupos ópticos y parrilla de la variante 1978.
-- Ficha: [Dodge 1500 Rural 1978](../../../../../../docs/unreal/dodge-1500-rural-1978-blockout.md).
+- Ficha: [Dodge 1500 Rural 1978](../../../../../docs/unreal/dodge-1500-rural-1978-blockout.md).
 
 ## Producción
 - Script: `scripts/generate_dodge_1500_rural_1978.py`.
