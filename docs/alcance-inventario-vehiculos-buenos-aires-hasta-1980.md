@@ -80,3 +80,16 @@ Fuentes:
 - [DaimlerChrysler Argentina, cronología de fabricación Mercedes-Benz](https://www.daimlerchrysler.com.ar/argentina.html).
 
 La siguiente fase de investigación debe localizar unidades identificables por matrícula, empresa, organismo, carrocería y fecha en CABA/AMBA. No se asignarán decoraciones genéricas a modelos únicamente por su marca.
+
+
+## Reparto y camiones medianos: evidencia de flota de 1978
+
+Se actualiza el registro Mercedes-Benz L 608 D con una referencia concreta: una publicidad de concesionario publicada en *Clarín* el 29 de junio de 1978 identifica unidades de ese modelo en la flota de Terrabusi. La empresa tenía una planta en General Pacheco y la fuente histórica asocia sus camiones con colores naranja y blanco. La evidencia prueba una flota argentina del período, no sus recorridos exactos por CABA ni la carrocería de cada unidad. No se debe convertir automáticamente en una decoración de tráfico porteño.
+
+Para Ford F-600 se documenta la generación 1968–1974 con motores V8 292 o Perkins 6-305/6-354, y tres distancias entre ejes registradas en ficha técnica. La serie tuvo continuidad con otra generación 1973–1983, por lo que un camión de 1978 debe tomar referencias de esa generación posterior, no de la cabina 1968–74. La variante exacta de carrocería, motor y presencia en flotas porteñas debe quedar abierta hasta contar con evidencia de unidad.
+
+Fuentes:
+- [Archivo de autos: publicidad Terrabusi/L 608 D en Clarín, 29-06-1978](https://archivodeautos.blogspot.com/2024/12/terrabusi-y-sus-mercedes-benz-l-608-d.html).
+- [DaimlerChrysler Argentina: cronología de fabricación L 608 D y L 1517](https://www.daimlerchrysler.com.ar/argentina.html).
+- [Camión Argentino: Ford F-600 1968–1974, ficha técnica](https://camionargentino.blogspot.com/2012/07/ford-f-600-1968-1974.html).
+- [V8: Ford F-600, generaciones argentinas 1959–1990](https://v8.com.ar/notas/camiones-ford-f600-v8/).

@@ -6,9 +6,9 @@
 |---|---|---|---|---|---|
 | TRK-001 | Mercedes-Benz L 1114 | box_flatbed_or_tipper | P1 | `backlog` | `needs_variant_validation` |
 | TRK-002 | Mercedes-Benz L 911 | rigid_truck | P2 | `backlog` | `needs_1978_evidence` |
-| TRK-003 | Mercedes-Benz L 608 D | light_delivery | P2 | `backlog` | `needs_local_variant_confirmation` |
+| TRK-003 | Mercedes-Benz L 608 D | reparto; flota Terrabusi documentada en 1978; carrozado pendiente | P1 | `research` | `1978_Clarín_advertisement_Terrabusi_fleet` |
 | TRK-004 | Mercedes-Benz L 1514_L1517_L1521 | rigid_or_tractor | P3 | `backlog` | `needs_model_year_validation` |
-| TRK-005 | Ford F-600 | box_tipper_or_recovery | P2 | `backlog` | `needs_variant_validation` |
+| TRK-005 | Ford F-600 | generaciones 1968–74 y 1973–83; motor/carrozado por variante | P2 | `research` | `Argentine_production_history_and_period_technical_sheet` |
 | TRK-006 | Ford F-700_F-7000 | cargo_body | P3 | `backlog` | `needs_model_year_validation` |
 | TRK-007 | Chevrolet C-60_C-70 | cargo_body | P2 | `backlog` | `needs_variant_validation` |
 | TRK-008 | Dodge DP-600_DP-800 | cargo_body | P3 | `backlog` | `needs_model_year_validation` |
@@ -61,3 +61,21 @@ El Boletín Oficial de la República Argentina publicó en 1998 un inventario de
 - [ADEFA: producción nacional de camiones Scania, incluidos los L 111, hasta 1978](https://www.adefa.org.ar/upload/anuarios/anuarios_old/1983.pdf#page=10).
 
 **Regla de uso:** una entrada de inventario estatal, un dato de producción o la existencia comercial de un modelo no habilitan por sí solos su aparición como tráfico civil habitual. La decoración, carrocería y frecuencia deben quedar pendientes hasta contar con evidencia de unidad y lugar.
+
+
+## Evidencia de flota de reparto: Mercedes-Benz L 608 D (1978)
+
+Una publicidad de concesionario publicada en *Clarín* el 29 de junio de 1978 identifica camiones Mercedes-Benz L 608 D que integraban la flota de Terrabusi. La nota histórica describe los colores naranja y blanco y recuerda que Terrabusi tenía una planta en General Pacheco. Es una referencia visual y cronológica de una flota argentina del período; todavía no permite asegurar recorridos por CABA, configuración exacta de caja/furgón ni especificaciones de cada unidad. Mantener carrocería y presencia urbana como pendientes hasta inspeccionar el aviso y localizar documentación adicional.
+
+- [Archivo de autos: Terrabusi y sus Mercedes-Benz L 608 D de flota de 1978](https://archivodeautos.blogspot.com/2024/12/terrabusi-y-sus-mercedes-benz-l-608-d.html).
+- [Historia de Mercedes-Benz Argentina: fabricación del L 608 D desde 1969](https://www.daimlerchrysler.com.ar/argentina.html).
+
+## Ford F-600: generaciones y tren motriz
+
+La ficha técnica disponible para la generación 1968–1974 documenta cabina convencional, variantes nafteras V8 292 y diésel Perkins 6-305/6-354, tres distancias entre ejes (3.960, 4.420 y 4.930 mm) y dimensiones dependientes de la batalla. La familia continuó con otra generación entre 1973 y 1983. Antes de modelar, separar generación frontal, motorización y carrocería de carga; no mezclar parrillas ni detalles de cabina entre series.
+
+- [Camión Argentino: Ford F-600 1968–1974, ficha técnica](https://camionargentino.blogspot.com/2012/07/ford-f-600-1968-1974.html).
+- [Archivo de autos: publicidad de la nueva línea Ford F-600/F-600 D, 1968](https://archivodeautos.blogspot.com/2022/11/ford-f-600-y-f-600-d-dos-versiones-para.html).
+- [V8: cronología argentina de generaciones F-600](https://v8.com.ar/notas/camiones-ford-f600-v8/).
+
+**Precaución:** las fichas de producto sirven para geometría y cronología; no prueban por sí solas la frecuencia de cada configuración en las calles de Buenos Aires.
