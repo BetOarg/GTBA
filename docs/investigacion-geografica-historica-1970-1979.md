@@ -148,9 +148,14 @@ No se autoriza aún convertir el atlas conceptual en una malla de calles «hist�
 
 El registro operativo inicial está en [Data/Templates/historical-evidence-register.csv](../Data/Templates/historical-evidence-register.csv). Cada fila representa una observación documentada de una entidad, no una afirmación genérica sobre un barrio. Mantener una fila por fuente/observación y completar las condiciones de uso antes de derivar geometría o contenido distribuible.
 
-## 11. Extensión sur: La Boca
+## 11. Corredor completo: Estadio Monumental–La Bombonera
 
-El límite sur del corredor jugable se amplía hasta **La Boca**, manteniendo la continuidad territorial hacia San Telmo, Centro, Retiro, Recoleta, Palermo, Costanera Norte, Belgrano y Núñez. El alcance no implica reconstruir Isla Maciel ni Avellaneda como barrios jugables; ambas márgenes pueden aparecer como contexto visual del Riachuelo cuando las referencias lo permitan.
+El corredor jugable queda definido de extremo a extremo **desde el Estadio Monumental de River Plate (Núñez) hasta el Estadio Alberto J. Armando / La Bombonera (La Boca)**, incluyendo Caminito y Vuelta de Rocha. Debe ser un espacio urbano continuo, no dos escenarios aislados ni una ruta directa que omita barrios. El orden territorial general es: Monumental/Núñez → Belgrano → Palermo → Costanera Norte y Recoleta → Retiro → Centro → San Telmo → La Boca/Bombonera/Caminito. La secuencia exacta de calles y el recorrido de conducción se fijarán solo después de revisar cartografía histórica y sentidos por época. Isla Maciel y Avellaneda pueden aparecer como contexto visual de la otra margen del Riachuelo, no como barrios jugables confirmados.
+
+### Extremo norte: Núñez y Estadio Monumental
+
+- **Estadio Monumental / River Plate:** hito terminal norte del mapa jugable. Registrar estadio, manzanas perimetrales, accesos, Av. Figueroa Alcorta, Av. Udaondo, Av. del Libertador, vías ferroviarias y relación con Ciudad Universitaria y el río. La volumetría, configuración de tribunas y entorno deben corresponder al año de escena dentro de 1970–1979; no usar automáticamente el estadio actual.
+- **Entorno de Núñez:** conservar continuidad vial y urbana hacia Belgrano y Palermo; las conexiones exactas, trazas y sentidos históricos permanecen pendientes de fuentes fechadas.
 
 ### Subsectores de La Boca
 
@@ -169,5 +174,9 @@ El límite sur del corredor jugable se amplía hasta **La Boca**, manteniendo la
 - Wikimedia Commons cataloga una fotografía de Caminito fechada en 1960, atribuida a Juan Di Sandro y marcada como dominio público en Argentina por vencimiento del plazo fotográfico: [File:Caminito 1960.png](https://commons.wikimedia.org/wiki/File:Caminito_1960.png). Es anterior a nuestro período y no demuestra por sí sola el aspecto de Caminito durante los setenta.
 - Fundación Proa ofrece contexto histórico del paisaje portuario, los puentes y el tejido de La Boca: [Entre Nos: Crónicas de La Boca](https://proa.org/esp/exhibicion-entre-nos-cronicas-de-la-boca-textos.php). Usar como fuente secundaria; verificar cada dato temporal con documentos contemporáneos.
 
-**Pendiente prioritario:** localizar fotografías gratuitas fechadas entre 1970 y 1979 de Vuelta de Rocha, Caminito, Brandsen/Bombonera, Pedro de Mendoza y los dos puentes. No aprobar todavía fachadas, pavimentos, señalización, vehículos portuarios ni circulación histórica de La Boca.
+**Pendiente prioritario:** localizar fotografías gratuitas fechadas entre 1970 y 1979 de Vuelta de Rocha, Caminito, Brandsen/Bombonera, Pedro de Mendoza y los dos puentes. No aprobar todavía fachadas, pavimentos, señalización, vehículos portuarios ni circulación histórica de La Boca. Para el extremo norte, localizar igualmente fotografías y planos de 1970–1979 del Monumental y sus accesos, evitando usar sin contraste su configuración contemporánea.
 
+
+## 12. Definición del recorrido entre los dos estadios
+
+Los dos hitos terminales del mapa son el **Estadio Monumental (River Plate)** y **La Bombonera (Boca Juniors)**. Caminito y Vuelta de Rocha forman parte obligatoria del sector sur, no son una ampliación opcional. La experiencia debe permitir circular por el tejido urbano intermedio y reconocer los barrios y avenidas principales; no se presupone que el jugador deba seguir una única ruta ni que la distancia se reduzca a un trayecto directo. El trazado de calles, accesos y conexiones se definirá con fuentes geográficas e históricas verificables. Los estadios son hitos confirmados de la década, pero sus detalles arquitectónicos, entorno inmediato y estado por año deben documentarse antes del modelado.
