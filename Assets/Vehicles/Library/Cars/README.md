@@ -73,6 +73,14 @@
 
 La Cross Country se mantiene como carrocería rural independiente. La conversión ambulancia está separada en EMG-002 y no se presume de fábrica.
 
+## Fichas individuales — Torino contemporáneos de 1978
+
+- [CAR-007 — Torino TSX Coupé](CAR-007_IKA-Renault-Torino-TSX-1978/README.md)
+- [CAR-059 — Torino SE sedán](CAR-059_IKA-Renault-Torino-SE-1978/README.md)
+- [CAR-054 — Torino Grand Routier sedán](CAR-054_Renault-Torino-Grand-Routier-1978/README.md)
+
+El Grand Routier comenzó su fabricación al final de 1978; el ZX es posterior y queda fuera del parque de ese año. CAR-040 (380 W) es un modelo de 1966–1970, tratado como superviviente antiguo.
+
 ## Otras fichas en investigación
 
 - [CAR-003 — Ford Falcon Sprint 1973](CAR-003_Ford-Falcon-Sprint-1973-1977/README.md)

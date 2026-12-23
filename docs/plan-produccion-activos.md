@@ -201,3 +201,8 @@ La Cross Country fue utilizada históricamente como ambulancia y carroza fúnebr
 ## Investigación de autobombas MAN-Metz
 
 Se amplía EMG-003 con un dossier de identificación. La evidencia histórica consultada sitúa la incorporación de autobombas MAN-Metz alemanas a Bomberos de la Policía Federal en Buenos Aires desde la década de 1960. Se documentan por separado una MAN-Metz modelo 1957 de Bomberos Voluntarios de Mercedes y una MAN 16.168 asociada a PFA/Bomberos en Retiro, esta última con fabricante de carrocería desconocido. No se ha confirmado que ninguna de esas dos referencias corresponda exactamente a la unidad que circulaba en Buenos Aires en 1978. EMG-003 permanece en research; no producir un modelo final ni inventar carrocería, capacidad, bomba, escalera, insignias o librea.
+
+
+## Torino — variantes que pueden aparecer en Buenos Aires durante 1978
+
+Se separan tres referencias contemporáneas: CAR-007 TSX coupé (línea 1976–1979, versión 1978 anterior al rediseño de 1979), CAR-059 SE sedán (1973–1978) y CAR-054 Grand Routier sedán, cuya fabricación comenzó el 15 de septiembre de 1978 según fuentes históricas secundarias. El ZX (CAR-060) es 1979–1981 y queda excluido del parque 1978. El Torino 380 W (CAR-040) terminó su producción en 1970 y solo puede aparecer como superviviente antiguo. El anuario ADEFA 1978 publica producción hasta 1977: registra 3.106 TSX y 3.021 SE para 1977, además de 0 Rambler en 1976 y 1977; no debe confundirse ese anuario con cifras de producción del año calendario 1978.

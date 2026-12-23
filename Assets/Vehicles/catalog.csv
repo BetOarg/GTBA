@@ -5,7 +5,7 @@ CAR-003,car,Ford Falcon,Sprint_1973_1977_pre_1978_restyle,contemporary,traffic_a
 CAR-004,car,Chevrolet 400,sedan,veteran_survivor,traffic_and_taxi,P2,backlog,needs_1978_evidence,Do not imply new in 1978
 CAR-005,car,Chevrolet Chevy,sedan,contemporary,traffic,P1,backlog,needs_variant_validation,Separate from coupe
 CAR-006,car,Chevrolet Chevy,Coupe_Serie_2_Opus_78,contemporary,player_and_traffic,P1,research,1978_variant_documented_local_frequency_pending,Prioridad emblemática aprobada; hardtop 2 puertas; no confundir con sedán ni primeras SS Serie 2.
-CAR-007,car,IKA-Renault Torino,TSX_coupe_1978,contemporary,traffic_and_sport,P1,research,1978_variant_documented_local_frequency_pending,Separado del Torino 380W; TSX es la referencia deportiva contemporánea para el parque 1978.
+CAR-007,car,IKA-Renault Torino,TSX_coupe_1974_1979_1978_spec,contemporary,traffic_and_sport,P1,research,1978_series_visual_and_frequency_pending,En 1978 corresponde a TSX pre-restyling Renault 1979; motor Torino 233 7 bancadas y faros auxiliares cuadrados desde 1976.
 CAR-008,car,Dodge Polara,sedan,contemporary_or_veteran,traffic,P2,backlog,needs_variant_validation,Argentina-specific details
 CAR-009,car,Dodge Coronado,sedan,contemporary_or_veteran,traffic,P2,backlog,needs_variant_validation,Separate trim
 CAR-010,car,Dodge GTX,Coupe_V8_318_1978,contemporary,player_and_traffic,P1,research,1978_variant_documented_local_frequency_pending,Prioridad emblemática aprobada; motor V8 318; no mezclar con GTX Slant-Six ni Dodge RT.
@@ -105,7 +105,7 @@ CAR-050,car,IKA Torino,300S_sedan_1967_1970,veteran_survivor,rare_traffic_and_st
 CAR-051,car,IKA Torino,GS200_coupe_1973,veteran_survivor,rare_traffic_and_sport,P3,backlog,needs_1978_survival_evidence,Corregido: GS 200 aparece en 1973; motor Torino 233 de siete bancadas y carrocería coupé.
 CAR-052,car,IKA Torino,TS_coupe_1970_1977,veteran_survivor,rare_traffic_and_sport,P2,backlog,needs_1978_survival_evidence,TS reemplazó a la coupé 380 en 1970; actualización mecánica Torino 233 desde 1973; luego sustituida por TSX.
 CAR-053,car,IKA Torino,L_sedan_1966_1970,veteran_survivor,rare_traffic_and_static,P3,backlog,needs_1978_survival_evidence,Versión sedán temprana de la gama Torino; no confundir con S, Flotillero ni SE.
-CAR-054,car,IKA-Renault Torino,Grand_Routier_sedan_1978_1981,contemporary_or_post_1978,traffic_and_static,P3,backlog,needs_year_specific_visual_validation,Versión sedán de la etapa final; cronología 1978–1981. Emblema Renault y cambios de trompa corresponden al ciclo 1979 en adelante.
+CAR-054,car,IKA-Renault Torino,Grand_Routier_sedan_from_1978-09,late_1978_and_later,traffic_and_static,P3,research,late_1978_visual_and_unit_confirmation_pending,Inicio de fabricación informado el 15-09-1978; no confundir con el ZX ni aplicar automáticamente detalles de 1979.
 CAR-055,car,IKA Renault Gordini,TC_competition_1966,veteran_competition,track_or_static_display,PX,backlog,needs_racing_reference_validation,Competition-only historic variant; not ordinary 1978 traffic.
 CAR-056,car,IKA Torino,380W_Nurburgring_competition_1969,veteran_competition,track_or_static_display,PX,backlog,needs_racing_reference_validation,Competition specification distinct from street 380 W CAR-040; no race modifications on road asset.
 UTL-012,pickup,Jeep IKA,short_wheelbase_JA-3UA_4x4_or_JA-3UB_4x2_1956_1978,contemporary_or_veteran,utility_and_service,P2,research,needs_1978_exact_variant_evidence,Chasis corto CJ-5 local; 4x4 JA-3UA o 4x2 JA-3UB; Petitero JA-3CB se documenta aparte en ficha.
@@ -115,5 +115,5 @@ UTL-015,utility,IKA Estanciera,Utilitario_panel_van_1957_1970,veteran_survivor,u
 TRK-018,truck,IKA Carguero,one_ton_truck_1960s,veteran_survivor,truck_and_static,P3,backlog,needs_1978_unit_evidence,IKA light truck; confirm exact chassis/body and production years plus 1978 survival.
 CAR-057,car,Renault 850,sedan_1967_1970,veteran_survivor,rare_traffic_and_static,P3,backlog,needs_1978_survival_evidence,Variante local del Dauphine con denominación 850; mantenerla separada de Dauphine y Gordini.
 CAR-058,car,IKA Torino,S_Flotillero_sedan_1970_1974,veteran_survivor,rare_traffic_and_static,P3,backlog,needs_1978_survival_evidence,Versión sedán 3.0; denominación S hasta 1973 y Flotillero desde 1974 según cronología secundaria.
-CAR-059,car,IKA-Renault Torino,SE_sedan_1974_1978,contemporary,traffic_and_static,P2,backlog,needs_1978_variant_confirmation,Continuación del sedán TS con motor 3.8; variante contemporánea al escenario 1978.
+CAR-059,car,IKA-Renault Torino,SE_sedan_1973_1978,contemporary,traffic_and_static,P2,research,1978_exact_trim_and_unit_confirmation_pending,El SE de cuatro puertas siguió en producción hasta 1978; motor Torino 233 7 bancadas; diferenciar del Grand Routier tardío.
 CAR-060,car,Renault Torino,ZX_coupe_1979_1981,post_1978,traffic_and_static,P3,backlog,not_present_in_1978,Variante posterior al año de referencia; conservar en biblioteca histórica pero excluir del parque 1978.
