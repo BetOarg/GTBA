@@ -164,3 +164,5 @@ La serie es una pista de investigación prioritaria. El inventario consultado es
 - El Centro Documental ACUMAR describe una colección del MBQM con fotografías de calles, barcos, puentes, fiestas y ceremonias de la ribera, desde fines del siglo XIX hasta los años setenta. Se incorpora como instrumento para localizar piezas individuales; cada registro deberá verificarse por fecha, autor y derechos. [Colección MBQM](https://centrodocumental.acumar.gob.ar/collections/show/10).
 
 Estas fuentes se agregaron al registro histórico y a la cronología de estadios como referencias de archivo. El reportaje River/Boca no se considera evidencia de fachadas o accesos hasta inspeccionar sus fotografías.
+
+- El catálogo municipal “La Boca según Quinquela” reproduce una fotografía identificada como **La Boca 1971**, de Michel Marcu, con barcos amarrados y calle portuaria. Se incorpora como referencia visual fechada para BOC-00; el permiso de reproducción no está establecido y no se usa para medir anchos ni alineaciones. [Catálogo municipal, página 8](https://buenosaires.gob.ar/sites/default/files/media/document/2016/07/20/48eaa6637d22daaf2eaed6c80f38007946303d06.pdf#page=8).
