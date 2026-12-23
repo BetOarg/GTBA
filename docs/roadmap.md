@@ -56,7 +56,10 @@ Los estados iniciales son **PENDIENTE**. No hay funcionalidades de juego impleme
 - [ ] Completar matriz de puntos de control geográfico (GCP) del Monumental a La Bombonera.
   - [x] Definir 18 anclas candidatas y distinguirlas de GCP medidos.
   - [x] Definir campos mínimos, método de georreferenciación, control de residuos y criterios de aceptación.
-  - [ ] Inspeccionar fichas IIAC individuales y obtener fechas/localizaciones exactas.
+  - [ ] Inspeccionar imágenes/fichas IIAC individuales y obtener localizaciones exactas.
+  - [x] Precisar metadatos de Transporte constitución (19-07-1977) y Transporte colectivo (15-07-1977).
+  - [x] Identificar como posteriores a 1978 las unidades Retiro/Constitución (02-07-1980), Descartes Costanera (1980) y Palermo/San Telmo (10-1980).
+  - [ ] Solicitar fecha exacta y ficha completa de las imágenes aéreas del puerto desde Vuelta de Rocha.
   - [ ] Solicitar al GCBA copias del Archivo Alberto Aquilino López y condiciones de reutilización.
   - [ ] Validar coordenadas, CRS, incertidumbre y permisos antes de producir GeoPackage.
 
