@@ -1,6 +1,6 @@
 # Automóviles — Biblioteca GTBA
 
-**Registros actuales:** 60. Fuente de verdad: [catálogo maestro](../../catalog.csv).
+**Registros actuales:** 94. Fuente de verdad: [catálogo maestro](../../catalog.csv).
 
 | ID | Modelo | Variante/configuración | Prioridad | Estado | Evidencia |
 |---|---|---|---|---|---|
@@ -64,6 +64,10 @@
 | CAR-058 | IKA Torino | S / Flotillero sedán 1970–1974 | P3 | `backlog` | `needs_1978_survival_evidence` |
 | CAR-059 | IKA-Renault Torino | SE sedán 1974–1978 | P2 | `backlog` | `needs_1978_variant_confirmation` |
 | CAR-060 | Renault Torino | ZX Coupé 1979–1981 | P3 | `backlog` | `not_present_in_1978` |
+
+## Inventario histórico nacional
+
+Ver [inventario histórico de vehículos fabricados o ensamblados en Argentina hasta 1979](../../../../docs/inventario-historico-vehiculos-argentinos-hasta-1979.md). Se agregaron CAR-061 a CAR-094 para fabricantes y modelos históricos de baja escala y terminales locales; los casos dudosos permanecen en `research`.
 
 ## Fichas individuales — familia Rambler
 
