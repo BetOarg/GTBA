@@ -1,6 +1,6 @@
 # Automóviles — Biblioteca GTBA
 
-**Registros actuales:** 40. Fuente de verdad: [catálogo maestro](../../catalog.csv).
+**Registros actuales:** 56. Fuente de verdad: [catálogo maestro](../../catalog.csv).
 
 | ID | Modelo | Variante/configuración | Prioridad | Estado | Evidencia |
 |---|---|---|---|---|---|
@@ -44,6 +44,22 @@
 | CAR-038 | SIAM Argenta | sedan | P3 | `backlog` | `needs_1978_evidence` |
 | CAR-039 | Peugeot 504 | TN_1978 | P1 | `backlog` | `1978_period_test_confirmed_local_frequency_pending` |
 | CAR-040 | IKA Torino | 380 W Coupé 1966–1970 | P1 | `research` | `model_documented_1978_survival_pending` |
+| CAR-041 | Kaiser Carabela | sedan_1958_1961 | P3 | `backlog` | `needs_1978_survival_evidence` |
+| CAR-042 | Kaiser Bergantin | sedan_1960_1962 | P3 | `backlog` | `needs_1978_survival_evidence` |
+| CAR-043 | IKA Rambler Classic | sedan_1962_1972 | P3 | `backlog` | `needs_1978_variant_and_survival_evidence` |
+| CAR-044 | IKA Rambler Ambassador | sedan_1962_1972 | P3 | `backlog` | `needs_1978_variant_and_survival_evidence` |
+| CAR-045 | IKA Rambler Cross Country | station_wagon_1962_1972 | P2 | `backlog` | `needs_1978_unit_evidence` |
+| CAR-046 | IKA Renault Dauphine | sedan_1960_1970 | P3 | `backlog` | `needs_1978_survival_evidence` |
+| CAR-047 | IKA Renault Gordini | sedan_1963_1970 | P3 | `backlog` | `needs_1978_survival_evidence` |
+| CAR-048 | IKA Torino | 380_coupe_1966_1970 | P2 | `backlog` | `needs_1978_survival_evidence` |
+| CAR-049 | IKA Torino | 380_sedan_1966_1970 | P3 | `backlog` | `needs_1978_survival_evidence` |
+| CAR-050 | IKA Torino | 300S_coupe_1968 | P3 | `backlog` | `needs_exact_year_and_1978_survival_evidence` |
+| CAR-051 | IKA Torino | GS_200_1972 | P3 | `backlog` | `needs_1978_survival_evidence` |
+| CAR-052 | IKA Torino | TS_coupe_1972_1975 | P2 | `backlog` | `needs_1978_variant_confirmation` |
+| CAR-053 | IKA Torino | L_sedan_1970 | P3 | `backlog` | `needs_1978_survival_evidence` |
+| CAR-054 | IKA Torino | Grand_Routier_1970s | P3 | `backlog` | `needs_exact_year_and_variant_validation` |
+| CAR-055 | IKA Renault Gordini | TC_competition_1966 | PX | `backlog` | `needs_racing_reference_validation` |
+| CAR-056 | IKA Torino | 380W_Nurburgring_competition_1969 | PX | `backlog` | `needs_racing_reference_validation` |
 
 ## Otras fichas en investigación
 
@@ -74,3 +90,14 @@ Al iniciar el modelado, crear `<ID>_<modelo>_<año>/` y su ficha `README.md`. Ma
 - Estado de importación Unreal, QA histórico y rendimiento.
 
 No asumir detalles ausentes: dejarlos como pendientes. No marcar como modelado ni validado sin comprobación.
+
+
+## Familia IKA / IKA-Renault — inventario ampliado
+
+Se agregan al catálogo los automóviles IKA anteriores y contemporáneos a la etapa IKA-Renault: Kaiser Carabela, Kaiser Bergantín, Rambler Classic, Ambassador y Cross Country; Renault Dauphine y Gordini fabricados localmente; y variantes históricas del Torino. Los Renault 4, 6 y 12 ya están registrados en CAR-023, CAR-024 y CAR-022, respectivamente, porque su marca comercial es Renault aunque su fabricación inicial correspondiera a IKA/IKA-Renault.
+
+Los Torino 380 W (CAR-040), TSX 1978 (CAR-007), 380, 380 sedán, 300 S, GS 200, TS y L permanecen como variantes independientes. Las configuraciones de competición (Gordini TC y Torino Nürburgring) se conservan como activos de exhibición/circuito, nunca como tráfico civil genérico.
+
+La lista histórica no implica que todos circulen habitualmente en Buenos Aires en 1978. Los modelos discontinuados quedan como veteranos de baja frecuencia hasta localizar evidencia porteña fechada.
+
+Fuentes iniciales: [Autohistoria — IKA](https://autohistoria.com.ar/marcas-de-autos/ika/), [Test del Ayer — índice de pruebas](https://www.testdelayer.com.ar/test.htm), [Test del Ayer — blog histórico](https://www.testdelayer.com.ar/el-blog-de-test-del-ayer.htm), [Unocuarentaytres Ortúzar — IKA](https://unocuarentaytresortuzar.blog/marcas/ika/). Las imágenes de terceros son solo referencias; reutilización sujeta a licencia.

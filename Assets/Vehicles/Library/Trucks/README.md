@@ -1,6 +1,6 @@
 # Camiones — Biblioteca GTBA
 
-**Registros actuales:** 17. Fuente de verdad: [catálogo maestro](../../catalog.csv).
+**Registros actuales:** 18. Fuente de verdad: [catálogo maestro](../../catalog.csv).
 
 | ID | Modelo | Variante/configuración | Prioridad | Estado | Evidencia |
 |---|---|---|---|---|---|
@@ -21,6 +21,7 @@
 | TRK-015 | Mack | imported_older_models | P3 | `backlog` | `needs_specific_unit_evidence` |
 | TRK-016 | Leyland | imported_older_models | P3 | `backlog` | `needs_specific_unit_evidence` |
 | TRK-017 | International | imported_older_models | P3 | `backlog` | `needs_specific_unit_evidence` |
+| TRK-018 | IKA Carguero | one_ton_truck_1960s | P3 | `backlog` | `needs_1978_unit_evidence` |
 
 ## Carpeta individual
 

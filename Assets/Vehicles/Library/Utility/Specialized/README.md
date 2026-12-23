@@ -1,6 +1,6 @@
 # Utilitarios — Biblioteca GTBA
 
-**Registros actuales:** 5. Fuente de verdad: [catálogo maestro](../../catalog.csv).
+**Registros actuales:** 6. Fuente de verdad: [catálogo maestro](../../catalog.csv).
 
 | ID | Modelo | Variante/configuración | Prioridad | Estado | Evidencia |
 |---|---|---|---|---|---|
@@ -9,6 +9,7 @@
 | UTL-007 | IKA Estanciera | rural_or_van | P3 | `backlog` | `needs_variant_validation` |
 | UTL-009 | Citroen 3CV AK | AK400_cargo_van | P2 | `backlog` | `needs_exact_local_name` |
 | UTL-011 | IES Carga | post_1983_model | PX | `excluded` | `confirmed_later_than_period` |
+| UTL-015 | IKA Jeep | Furgón Utilitario | P3 | `backlog` | `needs_1978_survival_evidence` |
 
 ## Carpeta individual
 

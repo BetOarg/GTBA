@@ -1,6 +1,6 @@
 # Pick-ups — Biblioteca GTBA
 
-**Registros actuales:** 6. Fuente de verdad: [catálogo maestro](../../catalog.csv).
+**Registros actuales:** 9. Fuente de verdad: [catálogo maestro](../../catalog.csv).
 
 | ID | Modelo | Variante/configuración | Prioridad | Estado | Evidencia |
 |---|---|---|---|---|---|
@@ -10,6 +10,9 @@
 | UTL-004 | Dodge D-100_D-200 | local_pickup | P3 | `backlog` | `needs_model_year_validation` |
 | UTL-008 | IKA Gladiator | pickup | P3 | `backlog` | `needs_variant_validation` |
 | UTL-010 | Peugeot 404 Pick-up T4B | local_pickup | P3 | `backlog` | `needs_year_confirmation` |
+| UTL-012 | IKA Jeep | CJ_4x4_1956_1978 | P3 | `backlog` | `needs_1978_unit_and_variant_evidence` |
+| UTL-013 | IKA Jeep | pickup_1956_1960 | P3 | `backlog` | `needs_1978_survival_evidence` |
+| UTL-014 | IKA Baqueano | 500_1000_1959_1961 | P3 | `backlog` | `needs_1978_survival_evidence` |
 
 ## Carpeta individual
 

@@ -162,3 +162,16 @@ Se crearon fichas documentales iniciales y se actualizaron el índice y el catá
 El usuario confirmó que el año correcto solicitado es **1973**. CAR-003 queda definido como Ford Falcon Sprint argentino de primera etapa (1973–1977, anterior al restyling 1978). La presentación comercial del Sprint fue en mayo de 1973; no debe confundirse con el Falcon Futura 1972 equipado con motor 221 SP, ni con el Sprint restilizado de 1978–1981.
 
 La ficha individual registra mecánica, carrocería, interior, instrumental y diferencias de época. Se mantienen pendientes la selección de unidad patrón por año, cotas cotejadas con documentación primaria, referencias visuales con procedencia y licencias, y modelado 3D. Estado: research; no hay GLB ni integración Unreal confirmados.
+
+
+## Ampliación de inventario — familia IKA / IKA-Renault
+
+Se amplía el catálogo histórico con la gama argentina de IKA y su etapa IKA-Renault. Se incorporan como filas separadas: Kaiser Carabela, Kaiser Bergantín, Rambler Classic, Rambler Ambassador, Rambler Cross Country, Renault Dauphine y Gordini de fabricación local; variantes Torino 380 coupé y sedán, 300 S, GS 200, TS, L y Grand Routier; además de Gordini TC y Torino Nürburgring como vehículos históricos de competición. CAR-007 (Torino TSX 1978) y CAR-040 (Torino 380 W) permanecen separados.
+
+Los Renault 4, Renault 6 y Renault 12 ya están en el catálogo como CAR-023, CAR-024 y CAR-022; se reconocen como parte de la producción IKA/IKA-Renault sin duplicar IDs.
+
+En utilitarios y comerciales se amplía con Jeep 4x4, Jeep pick-up, Baqueano y Jeep Furgón Utilitario, además del camión IKA Carguero. Se conserva Estanciera (UTL-007) y Gladiator (UTL-008), ya existentes.
+
+**Criterio de 1978:** Jeep puede ser contemporáneo según variante y unidad; la mayor parte de las líneas discontinuadas (Carabela, Bergantín, Rambler, Dauphine/Gordini, Baqueano/Carguero tempranos) quedan como veteranos de frecuencia baja o estáticos hasta encontrar evidencia de supervivencia en Buenos Aires. No se asignan frecuencias de tráfico por el solo hecho de haber sido fabricados en Argentina. Competición queda fuera del tráfico civil.
+
+Fuentes de partida: [Autohistoria — IKA](https://autohistoria.com.ar/marcas-de-autos/ika/), [Test del Ayer — índice](https://www.testdelayer.com.ar/test.htm), [Test del Ayer — blog](https://www.testdelayer.com.ar/el-blog-de-test-del-ayer.htm), [Unocuarentaytres Ortúzar — archivo IKA](https://unocuarentaytresortuzar.blog/marcas/ika/). Verificar denominación, años y detalles de cada subvariante antes del modelado.
