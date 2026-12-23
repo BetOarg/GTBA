@@ -192,3 +192,15 @@ Las fotografías y videos se utilizan como referencias de inspección. No se con
 ## Estado 3D
 
 Se incorporó un script de preparación de referencias en scripts/blender/setup_chevy_opus78_reference_scene.py. Crea únicamente marcadores de batalla y trochas en planta; no genera carrocería, ruedas ni blockout. No se ejecutó en Blender ni se inspeccionó un .blend resultante. Archivo Blender maestro, geometría, UV/materiales, rig, colisiones, LOD, exportación e importación Unreal: **pendientes**. La ficha y el script no implican que exista un activo 3D.
+
+## Manual Fisher Body 1969: nueva referencia técnica comparativa
+
+Se localizó una copia digital del **1969 Fisher Body Service Manual**, publicación Fisher Body Division, parte 8700351, fechada en agosto de 1968 y destinada a estilos Fisher Body construidos en EE. UU. y Canadá para el año-modelo 1969. Su índice incluye underbody, vidrio fijo, frente, puertas, cuartos traseros, tapa de baúl, tapizados, asientos, electricidad y molduras. Fuente: https://autohistorypreservationsociety.org/wp-content/uploads/1969-FISHER-Service-Manual-Body-Manual-Pg-1-693.pdf
+
+La sección 3 contiene puntos de referencia y cotas de alineación inferior para Chevy Nova/Acadian de carrocería X; la sección 4 describe procedimientos de vidrio fijo. Es documentación técnica de GM para el mercado norteamericano, pero **no corresponde al Opus 78 argentino**. Sirve para comprender nomenclatura, estructura y métodos de control; no autoriza trasladar directamente cotas, paneles o ubicación de vidrios a la Chevy local. Las cotas de esa sección no son cotas exteriores ni sustituyen un plano de fabricación argentino.
+
+NovaResource publica una tabla de dimensiones 1968, pero su cobertura de estilos debe verificarse y no constituye un plano de la coupé argentina: https://www.novaresource.org/dimensions.htm
+
+El folleto Chevrolet Nova 1968 describe rasgos de la coupé (perfil de ventanillas, techo y baúl), pero es catálogo comercial, no fuente dimensional ortogonal: https://xr793.com/wp-content/uploads/2017/08/1968-Chevrolet-Chevy-II-Nova.pdf
+
+**Restricciones:** la consulta de una copia digital no implica permiso para redistribuir el PDF, publicar sus láminas ni usar ilustraciones como texturas. Verificar derechos antes de incorporar imágenes al repositorio.

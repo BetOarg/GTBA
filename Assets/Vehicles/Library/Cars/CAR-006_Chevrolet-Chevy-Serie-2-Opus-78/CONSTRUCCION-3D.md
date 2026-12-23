@@ -145,3 +145,18 @@ El script prepara una colección no destructiva con:
 Ejecución: abrir Blender, pestaña Scripting, cargar el archivo .py, ejecutar y revisar la colección CAR006_REFERENCE_DATUMS. Guardar manualmente el archivo como Source/VEH_CAR006_Chevy_Serie2_Opus78_ReferenceSetup.blend solo después de inspeccionar la escena. El nombre es una ruta prevista, no un archivo existente.
 
 Validación pendiente: ejecutar en una versión de Blender disponible, comprobar que los objetos se crean sin errores, guardar y reabrir el .blend, y revisar las vistas ortográficas. La sintaxis del script puede validarse fuera de Blender, pero eso no demuestra compatibilidad de ejecución con la API bpy.
+
+
+## Referencia Fisher Body 1969 — alcance de uso
+
+Fuente: 1969 Fisher Body Service Manual, parte 8700351, portada fechada agosto de 1968. Copia digital: https://autohistorypreservationsociety.org/wp-content/uploads/1969-FISHER-Service-Manual-Body-Manual-Pg-1-693.pdf
+
+Secciones potencialmente útiles:
+- Sección 3, *Underbody*: puntos maestros de medición, referencias de largueros, soportes de carrocería y cotas horizontales/verticales de Nova/Acadian X-body.
+- Sección 4, *Stationary Glass*: procedimientos de extracción, instalación y sellado de cristales fijos.
+- Secciones 5–8: frente, puertas, cuartos traseros y tapa del compartimiento posterior.
+- Secciones 14–17: tapizados, asientos, electricidad y molduras.
+
+**Límite de transferencia:** manual de 1969 para vehículos estadounidenses/canadienses; no acredita identidad dimensional con la Chevy argentina ni con la Serie 2 Opus 78. Las cotas inferiores sirven como referencia metodológica y comparativa, no para ubicar directamente los paneles de la unidad argentina. La batalla local de 2.819 mm no demuestra igualdad de plataforma en todos los puntos.
+
+No escalar capturas del PDF ni usar sus ilustraciones como planos locales. Para geometría exterior siguen faltando vistas ortogonales argentinas y cotas de centros de rueda, voladizos y contornos de cristales.
