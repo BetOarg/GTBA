@@ -105,3 +105,60 @@ Estos valores son producción nacional anual, no parque circulante de Buenos Air
 - Plano mural oficial 1968: **VERDE** como pista documental; archivo y derechos **PENDIENTES**.
 - Plano municipal 1970: existencia histórica indicada; archivo digital **PENDIENTE**.
 - Producción automotriz ADEFA 1978: **VERDE** para cifras nacionales agregadas; composición del parque porteño **PENDIENTE**.
+
+
+## Datos de parque y producción por modelo — ADEFA 1982
+
+Se localizó una fuente más útil que la tabla agregada: el anuario oficial **Industria Automotriz Argentina 1982**, que reproduce series históricas por año, empresa y modelo, y además incluye parque automotor por jurisdicción. Fuente:
+https://adefa.org.ar/upload/anuarios/anuarios_old/1982.pdf
+
+### Producción nacional de modelos prioritarios en 1978
+
+Las columnas del cuadro de ADEFA separan 1959–1977, 1978 y años siguientes. Para el año 1978, el anuario informa:
+
+| Modelo / configuración | Producción nacional 1978 |
+|---|---:|
+| Ford Falcon Sedan/Standard | 5.025 |
+| Ford Falcon Taxi | 192 |
+| Ford Falcon De Lujo | 7.190 |
+| Ford Falcon Ghia | 4.042 |
+| Ford Falcon Rural Standard | 725 |
+| Ford Falcon Rural De Lujo | 1.241 |
+| Peugeot 504 | 15.187 |
+| Fiat 128 C | 3.729 |
+| Fiat 128 CL | 3.247 |
+| Fiat 128 CLF | 1.083 |
+| Dodge 1500 | 14.130 |
+| Dodge 1500 Rural | 2.335 |
+| Mercedes-Benz LO 1114, chasis colectivo | 3.195 |
+
+**Interpretación:** esto respalda que Falcon, Peugeot 504, Fiat 128, Dodge 1500 y LO 1114 son candidatos coherentes para el parque de 1978. También confirma que el Falcon Taxi fue una configuración de producción diferenciada. No demuestra cuántos de esos vehículos circulaban en CABA, qué proporción de los taxis usaba cada modelo, ni el acabado exacto de cada variante. La cifra de producción no se debe convertir directamente en densidad de tráfico.
+
+### Parque registrado en Capital Federal
+
+El mismo anuario, en la sección de parque automotor por jurisdicción, informa para 1978:
+
+- **Automóviles de alquiler — Capital Federal: 28.938 unidades.** La nota del cuadro aclara que estos vehículos están incluidos en la categoría de automóviles; el valor no debe sumarse nuevamente al total de autos.
+- **Transporte de pasajeros — Capital Federal: 15.339 unidades.** Es una categoría estadística agregada del parque registrado; no equivale a colectivos urbanos exclusivamente ni permite inferir líneas o carrocerías.
+- **Motocicletas y motonetas — Capital Federal: 45.900 unidades.** La cifra contextualiza que las motos también formaban parte del paisaje vial.
+
+Estas series se atribuyen a fuentes estadísticas indicadas por el anuario (INDEC y organismos públicos). Son datos de parque/registro de la jurisdicción, no conteos de tránsito simultáneo en la calle. Antes de usarlos para fijar tasas de aparición, se debe revisar la definición metodológica de cada categoría y su comparabilidad temporal.
+
+### Carrocerías producidas en 1978
+
+La tabla de producción de carrocerías, con fuente INDEC, informa a escala nacional:
+
+- Transporte de carga: 7.318 carrocerías para camiones/acoplados, 476 para camionetas, 880 para furgones y 6.483 de otros tipos; total 15.157.
+- Transporte de pasajeros: 613 ómnibus, 1.321 micro-ómnibus/colectivos, 508 rurales y 214 de otros tipos; total 2.656.
+
+Estas cifras no identifican por sí solas fabricante, chasis compatible, ciudad de destino ni librea. Para elegir carrocería del LO 1114 siguen siendo necesarias fotografías fechadas y documentación de carrocera/unidad.
+
+### Lo que no se debe inferir
+
+- No usar la producción nacional para calcular porcentajes de spawn de Palermo.
+- No asumir que todos los taxis eran Falcon: 28.938 es el parque de automóviles de alquiler de Capital Federal, mientras que 192 es la producción nacional del Falcon Taxi en 1978.
+- No interpretar las 15.339 unidades de transporte de pasajeros como número de colectivos porteños sin desagregación metodológica.
+- No elegir una carrocería LO 1114 solo por las estadísticas de chasis.
+- No usar estas cifras como distribución exacta de modelos por barrio.
+
+**Aplicación recomendada:** utilizar estas series para priorizar el catálogo, validar que los modelos seleccionados pertenecen al contexto productivo de 1978 y construir hipótesis iniciales claramente etiquetadas. La composición visual definitiva del tráfico requiere registros de flota, fotografías porteñas fechadas y documentación de líneas.
