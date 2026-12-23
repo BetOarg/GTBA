@@ -24,3 +24,7 @@
 3. Modelar exterior e interior en variante 1978.
 4. Verificar neumáticos/llantas y detalles deportivos.
 5. Generar GLB, reabrir y validar; luego preparar importación Unreal.
+
+## Derechos
+
+No hay imágenes ni documentos de terceros copiados en este repositorio para esta ficha. Las fuentes enlazadas son de consulta: no se identificó una licencia que permita redistribuirlas o usarlas como textura.

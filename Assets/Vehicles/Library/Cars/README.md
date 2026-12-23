@@ -76,7 +76,7 @@
 | CAR-069 | Isard Royal T-700 | sedán 1960–1965 | P3 | `research` | `local_production_documented` |
 | CAR-070 | Isard 1204 | sedán 2 puertas 1964–1965 | P3 | `research` | `local_production_documented` |
 | CAR-071 | Auto Union 1000 S | sedán 1960–1969 | P2 | `research` | `iasf_production_table` |
-| CAR-072 | Auto Union 1000 Fissore | coupé 1963–1966 | P2 | `research` | `iasf_production_table` |
+| CAR-072 | Auto Union 1000 Fissore | coupé 1962–1965 | P2 | `research` | `iasf_production_table` |
 | CAR-073 | Auto Union 1000 Universal | rural 1960–1969 | P2 | `research` | `iasf_production_table` |
 | CAR-074 | Autoar Sedan | sedán 1951–1955 | P3 | `research` | `secondary_history_only` |
 | CAR-075 | Autoar NSU Prinz | 1960–1962 | P3 | `research` | `local_assembly_claimed` |

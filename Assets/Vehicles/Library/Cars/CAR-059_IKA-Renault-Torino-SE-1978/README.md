@@ -37,3 +37,7 @@ Sedán de cuatro puertas de la gama Torino, presentado en la renovación de fina
 - [ADEFA — Anuario 1978, producción hasta 1977](https://adefa.org.ar/upload/anuarios/anuarios_old/1978.pdf)
 
 El anuario ADEFA registra 3.021 SE producidos en 1977. No equivale a unidades circulantes en Buenos Aires ni a producción 1978.
+
+## Derechos
+
+No hay imágenes ni documentos de terceros copiados en este repositorio para esta ficha. Las fuentes enlazadas son de consulta: no se identificó una licencia que permita redistribuirlas o usarlas como textura.

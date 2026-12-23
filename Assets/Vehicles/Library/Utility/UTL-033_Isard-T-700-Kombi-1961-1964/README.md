@@ -20,3 +20,7 @@
 ## Fuentes
 - Autohistoria, Isard: https://autohistoria.com.ar/marcas-de-autos/isard/
 - Autocosmos, Isard: https://especiales.autocosmos.com.ar/autos-clasicos-argentina/noticias/2025/05/08/autos-clasicos-de-argentina-isard
+
+## Derechos
+
+No hay imágenes ni documentos de terceros copiados en este repositorio para esta ficha. Las fuentes enlazadas son de consulta: no se identificó una licencia que permita redistribuirlas o usarlas como textura.

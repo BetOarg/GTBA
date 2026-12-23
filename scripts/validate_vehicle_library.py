@@ -17,6 +17,7 @@ ARCHIVE = ROOT / "archivo-automotor-argentino"
 ROW = re.compile(r"^\| ([A-Z]{3}-\d{3}) \|.*\| `([^`]+)` \| `([^`]+)` \|\s*$", re.M)
 COUNT = re.compile(r"^\*\*Registros actuales:\*\* (\d+)", re.M)
 LINK = re.compile(r"\]\(([^)#\s]+)")
+RIGHTS = re.compile(r"licencia|derecho|copyright|redistribu", re.I)
 DOSSIER = re.compile(r"^([A-Z]{3}-\d{3})_")
 
 
@@ -54,6 +55,18 @@ def validate(
         dossier = DOSSIER.match(path.parent.name)
         if dossier and dossier.group(1) not in catalog:
             errors.append(f"{name}: dossier con ID inexistente")
+        if dossier and not RIGHTS.search(text):
+            errors.append(f"{name}: la ficha no informa derechos o licencia")
+
+    for path in sorted(library.rglob("manifest.csv")):
+        with path.open(encoding="utf-8-sig", newline="") as stream:
+            header, *rows = list(csv.reader(stream)) or [[]]
+        name = path.relative_to(library).as_posix()
+        for number, row in enumerate(rows, start=2):
+            if len(row) != len(header):
+                errors.append(f"{name}: fila {number} con {len(row)} columnas, se esperaban {len(header)}")
+            elif not dict(zip(header, row)).get("rights_status", "").strip():
+                errors.append(f"{name}: fila {number} sin rights_status")
 
     for asset_id in catalog:
         if asset_id not in seen:

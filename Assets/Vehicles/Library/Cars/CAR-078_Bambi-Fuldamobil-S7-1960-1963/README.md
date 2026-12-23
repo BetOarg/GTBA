@@ -29,3 +29,7 @@
 
 ## Fuente
 - Autohistoria: https://autohistoria.com.ar/marcas-de-autos/bambi/
+
+## Derechos
+
+No hay imágenes ni documentos de terceros copiados en este repositorio para esta ficha. Las fuentes enlazadas son de consulta: no se identificó una licencia que permita redistribuirlas o usarlas como textura.

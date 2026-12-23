@@ -33,3 +33,7 @@ Cabina, caja, chasis, ejes y tren motriz modulares. Preparar configuraciones naf
 - [ ] Vistas completas de T80 y T-1000.
 - [ ] Cotas, batalla, trochas, neumáticos y capacidad.
 - [ ] Blender, GLB, Unreal y QA.
+
+## Derechos
+
+No hay imágenes ni documentos de terceros copiados en este repositorio para esta ficha. Las fuentes enlazadas son de consulta: no se identificó una licencia que permita redistribuirlas o usarlas como textura.

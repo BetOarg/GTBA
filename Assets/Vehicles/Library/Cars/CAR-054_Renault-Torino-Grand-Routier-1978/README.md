@@ -32,3 +32,7 @@ La denominación Grand Routier y la evolución de los emblemas requieren disting
 - [ADEFA — Anuario 1978](https://adefa.org.ar/upload/anuarios/anuarios_old/1978.pdf)
 
 El inicio de fabricación en 1978 no convierte al Grand Routier en un modelo común durante todo ese año. ZX queda fuera del parque 1978.
+
+## Derechos
+
+No hay imágenes ni documentos de terceros copiados en este repositorio para esta ficha. Las fuentes enlazadas son de consulta: no se identificó una licencia que permita redistribuirlas o usarlas como textura.

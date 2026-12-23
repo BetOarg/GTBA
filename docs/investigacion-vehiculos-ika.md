@@ -114,7 +114,7 @@ El Torino se presentó en noviembre de 1966 con tres versiones: 300 sedán, 380 
 | TS | Coupé 2 puertas | 1970–1977 aprox. | Veterano en 1978 |
 | GS / GS 200 | Coupé 2 puertas | 1971–1976; GS 200 desde 1973 | Veterano deportivo |
 | SE | Sedán 4 puertas | 1974–1978 aprox. | Contemporáneo 1978 |
-| TSX | Coupé 2 puertas | 1974–1979 aprox. | Contemporáneo 1978; CAR-007 |
+| TSX | Coupé 2 puertas | 1976–1979 | Contemporáneo 1978; CAR-007 |
 | Grand Routier | Sedán 4 puertas | 1978–1981 | Contemporáneo según año y unidad |
 | ZX | Coupé 2 puertas | 1979–1981 | Posterior a 1978; excluir del tráfico |
 

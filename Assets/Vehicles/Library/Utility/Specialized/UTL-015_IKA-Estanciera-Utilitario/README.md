@@ -21,3 +21,7 @@ Vehículo veterano superviviente, no contemporáneo de fábrica. No asignar frec
 - [ ] Confirmar cotas y mecánica de la versión.
 - [ ] Modelar carrocería cerrada independiente.
 - [ ] Validar Blender, GLB y Unreal.
+
+## Derechos
+
+No hay imágenes ni documentos de terceros copiados en este repositorio para esta ficha. Las fuentes enlazadas son de consulta: no se identificó una licencia que permita redistribuirlas o usarlas como textura.

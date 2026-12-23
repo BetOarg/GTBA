@@ -21,3 +21,7 @@ Veterano superviviente de baja frecuencia no determinada; no incluir como pickup
 - [ ] Obtener vistas laterales y traseras de cada versión.
 - [ ] Verificar cotas, carga útil y mecánica.
 - [ ] Crear malla independiente de Jeep y Gladiator.
+
+## Derechos
+
+No hay imágenes ni documentos de terceros copiados en este repositorio para esta ficha. Las fuentes enlazadas son de consulta: no se identificó una licencia que permita redistribuirlas o usarlas como textura.

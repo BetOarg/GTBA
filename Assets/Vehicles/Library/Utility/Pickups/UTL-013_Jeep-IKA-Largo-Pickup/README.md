@@ -23,3 +23,7 @@ La producción Jeep IKA finalizó en 1978. La continuidad exacta de JA-2PA/PB ha
 - [ ] Confirmar años por sufijo, dimensiones y carga útil.
 - [ ] Reunir fotos de cabina, caja, chasis y tren delantero.
 - [ ] Crear fuente Blender y exportaciones verificadas.
+
+## Derechos
+
+No hay imágenes ni documentos de terceros copiados en este repositorio para esta ficha. Las fuentes enlazadas son de consulta: no se identificó una licencia que permita redistribuirlas o usarlas como textura.

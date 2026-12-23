@@ -38,3 +38,7 @@ Fuentes:
 ## Control cronológico
 
 El Mercedes-Benz OC 1214 frontal aparece en las fuentes consultadas como lanzamiento de 1979. No debe incluirse en el tráfico de 1978 salvo que aparezca evidencia fechada anterior que demuestre una unidad prototipo o de prueba en la ciudad. La configuración ordinaria del tránsito de 1978 debe priorizar colectivos convencionales con trompa, no frontales de la generación posterior.
+
+## Derechos
+
+No hay imágenes ni documentos de terceros copiados en este repositorio para esta ficha. Las fuentes enlazadas son de consulta: no se identificó una licencia que permita redistribuirlas o usarlas como textura.

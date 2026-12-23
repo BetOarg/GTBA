@@ -34,6 +34,17 @@ class VehicleLibraryTests(unittest.TestCase):
         self.assertTrue(any("estado 'backlog'" in e for e in errors))
         self.assertTrue(any("enlace roto" in e for e in errors))
 
+    def test_dossier_without_rights_and_bad_manifest_are_rejected(self):
+        with tempfile.TemporaryDirectory() as folder:
+            dossier = Path(folder) / "CAR-001_Ejemplo"
+            dossier.mkdir()
+            (dossier / "README.md").write_text("# Ficha\n", encoding="utf-8")
+            (dossier / "manifest.csv").write_text("reference_id,rights_status\nA,\n\n", encoding="utf-8")
+            errors = MODULE.validate(self.CATALOG, Path(folder), ())
+        self.assertTrue(any("no informa derechos" in e for e in errors))
+        self.assertTrue(any("sin rights_status" in e for e in errors))
+        self.assertTrue(any("0 columnas" in e for e in errors))
+
 
 if __name__ == "__main__":
     unittest.main()

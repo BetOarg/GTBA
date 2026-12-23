@@ -22,3 +22,7 @@
 3. Ejecutar el generador y reabrir el GLB.
 4. Revisar interior, portón, bisagras, limpialuneta y desempañador.
 5. Añadir UV/materiales, LOD, colisiones y prueba Unreal.
+
+## Derechos
+
+No hay imágenes ni documentos de terceros copiados en este repositorio para esta ficha. Las fuentes enlazadas son de consulta: no se identificó una licencia que permita redistribuirlas o usarlas como textura.
