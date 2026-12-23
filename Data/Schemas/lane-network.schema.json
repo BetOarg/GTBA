@@ -1,0 +1,91 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/BetOarg/GTBA/blob/main/Data/Schemas/lane-network.schema.json",
+  "title": "GTBA directed lane network",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "network_id", "sector_id", "coordinate_space", "source_status", "nodes", "lanes", "connections", "signals", "stops"],
+  "properties": {
+    "schema_version": { "type": "string", "const": "1.0" },
+    "network_id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9_-]{2,63}$" },
+    "sector_id": { "type": "string", "minLength": 1 },
+    "coordinate_space": { "enum": ["local_blockout_m"] },
+    "source_status": { "enum": ["synthetic_fixture", "artistic_blockout", "georeferenced_reviewed"] },
+    "notes": { "type": "string" },
+    "nodes": {
+      "type": "array", "minItems": 2,
+      "items": {
+        "type": "object", "additionalProperties": false,
+        "required": ["id", "position_m"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^[A-Za-z0-9_-]+$" },
+          "position_m": { "type": "array", "prefixItems": [{ "type": "number" }, { "type": "number" }], "minItems": 2, "maxItems": 2 },
+          "kind": { "enum": ["junction", "spawn", "despawn", "stop", "control", "waypoint"] }
+        }
+      }
+    },
+    "lanes": {
+      "type": "array", "minItems": 1,
+      "items": {
+        "type": "object", "additionalProperties": false,
+        "required": ["id", "from_node", "to_node", "points_m", "width_m", "direction", "allowed_vehicle_classes"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^[A-Za-z0-9_-]+$" },
+          "from_node": { "type": "string" },
+          "to_node": { "type": "string" },
+          "points_m": {
+            "type": "array", "minItems": 2,
+            "items": { "type": "array", "prefixItems": [{ "type": "number" }, { "type": "number" }], "minItems": 2, "maxItems": 2 }
+          },
+          "width_m": { "type": "number", "exclusiveMinimum": 0 },
+          "direction": { "enum": ["forward", "reverse"] },
+          "allowed_vehicle_classes": {
+            "type": "array", "minItems": 1, "uniqueItems": true,
+            "items": { "enum": ["car", "taxi", "bus", "truck", "utility", "emergency"] }
+          },
+          "lane_role": { "enum": ["general", "bus_only", "turn_only", "service"] }
+        }
+      }
+    },
+    "connections": {
+      "type": "array",
+      "items": {
+        "type": "object", "additionalProperties": false,
+        "required": ["id", "from_lane", "to_lane", "movement"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^[A-Za-z0-9_-]+$" },
+          "from_lane": { "type": "string" },
+          "to_lane": { "type": "string" },
+          "movement": { "enum": ["straight", "left", "right", "u_turn"] },
+          "priority": { "enum": ["normal", "yield", "stop_controlled", "signal_controlled"] }
+        }
+      }
+    },
+    "signals": {
+      "type": "array",
+      "items": {
+        "type": "object", "additionalProperties": false,
+        "required": ["id", "node_id", "controlled_incoming_lanes"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^[A-Za-z0-9_-]+$" },
+          "node_id": { "type": "string" },
+          "controlled_incoming_lanes": { "type": "array", "minItems": 1, "uniqueItems": true, "items": { "type": "string" } },
+          "timing_profile": { "type": "string" }
+        }
+      }
+    },
+    "stops": {
+      "type": "array",
+      "items": {
+        "type": "object", "additionalProperties": false,
+        "required": ["id", "lane_id", "offset_ratio", "service"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^[A-Za-z0-9_-]+$" },
+          "lane_id": { "type": "string" },
+          "offset_ratio": { "type": "number", "minimum": 0, "maximum": 1 },
+          "service": { "enum": ["bus", "taxi", "loading"] }
+        }
+      }
+    }
+  }
+}
