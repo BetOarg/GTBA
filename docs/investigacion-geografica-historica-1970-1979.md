@@ -199,3 +199,14 @@ Se incorporó el atlas documental [Estadios 1970–1979](unreal/atlas-historico-
 - Caminito 1960 se conserva como antecedente anterior al período, no como evidencia directa de 1970–1979.
 
 **Implicancia:** el Monumental debe tener estados temporales diferenciados antes y después de la remodelación de 1978. Las imágenes de La Bombonera halladas son interiores/de partido; no validan fachadas ni calles. La geometría urbana, los accesos y las superficies continúan pendientes.
+
+
+## 13. Nuevas evidencias de La Boca (1971–1973) y precisión del extremo norte
+
+- Wikimedia Commons cataloga una fotografía de 1971 del paso a nivel de calle Brandsen con La Bombonera al fondo. La ficha declara PD-AR, pero la fuente indicada es una cuenta de Instagram y el autor es desconocido; mantener confianza C y corroborar procedencia.
+- DiFilm C-01889 (1973) describe Vuelta de Rocha con barcos, el transbordador viejo, un playón de colectivos de línea 64, tránsito de automóviles y colectivos en Av. Pedro de Mendoza, Caminito y una calle adoquinada. Material protegido: consulta, no extracción ni reutilización sin permiso.
+- DiFilm D-00620 (1973) describe Caminito, esculturas y arte al aire libre, fachadas de chapa, tránsito de Av. Almirante Brown, cantinas, Vuelta de Rocha y restos de rieles ferroviarios. Material protegido.
+- Sur Capitalino publica una foto titulada «Caminito del 70», atribuida al fotoperiodista Eduardo Grossman; la licencia no está explicitada en la página consultada. Solo referencia hasta autorización.
+- El sitio oficial de Turismo de Buenos Aires aclara que el Monumental está entre Belgrano y Núñez y técnicamente en Belgrano. Se corrige la denominación administrativa del sector norte a **Belgrano / Bajo Belgrano (límite con Núñez)**; «Monumental de Núñez» se conserva únicamente como nombre popular.
+
+Estas fuentes permiten precisar qué investigar en La Boca, pero no autorizan reutilizar fotogramas protegidos ni inferir toda la red vial a partir de unas pocas vistas.
