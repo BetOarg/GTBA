@@ -41,6 +41,7 @@ No mantener catálogos paralelos mientras el catálogo maestro siga alojado en G
 - PLAN-COLABORACION.md: flujo de trabajo entre personas y agentes.
 - INVESTIGACION-PENDIENTE-INCORPORAR.md: pistas recientes que deben verificarse e incorporarse a las fichas existentes.
 - AUDITORIA-2026-12-23.md: estado del archivo, contradicciones y plan priorizado.
+- AUDITORIA-CATALOGO-MOTOS-LICENCIAS-2026-12-23.md: segunda revisión: duplicados, ausentes, motos y derechos.
 - FUENTES-RECURRENTES.md: repositorios y fuentes de consulta frecuentes.
 - PLANTILLA-FICHA-MODELO.md: estructura estándar de una ficha histórica.
 - AGENTS.md y CLAUDE.md: instrucciones para agentes.
