@@ -4,6 +4,8 @@
 **Estado:** pistas recopiladas en conversaciones de investigación; no todas fueron cotejadas directamente contra sus documentos originales ni incorporadas al catálogo.  
 **Regla:** no convertir esta lista en nuevas filas CSV sin revisar el catálogo y validar las fuentes.
 
+> **Cotejo parcial del 23-12-2026:** ver [AUDITORIA-2026-12-23.md](AUDITORIA-2026-12-23.md). Corrige lo dicho abajo sobre Polara Coupé/RT, el cierre de la 404 Pick-up y la denominación 770/800. El texto original se conserva como antecedente.
+
 ## Modelos clásicos solicitados para ampliar la biblioteca (23-12-2026)
 
 Estos modelos se incorporan al plan de trabajo con fichas separadas. La presencia concreta y frecuencia en CABA/AMBA durante 1978 debe documentarse por separado: fabricación o comercialización nacional no prueba por sí sola circulación habitual en Buenos Aires.
