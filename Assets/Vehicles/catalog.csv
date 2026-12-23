@@ -1,7 +1,7 @@
 asset_id,category,base_model,variant_or_configuration,1978_presence,role,priority,production_status,evidence_status,notes
 CAR-001,car,Ford Falcon,sedan,contemporary,player_and_traffic,P0,blockout,APPROXIMATED,First player vehicle candidate Generic scale proxy GLB generated; not a historical vehicle model; dimensions are placeholders. 1978 Standard low-poly concept GLB generated from documented envelope and trim cues; exact surfaces remain artistic.
 CAR-002,car,Ford Falcon,Rural,contemporary,traffic_and_utility,P2,backlog,needs_variant_validation,Separate body variant
-CAR-003,car,Ford Falcon,Sprint,contemporary,traffic_and_sport,P2,backlog,needs_variant_validation,Year-specific trim
+CAR-003,car,Ford Falcon,Sprint_1973_1977_pre_1978_restyle,contemporary,traffic_and_sport,P2,research,launch_1973_confirmed,El usuario confirma año 1973. Sprint argentino presentado en mayo de 1973; no confundir con Falcon Futura 1972 equipado con motor 221 SP.
 CAR-004,car,Chevrolet 400,sedan,veteran_survivor,traffic_and_taxi,P2,backlog,needs_1978_evidence,Do not imply new in 1978
 CAR-005,car,Chevrolet Chevy,sedan,contemporary,traffic,P1,backlog,needs_variant_validation,Separate from coupe
 CAR-006,car,Chevrolet Chevy,Coupe_Serie_2_Opus_78,contemporary,player_and_traffic,P1,research,1978_variant_documented_local_frequency_pending,Prioridad emblemática aprobada; hardtop 2 puertas; no confundir con sedán ni primeras SS Serie 2.

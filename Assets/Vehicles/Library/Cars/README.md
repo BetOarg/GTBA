@@ -6,7 +6,7 @@
 |---|---|---|---|---|---|
 | CAR-001 | Ford Falcon | sedan | P0 | `blockout` | `APPROXIMATED` |
 | CAR-002 | Ford Falcon | Rural | P2 | `backlog` | `needs_variant_validation` |
-| CAR-003 | Ford Falcon | Sprint | P2 | `backlog` | `needs_variant_validation` |
+| CAR-003 | Ford Falcon | Sprint 1973–1977 (pre-restyling 1978) | P2 | `research` | `launch_1973_confirmed` |
 | CAR-004 | Chevrolet 400 | sedan | P2 | `backlog` | `needs_1978_evidence` |
 | CAR-005 | Chevrolet Chevy | sedan | P1 | `backlog` | `needs_variant_validation` |
 | CAR-006 | Chevrolet Chevy | Coupé Serie 2 Opus 78 | P1 | `research` | `1978_variant_documented_local_frequency_pending` |
@@ -44,6 +44,12 @@
 | CAR-038 | SIAM Argenta | sedan | P3 | `backlog` | `needs_1978_evidence` |
 | CAR-039 | Peugeot 504 | TN_1978 | P1 | `backlog` | `1978_period_test_confirmed_local_frequency_pending` |
 | CAR-040 | IKA Torino | 380 W Coupé 1966–1970 | P1 | `research` | `model_documented_1978_survival_pending` |
+
+## Otras fichas en investigación
+
+- [CAR-003 — Ford Falcon Sprint 1973](CAR-003_Ford-Falcon-Sprint-1973-1977/README.md)
+
+La variante confirmada para este registro es Sprint 1973, primera etapa previa al restyling de 1978. No usar parrilla, faros ni detalles de Sprint 1978–1981.
 
 ## Modelos prioritarios y fichas individuales
 

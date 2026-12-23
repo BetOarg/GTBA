@@ -155,3 +155,10 @@ Para cada uno de los tres modelos prioritarios, objetivo de detalle A/B/C se dec
 ### Estado de entrega
 
 Se crearon fichas documentales iniciales y se actualizaron el índice y el catálogo. **No se generaron modelos 3D nuevos, archivos Blender, GLB/FBX ni integración Unreal** en este cambio. La siguiente etapa es cerrar referencias visuales/licencias y cotas por variante antes de construir geometría.
+
+
+## CAR-003 — Ford Falcon Sprint 1973 confirmado
+
+El usuario confirmó que el año correcto solicitado es **1973**. CAR-003 queda definido como Ford Falcon Sprint argentino de primera etapa (1973–1977, anterior al restyling 1978). La presentación comercial del Sprint fue en mayo de 1973; no debe confundirse con el Falcon Futura 1972 equipado con motor 221 SP, ni con el Sprint restilizado de 1978–1981.
+
+La ficha individual registra mecánica, carrocería, interior, instrumental y diferencias de época. Se mantienen pendientes la selección de unidad patrón por año, cotas cotejadas con documentación primaria, referencias visuales con procedencia y licencias, y modelado 3D. Estado: research; no hay GLB ni integración Unreal confirmados.
