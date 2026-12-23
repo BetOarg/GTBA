@@ -109,7 +109,7 @@ CAR-054,car,IKA Torino,Grand_Routier_1970s,veteran_or_contemporary_by_year,rare_
 CAR-055,car,IKA Renault Gordini,TC_competition_1966,veteran_competition,track_or_static_display,PX,backlog,needs_racing_reference_validation,Competition-only historic variant; not ordinary 1978 traffic.
 CAR-056,car,IKA Torino,380W_Nurburgring_competition_1969,veteran_competition,track_or_static_display,PX,backlog,needs_racing_reference_validation,Competition specification distinct from street 380 W CAR-040; no race modifications on road asset.
 UTL-012,pickup,IKA Jeep,CJ_4x4_1956_1978,contemporary_or_veteran,utility_and_service,P3,backlog,needs_1978_unit_and_variant_evidence,Argentine Jeep family; identify exact short-wheelbase body and year.
-UTL-013,pickup,IKA Jeep,pickup_1956_1960, veteran_survivor,utility_and_static,P3,backlog,needs_1978_survival_evidence,Early Jeep pickup body; distinct from Baqueano and Gladiator.
+UTL-013,pickup,IKA Jeep,pickup_1956_1960,veteran_survivor,utility_and_static,P3,backlog,needs_1978_survival_evidence,Early Jeep pickup body; distinct from Baqueano and Gladiator.
 UTL-014,pickup,IKA Baqueano,500_1000_1959_1961,veteran_survivor,utility_and_static,P3,backlog,needs_1978_survival_evidence,Light pickup derived from Jeep family; preserve 500/1000 variants pending validation.
 UTL-015,utility,IKA Jeep,Furgon_Utilitario_1959_1960s,veteran_survivor,utility_and_static,P3,backlog,needs_1978_survival_evidence,Closed utility body; separate from pickup and Estanciera.
-TRK-018,truck,IKA Carguero,one_ton_truck_1960s,veteran_survivor,truck_and_static,P3,backlog,needs_1978_unit_evidence,IKA light truck; confirm exact chassis/body, production years and 1978 survival.
+TRK-018,truck,IKA Carguero,one_ton_truck_1960s,veteran_survivor,truck_and_static,P3,backlog,needs_1978_unit_evidence,IKA light truck; confirm exact chassis/body and production years plus 1978 survival.
