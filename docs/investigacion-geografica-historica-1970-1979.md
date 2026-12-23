@@ -143,3 +143,7 @@ Un sector solo pasa a «base histórica aprobada» cuando:
 | Blockout histórico aprobado | PENDIENTE |
 
 No se autoriza aún convertir el atlas conceptual en una malla de calles «histórica». La prioridad inmediata es completar la matriz de fuentes por sector y año, empezando por Retiro, Palermo y Costanera Norte, donde ya existen referencias fechadas útiles.
+
+## Plantilla de registro
+
+El registro operativo inicial está en [Data/Templates/historical-evidence-register.csv](../Data/Templates/historical-evidence-register.csv). Cada fila representa una observación documentada de una entidad, no una afirmación genérica sobre un barrio. Mantener una fila por fuente/observación y completar las condiciones de uso antes de derivar geometría o contenido distribuible.
