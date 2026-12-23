@@ -4,12 +4,14 @@ param(
 )
 
 $ErrorActionPreference = "Continue"
-$RepoRoot = Split-Path -Parent $PSScriptRoot
 $Failures = @()
 
+$gisScript = Join-Path $PSScriptRoot "download_gtba_data.ps1"
+$historicalScript = Join-Path $PSScriptRoot "download_historical_references.ps1"
+
 $tasks = @(
-    @{ Name = "BA Data GIS (calles, manzanas, espacios verdes y barrios)"; Script = (Join-Path $PSScriptRoot "download_gtba_data.ps1"); Args = @("-MaxMb", "$MaxMb") },
-    @{ Name = "Referencias aéreas históricas CC BY 2.5 AR"; Script = (Join-Path $PSScriptRoot "download_historical_references.ps1"); Args = @() }
+    @{ Name = "BA Data GIS (calles, manzanas, espacios verdes y barrios)"; Script = $gisScript; Kind = "GIS" },
+    @{ Name = "Referencias aéreas históricas CC BY 2.5 AR"; Script = $historicalScript; Kind = "HISTORICAL" }
 )
 
 foreach ($task in $tasks) {
@@ -21,8 +23,13 @@ foreach ($task in $tasks) {
         if (!(Test-Path $task.Script)) {
             throw "No se encuentra el script: $($task.Script)"
         }
-        & $task.Script @($task.Args)
-        if ($LASTEXITCODE -and $LASTEXITCODE -ne 0) {
+        $global:LASTEXITCODE = 0
+        if ($task.Kind -eq "GIS") {
+            & $task.Script -MaxMb $MaxMb
+        } else {
+            & $task.Script
+        }
+        if ($LASTEXITCODE -ne 0) {
             throw "El proceso devolvió código $LASTEXITCODE."
         }
     }
