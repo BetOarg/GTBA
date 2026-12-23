@@ -106,7 +106,7 @@ Los estados iniciales son **PENDIENTE**. No hay funcionalidades de juego impleme
 ### Producción 3D — lote 00
 - [x] Definir diez módulos de blockout de entorno.
 - [x] Incorporar generador procedural Blender y convención de exportación GLB.
-- [x] Registrar los diez activos como SCRIPT_READY, sin afirmar que estén generados.
+- [x] Registrar los diez activos y distinguir fuentes de modelos generados.
 - [x] Generar diez GLB de blockout geométrico y validar estructura/ZIP.
 - [ ] Ejecutar Blender y generar archivo maestro .blend; revisar pivotes y escena editable.
 - [ ] Importar los módulos a Unreal y verificar colisiones/rendimiento.
