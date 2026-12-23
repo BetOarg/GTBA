@@ -93,6 +93,7 @@ Uso en esta investigación: observar decoración, colores promocionales y presen
 ## Fuentes
 
 - Test del Ayer, prueba técnica Chevrolet Chevy 250 Serie 2: https://www.testdelayer.com.ar/chevyserie2.htm — fuente técnica para motor, tren rodante, frenos y cotas.
+- Facultad de Ciencias Exactas, Físicas y Naturales de la Universidad Nacional de Córdoba, Museo Científico Tecnológico, «Motor Chevrolet 250»: https://fcefyn.unc.edu.ar/facultad/general/museos-fcefyn/museo-cientifico-tecnologico/colecciones/motores-automotrices/motor-chevrolet-250/ — contraste institucional de cronología, configuración 250 7B, 4.097 cm³, 170 HP a 4.400 rpm, 33,3 kgm a 2.200 rpm y carburador Holley RX 7214-A. Incluye imágenes de una pieza museística del motor; no es documentación de carrocería ni plano de fábrica.
 - Archivo de autos, «El Opus ’78 de Chevrolet» (2014): https://archivodeautos.blogspot.com/2014/08/el-opus-78-de-chevrolet.html — publicidad de *Gente* del 27/10/1977 y descripción de la campaña.
 - Archivo de autos, «La línea Chevrolet Chevy de General Motors Argentina para el año 1978» (2021): https://archivodeautos.blogspot.com/2021/05/la-linea-chevrolet-chevy-de-general.html — presentación de octubre de 1977, modelos de gama, equipamiento y fotografías de prensa de octubre/noviembre de 1977.
 - Auto Archivo, ficha Chevy Serie 2 1978: https://autoarchivo.com/chevrolet-chevy-serie-2-1978/ — ficha secundaria; revisar la errata de altura.

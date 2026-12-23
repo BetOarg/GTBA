@@ -36,6 +36,10 @@ Estas dimensiones definen la envolvente general, no la posición de cada panel. 
 4. No usar capturas de video como ortofotos sin corregir perspectiva; son referencias visuales para identificar formas y piezas.
 5. Si las referencias difieren, no promediar: registrar discrepancia y elegir unidad patrón con justificación.
 
+## Contraste institucional de la mecánica
+
+La ficha del Museo Científico Tecnológico de la Facultad de Ciencias Exactas, Físicas y Naturales de la Universidad Nacional de Córdoba documenta la evolución del motor Chevrolet 250 y su aplicación en la Coupé Chevy Serie 2 Opus. Corrobora la configuración 250 7B, cilindrada, diámetro/carrera, compresión, potencia, par y carburador Holley RX 7214-A. Sus imágenes corresponden a una pieza museística del motor y sirven para estudiar componentes mecánicos; no aportan cotas ni geometría de la carrocería. Fuente: https://fcefyn.unc.edu.ar/facultad/general/museos-fcefyn/museo-cientifico-tecnologico/colecciones/motores-automotrices/motor-chevrolet-250/.
+
 ## Orden de modelado
 
 1. Bloquear envolvente general, suelo y cuatro ruedas con posición de ejes respaldada por referencia.
