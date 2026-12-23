@@ -134,3 +134,26 @@ La serie es una pista de investigación prioritaria. El inventario consultado es
 7. Mantener un registro de los derechos de cada fotografía, mapa y documento; separar material de consulta de material redistribuible.
 
 **Estado de aceptación:** avance documental VERDE; geometría histórica, grafo vial y blockout de los sectores todavía PENDIENTES. Fechas de ensanche de Independencia: DISPUTADAS; no seleccionar una sin fuente primaria.
+
+## Evidencia visual adicional incorporada — diciembre de 2026
+
+### Monumental y acceso por Figueroa Alcorta
+- DiFilm B-00096 (1978) describe tomas del tránsito de vehículos por Av. Figueroa Alcorta en sentido al estadio, exterior del Monumental ya remodelado, tribunas y campo de juego. Es material protegido: se registra como referencia de consulta, no como fuente de fotogramas reutilizables. [Registro audiovisual](https://www.youtube.com/watch?v=-PzjSfL4MWc).
+- Commons registra una fotografía del Monumental de 1975 atribuida a Museo River, anterior al Mundial; su página declara dominio público en Argentina, pero el autor figura como desconocido. Se exige corroborar procedencia y fecha de publicación antes de distribuir una derivación. [Ficha](https://commons.wikimedia.org/wiki/File:Viejo_Monumental.jpg).
+- Una foto aérea Getty/UPI de 27-07-1976 existe, pero requiere licencia comercial; no se incorpora al paquete de assets. [Ficha Getty](https://www.gettyimages.com.mx/detail/fotograf%C3%ADa-de-noticias/aerial-view-of-the-estadio-monumental-football-fotograf%C3%ADa-de-noticias/2236913622).
+
+### Recoleta
+- El Archivo IIAC identifica el reportaje fotográfico “Gente tomando sol en Plaza Francia día primaveral”, Daniel Merle, fechado 23-08-1977, código AR IIAC 11-01-01-06-02-0003. La ficha ofrece acceso digital, pero el autor conserva derechos y el archivo solo custodia copias; se debe solicitar permiso a archivoiiac@untref.edu.ar. [Inventario](https://archivoiiac.untref.edu.ar/informationobject/browse?genres=10433060&media=print&mediatypes=137&sort=startDate&sortDir=asc&topLod=0).
+- El plano mural municipal de 1968 publicado por FADU-UBA se incorpora como cartografía pre-período para contrastar la trama, no como geometría 1978 georreferenciada. Derechos de reproducción y condiciones del escaneo deben verificarse. [Plano mural 1968](https://sites.google.com/fadu.uba.ar/atvp/inicio/sudoeste-de-la-ciudad-de-buenos-aires/cartograf%C3%ADas).
+
+### La Boca — Vuelta de Rocha y Caminito
+- DiFilm C-01889 (1973) describe barcos amarrados, transbordador antiguo, playón de colectivos de línea 64, circulación sobre Pedro de Mendoza y calle adoquinada. [Referencia protegida](https://www.youtube.com/watch?v=_iTQ6GPy5h8).
+- DiFilm D-00620 (1973) describe Caminito como calle peatonal/museo de arte al aire libre, tránsito de autos y colectivos sobre Almirante Brown, cantinas, Vuelta de Rocha y trazas ferroviarias cercanas. [Referencia protegida](https://www.youtube.com/watch?v=yy5cYS4wYO4).
+- La documentación visual confirma que Caminito se mantiene peatonal; el tránsito observado en Almirante Brown y Pedro de Mendoza no autoriza a crear circulación vehicular dentro de Caminito. Las ubicaciones precisas de cantinas, playón, rieles y anchos de calzada requieren planos o imágenes licenciadas y medibles.
+
+### Decisiones de producción
+1. Se añadieron cinco fuentes al registro histórico y tres observaciones a la cronología estructurada de estadios/sectores.
+2. COR-03 Recoleta queda respaldado por un registro fotográfico fechado, sujeto a permiso.
+3. RIV-00 registra la aproximación por Figueroa Alcorta como observación de 1978, sin inventar carriles ni sentidos.
+4. BOC-00 y BOC-01 incorporan observaciones distintas de puerto y calle peatonal.
+5. No se descargaron ni redistribuyeron fotografías protegidas. Ningún dato nuevo autoriza por sí solo geometría métrica o un grafo vial.
