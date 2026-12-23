@@ -157,3 +157,10 @@ La serie es una pista de investigación prioritaria. El inventario consultado es
 3. RIV-00 registra la aproximación por Figueroa Alcorta como observación de 1978, sin inventar carriles ni sentidos.
 4. BOC-00 y BOC-01 incorporan observaciones distintas de puerto y calle peatonal.
 5. No se descargaron ni redistribuyeron fotografías protegidas. Ningún dato nuevo autoriza por sí solo geometría métrica o un grafo vial.
+
+### Nuevos fondos de archivo: 1979 y Caminito
+- El Archivo IIAC conserva el reportaje fotográfico “River / Boca”, de Daniel Merle, fechado el 27-09-1979: 27 fotografías color en 35 mm, realizado para La Nación. El catálogo confirma la existencia y fecha del conjunto, pero no se revisó el contenido de las 27 imágenes. El acceso digital requiere iniciar sesión y la reproducción debe gestionarse con el autor bajo Ley 11.723. [Ficha del reportaje](https://archivoiiac.untref.edu.ar/reportaje-fotografico-river-boca).
+- El catálogo digital del Museo Benito Quinquela Martín describe la serie “Caminito” (AR-MBQM-BQM-3.3), fechada 1954–1959, con catálogos del Teatro Caminito (1958–1973), prensa sobre su inauguración, fotografías del pasaje y esculturas. Es un antecedente documental pre-1970, no una fotografía fechada de 1978. [Serie Caminito](https://coleccion.quinquela.ar/index.php/Detail/collections/47).
+- El Centro Documental ACUMAR describe una colección del MBQM con fotografías de calles, barcos, puentes, fiestas y ceremonias de la ribera, desde fines del siglo XIX hasta los años setenta. Se incorpora como instrumento para localizar piezas individuales; cada registro deberá verificarse por fecha, autor y derechos. [Colección MBQM](https://centrodocumental.acumar.gob.ar/collections/show/10).
+
+Estas fuentes se agregaron al registro histórico y a la cronología de estadios como referencias de archivo. El reportaje River/Boca no se considera evidencia de fachadas o accesos hasta inspeccionar sus fotografías.
