@@ -180,3 +180,22 @@ El corredor jugable queda definido de extremo a extremo **desde el Estadio Monum
 ## 12. Definición del recorrido entre los dos estadios
 
 Los dos hitos terminales del mapa son el **Estadio Monumental (River Plate)** y **La Bombonera (Boca Juniors)**. Caminito y Vuelta de Rocha forman parte obligatoria del sector sur, no son una ampliación opcional. La experiencia debe permitir circular por el tejido urbano intermedio y reconocer los barrios y avenidas principales; no se presupone que el jugador deba seguir una única ruta ni que la distancia se reduzca a un trayecto directo. El trazado de calles, accesos y conexiones se definirá con fuentes geográficas e históricas verificables. Los estadios son hitos confirmados de la década, pero sus detalles arquitectónicos, entorno inmediato y estado por año deben documentarse antes del modelado.
+
+
+## 12. Evidencia fotográfica de los estadios y extremos del corredor
+
+Se incorporó el atlas documental [Estadios 1970–1979](unreal/atlas-historico-estadios-1970-1979.md), con referencias fechadas y condiciones de uso por archivo.
+
+### River Plate — Monumental
+- 1970: fotografía de Wikimedia Commons catalogada como *Estadio monumental antes 78*, ficha que declara PD-AR; autor desconocido y procedencia original pendiente de verificación.
+- 1975: fotografía *Viejo Monumental*, fuente atribuida al Museo River y ficha Commons PD-AR.
+- 1978: fotografías del estadio durante la final del Mundial y la ceremonia inaugural, fichas Commons PD-AR.
+- GCBA confirma que la tribuna Sívori terminó de construirse en 1978. Una investigación de Deportea documenta la remodelación 1977–mayo de 1978 y las principales intervenciones.
+
+### Boca Juniors — La Bombonera
+- 1977: fotografía de Boca–Cruzeiro en el estadio, fuente declarada El Gráfico Extra, ficha Commons PD-AR.
+- 1978: fotografía de la hinchada en La Bombonera, fuente declarada El Gráfico, ficha Commons PD-AR.
+- Vuelta de Rocha, circa 1970: fotografía de Foto Weiner publicada por Buenos Aires Historia / Asociación Civil Rumbo Sur; la página no declara licencia. Solo consulta hasta obtener autorización.
+- Caminito 1960 se conserva como antecedente anterior al período, no como evidencia directa de 1970–1979.
+
+**Implicancia:** el Monumental debe tener estados temporales diferenciados antes y después de la remodelación de 1978. Las imágenes de La Bombonera halladas son interiores/de partido; no validan fachadas ni calles. La geometría urbana, los accesos y las superficies continúan pendientes.
