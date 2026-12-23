@@ -52,6 +52,14 @@ Los estados iniciales son **PENDIENTE**. No hay funcionalidades de juego impleme
 
 **Aceptación:** proyecto Unreal real, build Windows reproducible, Falcon conducible, tráfico mínimo funcional y métricas de prueba registradas. No marcar por documentación solamente.
 
+
+- [ ] Completar matriz de puntos de control geográfico (GCP) del Monumental a La Bombonera.
+  - [x] Definir 18 anclas candidatas y distinguirlas de GCP medidos.
+  - [x] Definir campos mínimos, método de georreferenciación, control de residuos y criterios de aceptación.
+  - [ ] Inspeccionar fichas IIAC individuales y obtener fechas/localizaciones exactas.
+  - [ ] Solicitar al GCBA copias del Archivo Alberto Aquilino López y condiciones de reutilización.
+  - [ ] Validar coordenadas, CRS, incertidumbre y permisos antes de producir GeoPackage.
+
 ## Fase 3 — Corredor urbano
 - [x] Definir el alcance geográfico continuo Monumental (Belgrano/Bajo Belgrano, límite con Núñez) → La Bombonera, incluyendo Caminito y Vuelta de Rocha.
 - [x] Crear investigación histórica por sectores con referencias fechadas para San Telmo, Retiro, Costanera Norte/Aeroparque, ambos estadios y La Boca.\n- [x] Registrar evidencia visual fechada adicional para Plaza Francia (1977), Monumental/Figueroa Alcorta (1978), Vuelta de Rocha y Caminito (1973), distinguiendo consulta protegida de reutilización autorizada.\n- [x] Localizar en IIAC el reportaje River/Boca de Daniel Merle (27 fotografías, 27-09-1979) y registrar su acceso/derechos pendientes.\n- [x] Localizar la serie documental Caminito del Museo Quinquela Martín (1954–1959) y el catálogo ACUMAR del fondo fotográfico del barrio.\n- [x] Separar la evidencia de puerto de La Boca (BOC-00) de la calle peatonal Caminito y Bombonera (BOC-01).\n- [x] Crear cronología estructurada de estados de estadios y observaciones históricas por fecha.
