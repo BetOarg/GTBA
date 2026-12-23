@@ -96,3 +96,10 @@ El hardware objetivo de referencia es modesto. No se debe producir una flota com
 ## Qué significa “terminado”
 
 El registro documental y el diseño de producción pueden completarse en GitHub. El videojuego no puede declararse terminado hasta que exista proyecto Unreal, assets fuente, gameplay implementado, builds reproducibles y pruebas en hardware. Este plan no sustituye esas entregas.
+
+
+## Primer lote de producción 3D iniciado
+
+Se incorporó un generador procedural Blender para el kit modular de entorno de diez piezas. El código fuente está en `scripts/generate_environment_blockout_blender.py` y el protocolo de ejecución/aceptación en [produccion-3d-lote-00-entorno.md](unreal/produccion-3d-lote-00-entorno.md).
+
+Estado real: SCRIPT_READY. No se marca ningún activo como modelado, exportado, importado ni validado hasta ejecutar Blender y revisar los archivos generados. Las dimensiones del lote son artísticas/provisionales, no mediciones históricas.
