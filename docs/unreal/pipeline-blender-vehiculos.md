@@ -126,3 +126,10 @@ Para el LO 1114:
 ## 10. Fuentes y licencias
 
 Los documentos y fotografías de referencia sirven para investigación; no se copian a modelos, texturas ni materiales sin autorización. Priorizar modelado propio y referencias con licencias compatibles con el uso final.
+
+
+## 11. Producción de entorno — lote 00
+
+El primer lote procedural de entorno está especificado en [produccion-3d-lote-00-entorno.md](produccion-3d-lote-00-entorno.md). El generador `scripts/generate_environment_blockout_blender.py` crea diez módulos genéricos, guarda un archivo maestro Blender y exporta un GLB por módulo.
+
+Este lote valida el flujo de geometría modular; no es un levantamiento histórico. Las dimensiones son placeholders de diseño, y los modelos de semáforo, lámpara, árbol y refugio no se presentan como diseños porteños de 1978. La ejecución requiere Blender 3.6+ y debe verificarse en la máquina local. La importación Unreal y las colisiones siguen pendientes.
