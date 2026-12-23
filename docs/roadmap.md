@@ -53,13 +53,15 @@ Los estados iniciales son **PENDIENTE**. No hay funcionalidades de juego impleme
 **Aceptación:** proyecto Unreal real, build Windows reproducible, Falcon conducible, tráfico mínimo funcional y métricas de prueba registradas. No marcar por documentación solamente.
 
 ## Fase 3 — Corredor urbano
-- [ ] Extender hacia Recoleta y Palermo.
-- [ ] Incorporar Bosques, lagos y Rosedal.
-- [ ] Incorporar Costanera Norte.
-- [ ] Extender hacia Belgrano y Núñez.
-- [ ] Añadir calles interiores y conexiones continuas.
+- [x] Definir el alcance geográfico continuo Monumental (Belgrano/Bajo Belgrano, límite con Núñez) → La Bombonera, incluyendo Caminito y Vuelta de Rocha.
+- [x] Crear investigación histórica por sectores con referencias fechadas para San Telmo, Retiro, Costanera Norte/Aeroparque, ambos estadios y La Boca.
+- [ ] Completar inventario de evidencias y permisos por sector: Belgrano, Palermo, Recoleta, Retiro, Centro, San Telmo y La Boca.
+- [ ] Obtener y contrastar cartografía histórica georreferenciable y puntos de control para el corredor completo.
+- [ ] Reconstruir geometría histórica de calles, manzanas, parques, costa y accesos con fuentes trazables.
+- [ ] Crear grafo vial continuo 1978, validando sentidos, carriles, intersecciones y señalización con evidencia.
+- [ ] Construir blockout urbano continuo y sus variantes temporales donde existan cambios fechados.
 
-**Aceptación:** recorrido continuo entre sectores implementados, con rendimiento medido.
+**Aceptación:** recorrido continuo desde el Monumental hasta La Bombonera, incluyendo Caminito y Vuelta de Rocha, con geometría y grafo vial trazables, estados temporales documentados y rendimiento medido.
 
 ## Fase 4 — Mundo vivo
 - [ ] Simular flujos de tráfico offline con SUMO si aporta valor al pipeline.
