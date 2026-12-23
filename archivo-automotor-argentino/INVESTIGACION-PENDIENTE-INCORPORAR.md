@@ -58,6 +58,36 @@ Esta sección registra hechos comprobados en fuentes de fábrica o fuentes hist�
 4. No usar una única malla para 1500 Vignale y 1600/125 Sport: sus carrocerías y paneles son diferentes.
 5. No asignar cantidad de 770 frente a 800 ni de coupés frente a spiders con el total agrupado de Fiat.
 
+## Segunda tanda de coupés y versiones deportivas argentinas (23-12-2026)
+
+### Ford Taunus Coupé GT
+- Se presentó el 30 de enero de 1975; el lanzamiento tuvo 101 unidades de fabricación previa a fines de 1974.
+- La carrocería coupé fastback de dos puertas fue desarrollada para la gama argentina y es distinta del sedán cuatro puertas. En 1978 corresponde **GT**, motor 2.3 OHC; no confundir con la **GT SP**, cuya versión potenciada aparece en 1979.
+- La placa de identificación del Taunus argentino codifica la carrocería 53 para coupé GT y el año U para 1978; permite distinguirla de los sedanes L/GXL/Ghia.
+- Referencias: https://clubtaunus.com.ar/Historia_Taunus-Arg.htm ; https://www.clubtaunus.com.ar/Despiece/Placa_Identificacion.htm ; https://www.autoweb.com.ar/2024/10/09/el-ford-taunus-argentino-cumple-50-anos/
+
+### Dodge Polara Coupé, RT y GTX
+- La línea coupé nacional se lanzó en 1970 como **Polara Coupé**; luego la denominación evolucionó a **RT**, mientras que la **GTX** constituyó la variante de mayor potencia y podía equipar el V8 318.
+- La carrocería es un desarrollo argentino: dos puertas, vidrios sin marco y techo/cola específicos. No se debe usar la geometría del sedán.
+- El catálogo ya incluye Dodge GTX (CAR-010) y RT (CAR-011). Se incorpora Polara Coupé (CAR-103) como variante histórica diferenciada, sin duplicar las otras.
+- Para 1978 priorizar GTX y RT según configuración de año; la Polara Coupé temprana debe tratarse como superviviente y no como producción contemporánea.
+- Referencias: https://noticias.autocosmos.com.ar/2024/11/07/autos-clasicos-de-argentina-linea-dodge ; https://test.autoweb.com.ar/2021/10/25/ocho-coupes-historicas-fabricadas-en-la-argentina/
+
+### Chevrolet 400 Super Sport y Rally Sport
+- El Chevrolet 400 recibió la variante **Súper Sport (SS)** en 1968, con motor 250 de seis cilindros, caja ZF de cuatro marchas y equipamiento deportivo específico.
+- En 1969, con la llegada de la línea Chevy, la gama 400 se reordenó y apareció la denominación **Rally Sport (RS)**, ofrecida con distintas combinaciones mecánicas según año.
+- Se incorporan como variantes históricas del CAR-004, no como carrocerías nuevas. Se deben registrar parrilla, emblemas, llantas, instrumental, butacas, consola y tren motriz por año.
+- No trasladar insignias SS a un RS ni suponer que todo Chevrolet 400 con motor 250 es un SS.
+- Referencia de época y contexto: https://www.motordigital.com.ar/revista/017.pdf#page=34
+
+### Prioridad GTBA 1978
+1. Taunus Coupé GT: modelo vigente en 1978, con versión SP todavía no correspondiente a ese año.
+2. Dodge GTX V8 / RT: coupés nacionales vigentes; confirmar configuración y detalles visuales exactos de 1978.
+3. Chevrolet 400 SS / RS: supervivientes de una gama discontinuada; circulación local en 1978 pendiente de fotografías fechadas o registros.
+4. Dodge Polara Coupé temprana: conservar como variante de archivo, con presencia de 1978 pendiente.
+
+**Regla de catálogo:** las variantes deportivas de un sedán (Chevrolet 400 SS/RS) se documentan como fichas de configuración vinculadas al modelo base; las coupés con carrocería propia (Taunus, Dodge Polara/RT/GTX) requieren activos 3D separados. Ningún registro nuevo equivale a modelo 3D terminado.
+
 ## Motocicletas y motonetas
 
 ### Zanella
