@@ -66,7 +66,11 @@ Estas descripciones aportan observaciones concretas para una futura reconstrucci
 - Existe una fotografía de Vuelta de Rocha catalogada circa 1970, de Foto Weiner. No se encontró licencia abierta explícita en la página consultada; no copiar ni redistribuir sin permiso.
 - La geometría del borde portuario, calles, galpones, frentes y trazas ferroviarias permanece pendiente de evidencia reutilizable.
 
-## 4. Fuentes y condiciones de uso
+## 4. Cronología estructurada para el pipeline
+
+La matriz editable [Data/Reference/stadium-state-timeline.csv](../../Data/Reference/stadium-state-timeline.csv) consolida los estados fechados del Monumental y La Bombonera, enlazando cada decisión de modelado con un `source_id` del registro histórico. Debe tratarse como una lista de estados de evidencia, no como una secuencia de geometría aprobada. Las filas marcadas DISPUTADO o con derechos no resueltos no habilitan la creación de assets.
+
+## 5. Fuentes y condiciones de uso
 
 | ID | Fuente | Fecha | Uso documental | Condición |
 |---|---|---:|---|---|
@@ -84,11 +88,11 @@ Estas descripciones aportan observaciones concretas para una futura reconstrucci
 
 Las etiquetas de dominio público de Wikimedia Commons son metadatos de cada ficha, no una garantía universal para todos los países ni una validación independiente de la cadena de titularidad. Antes de distribuir un asset comercial, conservar la ficha, procedencia y fundamento jurídico de reutilización.
 
-## 5. Precisión geográfica del Monumental
+## 6. Precisión geográfica del Monumental
 
 Aunque el uso popular dice «Monumental de Núñez», el sitio oficial de Turismo de Buenos Aires aclara que el estadio está ubicado entre Belgrano y Núñez y que técnicamente corresponde a Belgrano. El inventario lo denomina **Belgrano / Bajo Belgrano, límite con Núñez** para evitar asignación barrial incorrecta. «Monumental de Núñez» puede conservarse como nombre coloquial, no como dato administrativo.
 
-## 6. Pendientes de levantamiento
+## 7. Pendientes de levantamiento
 
 - Resolver la discrepancia sobre supuestos palcos/plateas de Del Valle Iberlucea en 1970–1973 frente a la cronología que ubica reformas importantes en 1996. Mantener el detalle arquitectónico de esa fachada como PENDIENTE/DISPUTADO.
 
