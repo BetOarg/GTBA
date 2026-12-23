@@ -1,6 +1,6 @@
 # Chasis de colectivos — Biblioteca GTBA
 
-**Registros actuales:** 8. Fuente de verdad: [catálogo maestro](../../catalog.csv).
+**Registros actuales:** 13. Fuente de verdad: [catálogo maestro](../../catalog.csv).
 
 | ID | Modelo | Variante/configuración | Prioridad | Estado | Evidencia |
 |---|---|---|---|---|---|
@@ -13,6 +13,11 @@
 | BUS-013 | Mercedes-Benz LO-311 / LO-312 | chasis colectivo 1959–1965 | P3 | `research` | `manufacturer_history_documented` |
 | BUS-014 | Mercedes-Benz O-120 | ómnibus integral años 60 | P3 | `research` | `manufacturer_history_documented` |
 | BUS-015 | Mercedes-Benz O-140 | ómnibus integral 1968–1979 | P2 | `research` | `manufacturer_history_documented` |
+| BUS-016 | Leyland Olympic | MCW integral; líneas 30 y 31, 1962 | P2 | `research` | `CABA_service_documented_1962` |
+| BUS-017 | Leyland Royal Tiger Worldmaster | Marshall / MCW; líneas 30 y 31 | P2 | `research` | `CABA_service_documented_1962` |
+| BUS-018 | MAN | trolebús porteño, 1953–1966 | P2 | `research` | `CABA_trolleybus_service_documented` |
+| BUS-019 | Henschel | trolebús Drauz, línea 303, 1964 | P3 | `research` | `CABA_line_303_unit_documented_1964` |
+| BUS-020 | Mercedes-Benz O-6600 | ómnibus de época; servicio por verificar | P3 | `research` | `period_unit_documented_needs_route_history` |
 
 ## Carpeta individual
 

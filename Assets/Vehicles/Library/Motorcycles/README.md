@@ -6,6 +6,8 @@ Esta carpeta separa motocicletas, motonetas/scooters y vehículos motorizados de
 
 | ID | Modelo | Variante/configuración | Estado | Evidencia |
 |---|---|---|---|---|
+| MOT-001 | IAME Puma | series / variants to document | `research` | `national_production_documented_local_circulation_pending` |
+| MOT-002 | SIAM Siambretta | scooter family / variants to document | `research` | `national_production_documented_local_circulation_pending` |
 | MOT-003 | Gilera G-150 | Sport_1950s_Argentina | `research` | `argentina_market_presence_local_circulation_pending` |
 | MOT-004 | Zanella Ceccato | licensed_assembly_late_1950s_1960s | `research` | `argentina_assembly_documented_local_circulation_pending` |
 | MOT-005 | Zanella Sapucai | Minarelli_1970s | `research` | `argentina_production_family_documented_local_circulation_pending` |
