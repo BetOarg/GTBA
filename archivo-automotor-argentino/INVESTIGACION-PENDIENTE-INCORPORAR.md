@@ -290,3 +290,10 @@ CI: se corrige el conteo del índice de motocicletas de 32 a 69 y se incorporan 
 Se incorporan MOT-070 a MOT-078: Peugeot Lionnette GL10 L/LC, TSAL, 103 SVB, 102 KS; Jawa 350/634-8; Jawa Babetta 207/100; CZ 250; y CZ 125/175 Trail como familia candidata. La gama Lionnette fue presentada por SAFRAR en diciembre de 1977; Škoda Platense reintrodujo Jawa y CZ en 1977 y publicó modelos en 1980.
 
 Fuentes: https://archivodeautos.wordpress.com/2025/06/17/lionnette-la-gama-de-ciclomotores-importados-de-peugeot/ ; https://archivodeautos.wordpress.com/2025/05/30/los-ciclomotores-peugeot-y-choco-lopez-en-1978/ ; https://www.rvm.com.ar/historia/ ; https://archivodeautos.wordpress.com/2021/11/30/jawa-babetta-un-ciclomotor-checoslovaco-de-los-anos-setenta/ ; https://archivodeautos.wordpress.com/2021/12/17/babetta-cz-y-jawa-marcas-importadas-desde-checoslovaquia-en-1980/.
+
+
+## Puch, Yamaha RD, Moto Guzzi y Honda de competición — 23-12-2026
+
+Se agregan MOT-079 a MOT-088: Puch Maxi; Yamaha RD 400D y RD 400F; Moto Guzzi V7, V35, V50, California 750 y 850 Le Mans; Honda C110 y CB92 Benly Super Sport. La evidencia distingue importación argentina, presencia en CABA y participación deportiva, sin asumir que son equivalentes.
+
+Fuentes: https://archivodeautos.blogspot.com/p/suscripcion.html ; https://www.informoto.com/notic_m/fbtw.html?not=29062 ; https://www.informoto.com/_includes/viewer.php?c=25099&s=notic ; https://archivodeautos.wordpress.com/2023/11/14/yamaha-rd-400f-de-dos-tiempos-del-ano-1979/ ; https://www.informoto.com/revis_s/470.pdf#page=46 ; https://www.elsiambrettista.com.ar/nota/12-horas-en-motoneta.

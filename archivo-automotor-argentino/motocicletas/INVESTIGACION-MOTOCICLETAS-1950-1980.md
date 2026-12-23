@@ -201,3 +201,34 @@ Fuentes: https://archivodeautos.wordpress.com/2025/06/17/lionnette-la-gama-de-ci
 En 1980, Škoda Platense anunció Jawa 350, CZ 250 y Jawa Babetta 207/100. La Babetta es un ciclomotor 49 cm³, 2 HP, automático, 42 kg y 40 km/h. El folleto Motokov de la CZ 125/175 Trail se registra como referencia de exportación, no como prueba concluyente de importación local.
 
 Fuentes: https://www.rvm.com.ar/historia/ ; https://archivodeautos.wordpress.com/2021/06/01/jawa-350-modelo-634-de-checoslovaquia-del-ano-1974/ ; https://archivodeautos.wordpress.com/2020/11/04/jawa-350634-1979.html ; https://archivodeautos.wordpress.com/2021/11/30/jawa-babetta-un-ciclomotor-checoslovaco-de-los-anos-setenta/ ; https://archivodeautos.wordpress.com/2021/12/17/babetta-cz-y-jawa-marcas-importadas-desde-checoslovaquia-en-1980/.
+
+
+## Quinta ampliación: Puch, Yamaha RD, Moto Guzzi y Honda de competición
+
+### Puch Maxi
+
+El ciclomotor Puch-Maxi fue presentado en Argentina en diciembre de 1977 según un recorte de Clarín conservado por Archivo de autos. La variante exacta y el importador deben confirmarse antes de modelar; se conserva como candidato del parque 1978.
+
+Fuente: https://archivodeautos.blogspot.com/p/suscripcion.html.
+
+### Yamaha RD 400
+
+Informoto sitúa la llegada de la Yamaha RD 400 a Argentina a fines de 1976. La familia tuvo variantes C (1976), D (1977), E (1978) y F (1979). La RD400F se identifica como Daytona Special y la importación argentina se atribuye a Zanella desde 1979. No fusionar las variantes; sus cambios de asiento, carburadores y encendido afectan la silueta y los componentes. La presencia local de la RD400D está documentada por el relato de importación; las unidades de cada serie siguen pendientes de cuantificación.
+
+Fuentes: https://www.informoto.com/notic_m/fbtw.html?not=29062 ; https://archivodeautos.wordpress.com/2023/11/14/yamaha-rd-400f-de-dos-tiempos-del-ano-1979/.
+
+### Moto Guzzi
+
+La fuente histórica de Informoto distingue dos momentos:
+- En los años sesenta, Esusen S.A. importó Moto Guzzi V7 para la Policía de Río Negro y algunas ventas particulares.
+- A fines de los setenta, Río Cuarto Automotores, con oficinas en Barracas, importó V35, V50 (350 y 500 cm³ en la descripción), algunas California 750 y muy pocas Le Mans.
+
+Son importaciones documentadas para Argentina y el importador de fines de los setenta tenía presencia en Buenos Aires, pero no hay datos de cantidad ni prueba de circulación cotidiana en CABA. Se clasifican como candidatos raros.
+
+Fuente: https://www.informoto.com/_includes/viewer.php?c=25099&s=notic.
+
+### Honda C110 y CB92 SS
+
+Honda participó en las competencias de motonetas del Autódromo Municipal de Buenos Aires en 1961. La C110 de 49 cm³ estuvo en la primera edición de las 12 Horas en Motoneta; la CB92 Benly Super Sport de 125 cm³ corrió en junio de ese año en una prueba reservada a motos sport. Es evidencia directa de presencia deportiva en Buenos Aires, no de distribución masiva o uso cotidiano.
+
+Fuentes: https://www.informoto.com/revis_s/470.pdf#page=46 ; https://www.elsiambrettista.com.ar/nota/12-horas-en-motoneta.

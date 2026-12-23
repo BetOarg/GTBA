@@ -1,6 +1,6 @@
 # Motocicletas y motonetas — Biblioteca GTBA
 
-**Registros actuales:** 78. Fuente de verdad: [catálogo maestro](../../catalog.csv).
+**Registros actuales:** 88. Fuente de verdad: [catálogo maestro](../../catalog.csv).
 
 Esta carpeta separa motocicletas, motonetas/scooters y vehículos motorizados de carga liviana. La presencia comercial en Argentina no demuestra por sí sola circulación en Buenos Aires: cada registro conserva esa verificación como pendiente cuando no hay evidencia local fechada.
 
@@ -84,6 +84,17 @@ Esta carpeta separa motocicletas, motonetas/scooters y vehículos motorizados de
 | MOT-076 | Jawa Babetta 207/100 | 49cc_2T_automatic_1975_imported_1980 | `research` | `1980_argentina_advertisement_and_importer_documented` |
 | MOT-077 | CZ 250 | 250cc_Czech_imported_1980_exact_variant_pending | `research` | `1980_argentina_advertisement_by_Skoda_Platense_model_suffix_pending` |
 | MOT-078 | CZ 125/175 Trail | 125_or_175cc_export_model_family_mid_1970s | `research` | `period_export_brochure_and_argentina_import_context_candidate` |
+
+| MOT-079 | Puch Maxi | 49cc_1977_imported_Argentina | `research` | `1977_argentina_press_presentation_documented_exact_version_pending` |
+| MOT-080 | Yamaha RD 400D | 398cc_2T_parallel_twin_1977 | `research` | `late_1976_argentina_arrival_reported_model_variant_documented` |
+| MOT-081 | Yamaha RD 400F | 398cc_2T_parallel_twin_1979 | `research` | `1979_argentina_import_by_Zanella_documented_CABA_frequency_pending` |
+| MOT-082 | Moto Guzzi V7 | 703cc_V_twin_1960s_import | `research` | `argentina_import_and_Rio_Negro_police_use_documented_CABA_presence_pending` |
+| MOT-083 | Moto Guzzi V35 | 350cc_V_twin_late_1970s_import | `research` | `late_1970s_argentina_import_by_Rio_Cuarto_Automotores_documented` |
+| MOT-084 | Moto Guzzi V50 | 500cc_V_twin_late_1970s_import | `research` | `late_1970s_argentina_import_by_Rio_Cuarto_Automotores_documented` |
+| MOT-085 | Moto Guzzi California 750 | 750cc_V_twin_late_1970s_import | `research` | `late_1970s_argentina_import_small_quantity_documented` |
+| MOT-086 | Moto Guzzi 850 Le Mans | 850cc_V_twin_late_1970s_import | `research` | `late_1970s_argentina_import_very_few_units_documented` |
+| MOT-087 | Honda C110 | 49cc_1961_import_racing_presence | `research` | `1961_Buenos_Aires_autodrome_racing_presence_documented` |
+| MOT-088 | Honda CB92 Benly Super Sport 125 | 125cc_1961_import_racing_presence | `research` | `1961_Buenos_Aires_autodrome_racing_presence_documented` |
 
 ## Reglas de modelado
 - No fusionar motocicletas y scooters en una sola geometría.
@@ -178,3 +189,14 @@ La firma Škoda Platense reintrodujo motocicletas checas Jawa y CZ en Argentina 
 En 1980 Škoda Platense publicitó Jawa 350, CZ 250 y el ciclomotor Jawa Babetta 207/100. La Babetta tiene 49 cm³, 2 HP, transmisión automática, 42 kg y 40 km/h. El folleto Motokov de CZ 125/175 Trail se conserva como candidato, pero no se confirma la venta de ambas variantes en Argentina.
 
 Fuentes: https://www.rvm.com.ar/historia/ ; https://archivodeautos.wordpress.com/2021/06/01/jawa-350-modelo-634-de-checoslovaquia-del-ano-1974/ ; https://archivodeautos.wordpress.com/2020/11/04/jawa-350634-1979.html ; https://archivodeautos.wordpress.com/2021/11/30/jawa-babetta-un-ciclomotor-checoslovaco-de-los-anos-setenta/ ; https://archivodeautos.wordpress.com/2021/12/17/babetta-cz-y-jawa-marcas-importadas-desde-checoslovaquia-en-1980/.
+
+
+## Importaciones adicionales y presencia deportiva
+
+- **Puch Maxi:** SAFRAR/otros importadores aún por identificar; presentación anunciada en Clarín el 21-12-1977. Se conserva como ciclomotor importado, pendiente de variante y especificación exactas.
+- **Yamaha RD 400D:** Informoto sitúa la llegada de la RD 400 a Argentina a fines de 1976. La versión D corresponde al año-modelo 1977; el importador y la cantidad de unidades deben confirmarse.
+- **Yamaha RD 400F:** versión Daytona Special de 1979; fuente secundaria atribuye su importación a Zanella. Separar de las generaciones D y E.
+- **Moto Guzzi:** Informoto documenta que Río Cuarto Automotores, con oficinas en Barracas, importó a fines de los setenta V35, V50 (350/500 según la nomenclatura de la fuente), algunas California 750 y muy pocas Le Mans. V7 de los años sesenta había sido importada por Esusen para Policía de Río Negro y algunos particulares. Todas quedan como candidatos de baja frecuencia.
+- **Honda C110 y CB92 Benly Super Sport:** Honda debutó en competencias argentinas en 1961 con una C110 de 49 cm³; la CB92 SS de 125 cm³ corrió en el Autódromo Municipal de Buenos Aires en junio de 1961. Esto prueba presencia deportiva en CABA, no frecuencia de calle.
+
+Fuentes: https://www.informoto.com/notic_m/fbtw.html?not=29062 ; https://www.informoto.com/_includes/viewer.php?c=25099&s=notic ; https://archivodeautos.wordpress.com/2023/11/14/yamaha-rd-400f-de-dos-tiempos-del-ano-1979/ ; https://archivodeautos.wordpress.com/2025/02/16/ ; https://www.informoto.com/revis_s/470.pdf#page=46 ; https://www.elsiambrettista.com.ar/nota/12-horas-en-motoneta.
