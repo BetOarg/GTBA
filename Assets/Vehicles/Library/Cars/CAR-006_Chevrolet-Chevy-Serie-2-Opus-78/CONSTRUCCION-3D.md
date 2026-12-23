@@ -70,6 +70,16 @@ Se identificaron tres manuales complementarios en fichas comerciales; ninguno fu
 
 Las tres referencias son comerciales/reimpresiones; no se adquirieron ni inspeccionaron. No se localizaron copias gratuitas con derechos claros. No comprar ni incorporar sin autorización del usuario. Sus descripciones no permiten derivar medidas ni procedimientos específicos. El manual local anunciado como Opus 78 sigue sin validación: la ficha visible declara fecha de edición 1972 y no muestra un enlace directo al PDF.
 
+## Pistas de manuales Chevrolet argentinos y control de edición
+
+Auto-mobilia, librería argentina de bibliografía automotriz, ofrece en su catálogo:
+- **Chevrolet Chevy Malibú 1978 — Guía del Dueño**, descrita como manual de 200 páginas con operación, conservación y especificaciones de servicio. Prioridad para localizar controles, instrumental, denominaciones y equipamiento de la gama; corresponde al sedán Malibú y no debe suponerse idéntica a la Coupé Serie 2. Ficha: https://www.auto-mobilia.com.ar/productos/chevrolet-chevy-malibu-1978-guia-del-dueno/.
+- **Chevrolet Chevy SS-Coupé — Manual Reparaciones y Ajustes**, descrito como 129 páginas con motor, caja, diferencial, datos técnicos y pares de apriete. No se identifica año/edición y no se anuncia cobertura de carrocería. Ficha: https://www.auto-mobilia.com.ar/productos/chevrolet-chevy-ss-coupe-manual-reparaciones-y-ajustes-s3gzm/.
+
+No se compraron ni inspeccionaron. Antes de utilizarlos, solicitar tapa, página legal, índice y páginas de interés; confirmar originalidad, editorial y año. No inferir geometría de carrocería desde el manual mecánico.
+
+También se localizó una copia digital estadounidense de *1978 Chevrolet Passenger Car and Light Truck Unit Repair Manual*. La URL dice ST_333_78, pero la portada extraída indica **ST 333-76**. El prólogo describe overhaul de componentes mayores para Chevrolet 1978 (incluido Nova y Malibu), no servicio completo ni carrocería. La discrepancia de número debe resolverse antes de citarla como ST 333-78. No transferir sus datos al Chevy argentino sin cotejo. URL: https://www.73-87chevytrucks.com/techinfo/7387CKMans/Unit_Repair/ST_333_78_1978_Chevrolet_Passenger_Car_and_Light_Truck_Unit_Repair_Manual.pdf. La copia online no autoriza redistribución.
+
 ## Orden de modelado
 
 1. Bloquear envolvente general, suelo y cuatro ruedas con posición de ejes respaldada por referencia.

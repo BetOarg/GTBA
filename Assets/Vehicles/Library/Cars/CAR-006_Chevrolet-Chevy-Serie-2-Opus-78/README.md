@@ -125,6 +125,25 @@ Fuentes comerciales consultadas:
 
 **Decisión de producción:** no comprar ni incorporar reproducciones sin autorización expresa del usuario. No se encontró en esta búsqueda una copia gratuita de estos manuales con derechos de redistribución claros. Las fichas comerciales sirven para identificar título, alcance y utilidad potencial, no para citar procedimientos o extraer medidas. El manual local anunciado como Opus 78 continúa sin resolver: su página visible declara «Fecha Edición: 1972» y no muestra enlace directo al PDF ni evidencia de que el archivo corresponda a 1978.
 
+## Nuevas pistas locales de manuales y documentación Chevrolet
+
+Se identificaron dos publicaciones físicas ofrecidas por Auto-mobilia, librería argentina especializada en manuales. Son pistas para localizar ejemplares originales o reimpresiones; el catálogo comercial no basta para verificar edición, procedencia, contenido completo ni correspondencia exacta con la unidad Opus 78:
+
+- **Chevrolet Chevy Malibú 1978 — Guía del Dueño:** la ficha comercial describe 200 páginas, 22 × 10 cm, con instrucciones de operación, conservación y especificaciones de servicio. Por título y año es una pista prioritaria para confirmar denominaciones, mandos, testigos, controles, equipamiento y especificaciones. Es un manual del sedán Malibú, no de la Coupé Serie 2; cualquier dato compartido debe cotejarse. La ficha no muestra editorial, número de publicación ni imágenes legibles de todas las páginas.
+- **Chevrolet Chevy SS-Coupé — Manual Reparaciones y Ajustes:** la ficha describe 129 páginas usadas, con información de reparaciones y ajustes del motor, caja y diferencial, datos técnicos y pares de apriete. Puede aportar información mecánica de la familia Chevy, pero no se anuncia como manual de carrocería ni se confirma año/edición. No usarlo como referencia de paneles, vidrios o dimensiones exteriores.
+
+Fichas del vendedor:
+- Guía del dueño Malibú 1978: https://www.auto-mobilia.com.ar/productos/chevrolet-chevy-malibu-1978-guia-del-dueno/
+- Manual Chevy SS-Coupé: https://www.auto-mobilia.com.ar/productos/chevrolet-chevy-ss-coupe-manual-reparaciones-y-ajustes-s3gzm/
+
+No se compró ni solicitó ninguno. Antes de adquirirlos, pedir al vendedor fotografías de tapa, página legal/editorial, índice y páginas relevantes; confirmar si son originales, reproducciones o fotocopias, y si la edición realmente corresponde al año anunciado. No incorporar escaneos ni imágenes sin permiso.
+
+### Manual GM estadounidense de 1978: identificación pendiente
+
+Se localizó una copia digital titulada en su URL como *1978 Chevrolet Passenger Car and Light Truck Unit Repair Manual*. Sin embargo, el texto extraído de la portada identifica **ST 333-76**, no ST 333-78. El prólogo sí dice que cubre componentes de vehículos Chevrolet 1978, incluyendo Malibu y Nova, pero aclara que se ocupa del desarme/armado de componentes mayores y remite el servicio regular a manuales separados. No es un manual de carrocería ni de la adaptación argentina. Registrar la discrepancia de identificación; no citarlo como edición ST 333-78 ni transferir datos sin verificar portada, páginas y aplicación.
+
+Copia consultada: https://www.73-87chevytrucks.com/techinfo/7387CKMans/Unit_Repair/ST_333_78_1978_Chevrolet_Passenger_Car_and_Light_Truck_Unit_Repair_Manual.pdf. El contenido muestra copyright de General Motors; la disponibilidad online no concede derechos de redistribución. Uso de consulta técnica puntual, sujeto a derechos.
+
 ## Despiece de producción
 
 1. Carrocería exterior, techo, puertas, capó, baúl, guardabarros, bajos y paneles.
