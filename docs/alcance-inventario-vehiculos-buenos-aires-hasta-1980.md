@@ -52,3 +52,16 @@ Se agrega la pick-up Mercedes-Benz 220 D con carrocería El Detalle (1971; dos y
 ## Ciclomotores y camiones de cierre de período
 Se añaden Zanella 50 T y Zanella 50 V1. El 50 V1 fue presentado a fines de 1979; el 50 T se documenta en folletería de los años setenta. Piaggio Ciao y Bravo se registran como candidatos de importación desde 1979 y quedan pendientes de prueba de circulación en Buenos Aires.
 Se incorporan Mercedes-Benz LA 1114 4x4 (desde 1972; con usos civiles y militares) y L 1518 (actualización del L 1517 en 1980). Su cronología debe respetarse por escena: el L 1518 solo corresponde al año 1980.
+
+## Evidencia de carrocerías en flotas del área metropolitana
+- El Cóndor: unidades Mercedes-Benz LO 1114 de las líneas porteñas 65 y 102 identificadas como carrozadas en 1978/79.
+- Biglia: unidad Mercedes-Benz LO 1114 de 1978 asociada a Expreso Merlo Norte, con referencia de archivo de flota en San Justo.
+- Fram y Crovara: se incorporan como carrocerías con vínculos documentados con líneas porteñas, pero quedan pendientes de fechar una unidad concreta antes de 1981.
+- Para combinaciones exactas se deben conservar fotografías y fichas de archivo por interno, línea, chasis, carrocera y año. No se debe aplicar una carrocería genérica a todos los LO 1114.
+
+Fuentes de consulta:
+- [Registro DNRPA de fábricas terminales de carrocerías](https://www.dnrpa.gov.ar/portal_dnrpa/regimen_juridico/informacion/Titulo2.pdf#page=166).
+- [Revista Colectibondi: LO 1114 El Cóndor 1978 de línea 65](https://revistacolectibondi.com.ar/2021/09/18/se-filtraron-fotos-de-las-dos-reliquias-que-sumo-la-linea-65/).
+- [Revista Colectibondi: LO 1114 El Cóndor 1978/79 de línea 102](https://revistacolectibondi.com.ar/2020/06/10/la-linea-102-tendra-su-colectivo-restaurado-el-cual-pertenecio-originalmente-a-la-empresa/).
+- [Bus América: Mercedes-Benz LO 1114 Biglia 1978, ex Expreso Merlo Norte](https://bus-america.com/galeria/displayimage.php?pid=22311).
+- [Revista Colectibondi: unidad Fram con colores de línea 6](https://revistacolectibondi.com.ar/2024/06/14/avanza-la-restauracion-de-un-mercedes-benz-1114-con-los-colores-de-la-linea-6-original/).

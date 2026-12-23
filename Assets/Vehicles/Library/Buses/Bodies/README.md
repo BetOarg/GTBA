@@ -1,6 +1,6 @@
 # Carrocerías de colectivos — Biblioteca GTBA
 
-**Registros actuales:** 19. Fuente de verdad: [catálogo maestro](../../catalog.csv).
+**Registros actuales:** 23. Fuente de verdad: [catálogo maestro](../../catalog.csv).
 
 | ID | Modelo | Variante/configuración | Prioridad | Estado | Evidencia |
 |---|---|---|---|---|---|
@@ -23,6 +23,11 @@
 | BUS-030 | Limetal | period_bus_body_variants | P3 | `research` | `DNRPA_bodybuilder_registry` |
 | BUS-031 | Industrias Alcar | period_bus_body_variants | P3 | `research` | `DNRPA_bodybuilder_registry` |
 | BUS-032 | El Diseño | period_bus_body_variants | P2 | `research` | `DNRPA_bodybuilder_registry_and_period_fleet_examples` |
+
+| BUS-035 | El Condor | Mercedes_Benz_LO1114_1978_line_65_and_102 | P1 | `research` | `period_line_fleet_documentation_1978` |
+| BUS-036 | Fram | period_LO1114_variants | P2 | `research` | `period_line_identity_documented_exact_year_pending` |
+| BUS-037 | Crovara | period_LO1114_variants | P2 | `research` | `period_line_identity_documented_exact_year_pending` |
+| BUS-038 | Biglia | Mercedes_Benz_LO1114_1978_AMBA | P2 | `research` | `period_unit_1978_and_AMBA_operator_history` |
 
 ## Carpeta individual
 
