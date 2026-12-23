@@ -26,7 +26,7 @@ El proyecto busca reconstruir una ciudad históricamente documentada y jugable, 
 
 ## Estado
 
-El repositorio contiene la fundación documental, scripts GIS, catálogo histórico de vehículos y especificaciones técnicas del primer corte de Unreal. **Todavía no existe un proyecto Unreal `.uproject`, modelos 3D finales, tráfico funcional ni build compilada. En esta etapa no se declara construido ni compilable un proyecto Unreal Engine.**
+El repositorio contiene la fundación documental, scripts GIS, catálogo histórico de vehículos y especificaciones técnicas del primer corte de Unreal. **Todavía no existe un proyecto Unreal .uproject, modelos 3D finales, tráfico funcional ni build compilada. En esta etapa no se declara construido ni compilable un proyecto Unreal Engine.**
 
 La versión exacta de Unreal y el toolchain quedan pendientes de verificar en el PC. Esa comprobación no detiene la preparación documental y de contenido. No se inventará una versión ni se marcará como compilado algo que no se haya probado.
 
@@ -44,12 +44,12 @@ El equipo registrado está por debajo de las recomendaciones oficiales de hardwa
 
 ## Flujo GIS
 
-1. Descargar recursos oficiales: `python scripts/fetch_badata_resources.py`.
-2. Preparar GeoPackage: `python -m pip install -r requirements-gis.txt` y `python scripts/prepare_palermo_gis.py`.
-3. Crear proyecto QGIS desde su Consola Python: `scripts/create_palermo_qgis_project.py`.
-4. Exportar geometría local solo después de elegir un punto de control y medir el origen: `scripts/export_unreal_local.py`.
+1. Descargar recursos oficiales: python scripts/fetch_badata_resources.py.
+2. Preparar GeoPackage: python -m pip install -r requirements-gis.txt y python scripts/prepare_palermo_gis.py.
+3. Crear proyecto QGIS desde su Consola Python: scripts/create_palermo_qgis_project.py.
+4. Exportar geometría local solo después de elegir un punto de control y medir el origen: scripts/export_unreal_local.py.
 
-Los datos descargados y resultados de trabajo permanecen en `GIS/WorkingData/` y no se suben al repositorio. Las capas actuales sirven como base de referencia y no deben confundirse con la ciudad de 1978.
+Los datos descargados y resultados de trabajo permanecen en GIS/WorkingData/ y no se suben al repositorio. Las capas actuales sirven como base de referencia y no deben confundirse con la ciudad de 1978.
 
 ## Documentación
 
@@ -60,12 +60,11 @@ Los datos descargados y resultados de trabajo permanecen en `GIS/WorkingData/` y
 - [Pipeline Blender → Unreal](docs/unreal/pipeline-blender-vehiculos.md)
 - [Arquitectura de tráfico Unreal](docs/unreal/arquitectura-trafico.md)
 - [Contratos de datos de vehículos y tráfico](docs/unreal/perfiles-configurables-vehiculos-trafico.md)
-- [Esquema JSON de perfil de vehículo](Data/Schemas/vehicle-profile.schema.json)
-- [Esquema JSON de perfil de tráfico](Data/Schemas/traffic-profile.schema.json)
-- [Ejemplo de perfil del Falcon](Data/Examples/vehicle-falcon-player.json)
-- [Ejemplo de tráfico de Palermo](Data/Examples/traffic-palermo-afternoon.json)
+- [Esquemas y ejemplos de perfiles](Data/Schemas/)
 - [Validador de perfiles](scripts/validate_data_profiles.py)
 - [Contrato de red vial y carriles](docs/unreal/contrato-red-vial-carriles.md)
+- [Levantamiento de la red vial Palermo–Libertador](docs/unreal/levantamiento-red-vial-palermo.md)
+- [Plantilla vacía de relevamiento vial](Data/Templates/palermo-lane-survey.csv)
 - [Esquema JSON de red vial](Data/Schemas/lane-network.schema.json)
 - [Fixture sintético de red vial](Data/Examples/lane-network-synthetic.json)
 - [Validador de red vial](scripts/validate_lane_network.py)
@@ -89,7 +88,7 @@ Los datos descargados y resultados de trabajo permanecen en `GIS/WorkingData/` y
 
 ## Desarrollo
 
-Consultar [CONTRIBUTING.md](CONTRIBUTING.md) antes de proponer cambios. Los archivos pesados se gestionarán mediante Git LFS. No subir claves, tokens, archivos de configuración privados, cachés ni compilaciones.
+Consultar CONTRIBUTING.md antes de proponer cambios. Los archivos pesados se gestionarán mediante Git LFS. No subir claves, tokens, archivos de configuración privados, cachés ni compilaciones.
 
 ## Nota histórica
 
