@@ -1,5 +1,5 @@
 asset_id,category,base_model,variant_or_configuration,1978_presence,role,priority,production_status,evidence_status,notes
-CAR-001,car,Ford Falcon,sedan,contemporary,player_and_traffic,P0,concept_generated,APPROXIMATED,First player vehicle candidate Generic scale proxy GLB generated; not a historical vehicle model; dimensions are placeholders. 1978 Standard low-poly concept GLB generated from documented envelope and trim cues; exact surfaces remain artistic.
+CAR-001,car,Ford Falcon,sedan,contemporary,player_and_traffic,P0,blockout,APPROXIMATED,First player vehicle candidate Generic scale proxy GLB generated; not a historical vehicle model; dimensions are placeholders. 1978 Standard low-poly concept GLB generated from documented envelope and trim cues; exact surfaces remain artistic.
 CAR-002,car,Ford Falcon,Rural,contemporary,traffic_and_utility,P2,backlog,needs_variant_validation,Separate body variant
 CAR-003,car,Ford Falcon,Sprint,contemporary,traffic_and_sport,P2,backlog,needs_variant_validation,Year-specific trim
 CAR-004,car,Chevrolet 400,sedan,veteran_survivor,traffic_and_taxi,P2,backlog,needs_1978_evidence,Do not imply new in 1978
@@ -44,7 +44,7 @@ TAX-004,taxi,SIAM Di Tella 1500,black_body_yellow_roof_taxi,veteran_survivor,tax
 TAX-005,taxi,Chevrolet 400,black_body_yellow_roof_taxi,veteran_survivor,taxi,P3,backlog,needs_local_photo_or_record,Needs evidence
 TAX-006,taxi,Dodge 1500,black_body_yellow_roof_taxi,needs_1978_fleet_evidence,taxi,P3,backlog,needs_local_photo_or_record,Needs evidence
 TAX-007,taxi,Fiat 1500_or_125,black_body_yellow_roof_taxi,needs_1978_fleet_evidence,taxi,P3,backlog,needs_local_photo_or_record,Needs evidence
-BUS-001,bus_chassis,Mercedes-Benz LO 1114,local_chassis_variants,contemporary,bus,P0,proxy_generated,ARTISTICO,First bus family Generic scale proxy GLB generated; not a historical vehicle model; dimensions are placeholders.
+BUS-001,bus_chassis,Mercedes-Benz LO 1114,local_chassis_variants,contemporary,bus,P0,blockout,ARTISTICO,First bus family Generic scale proxy GLB generated; not a historical vehicle model; dimensions are placeholders.
 BUS-002,bus_body,El Detalle,LO1114_compatible_variants,needs_specific_photo_confirmation,bus_body,P1,backlog,needs_bodybuilder_year_validation,Do not assume every chassis pairing
 BUS-003,bus_body,La Favorita,LO1114_compatible_variants,needs_specific_photo_confirmation,bus_body,P1,backlog,needs_bodybuilder_year_validation,Do not assume every chassis pairing
 BUS-004,bus_body,ALA,LO1114_compatible_variants,needs_specific_photo_confirmation,bus_body,P1,backlog,needs_bodybuilder_year_validation,Do not assume every chassis pairing
