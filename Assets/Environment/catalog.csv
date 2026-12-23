@@ -1,0 +1,11 @@
+asset_id,family,asset_name,role,priority,dimensions_status,pivot_rule,collision_rule,lod_plan,material_strategy,source_license,evidence_status,production_status,notes
+ENV-001,street,Street_Straight_A,calzada recta,P0,ARTISTIC_PENDING,origen inicio de tramo,proxy simple,LOD0-2,material compartido,ORIGINAL,ARTISTICO,PLANNED,No asignar ancho histórico hasta relevar fuente
+ENV-002,sidewalk,Sidewalk_Straight_A,vereda recta,P0,ARTISTIC_PENDING,origen inicio de tramo,proxy simple,LOD0-2,material compartido,ORIGINAL,ARTISTICO,PLANNED,Blockout inicial
+ENV-003,intersection,Corner_90_A,esquina y giro,P0,ARTISTIC_PENDING,esquina interior,proxy simple,LOD0-2,material compartido,ORIGINAL,ARTISTICO,PLANNED,Validar con Falcon y LO1114
+ENV-004,intersection,Crosswalk_A,cruce peatonal,P0,ARTISTIC_PENDING,centro geométrico,plano simple,LOD0-1,atlas compartido,ORIGINAL,ARTISTICO,PLANNED,Ubicación histórica pendiente
+ENV-005,building,Building_Blockout_Corner_A,volumen esquina,P0,ARTISTIC_PENDING,esquina base,box collision,LOD0-2,material compartido,ORIGINAL,ARTISTICO,PLANNED,Sin interior
+ENV-006,building,Building_Background_A,volumen fondo,P1,ARTISTIC_PENDING,centro base,box collision,LOD1-2,material compartido,ORIGINAL,ARTISTICO,PLANNED,Priorizar silueta
+ENV-007,vegetation,Tree_Street_A,árbol urbano,P1,ARTISTIC_PENDING,base tronco,sin colisión o simple,LOD0-2,material compartido,ORIGINAL,PENDIENTE,PLANNED,Especie y ubicación histórica por verificar
+ENV-008,lighting,Street_Lamp_A,alumbrado,P1,ARTISTIC_PENDING,base poste,proxy simple,LOD0-2,material compartido,ORIGINAL,PENDIENTE,PLANNED,Modelo de 1978 pendiente
+ENV-009,signage,Traffic_Signal_A,semáforo,P1,ARTISTIC_PENDING,base poste,proxy simple,LOD0-1,material compartido,ORIGINAL,PENDIENTE,PLANNED,No fijar fases históricas sin fuente
+ENV-010,street_furniture,Bus_Stop_Shelter_A,parada colectivo,P2,ARTISTIC_PENDING,base apoyo,proxy simple,LOD0-2,material compartido,ORIGINAL,PENDIENTE,PLANNED,Tipología histórica por verificar
