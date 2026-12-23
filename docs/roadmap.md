@@ -54,8 +54,8 @@ Los estados iniciales son **PENDIENTE**. No hay funcionalidades de juego impleme
 
 ## Fase 3 — Corredor urbano
 - [x] Definir el alcance geográfico continuo Monumental (Belgrano/Bajo Belgrano, límite con Núñez) → La Bombonera, incluyendo Caminito y Vuelta de Rocha.
-- [x] Crear investigación histórica por sectores con referencias fechadas para San Telmo, Retiro, Costanera Norte/Aeroparque, ambos estadios y La Boca.
-- [ ] Completar inventario de evidencias y permisos por sector: Belgrano, Palermo, Recoleta, Retiro, Centro, San Telmo y La Boca.
+- [x] Crear investigación histórica por sectores con referencias fechadas para San Telmo, Retiro, Costanera Norte/Aeroparque, ambos estadios y La Boca.\n- [x] Registrar evidencia visual fechada adicional para Plaza Francia (1977), Monumental/Figueroa Alcorta (1978), Vuelta de Rocha y Caminito (1973), distinguiendo consulta protegida de reutilización autorizada.\n- [x] Separar la evidencia de puerto de La Boca (BOC-00) de la calle peatonal Caminito y Bombonera (BOC-01).\n- [x] Crear cronología estructurada de estados de estadios y observaciones históricas por fecha.
+- [ ] Completar inventario de evidencias y permisos por sector: Belgrano, Palermo, Recoleta, Retiro, Centro, San Telmo y La Boca.\n  - [x] Recoleta: inventario IIAC de Plaza Francia fechado 23-08-1977; permiso de reproducción pendiente.\n  - [x] Monumental: registro DiFilm 1978 de la aproximación por Figueroa Alcorta; uso de fotogramas protegido.\n  - [x] La Boca: registros DiFilm 1973 para Vuelta de Rocha y Caminito; uso de fotogramas protegido.\n  - [ ] Conseguir planos/fotos con derechos compatibles y puntos de control medibles para todos los sectores.
 - [ ] Obtener y contrastar cartografía histórica georreferenciable y puntos de control para el corredor completo.
 - [ ] Reconstruir geometría histórica de calles, manzanas, parques, costa y accesos con fuentes trazables.
 - [ ] Crear grafo vial continuo 1978, validando sentidos, carriles, intersecciones y señalización con evidencia.
