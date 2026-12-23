@@ -53,3 +53,6 @@ desktop.ini
 *.key
 secrets/
 credentials/
+
+# Locally downloaded historical reference imagery (keep originals out of public Git)
+GIS/ReferenceImages/
