@@ -122,3 +122,23 @@ El Decreto municipal 4549/1978, publicado el 28 de julio de 1978, confirma que l
 Fuente: [Boletín Oficial de la Ciudad — Decreto 4549/1978](https://boletinoficial.buenosaires.gob.ar/normativaba/norma/59601).
 
 **Criterio de inclusión:** los patrulleros y la MAN PFA cuentan con evidencia porteña, pero con diferente precisión temporal. La Rambler ambulancia está documentada en otra localidad y queda fuera de la selección porteña hasta encontrar una unidad local. La norma municipal acredita una flota, no modelos concretos. No redistribuir fotos o video de archivo sin autorización de sus titulares.
+
+
+## Recolección de residuos y servicios de limpieza en 1978: contexto de flota
+
+La investigación histórica del Corralón Municipal de Floresta, publicada por el Ministerio de Educación de la Ciudad en el volumen *Argentina: los lugares de la memoria*, permite precisar el contexto del parque de recolección:
+
+- Los camiones recolectores-compactadores de marca Dodge, pintados de naranja, comenzaron a circular por Buenos Aires durante la década de 1960.
+- La misma investigación describe que una parte del servicio pasó a la empresa privada Maipú después de un conflicto laboral, mientras otros trabajadores y servicios dependían de la Municipalidad.
+- En los años setenta convivían servicios municipales y concesionados. Tras la municipalización de trabajadores en 1974, la investigación menciona intentos de abandonar camiones Dodge municipales para reprivatizar el servicio.
+- En agosto de 1977 se ratificó el convenio de creación de CEAMSE y la Municipalidad delegó el servicio de limpieza. La tercerización de la recolección domiciliaria y limpieza de calles se consolidó con ordenanzas de 1979. La operación exclusiva de MANLIBA corresponde a partir de los años ochenta, no debe proyectarse a 1978.
+
+**Implicación para GTBA:** los Dodge compactadores naranjas son una familia histórica porteña documentada desde los años sesenta, pero su presencia efectiva en las calles en una fecha concreta de 1978, su chasis exacto, carrocería compactadora, empresa operadora y decoración todavía requieren fotos o registros fechados. No crear una unidad 3D exacta ni atribuirla a Maipú o a la Municipalidad sin identificar el vehículo. El parque de 1978 debe contemplar coexistencia/transición institucional, no el esquema de MANLIBA de los años ochenta.
+
+Fuente institucional: [Mabel Sampaolo, “El Corralón”, en *Argentina: los lugares de la memoria*, Ministerio de Educación de la Ciudad, pp. 14–22](https://buenosaires.gob.ar/areas/educacion/cepa/ensayos_seleccionados.pdf#page=16). Texto consultado también en [transcripción digital del trabajo](https://studylib.es/doc/3351325/trabajo-de-investigaci%C3%B3n-realizado-por-mabel-sampaolo-sob...).
+
+## Patrulleros PFA: referencia audiovisual de 1977
+
+Se localizó un registro audiovisual titulado “Patrullero de la Policía Federal. Nuevo dispositivo (1977)”, con originales de noticiero en 16 mm. La ficha pública no describe el modelo de automóvil ni ofrece metadatos técnicos suficientes para asociarlo a una versión concreta. Se registra como pista de investigación visual del dispositivo policial de 1977, no como evidencia para agregar otro modelo al catálogo.
+
+Fuente: [Archivo audiovisual, “Patrullero de la Policía Federal. Nuevo dispositivo (1977)”](https://www.youtube.com/watch?v=HUBNnf6ybSE). El archivo conserva derechos de sus titulares; no redistribuir fotogramas sin autorización.

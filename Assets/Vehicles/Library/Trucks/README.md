@@ -79,3 +79,13 @@ La ficha técnica disponible para la generación 1968–1974 documenta cabina co
 - [V8: cronología argentina de generaciones F-600](https://v8.com.ar/notas/camiones-ford-f600-v8/).
 
 **Precaución:** las fichas de producto sirven para geometría y cronología; no prueban por sí solas la frecuencia de cada configuración en las calles de Buenos Aires.
+
+
+## Recolección municipal: Dodge compactadores porteños
+
+La investigación histórica del Corralón Municipal de Floresta, publicada por el Ministerio de Educación de la Ciudad, identifica camiones recolectores-compactadores Dodge de color naranja en circulación desde los años sesenta. También describe la alternancia entre servicios municipales y concesionados, y la posterior delegación del servicio de limpieza a CEAMSE desde 1977. Las ordenanzas de 1979 consolidaron la tercerización; MANLIBA como operador exclusivo corresponde a partir de los años ochenta.
+
+Para 1978, registrar Dodge compactadores como familia histórica porteña, pero mantener sin resolver el modelo/chasis exacto, fabricante de la compactadora, empresa operadora y librea de cada unidad. No convertir la referencia genérica en un Dodge DP-800 o Dodge 800 importado: esa identificación aún no está probada para estos compactadores.
+
+- [Ministerio de Educación de la Ciudad — Mabel Sampaolo, “El Corralón”](https://buenosaires.gob.ar/areas/educacion/cepa/ensayos_seleccionados.pdf#page=16).
+- [Transcripción digital del trabajo de investigación](https://studylib.es/doc/3351325/trabajo-de-investigaci%C3%B3n-realizado-por-mabel-sampaolo-sob...).
