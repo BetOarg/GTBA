@@ -68,3 +68,19 @@ La fotografía Commons se atribuye a su autor según la ficha individual y la li
 3. Separar puertas, capó, baúl, cristales, paragolpes, parrilla y ópticas como piezas editables.
 4. Añadir UVs, materiales y LODs después de aprobar la forma.
 5. Importar en Unreal y medir escala, pivotes y colisiones.
+
+
+## Interior conceptual — blockout de cabina
+
+Se añadió un segundo GLB derivado que conserva el exterior y agrega un interior de juego provisional:
+
+- Dos asientos delanteros separados con respaldos y apoyacabezas simplificados.
+- Banco trasero.
+- Tablero y zona de instrumentos sin grafismos históricos.
+- Volante, columna de dirección, palanca de cambios.
+- Consola central, paneles interiores de puertas y pedales.
+- 90 componentes geométricos en total y 1.152 vértices en la escena exportada.
+
+Generador: `scripts/generate_falcon_1978_interior.py`. Se ejecuta después del generador exterior y produce `CAR-001_Ford_Falcon_1978_Standard_Interior_Concept.glb`.
+
+**Límite histórico:** no se dispone todavía de un plano de cabina o un conjunto de fotografías de interior de la variante Standard 1978 con permiso de reutilización. La distribución y las formas del interior son un blockout funcional para cámara en primera persona, no una reconstrucción de fábrica. No se deben atribuir al modelo materiales, instrumentos, tapicería ni cotas originales.
