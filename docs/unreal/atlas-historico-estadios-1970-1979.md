@@ -1,10 +1,10 @@
-# Atlas histórico de estadios — GTBA (1970–1979)
+# Atlas histórico de estadios y entornos — GTBA (1970–1979)
 
 **Motor:** Unreal Engine 5  
 **Estado:** investigación documental inicial; no constituye geometría aprobada.  
 **Criterio temporal:** seleccionar un año o estado de escena concreto. No mezclar configuraciones de 1970, 1975, 1977 y 1978.
 
-## 1. Estadio Monumental — River Plate (Núñez)
+## 1. Estadio Monumental — River Plate (Belgrano / Bajo Belgrano, junto al límite de Núñez)
 
 ### Secuencia histórica comprobada
 
@@ -37,7 +37,16 @@ La forma general en D y las tres bandejas curvas con el cuarto lado vertical est
 
 Las fotografías de 1977 y 1978 son principalmente vistas interiores/de partido: sirven para tribunas, ambiente y estado del estadio, pero no resuelven fachadas, manzanas, accesos ni relación con Caminito. Esos elementos siguen pendientes de fotos exteriores y planos fechados.
 
-## 3. La Boca — Vuelta de Rocha y Caminito
+## 3. La Boca — Vuelta de Rocha, Caminito y entorno urbano
+
+### Nuevas referencias fechadas
+
+- **Brandsen, 1971:** fotografía catalogada en Commons del paso a nivel de calle Brandsen con La Bombonera al fondo. La ficha declara PD-AR, pero la carga se atribuye a una cuenta de Instagram y el autor/procedencia original no están claros; tratarla como evidencia C y corroborar antes de derivar geometría.
+- **DiFilm C-01889, 1973:** filmación protegida cuya descripción enumera barcos amarrados en Vuelta de Rocha, el transbordador viejo, colectivos de línea 64 en un playón, tránsito en Av. Pedro de Mendoza, Caminito y una calle adoquinada. Es una fuente de consulta, no reutilizable sin permiso.
+- **DiFilm D-00620, 1973:** filmación protegida con Caminito, esculturas y arte al aire libre, conventillo con fachada de chapa, tránsito de Av. Almirante Brown, cantinas, Vuelta de Rocha y tramos de rieles ferroviarios. Consulta únicamente hasta permiso.
+- **Caminito del 70:** Sur Capitalino publica una fotografía atribuida al fotoperiodista Eduardo Grossman y la identifica como una imagen de Caminito durante los setenta. No se encontró licencia explícita en la referencia consultada; no reutilizar sin autorización.
+
+Estas descripciones aportan observaciones concretas para una futura reconstrucción: pavimento adoquinado en una calle observada, presencia de embarcaciones y playón de colectivos en Vuelta de Rocha, tránsito sobre Pedro de Mendoza y Almirante Brown, y aspecto de Caminito diferente del paseo turístico actual. No permiten generalizar esos rasgos a todas las calles ni a todos los años de la década.
 
 - Existe una fotografía de Caminito fechada en 1960 y atribuida a Juan Di Sandro. Es anterior a 1970 y solo funciona como antecedente; no debe presentarse como prueba de la década.
 - Existe una fotografía de Vuelta de Rocha catalogada circa 1970, de Foto Weiner. No se encontró licencia abierta explícita en la página consultada; no copiar ni redistribuir sin permiso.
@@ -53,11 +62,19 @@ Las fotografías de 1977 y 1978 son principalmente vistas interiores/de partido:
 | RIV-PH-1978-OPENING | [Wikimedia: Estadio Monumental Mundial 78](https://commons.wikimedia.org/wiki/File:Estadio_Monumental_Mundial_78.jpg) | 1978 | Ceremonia inaugural | Commons declara PD-AR; autor desconocido |
 | BOC-PH-1977 | [Wikimedia: Boca v Cruzeiro Bombonera](https://commons.wikimedia.org/wiki/File:Boca_v_cruzeiro_bombonera.jpg) | 1977 | Interior del estadio | Commons declara PD-AR; fuente El Gráfico Extra |
 | BOC-PH-1978 | [Wikimedia: Hinchada de Boca celebrando Libertadores](https://commons.wikimedia.org/wiki/File:Hinchada_de_boca_celebrando_libertadores.jpg) | 1978 | Interior/ambiente del estadio | Commons declara PD-AR; fuente El Gráfico |
+| BOC-PH-BRANDSEN-1971 | [Wikimedia: paso a nivel Brandsen](https://commons.wikimedia.org/wiki/File:Paso_nivel_calle_brandsen_bombonera_1971.jpg) | 1971 | Paso a nivel y Bombonera al fondo | Commons declara PD-AR; cadena de procedencia débil |
+| BOC-VIDEO-DIFILM-1973 | [DiFilm C-01889](https://www.youtube.com/watch?v=_iTQ6GPy5h8) | 1973 | Vuelta de Rocha, Pedro de Mendoza, Caminito y colectivos | Protegido; consulta solamente |
+| BOC-VIDEO-DIFILM-1973B | [DiFilm D-00620](https://www.youtube.com/watch?v=yy5cYS4wYO4) | 1973 | Caminito, Almirante Brown, cantinas y rieles | Protegido; consulta solamente |
+| BOC-PH-CAMINITO-1970S | [Sur Capitalino: Caminito del 70](https://www.surcapitalino.com.ar/images/ediciones/86/file0000.pdf#page=17) | 1970s | Paisaje de Caminito | Foto atribuida a Eduardo Grossman; derechos no indicados |
 | BOC-PH-VUELTA-1970 | [Buenos Aires Historia: Vuelta de Rocha](https://buenosaireshistoria.org/fotografias/vuelta-de-rocha/) | c.1970 | Paisaje ribereño | Derechos no indicados; solo consulta |
 
 Las etiquetas de dominio público de Wikimedia Commons son metadatos de cada ficha, no una garantía universal para todos los países ni una validación independiente de la cadena de titularidad. Antes de distribuir un asset comercial, conservar la ficha, procedencia y fundamento jurídico de reutilización.
 
-## 5. Pendientes de levantamiento
+## 5. Precisión geográfica del Monumental
+
+Aunque el uso popular dice «Monumental de Núñez», el sitio oficial de Turismo de Buenos Aires aclara que el estadio está ubicado entre Belgrano y Núñez y que técnicamente corresponde a Belgrano. El inventario lo denomina **Belgrano / Bajo Belgrano, límite con Núñez** para evitar asignación barrial incorrecta. «Monumental de Núñez» puede conservarse como nombre coloquial, no como dato administrativo.
+
+## 6. Pendientes de levantamiento
 
 1. Fotos exteriores del Monumental y accesos por Figueroa Alcorta, Udaondo y Libertador, diferenciadas por año.
 2. Planos o fotografías de la Bombonera desde Brandsen, Iberlucea, Del Valle Iberlucea y calles inmediatas.
