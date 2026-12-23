@@ -9,7 +9,7 @@ El proyecto busca reconstruir una ciudad históricamente documentada y jugable, 
 - **Escenario:** Buenos Aires, Argentina, alrededor de 1978.
 - **Eje geográfico:** desde San Telmo hacia el norte, conectando el centro con el corredor de Avenida del Libertador hasta Núñez.
 - **Zonas destacadas:** San Telmo, Microcentro, Retiro, Recoleta, Palermo, Bosques de Palermo, lagos, Rosedal, Costanera Norte, Belgrano y Núñez.
-- **Motor previsto:** Unreal Engine 5, sujeto a prueba de compatibilidad en el equipo.
+- **Motor elegido:** Unreal Engine 5.
 - **Herramientas de creación:** Blender y herramientas GIS.
 - **Plataforma inicial prevista:** Windows PC.
 
@@ -26,9 +26,21 @@ El proyecto busca reconstruir una ciudad históricamente documentada y jugable, 
 
 ## Estado
 
-El repositorio cuenta con la fundación documental y con scripts reproducibles para adquirir datos oficiales, preparar el piloto GIS de Palermo, generar un proyecto QGIS y exportar geometría local con un origen medido explícitamente. **La descarga y validación de datos reales todavía están pendientes por conectividad; no se declara construido ni compilable un proyecto Unreal Engine.**
+El repositorio contiene la fundación documental, scripts GIS, catálogo histórico de vehículos y especificaciones técnicas del primer corte de Unreal. **Todavía no existe un proyecto Unreal `.uproject`, modelos 3D finales, tráfico funcional ni build compilada.**
 
-El equipo de desarrollo registrado está por debajo de las recomendaciones oficiales de hardware para UE 5.9. Antes de crear el proyecto definitivo se debe ejecutar la [validación de hardware y entorno](docs/validacion-hardware-y-entorno.md). Unreal sigue siendo el motor previsto, pero no se da por aprobada su viabilidad local hasta completar la prueba mínima.
+La versión exacta de Unreal y el toolchain quedan pendientes de verificar en el PC. Esa comprobación no detiene la preparación documental y de contenido. No se inventará una versión ni se marcará como compilado algo que no se haya probado.
+
+El equipo registrado está por debajo de las recomendaciones oficiales de hardware para UE 5.9. El proyecto seguirá con Unreal, utilizando un alcance inicial pequeño y perfiles conservadores; las pruebas de rendimiento se harán cuando haya acceso al equipo.
+
+## Primer vertical slice
+
+- Ford Falcon sedán conducible.
+- Taxi Peugeot 504, Fiat 128 y Chevrolet Chevy como tráfico cercano.
+- Colectivo Mercedes-Benz LO 1114 con carrocería porteña documentada.
+- Tramo compacto de Palermo/Libertador.
+- Semáforo, parada de colectivo y peatones básicos.
+- Perfiles diurno y nocturno.
+- Medición de rendimiento y memoria antes de ampliar el mapa.
 
 ## Flujo GIS
 
@@ -44,6 +56,9 @@ Los datos descargados y resultados de trabajo permanecen en `GIS/WorkingData/` y
 - [Visión y diseño del juego](docs/vision-del-juego.md)
 - [Mapa y sectores de Buenos Aires 1978](docs/mapa-buenos-aires-1978.md)
 - [Arquitectura técnica](docs/arquitectura.md)
+- [Plan de implementación Unreal](docs/unreal/plan-implementacion-vertical-slice.md)
+- [Pipeline Blender → Unreal](docs/unreal/pipeline-blender-vehiculos.md)
+- [Arquitectura de tráfico Unreal](docs/unreal/arquitectura-trafico.md)
 - [Investigación y fuentes históricas](docs/investigacion-historica.md)
 - [Investigación cartográfica y aerofotográfica de 1978](docs/investigacion-cartografica-1978.md)
 - [Auditoría de repositorios y fuentes gratuitas](docs/auditoria-recursos-gratuitos.md)
