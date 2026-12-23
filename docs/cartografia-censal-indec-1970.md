@@ -78,3 +78,50 @@ No se ha confirmado una descarga real en esta sesión. La ejecución local desde
 | Vectorización e integración en Unreal | PENDIENTE |
 
 **Conclusión:** la búsqueda de cartografía censal de 1970 deja de ser una pista sin documento: el PDF original del Tomo II está localizado en la Biblioteca Digital del INDEC. Es una base histórica valiosa para reconstruir el tejido urbano, pero su georreferenciación, derechos y correspondencia con 1978 deben validarse antes de convertirla en datos de juego.
+
+## Hallazgo geográfico directo: la hoja del Distrito Escolar IX cubre Palermo
+
+La inspección visual del PDF confirma que la lámina titulada **Distrito Escolar IX** (página impresa 10) representa de forma explícita:
+- Parque 3 de Febrero / Bosques de Palermo.
+- Hipódromo.
+- Aeroparque de la Ciudad de Buenos Aires.
+- El sistema de lagos y grandes espacios verdes de Palermo.
+- La trama de manzanas al oeste y sur de esos espacios.
+
+Esto convierte al Tomo II en una referencia directa para el primer piloto de Palermo, no solo en una fuente censal abstracta. La lámina se puede consultar en el [PDF oficial](https://biblioteca.indec.gob.ar/bases/minde/1c1970x5.pdf). La hoja del Distrito Escolar I representa Retiro y la infraestructura portuaria; la hoja del Distrito Escolar X corresponde al sector norte de la Capital. La asignación exacta de calles/manzanas a cada lámina requiere digitalización y georreferenciación.
+
+## Evolución de los distritos: no usar límites actuales como si fueran de 1970
+
+El propio material INDEC permite distinguir tres momentos:
+1. **Censo 1970:** la división censal de Capital Federal comprende 21 distritos escolares y una zona portuaria. El índice del Tomo II enumera los distritos I a XXI.
+2. **Censo 1980:** la nota aclaratoria oficial del INDEC indica que el distrito XXI de 1970 se integró al distrito VI; por eso la división de 1980 comprende 20 distritos.
+3. **Diciembre de 1980:** una publicación de la Dirección General de Estadística y Censos de la Ciudad informa que el Decreto 7475/80 dividió el Distrito XIX y elevó nuevamente el total a 21.
+
+Fuentes:
+- INDEC, *Notas aclaratorias*, Censo 1980/1970: https://www.indec.gob.ar/ftp/nuevaweb/cuadros/7/sesd_notas_aclaratorias.pdf
+- GCBA, evolución de los distritos escolares: https://www.estadisticaciudad.gob.ar/eyc/wp-content/uploads/2015/04/poblacion_2009_010.pdf
+- Tomo II INDEC 1970: https://biblioteca.indec.gob.ar/bases/minde/1c1970x5.pdf
+
+**Decisión para GTBA:** tomar las láminas del Tomo II como cartografía censal de 1970; no sustituirlas por los límites de 1980 ni por la capa contemporánea de distritos escolares. Para el escenario 1978, la geometría de 1970 es una base de referencia temporalmente cercana, pero cualquier cambio entre 1970 y 1978 debe verificarse con fuentes fechadas.
+
+## Derechos de reproducción — advertencia explícita
+
+La digitalización del Tomo II muestra una nota de derechos que dice: **“Prohibida la reproducción parcial o total.”** Por lo tanto:
+- El PDF queda como referencia documental de investigación.
+- No incorporar las páginas escaneadas, mapas recortados ni derivados cartográficos al juego distribuido sin autorización escrita.
+- La disponibilidad gratuita del PDF no equivale a licencia abierta.
+- Si no se obtiene autorización compatible con el uso comercial, reconstruir la geometría con fuentes alternativas reutilizables y utilizar el documento solo para contraste interno, sujeto a revisión legal.
+
+## Estado actualizado de la fuente
+
+| Control | Estado |
+|---|---|
+| PDF primario y registro de catálogo | VERIFICADO |
+| 21 distritos escolares en la división censal de 1970 | VERIFICADO en índice INDEC |
+| Zona portuaria en la división censal de 1970 | VERIFICADO en notas aclaratorias INDEC |
+| Hoja DE IX con Palermo, Hipódromo, lagos y Aeroparque | VERIFICADO visualmente |
+| Diferencia 1970 (21) / 1980 (20) | VERIFICADO en nota aclaratoria INDEC |
+| Decreto 7475/80 y división posterior de DE XIX | DOCUMENTADO por GCBA |
+| Licencia para reproducir mapas o derivados en el videojuego | NO AUTORIZADA / PENDIENTE de permiso escrito |
+| Georreferenciación, escala y error | PENDIENTE |
+| Descarga binaria local | PENDIENTE |
