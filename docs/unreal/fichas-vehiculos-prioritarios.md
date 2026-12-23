@@ -14,7 +14,7 @@
 
 ## 1. Ford Falcon sedán
 
-**ID de catálogo:** CAR-001 (confirmar el ID exacto contra el CSV antes de nombrar archivos finales).
+**ID de catálogo:** CAR-001.
 
 **Uso:** vehículo del jugador.
 
@@ -41,7 +41,7 @@ Ajustar masa, centro de gravedad, suspensión, fricción, torque, caja, freno y 
 
 ## 2. Peugeot 504 taxi
 
-**ID de catálogo:** TAX-001 o el ID que confirme el catálogo actual.
+**ID de catálogo:** TAX-002.
 
 **Uso:** taxi reconocible y vehículo de tráfico.
 
@@ -59,7 +59,7 @@ En el primer corte circula como NPC. La recogida de pasajeros queda fuera del al
 
 ## 3. Fiat 128
 
-**ID de catálogo:** CAR-... (resolver contra el CSV antes de fijar el nombre del asset).
+**ID de catálogo:** CAR-015 o CAR-016 según la variante aprobada.
 
 **Uso:** tráfico cercano.
 
@@ -72,7 +72,7 @@ En el primer corte circula como NPC. La recogida de pasajeros queda fuera del al
 
 ## 4. Chevrolet Chevy
 
-**ID de catálogo:** CAR-... (resolver contra el CSV antes de fijar el nombre del asset).
+**ID de catálogo:** CAR-005 (sedán) o CAR-006 (coupé), según la carrocería elegida.
 
 **Uso:** tráfico cercano.
 
@@ -84,7 +84,7 @@ En el primer corte circula como NPC. La recogida de pasajeros queda fuera del al
 
 ## 5. Mercedes-Benz LO 1114 con carrocería porteña
 
-**ID de catálogo:** BUS-... (resolver contra el CSV antes de fijar el nombre del asset).
+**ID de catálogo:** BUS-001 para el chasis; seleccionar un ID BUS-002 a BUS-008 para la carrocería solo después de confirmar la combinación histórica.
 
 **Uso:** colectivo de línea, activo visual destacado del vertical slice.
 
