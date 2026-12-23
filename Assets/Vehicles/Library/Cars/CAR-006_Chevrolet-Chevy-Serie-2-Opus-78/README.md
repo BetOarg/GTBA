@@ -88,6 +88,16 @@ Se localizó una reproducción de la publicidad a doble página de la revista *G
 
 Uso en esta investigación: observar decoración, colores promocionales y presentación comercial. No escalar ni medir la ilustración para deducir cotas, proporciones de paneles o posición de ejes. Derechos de la reproducción no aclarados; no copiar la imagen al repositorio ni usarla como textura.
 
+## Fotografía y nota contemporánea: AUTOCLUB, diciembre de 1977
+
+El número 94 de la revista *AUTOCLUB* (Automóvil Club Argentino), año XVII, diciembre de 1977, página impresa 57, contiene una nota titulada «Novedades en la línea Chevy» y una fotografía en blanco y negro de una Chevy vista desde el frente y en tres cuartos. La nota identifica la novedad de los faros de yodo embutidos en la parrilla del Malibú y de la Coupé Serie 2, y menciona la dirección de potencia. Es una fuente contemporánea de la presentación comercial de la gama 1978.
+
+- Ejemplar digital ACA: https://www.autoclub.org.ar/digital/autoclub/AutoClub_094_Dic77.pdf (página impresa 57; visor PDF).
+- La fotografía aporta una vista frontal oblicua para contrastar disposición de parrilla, ópticas y faros auxiliares. No es una vista ortogonal ni ofrece escala dimensional; no usarla para medir anchuras, alturas, proporciones o ubicación de paneles.
+- La nota dice que los faros de yodo estaban en Malibú y Coupé Serie 2; no extrapolar su montaje a Chevy Super.
+- La dirección de potencia se documenta como novedad de la línea, pero debe conservarse como configuración/equipamiento a confirmar para la unidad patrón.
+- El ejemplar se identifica como exclusivo para socios del ACA y «prohibida su venta». La consulta digital no concede derechos de reproducción ni redistribución. No copiar la fotografía al repositorio ni usarla como textura.
+
 ## Despiece de producción
 
 1. Carrocería exterior, techo, puertas, capó, baúl, guardabarros, bajos y paneles.

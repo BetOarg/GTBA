@@ -48,6 +48,12 @@ No usar el Nova 1973 como plantilla de carrocería: recibió cambios de frente y
 
 El folleto Nova 1968 publica una batalla de 111 pulgadas (2.819,4 mm), cercana a los 2.819 mm publicados para la Chevy argentina. Esta coincidencia apoya la relación de arquitectura, pero no demuestra identidad de carrocería ni permite derivar voladizos, trochas, altura, parabrisas o paneles. Las cotas argentinas mantienen prioridad.
 
+## Fuente de prensa de época — AUTOCLUB, diciembre de 1977
+
+El ejemplar 94 de *AUTOCLUB* (ACA), diciembre de 1977, página impresa 57, publica «Novedades en la línea Chevy» con una fotografía frontal en tres cuartos. La nota contemporánea indica faros de yodo embutidos en la parrilla para Malibú y Coupé Serie 2, y menciona la dirección de potencia. URL: https://www.autoclub.org.ar/digital/autoclub/AutoClub_094_Dic77.pdf.
+
+Uso: referencia visual frontal y evidencia de equipamiento/cronología. La toma es oblicua, no ortográfica ni calibrada; sirve para cotejar la organización del frente, no para escalar ni derivar geometría. El ejemplar digital no concede derechos de reutilización: no extraer ni incluir la foto como textura o asset. No extrapolar faros de yodo al Chevy Super.
+
 ## Orden de modelado
 
 1. Bloquear envolvente general, suelo y cuatro ruedas con posición de ejes respaldada por referencia.
