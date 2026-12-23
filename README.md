@@ -44,12 +44,18 @@ El equipo registrado está por debajo de las recomendaciones oficiales de hardwa
 
 ## Flujo GIS
 
-1. Descargar recursos oficiales: python scripts/fetch_badata_resources.py.
-2. Preparar GeoPackage: python -m pip install -r requirements-gis.txt y python scripts/prepare_palermo_gis.py.
-3. Crear proyecto QGIS desde su Consola Python: scripts/create_palermo_qgis_project.py.
-4. Exportar geometría local solo después de elegir un punto de control y medir el origen: scripts/export_unreal_local.py.
+En Windows, desde PowerShell y dentro del clon del repositorio:
 
-Los datos descargados y resultados de trabajo permanecen en GIS/WorkingData/ y no se suben al repositorio. Las capas actuales sirven como base de referencia y no deben confundirse con la ciudad de 1978.
+```powershell
+Set-ExecutionPolicy -Scope Process Bypass
+.\scripts\download_gtba_data.ps1
+```
+
+El lanzador descarga cuatro recursos oficiales seleccionados (calles, manzanas catastrales, espacios verdes y barrios), crea el entorno Python local si hace falta y genera un manifiesto de procedencia y SHA-256. Los originales quedan en `GIS/WorkingData/BAData/`, excluidos de Git.
+
+Después se procesan con `requirements-gis.txt` y `scripts/prepare_palermo_gis.py`; los pasos completos están en [la guía GIS](docs/descarga-badata-gis.md). No exportar geometría a Unreal hasta validar CRS, escala y origen local.
+
+Las capas descargadas son contemporáneas y sirven como referencia espacial, no como prueba de la ciudad de 1978.
 
 ## Documentación
 
@@ -75,6 +81,8 @@ Los datos descargados y resultados de trabajo permanecen en GIS/WorkingData/ y n
 - [Auditoría de repositorios y fuentes gratuitas](docs/auditoria-recursos-gratuitos.md)
 - [Plan piloto GIS Palermo](docs/plan-piloto-gis-palermo.md)
 - [Descarga, procesamiento QGIS y exportación local](docs/descarga-badata-gis.md)
+- [Lanzador de descargas Windows](scripts/download_gtba_data.ps1)
+- [Descargador y manifiesto](scripts/fetch_badata_resources.py)
 - [Tecnologías y herramientas](docs/tecnologias.md)
 - [Validación de hardware y entorno](docs/validacion-hardware-y-entorno.md)
 - [Hoja de ruta](docs/roadmap.md)
