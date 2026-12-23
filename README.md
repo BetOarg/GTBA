@@ -9,7 +9,7 @@ El proyecto busca reconstruir una ciudad históricamente documentada y jugable, 
 - **Escenario:** Buenos Aires, Argentina, alrededor de 1978.
 - **Eje geográfico:** desde San Telmo hacia el norte, conectando el centro con el corredor de Avenida del Libertador hasta Núñez.
 - **Zonas destacadas:** San Telmo, Microcentro, Retiro, Recoleta, Palermo, Bosques de Palermo, lagos, Rosedal, Costanera Norte, Belgrano y Núñez.
-- **Motor previsto:** Unreal Engine 5.
+- **Motor previsto:** Unreal Engine 5, sujeto a prueba de compatibilidad en el equipo.
 - **Herramientas de creación:** Blender y herramientas GIS.
 - **Plataforma inicial prevista:** Windows PC.
 
@@ -22,11 +22,13 @@ El proyecto busca reconstruir una ciudad históricamente documentada y jugable, 
 5. Conservar fuentes editables y procedencia/licencia de cada recurso.
 6. No depender obligatoriamente de servicios pagos ni de una GPU remota.
 7. No incorporar ROMs, marcas, nombres, diseños protegidos ni recursos de terceros sin autorización.
-8. Mantener el presupuesto en cero durante la etapa inicial; no contratar, comprar ni consumir servicios facturables sin aprobación explícita.
+8. Mantener el presupuesto en cero durante la etapa inicial; no contratar, comprar ni consumir servicios facturables.
 
 ## Estado
 
 El repositorio cuenta con la fundación documental y con scripts reproducibles para adquirir datos oficiales, preparar el piloto GIS de Palermo, generar un proyecto QGIS y exportar geometría local con un origen medido explícitamente. **La descarga y validación de datos reales todavía están pendientes por conectividad; no se declara construido ni compilable un proyecto Unreal Engine.**
+
+El equipo de desarrollo registrado está por debajo de las recomendaciones oficiales de hardware para UE 5.9. Antes de crear el proyecto definitivo se debe ejecutar la [validación de hardware y entorno](docs/validacion-hardware-y-entorno.md). Unreal sigue siendo el motor previsto, pero no se da por aprobada su viabilidad local hasta completar la prueba mínima.
 
 ## Flujo GIS
 
@@ -48,6 +50,7 @@ Los datos descargados y resultados de trabajo permanecen en `GIS/WorkingData/` y
 - [Plan piloto GIS Palermo](docs/plan-piloto-gis-palermo.md)
 - [Descarga, procesamiento QGIS y exportación local](docs/descarga-badata-gis.md)
 - [Tecnologías y herramientas](docs/tecnologias.md)
+- [Validación de hardware y entorno](docs/validacion-hardware-y-entorno.md)
 - [Hoja de ruta](docs/roadmap.md)
 - [Política de recursos y licencias](docs/recursos-y-licencias.md)
 - [Registro de activos 3D](docs/registro-activos-3d.md)
