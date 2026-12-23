@@ -61,7 +61,8 @@ La lista es una selección de producción y circulación plausible, no un rankin
 - IKA Estanciera.
 - IKA Gladiator.
 - Citroën 3CV AK y derivados de carga: validar denominación y año local.
-- Peugeot 404 Pick-up T4B.
+- Peugeot 404 Pick-up (UTL-010).
+- Peugeot T4B, derivada del 403 (UTL-032).
 - Siam Argenta: tratar como unidad veterana superviviente, no como novedad de 1978.
 - IES Carga: **no incluir como vehículo de 1978 sin evidencia**; la denominación IES corresponde a una etapa posterior. Mantener en lista de exclusión temporal hasta verificar.
 - Utilitarios de reparto, furgones y rurales con variantes argentinas.

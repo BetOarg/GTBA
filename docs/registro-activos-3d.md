@@ -49,7 +49,7 @@ Las filas son unidades de trabajo. Cada una debe convertirse en una ficha indivi
 | CAR-007 | Renault 12 | variante local de 1978 | P2 | Media |
 | CAR-008 | Dodge 1500 | variante local de 1978 | P2 | Media |
 | CAR-009 | Chevrolet 400 | veterano, uso taxi/particular | P2 | Baja |
-| UTL-004 | Peugeot 404 Pick-up T4B | caja y detalles locales | P2 | Media |
+| UTL-004 | Peugeot 404 Pick-up (la T4B es un modelo distinto: catálogo UTL-032) | caja y detalles locales | P2 | Media |
 | UTL-005 | IKA Estanciera / Gladiator | rural, furgón y pick-up según modelo | P2 | Baja |
 | TRK-004 | Scania L 110 / L 111 | trompudo; cabina y configuración local | P2 | Media |
 | TRK-005 | Mercedes-Benz L 608 D | reparto liviano | P2 | Media |
@@ -272,7 +272,7 @@ No se da por confirmada ninguna combinación chasis/carrocería/línea/interno s
 | RES-UTL-005 | IKA Estanciera | rural/utilitario | Candidato/veterano |
 | RES-UTL-006 | IKA Gladiator | pick-up | Candidato/veterano |
 | RES-UTL-007 | Citroën 3CV AK | furgón de carga | Confirmar denominación y variante |
-| RES-UTL-008 | Peugeot 404 Pick-up T4B | pick-up | Validar año y carrocería |
+| RES-UTL-008 | Peugeot 404 Pick-up (la T4B es un modelo distinto: catálogo UTL-032) | pick-up | Validar año y carrocería |
 | RES-UTL-009 | SIAM Argenta | utilitario/sedán de uso de trabajo si se documenta | Veterano |
 | RES-UTL-010 | IES Carga | No producir como vehículo de 1978 | Excluido temporalmente: posterior a 1978 |
 

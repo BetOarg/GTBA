@@ -37,7 +37,7 @@
 | CAR-031 | Citroen Mehari | utility | P3 | `backlog` | `needs_1978_evidence` |
 | CAR-032 | Opel K-180 | sedan | P2 | `backlog` | `needs_variant_validation` |
 | CAR-033 | Valiant II_III_IV | sedan | P3 | `backlog` | `needs_1978_evidence` |
-| CAR-034 | Ford Taunus | L_GXL_GT | P2 | `backlog` | `needs_variant_validation` |
+| CAR-034 | Ford Taunus | sedán L / GXL | P2 | `backlog` | `needs_variant_validation` |
 | CAR-035 | Ford Fairlane | sedan | P3 | `backlog` | `needs_1978_evidence` |
 | CAR-036 | Fiat 133 | sedan | P2 | `backlog` | `needs_variant_validation` |
 | CAR-037 | SIAM Di Tella 1500 | sedan | P3 | `backlog` | `needs_1978_evidence` |
@@ -106,7 +106,7 @@
 | CAR-099 | Fiat 800 Spider | spider 1965–1970 | P2 | `research` | `model_family_documented_1978_presence_pending` |
 | CAR-100 | Fiat 770 Coupe | coupé 1965–1970 | P3 | `research` | `grouped_factory_production_770_800_coupe_spider_7807_units` |
 | CAR-101 | Fiat 770 Spider | spider 1965–1970 | P3 | `research` | `grouped_factory_production_770_800_coupe_spider_7807_units` |
-| CAR-102 | Ford Taunus Coupe GT | coupé fastback, desde 1975 | P1 | `research` | `local_coupe_production_documented_1978_series_pending` |
+| CAR-102 | Ford Taunus Coupe GT | coupé fastback 1975–1980 | P1 | `research` | `launch_1975_and_1978_equipment_documented_CABA_presence_pending` |
 | CAR-103 | Dodge Polara Coupe | coupé, desde 1970 | P2 | `research` | `local_coupe_variant_documented_1978_survival_pending` |
 | CAR-104 | Chevrolet 400 Super Sport | sedán deportivo 1968–1969 | P2 | `research` | `variant_documented_1978_survival_pending` |
 | CAR-105 | Chevrolet 400 Rally Sport | sedán deportivo 1969–1972 | P3 | `research` | `variant_documented_1978_survival_pending` |
