@@ -183,3 +183,23 @@ Esta sección registra hechos comprobados en fuentes de fábrica o fuentes hist�
 4. Registrar fecha de producción, año-modelo, fecha de prueba y fecha de fotografía por separado.
 5. No convertir una fuente de Argentina en general en evidencia de circulación en Buenos Aires.
 6. Añadir una fila al catálogo solo después de determinar si corresponde un modelo, una variante, una carrocería o una configuración de servicio.
+
+
+## Cotejo documental: De Carlo y Auto Union Fissore (23-12-2026)
+
+### De Carlo / Metalmecánica
+- Metalmecánica operó en José C. Paz y produjo/ensambló localmente los De Carlo 600 y 700, derivados de BMW; el 700 Glamour era un sedán de dos puertas con motor bóxer trasero de 697 cm³.
+- De Carlo SL fue un rediseño local del 700, presentado en 1964; los cambios incluyeron capó, guardabarros, faros y paragolpes. Autocosmos informa 141 unidades SL, mientras Infobae da 9.060 unidades agregadas para 700 Glamour + SL. No asignar las 9.060 al SL ni a un solo año/modelo.
+- El De Carlo 1300 (basado en Simca Ariane) produjo 504 unidades según Autocosmos. Ya está catalogado como CAR-085; no duplicar.
+- No se verificó circulación específica en CABA en 1978; conservar como supervivientes de baja frecuencia.
+- Fuentes: https://especiales.autocosmos.com.ar/autos-clasicos-argentina/noticias/2025/05/15/autos-clasicos-de-argentina-de-carlo ; https://www.infobae.com/autos/2020/08/09/de-munich-a-jose-c-paz-la-historia-del-auto-que-salvo-del-abismo-a-bmw-y-tuvo-su-version-local-en-argentina/ ; https://noticias.autocosmos.com.ar/2020/06/11/de-carlo-700-el-bmw-que-se-fabrico-en-argentina
+- Fichas añadidas: CAR-066, CAR-084. Las fuentes no aportan cotas suficientes para modelado fiel.
+
+### Auto Union 1000 SE Fissore
+- Coupé de serie corta basada en el Auto Union 1000 S, con carrocería especial de Fissore.
+- Hay una discrepancia en la distribución anual: Archivo de autos transcribe 281 unidades en 1962, sin cifra en 1963, 288 en 1964 y 132 en 1965 (total 701); el estudio académico de Vicentin presenta 280 en 1963, 288 en 1964 y 132 en 1965 (total 700). Autocosmos informa 701 unidades entre 1962 y 1965 y señala el vacío ADEFA de 1963.
+- No resolver la diferencia por inferencia: consultar anuarios ADEFA originales y preservar ambas lecturas.
+- Fuentes: https://archivodeautos.wordpress.com/2020/06/08/auto-union-1000-sport-coupe-fissore-de-1963/ ; https://dialnet.unirioja.es/descarga/articulo/5635577.pdf ; https://especiales.autocosmos.com.ar/autos-clasicos-argentina/noticias/2025/04/10/autos-clasicos-de-argentina-dkw-auto-union
+- Ficha añadida: CAR-072. El rango anterior 1963–1966 del catálogo queda señalado como no respaldado; mantener la cronología anual abierta hasta revisar fuente primaria.
+
+**Límite común:** los hallazgos prueban fabricación/ensamblaje en Argentina, no presencia ni frecuencia en CABA en 1978. No se obtuvieron derechos de reproducción de imágenes. Ninguno de estos vehículos tiene modelo 3D final confirmado.
