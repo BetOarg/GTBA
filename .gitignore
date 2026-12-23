@@ -56,3 +56,6 @@ credentials/
 
 # Locally downloaded historical reference imagery (keep originals out of public Git)
 GIS/ReferenceImages/
+
+# Generated local 3D production outputs
+Build/3D/
