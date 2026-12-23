@@ -26,7 +26,9 @@ Set-ExecutionPolicy -Scope Process Bypass
 .\scripts\download_historical_references.ps1
 ```
 
-El script:
+El lanzador integral ejecuta primero el descargador BA Data y luego este script histórico; si una fuente falla, intenta la siguiente y termina informando el resultado parcial.
+
+El descargador histórico:
 - descarga solo las dos imágenes con licencia CC BY 2.5 AR identificada en sus fichas;
 - comprueba que cada archivo exista y tenga tamaño no trivial;
 - calcula SHA-256;
