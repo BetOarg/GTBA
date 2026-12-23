@@ -26,7 +26,7 @@ El proyecto busca reconstruir una ciudad históricamente documentada y jugable, 
 
 ## Estado
 
-El repositorio contiene la fundación documental, scripts GIS, catálogo histórico de vehículos y especificaciones técnicas del primer corte de Unreal. **Todavía no existe un proyecto Unreal `.uproject`, modelos 3D finales, tráfico funcional ni build compilada.**
+El repositorio contiene la fundación documental, scripts GIS, catálogo histórico de vehículos y especificaciones técnicas del primer corte de Unreal. **Todavía no existe un proyecto Unreal `.uproject`, modelos 3D finales, tráfico funcional ni build compilada. En esta etapa no se declara construido ni compilable un proyecto Unreal Engine.**
 
 La versión exacta de Unreal y el toolchain quedan pendientes de verificar en el PC. Esa comprobación no detiene la preparación documental y de contenido. No se inventará una versión ni se marcará como compilado algo que no se haya probado.
 
