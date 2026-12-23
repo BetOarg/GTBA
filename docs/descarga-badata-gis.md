@@ -1,65 +1,63 @@
 # Descarga y procesamiento GIS de Buenos Aires
 
-El flujo consulta la API pública oficial de BA Data (CKAN), descarga recursos vectoriales concretos y prepara un GeoPackage local para el barrio Palermo. No requiere tokens ni servicios pagos.
+El flujo consulta la API pública oficial de BA Data (CKAN), descarga recursos vectoriales concretos y prepara un GeoPackage local para Palermo. No requiere tokens ni servicios pagos.
+
+## Qué descargar para el primer sector
+
+El descargador selecciona cuatro recursos oficiales y vectoriales:
+- Callejero de Buenos Aires (GeoJSON): trazas, nombres y atributos viales actuales.
+- Manzanas catastrales (GeoJSON): polígonos de manzana para blockout.
+- Espacios verdes públicos (GeoJSON): parques y espacios abiertos para orientar el sector.
+- Barrios oficiales (GeoJSON): límite administrativo actual de Palermo para recorte reproducible.
+
+Son datos contemporáneos. No acreditan por sí solos el trazado, límites, sentidos, anchos ni usos urbanos de 1978. No descargar toda la ciudad en formatos duplicados ni recursos pagos: para el primer blockout estos cuatro recursos son la base mínima.
 
 ## Requisitos
 
 - Clon local del repositorio.
-- Python 3.10 o posterior.
+- Windows 10/11 y Python 3.10 o posterior.
 - Conexión HTTPS a `data.buenosaires.gob.ar` y `cdn.buenosaires.gob.ar`.
 - Espacio libre suficiente.
 - Para procesamiento y exportación: instalar `requirements-gis.txt`.
 - Para crear el proyecto QGIS: QGIS Desktop 3.34 o posterior instalado.
 
-## Preparación recomendada en Windows 10/11 (PowerShell)
+## Descarga simplificada en Windows
 
-Desde PowerShell, entrar a la carpeta donde se clonó GTBA:
-
-```powershell
-cd C:\RUTA\A\GTBA
-py -3 --version
-py -3 -m venv .venv
-.\.venv\Scripts\python.exe -m pip install --upgrade pip
-```
-
-No hace falta activar el entorno virtual; llamar directamente a su intérprete evita problemas con las políticas de ejecución de PowerShell. Las dependencias GIS se instalan en el paso 3.
-
-Comprobar conectividad HTTPS antes de iniciar descargas:
+Desde PowerShell, dentro de la carpeta clonada de GTBA:
 
 ```powershell
-Test-NetConnection data.buenosaires.gob.ar -Port 443
-Test-NetConnection cdn.buenosaires.gob.ar -Port 443
+Set-ExecutionPolicy -Scope Process Bypass
+.\scripts\download_gtba_data.ps1
 ```
 
-Si alguno falla, no cambiar DNS ni desactivar el firewall como solución automática: probar otra conexión de confianza o revisar proxy/firewall de la red.
+El ajuste de ExecutionPolicy afecta solo a la sesión actual de PowerShell. Si la política de tu equipo ya permite ejecutar scripts, omití la primera línea.
 
-## 1. Consultar recursos sin descargar
+El lanzador:
+1. Comprueba Python 3.
+2. Crea `.venv` si no existe.
+3. Ejecuta el descargador con el límite predeterminado de 700 MB por archivo.
+4. Deja los originales en `GIS/WorkingData/BAData/`.
+5. Conserva un manifiesto con IDs, URL, formato, licencias declaradas, fecha de modificación, tamaño y SHA-256.
+
+No sube los datos a GitHub; el directorio de trabajo está excluido de Git. No sobrescribe archivos existentes.
+
+## Descarga manual / consulta previa
+
+Para revisar los recursos sin descargarlos:
 
 ```powershell
 .\.venv\Scripts\python.exe scripts/fetch_badata_resources.py --dry-run
 ```
 
-Por defecto se consultan cuatro recursos específicos:
-- Calles, GeoJSON, ID `2941f731-0a2e-4391-b8c9-a2912a80c081`.
-- Manzanas catastrales, GeoJSON, ID `78a97854-6930-4d1c-b345-deb43168d88d`.
-- Espacios verdes públicos, GeoJSON, ID `2a9af960-02a3-44bb-b57e-0a8295f6e0e2`.
-- Barrios oficiales, GeoJSON, ID `1c3d185b-fdc9-474b-b41b-9bd960a3806e`.
-
-La selección evita descargar indiscriminadamente versiones SHP, XLSX, datos privados o recursos históricos no necesarios. Los IDs se contrastan con los metadatos actuales de CKAN en cada ejecución.
-
-## 2. Descargar
+Para descargar directamente:
 
 ```powershell
 .\.venv\Scripts\python.exe scripts/fetch_badata_resources.py
 ```
 
-Los originales se guardan en `GIS/WorkingData/BAData/`, excluida de Git. Cada descarga genera un manifiesto con dataset/resource IDs, URL, formato, licencia de dataset y recurso por separado, fecha de modificación, tamaño y SHA-256. Los archivos existentes no se sobrescriben.
+El descargador valida los IDs seleccionados contra los metadatos actuales de CKAN. Si falla un recurso, no considerar completa la descarga: revisar `GIS/WorkingData/BAData/download-manifest.json` y los mensajes de error. No aumentar el límite sin inspeccionar el tamaño y el recurso.
 
-El límite predeterminado es 700 MB por archivo. No aumentarlo sin revisar tamaño y licencia. Las parcelas catastrales grandes no forman parte del piloto inicial.
-
-Para consultar datasets adicionales, pasar el slug/ID con `--dataset` y `--all-resources` solo si se revisaron previamente los recursos que se descargarán.
-
-## 3. Preparar Palermo
+## Procesar el sector Palermo
 
 Instalar dependencias GIS gratuitas:
 
@@ -85,7 +83,7 @@ El proceso:
 
 **Advertencia histórica:** el polígono administrativo actual delimita un área de trabajo reproducible, no demuestra el perímetro del barrio ni la configuración urbana de 1978. Las capas de calles, manzanas y espacios verdes son contemporáneas.
 
-## 4. Crear el proyecto QGIS
+## Proyecto QGIS
 
 Abrir QGIS Desktop, abrir la Consola Python y ejecutar desde la raíz del repositorio:
 
@@ -97,7 +95,7 @@ exec(open("scripts/create_palermo_qgis_project.py", encoding="utf-8").read())
 
 El script carga las capas del GeoPackage, aplica simbología básica y guarda `GTBA_Palermo_actual.qgz` en la carpeta de trabajo local. No se versiona el proyecto con rutas locales ni los datos descargados.
 
-## 5. Exportar geometría local para Unreal
+## Exportación local para Unreal
 
 El origen no se inventa ni se fija en el centroide del barrio. Primero se debe elegir en QGIS un punto de control físico identificable y medir sus coordenadas Este/Norte en EPSG:32721. Después:
 
@@ -113,9 +111,9 @@ El script comprueba que el origen caiga dentro del AOI y genera `unreal_local_ge
 
 La exportación es geometría 2D de referencia; no crea calzadas con ancho, edificios 3D, terreno ni una escena Unreal. No importar al juego hasta validar el origen, la alineación y la escala en una prueba de control.
 
-## 6. Validación GIS obligatoria
+## Validación GIS obligatoria
 
-La salida del proceso es una preparación técnica, no una validación histórica ni una aprobación automática. En QGIS revisar:
+En QGIS revisar:
 - CRS de origen y de destino.
 - Número de entidades antes y después del recorte.
 - Tipo de geometría y entidades multipartes.
@@ -126,15 +124,19 @@ La salida del proceso es una preparación técnica, no una validación históric
 
 No exportar a Unreal hasta revisar estas comprobaciones y fijar un punto de origen real medido en el proyecto.
 
-## 7. Fuentes y licencias
+## Fuentes y licencias
 
 - Portal: https://data.buenosaires.gob.ar/
+- Dataset Calles: https://data.buenosaires.gob.ar/dataset/calles
+- Recurso Callejero GeoJSON: https://data.buenosaires.gob.ar/dataset/calles/resource/2941f731-0a2e-4391-b8c9-a2912a80c081
+- Dataset Manzanas: https://data.buenosaires.gob.ar/dataset/manzanas
+- Recurso Manzanas GeoJSON: https://data.buenosaires.gob.ar/dataset/juqdkmgo-138/resource/78a97854-6930-4d1c-b345-deb43168d88d
 - API CKAN: https://data.buenosaires.gob.ar/api/3/action/
 - Documentación API: https://datosabiertos-apis.buenosaires.gob.ar/BA_Root/Documentacion?schema_name=ba_data
 - Contacto: datosabiertos@buenosaires.gob.ar
 
-Los recursos de calles y manzanas consultados declaran CC-BY-4.0 a nivel de recurso. Barrios publica CC-BY-2.5-AR a nivel de conjunto. Espacios verdes públicos muestra CC-BY-2.5-AR en el conjunto y `cc-by` en metadatos del recurso; confirmar la versión exacta con el responsable antes de redistribuir derivados. Mantener atribución y URL de fuente.
+El portal de BA Data indica licencia CC-BY-2.5-AR para el conjunto Calles. El descargador guarda por separado la licencia declarada a nivel de dataset y de recurso en el manifiesto; la licencia efectiva debe verificarse en el recurso descargado y sus metadatos antes de redistribuir datos o derivados. Mantener atribución, URL de origen, fecha de descarga y SHA-256. No asumir que todos los recursos de un mismo dataset tienen idénticas condiciones.
 
-## Estado de esta sesión
+## Estado de la descarga en este entorno
 
-El entorno de ejecución no pudo resolver DNS de BA Data ni del CDN. Por ello no se descargaron datos reales ni se generó un GeoPackage/QGIS real en esta sesión. Los scripts, dependencias y pruebas se incorporan al repositorio; la ejecución local con conexión queda pendiente.
+La conexión de ejecución disponible para esta sesión no pudo resolver DNS de BA Data/CDN. Por eso no puedo afirmar que los archivos originales se hayan descargado aquí. El lanzador de Windows quedó incorporado para ejecutar la descarga desde el PC con conexión; el manifiesto indicará individualmente qué recursos se obtuvieron y cuáles fallaron.
