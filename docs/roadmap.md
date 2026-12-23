@@ -143,3 +143,9 @@ No pasar una fase a VERDE por documentación escrita. Exigir artefacto, prueba r
 - [ ] Refinar superficies, puertas, paneles, cristales, UV y materiales.
 - [ ] Validar escala, pivotes, colisiones y visualización en Unreal.
 - [ ] Crear variantes taxi y patrullero solo después de documentar su equipamiento y librea.
+
+### Falcon Standard 1978 — interior
+- [x] Generar blockout de cabina con asientos, tablero, volante, palanca, paneles y pedales.
+- [ ] Contrastar distribución interior con fotografías de época y documentación de la variante Standard.
+- [ ] Separar volante, pedales, puertas y otros elementos para interacción.
+- [ ] Diseñar cámara cockpit y verificar visibilidad en Unreal.
