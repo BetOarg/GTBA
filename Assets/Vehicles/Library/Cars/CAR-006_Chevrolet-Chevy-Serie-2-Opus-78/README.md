@@ -61,6 +61,14 @@ Se priorizan las cifras de la prueba técnica de Test del Ayer, que ofrece más 
 - Consola central que asciende hacia el tablero, nuevo diseño de instrumental y alojamiento de equipo de audio/casete.
 - El equipamiento de confort visible en unidades supervivientes debe comprobarse contra la ficha de la unidad patrón; algunas fueron restauradas o equipadas con opcionales.
 
+## Cronología y configuración comercial
+
+- La línea Chevy para el año-modelo 1978 fue presentada en Buenos Aires en octubre de 1977; la presentación se realizó en el Club Hípico Argentino, en Palermo.
+- La gama comprendía Chevy Super y Chevy Malibú (sedanes de cuatro puertas) y Coupé Chevy Serie 2. «Opus 78» identifica la campaña/línea publicitaria de la gama, no una carrocería adicional.
+- Una publicidad de la revista *Gente* del 27 de octubre de 1977 documenta la campaña y enumera opcionales de confort, entre ellos caja automática, aire acondicionado, antena eléctrica y dirección hidráulica.
+- Las fuentes secundarias no son uniformes al describir cuáles de esos elementos eran estándar en cada modelo o unidad. Hasta disponer de folleto/lista de precios y ficha de fábrica específicos de la Coupé Serie 2, mantenerlos como opciones configurables y no fijarlos en el modelo base.
+- La denominación comercial y los detalles de equipamiento deben documentarse por separado: año de presentación (1977), año-modelo (1978), fecha de fabricación de la unidad patrón y fecha de matriculación no son equivalentes.
+
 ## Despiece de producción
 
 1. Carrocería exterior, techo, puertas, capó, baúl, guardabarros, bajos y paneles.
@@ -76,18 +84,24 @@ Se priorizan las cifras de la prueba técnica de Test del Ayer, que ofrece más 
 ## Fuentes
 
 - Test del Ayer, prueba técnica Chevrolet Chevy 250 Serie 2: https://www.testdelayer.com.ar/chevyserie2.htm — fuente técnica para motor, tren rodante, frenos y cotas.
+- Archivo de autos, «El Opus ’78 de Chevrolet» (2014): https://archivodeautos.blogspot.com/2014/08/el-opus-78-de-chevrolet.html — publicidad de *Gente* del 27/10/1977 y descripción de la campaña.
+- Archivo de autos, «La línea Chevrolet Chevy de General Motors Argentina para el año 1978» (2021): https://archivodeautos.blogspot.com/2021/05/la-linea-chevrolet-chevy-de-general.html — presentación de octubre de 1977, modelos de gama, equipamiento y fotografías de prensa de octubre/noviembre de 1977.
+- Auto Archivo, ficha Chevy Serie 2 1978: https://autoarchivo.com/chevrolet-chevy-serie-2-1978/ — ficha secundaria; revisar la errata de altura.
+- Auto Archivo, «Manual Coupe Chevy Serie 2 1978»: https://autoarchivo.com/manual-coupe-chevy-serie-2-1978/ — la página lo asocia a Opus 78 pero declara fecha de edición 1972. No utilizarlo como manual específico de 1978 hasta inspeccionar el PDF y verificar su contenido.
 - Carburando, historia de la Chevy SS/Serie 2 y lanzamiento de la última versión Opus: https://www.carburando.com/notas/chevy-ss-coupe-serie-2-el-emblema-del-mono
-- Auto Archivo, ficha Chevy Serie 2 1978: https://autoarchivo.com/chevrolet-chevy-serie-2-1978/
 - Monkey Motor, ficha técnica y diferencias de unidades 1977–78: https://www.monkeymotor.net/2021/11/ficha-tecnica-chevrolet-chevy-serie-2.html
 - Oldtimer Car Garage, informe visual de una unidad Opus 78 turquesa boreal: https://www.youtube.com/watch?v=8HAZixnIvTI — referencia visual contemporánea de una unidad superviviente, no plano de fábrica ni prueba de configuración universal.
 - Test del Ayer, unidad Opus 78 documentada por su propietario: https://testdelayer.blogspot.com/2016/05/chevy-serie-2-opus-78-de-gaston-amato.html — fotos de unidad sobreviviente; verificar originalidad de cada pieza.
 - Leiva, registro visual/sonoro de Opus 78: https://leivag1991vehicles.blogspot.com/2021/12/1053-chevrolet-chevy-coupe-serie-2.html — referencia secundaria, no fuente primaria.
+- Avance Motor, cronología y versiones Chevy: https://avancemotor.com.ar/chevrolet/chevy — compendio secundario; útil como índice de versiones, requiere cotejo.
 
 Las fotografías y videos se utilizan como referencias de inspección. No se confirmó permiso de redistribución ni de uso como texturas. No copiarlos al repositorio ni a materiales del juego sin licencia compatible.
 
 ## Pendientes
 
 - [ ] Cotejar las cotas con manual o ficha de fábrica original; Test del Ayer aporta cifras técnicas precisas pero no sustituye el plano de carrocería.
+- [ ] Inspeccionar el PDF del manual anunciado como 1978 y aclarar la discrepancia de fecha de edición 1972.
+- [ ] Obtener folleto/lista de precios de la gama Opus 78 y confirmar equipamiento estándar/opcional específico de la Coupé Serie 2.
 - [ ] Confirmar una unidad patrón y registrar qué opcionales equipa.
 - [ ] Obtener vistas ortogonales no perspectivadas o planos de carrocería con permiso/licencia.
 - [ ] Medir centros de rueda, diámetros, voladizos, línea de cintura y puntos de vidrio desde referencias calibradas.
