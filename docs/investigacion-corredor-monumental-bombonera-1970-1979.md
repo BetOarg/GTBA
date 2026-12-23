@@ -166,3 +166,64 @@ La serie es una pista de investigación prioritaria. El inventario consultado es
 Estas fuentes se agregaron al registro histórico y a la cronología de estadios como referencias de archivo. El reportaje River/Boca no se considera evidencia de fachadas o accesos hasta inspeccionar sus fotografías.
 
 - El catálogo municipal “La Boca según Quinquela” reproduce una fotografía identificada como **La Boca 1971**, de Michel Marcu, con barcos amarrados y calle portuaria. Se incorpora como referencia visual fechada para BOC-00; el permiso de reproducción no está establecido y no se usa para medir anchos ni alineaciones. [Catálogo municipal, página 8](https://buenosaires.gob.ar/sites/default/files/media/document/2016/07/20/48eaa6637d22daaf2eaed6c80f38007946303d06.pdf#page=8).
+
+
+## 7. Matriz de puntos de control geográfico — versión 1
+
+**Propósito:** organizar referencias espaciales estables para reconstruir un corredor continuo en Unreal Engine. Esta matriz no contiene coordenadas, no define una ruta de conducción y no autoriza a calcar cartografía o fotografías protegidas. Los puntos son anclas de identificación visual; su posición métrica se incorporará solo después de obtener una fuente con escala/CRS o un procedimiento de georreferenciación reproducible.
+
+### 7.1 Puntos de control candidatos
+
+| ID | Sector | Ancla identificable | Evidencia disponible | Uso permitido en esta fase | Pendiente / riesgo |
+|---|---|---|---|---|---|
+| GCP-RIV-01 | Monumental | Estadio Monumental | DiFilm 1978 describe estadio terminado y circulación sobre Figueroa Alcorta; fuente audiovisual protegida | Confirmar silueta, relación estadio-avenida y estado 1978 mediante consulta | No extraer fotogramas; faltan plano de implantación y medidas de accesos |
+| GCP-RIV-02 | Belgrano/Núñez | Eje Figueroa Alcorta próximo al estadio | DiFilm 1978 describe vehículos en dirección al estadio | Referencia de relación entre avenida y estadio | No deducir sentidos, carriles ni anchos de un texto de catálogo |
+| GCP-PAL-01 | Palermo | Monumento a los Españoles / Av. del Libertador | DiFilm 1977 describe Bosques, Monumento y tránsito por Libertador | Identificar hitos y secuencia visual | Falta fotografía aérea/licenciada con control métrico local |
+| GCP-PAL-02 | Palermo | Planetario Galileo Galilei | DiFilm 1978 incluye toma aérea del Planetario y Bosques | Ancla visual de parque y costa | No usar el video protegido como textura ni geometría |
+| GCP-PAL-03 | Palermo | Lagos y Bosques de Palermo | DiFilm 1977 y 1978 describen lagos, bosques y avenidas | Contrastar continuidad del parque y masas de agua | Bordes y formas exactas requieren fuente cartográfica con escala |
+| GCP-COS-01 | Costanera Norte | Aeroparque / borde costero | Cartografía y estudios académicos comparan costa 1965–1978; cronología de obras de Aeroparque 1970–1979 | Separar la costa de 1978 de la línea costera actual | No asumir que los accesos o instalaciones actuales existían entonces |
+| GCP-COS-02 | Costanera Norte | Ciudad Universitaria / Punta Carrasco | Mapa aéreo de 1975 y estudio FADU sobre costa norte | Relación espacial general de hitos costeros | Derechos de reproducción de imágenes no establecidos; falta control métrico |
+| GCP-REC-01 | Recoleta | Plaza Francia | Registro IIAC de Daniel Merle, 23-08-1977, identifica personas tomando sol en Plaza Francia | Confirmar uso social y carácter del espacio | Derechos del autor; no mide perímetro ni mobiliario |
+| GCP-RET-01 | Retiro | Plaza San Martín / Torre de los Ingleses | DiFilm 1971 describe plaza y torre; fotos aéreas GCBA 1978 de Retiro disponibles bajo licencia individual | Ancla de transición hacia Centro y contraste temporal | Confirmar cobertura exacta de cada foto y sus puntos identificables |
+| GCP-CEN-01 | Centro | Plaza de Mayo / entorno 9 de Julio | DiFilm 1978 incluye Plaza de Mayo; material de obras 9 de Julio y Constitución | Control de continuidad urbana a escala de sector | La obra de 9 de Julio estaba en transformación; no asumir estado uniforme |
+| GCP-STM-01 | San Telmo | Plaza Dorrego / Humberto Primo | DiFilm 1977 describe Unión Bar, plaza y circulación local | Hito barrial y textura urbana | No inferir la red completa ni medidas de calles |
+| GCP-STM-02 | San Telmo | Balcarce / Independencia / El Viejo Almacén | Foto de década de 1970 y fuentes secundarias sobre ensanche con fecha disputada 1976/1978/1979 | Registrar el cruce como cambio temporal pendiente | No elegir sección de avenida ni fecha de obra hasta hallar expediente primario |
+| GCP-BOC-01 | La Boca | Pedro de Mendoza / frente portuario | DiFilm 1973 describe barcos, calle adoquinada y tránsito; foto Michel Marcu 1971 identifica calle portuaria y barcos | Contrastar carácter portuario y relación calle-ribera | Derechos de Michel Marcu no aclarados; DiFilm solo consulta |
+| GCP-BOC-02 | La Boca | Vuelta de Rocha | DiFilm 1973 describe embarcaciones y playón asociado a línea 64; colección MBQM/ACUMAR permite localizar fotos | Identificar espacio abierto, barcos y borde de agua | No convertir descripción del catálogo en dimensiones o ubicación exacta del playón |
+| GCP-BOC-03 | La Boca | Caminito | DiFilm 1973 lo describe como calle peatonal/museo al aire libre; serie MBQM 1954–1959 es antecedente | Mantener carácter peatonal y diferenciarlo de calles con tráfico | No habilitar circulación vehicular por Caminito; verificar obras y fachadas individuales |
+| GCP-BOC-04 | La Boca | La Bombonera / Brandsen | Inventario de estadio y reportaje IIAC River/Boca de 1979 (27 fotos) catalogado | Ancla final del corredor y futura comparación visual | No se inspeccionó el contenido del reportaje; acceso y derechos requieren gestión |
+
+### 7.2 Jerarquía de evidencia y tratamiento
+
+1. **Control métrico primario:** fotografía aérea u ortofoto con fecha, escala/resolución, CRS o puntos de control documentados, licencia compatible y cobertura comprobada. Ningún registro de esta matriz alcanza todavía por sí solo esta condición.
+2. **Control visual fechado:** fotografía individual con lugar y fecha verificables. Sirve para forma, materiales, presencia/ausencia de objetos y relación visual; no aporta medidas sin calibración.
+3. **Referencia audiovisual de consulta:** descripción archivística de film. Sirve para preparar una lista de observación y localizar escenas; no se extraen imágenes ni se derivan dimensiones de la descripción textual.
+4. **Referencia secundaria o plan:** útil para cronología y contexto, pero no sustituye evidencia de obra ejecutada. Los planes de renovación no se interpretan como estado construido.
+
+### 7.3 Procedimiento de georreferenciación cuando haya material autorizado
+
+- Mantener una copia original intacta y registrar URL, autor, fecha, licencia/permiso, resolución, CRS, fecha de descarga y SHA-256.
+- Usar BA Data actual únicamente como capa auxiliar para localizar elementos persistentes; no transferir automáticamente alineaciones actuales a 1978.
+- Identificar puntos estables visibles tanto en la fuente histórica como en una base de referencia: esquinas de edificios que persisten, monumentos, trazas ferroviarias o encuentros de estructuras. Evitar árboles, vehículos, mobiliario móvil, líneas de costa modificadas y edificios demolidos.
+- Para una transformación afín 2D, usar al menos tres puntos no colineales para resolverla, pero preferir cuatro o más puntos bien distribuidos y reservar puntos independientes como comprobación. Registrar residuales por punto y error de comprobación; no ocultar deformaciones locales.
+- Si la fuente presenta perspectiva oblicua, lente o relieve, no forzar una transformación afín como si fuera una ortofoto. Clasificarla como referencia visual hasta contar con un modelo apropiado.
+- Guardar los resultados en un CRS proyectado métrico documentado. La exportación a Unreal debe convertir coordenadas a un sistema local de bloque, con origen, orientación y escala explícitos; nunca interpretar latitud/longitud como metros.
+- Cada geometría derivada debe conservar vínculo a los IDs de evidencia que la sustentan, el método, la fecha y el nivel de confianza.
+
+### 7.4 Cobertura actual y decisiones
+
+| Tramo | Cobertura de referencias | Estado |
+|---|---|---|
+| Monumental–Belgrano | Monumental y Figueroa Alcorta descritos por fuente audiovisual 1978 | **PARCIAL** — falta control métrico y calles intermedias |
+| Palermo–Costanera Norte | Planetario, Bosques, Libertador, Aeroparque y Ciudad Universitaria con referencias 1975–1978 | **PARCIAL** — buena identificación de hitos, geometría incompleta |
+| Recoleta–Retiro | Plaza Francia 1977 y referencias de Plaza San Martín/Retiro 1971–1978 | **PARCIAL** — falta continuidad de manzanas y calles |
+| Centro–San Telmo | Plaza de Mayo, 9 de Julio/Constitución, Plaza Dorrego y cruce Independencia | **PARCIAL** — transformaciones de obra y fecha disputada |
+| La Boca | Pedro de Mendoza, Vuelta de Rocha, Caminito y Bombonera con fuentes 1971–1979 | **PARCIAL** — falta inspección de fotos y permisos |
+
+**Conclusión:** la identificación de hitos principales del corredor está razonablemente documentada, pero la cobertura no permite aún construir una red vial histórica métrica ni fijar sentidos de circulación. El siguiente cuello de botella es obtener fotografías aéreas o planos de los sectores faltantes con permisos/licencias compatibles, y revisar pieza por pieza los registros de IIAC, MBQM y ACUMAR. No se asignan coordenadas ni se dibuja una ruta hasta completar esa etapa.
+
+**Fuentes nuevas de descubrimiento:** el Archivo IIAC describe el fondo Daniel Merle como aproximadamente 80.000 fotografías y confirma que el autor conserva derechos; el catálogo incluye el reportaje *River / Boca* de 1979. El GCBA mantiene un Archivo Histórico Documental Fotográfico de 35.820 negativos, con documentación de obras viales, puentes, edificios y transformaciones urbanas. Son vías de consulta y no licencias de reutilización automática.
+- [Archivo IIAC — Fondo Daniel Merle](https://archivoiiac.untref.edu.ar/fondo-daniel-merle).
+- [Archivo IIAC — reportaje River / Boca](https://archivoiiac.untref.edu.ar/reportaje-fotografico-river-boca).
+- [GCBA — Archivo Histórico Documental Fotográfico Alberto Aquilino López](https://buenosaires.gob.ar/movilidad-e-infraestructura/planeamiento-urbano/archivo-historico-documental-fotografico-alberto-0).
+- [GCBA — Archivo fotográfico](https://buenosaires.gob.ar/gcaba_historico/jefaturadegabinete/desarrollo-urbano/archivo-fotografico).
