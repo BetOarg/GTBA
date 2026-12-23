@@ -87,7 +87,7 @@ UTL-010,pickup,Peugeot 404 Pick-up T4B,local_pickup,needs_1978_evidence,utility_
 UTL-011,utility,IES Carga,post_1983_model,not_valid_for_1978,excluded_from_1978_scope,PX,excluded,confirmed_later_than_period,Retain record to prevent accidental inclusion
 EMG-001,emergency,Ford Falcon,police_patrol_variant,service_vehicle,police_patrol,P1,backlog,needs_force_and_livery_evidence,DiFilm documents a PFA Falcon patrol car in 1967; exact 1978 variant and livery unresolved
 EMG-002,emergency,Rambler Classic Cross Country,1967_660_ambulance_conversion_candidate,veteran_survivor,ambulance,P2,research,needs_specific_unit_and_livery_evidence,La familia Cross Country fue usada como ambulancia; base de referencia 660 1967; conversión y unidad porteña 1978 sin confirmar.
-EMG-003,emergency,MAN-Metz,fire_engine_pumper,service_vehicle,fire_service,P2,backlog,needs_exact_model_body_and_fire_department_evidence,Buenos Aires MAN-Metz fire-service history and Puerto de Buenos Aires reference found; exact 1978 unit unresolved
+EMG-003,emergency,MAN-Metz,fire_engine_pumper_PFA_or_volunteer_candidate,service_vehicle,fire_service,P2,research,needs_exact_1978_unit_chassis_body_and_livery,La PFA incorporó MAN-Metz desde los años 60; no se ha identificado aún la unidad porteña exacta de 1978 ni su carrocería.
 EMG-004,emergency,other_fire_support,period_vehicle_if_documented,service_vehicle,fire_support,P3,backlog,needs_local_evidence,Optional support unit
 EMG-005,emergency,other_ambulance,period_vehicle_if_documented,service_vehicle,ambulance,P3,backlog,needs_local_evidence,Only after period photo/record
 EMG-006,emergency,other_police_vehicle,period_vehicle_if_documented,service_vehicle,police_patrol,P3,backlog,needs_local_evidence,Only after period photo/record
