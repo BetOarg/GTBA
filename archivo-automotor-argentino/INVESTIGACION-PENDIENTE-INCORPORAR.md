@@ -283,3 +283,10 @@ Fuentes:
 - Moto-Furgón DKW 125/150, carga útil 350 kg para el 150: https://repositorio.bpm.parquedelconocimiento.com/bitstream/handle/bpm/673/ElTerritorio1962-06Octubre.pdf?isAllowed=y&sequence=7#page=8
 
 CI: se corrige el conteo del índice de motocicletas de 32 a 69 y se incorporan las nuevas fichas. El catálogo distingue motocicletas, scooters y vehículos comerciales de tres ruedas.
+
+
+## Peugeot Lionnette, Jawa y CZ — 23-12-2026
+
+Se incorporan MOT-070 a MOT-078: Peugeot Lionnette GL10 L/LC, TSAL, 103 SVB, 102 KS; Jawa 350/634-8; Jawa Babetta 207/100; CZ 250; y CZ 125/175 Trail como familia candidata. La gama Lionnette fue presentada por SAFRAR en diciembre de 1977; Škoda Platense reintrodujo Jawa y CZ en 1977 y publicó modelos en 1980.
+
+Fuentes: https://archivodeautos.wordpress.com/2025/06/17/lionnette-la-gama-de-ciclomotores-importados-de-peugeot/ ; https://archivodeautos.wordpress.com/2025/05/30/los-ciclomotores-peugeot-y-choco-lopez-en-1978/ ; https://www.rvm.com.ar/historia/ ; https://archivodeautos.wordpress.com/2021/11/30/jawa-babetta-un-ciclomotor-checoslovaco-de-los-anos-setenta/ ; https://archivodeautos.wordpress.com/2021/12/17/babetta-cz-y-jawa-marcas-importadas-desde-checoslovaquia-en-1980/.

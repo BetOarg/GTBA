@@ -177,3 +177,27 @@ La gama local documentada:
 En octubre de 1962 un aviso de *El Territorio* anunciaba Moto-Furgón DKW 125 y 150 cm³. Para el 150 informaba 350 kg de carga útil y 100 km con 3 litros. Se incorporan ambos como utilitarios separados de las motos y motonetas.
 
 Fuentes: https://archivodeautos.wordpress.com/2022/11/28/motocicletas-dkw-fabricadas-por-ernesto-c-bessone-s-a-en-el-ano1961/ ; https://archivodeautos.wordpress.com/2022/10/21/dkw-rt-125-y-rt-150-dos-motocicletas-fabricadas-en-el-ano-1962/ ; https://www.testdelayer.com.ar/pruebas/dkw-veloneta-150.htm ; https://archivodeautos.wordpress.com/2022/03/28/veloneta-dkw-150-una-motoneta-fabricada-por-ernesto-c-bessone/ ; https://repositorio.bpm.parquedelconocimiento.com/bitstream/handle/bpm/673/ElTerritorio1962-06Octubre.pdf?isAllowed=y&sequence=7#page=8.
+
+
+## Cuarta ampliación: Peugeot Lionnette, Jawa y CZ
+
+### Peugeot Lionnette
+
+SAFRAR presentó en Argentina el 14 de diciembre de 1977 cinco ciclomotores importados desde Francia:
+- GL 10 L
+- GL 10 LC
+- TSAL
+- 103 SVB
+- 102 KS
+
+Todos tenían motor monocilíndrico 2T de 49 cm³ y embrague automático. El GL10 LC agregaba luces de giro y freno alimentado por batería; el TSAL llevaba carburador Gurtner E12, tanque de 7,5 litros y velocímetro; 103 SVB y 102 KS diferían en chasis, horquilla, tanque y asiento. El 103 SVB se publicitó nuevamente en 1978 con Cocho López. Se incorporan como modelos separados, no como cinco acabados intercambiables.
+
+Fuentes: https://archivodeautos.wordpress.com/2025/06/17/lionnette-la-gama-de-ciclomotores-importados-de-peugeot/ ; https://archivodeautos.wordpress.com/2025/05/30/los-ciclomotores-peugeot-y-choco-lopez-en-1978/.
+
+### Jawa y CZ
+
+Škoda Platense reintrodujo Jawa y CZ en Argentina en 1977. Se documenta una Jawa 350 modelo 634 de 1977 y la serie 634-8 para ese año. El modelo Jawa 350/634 de 1979 usa motor bicilíndrico 2T de 343,47 cm³, 23 HP y cuatro marchas; la variante 634-8 requiere cotejo independiente.
+
+En 1980, Škoda Platense anunció Jawa 350, CZ 250 y Jawa Babetta 207/100. La Babetta es un ciclomotor 49 cm³, 2 HP, automático, 42 kg y 40 km/h. El folleto Motokov de la CZ 125/175 Trail se registra como referencia de exportación, no como prueba concluyente de importación local.
+
+Fuentes: https://www.rvm.com.ar/historia/ ; https://archivodeautos.wordpress.com/2021/06/01/jawa-350-modelo-634-de-checoslovaquia-del-ano-1974/ ; https://archivodeautos.wordpress.com/2020/11/04/jawa-350634-1979.html ; https://archivodeautos.wordpress.com/2021/11/30/jawa-babetta-un-ciclomotor-checoslovaco-de-los-anos-setenta/ ; https://archivodeautos.wordpress.com/2021/12/17/babetta-cz-y-jawa-marcas-importadas-desde-checoslovaquia-en-1980/.

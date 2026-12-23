@@ -1,6 +1,6 @@
 # Motocicletas y motonetas — Biblioteca GTBA
 
-**Registros actuales:** 69. Fuente de verdad: [catálogo maestro](../../catalog.csv).
+**Registros actuales:** 78. Fuente de verdad: [catálogo maestro](../../catalog.csv).
 
 Esta carpeta separa motocicletas, motonetas/scooters y vehículos motorizados de carga liviana. La presencia comercial en Argentina no demuestra por sí sola circulación en Buenos Aires: cada registro conserva esa verificación como pendiente cuando no hay evidencia local fechada.
 
@@ -75,6 +75,16 @@ Esta carpeta separa motocicletas, motonetas/scooters y vehículos motorizados de
 | MOT-068 | DKW Veloneta 150 | 148_9cc_2T_local_1963_1964 | `research` | `argentina_local_development_and_period_test_documented_1978_survival_pending` |
 | MOT-069 | DKW Veloneta 125 | 125cc_imported_from_Germany | `research` | `argentina_import_history_documented_local_survival_pending` |
 
+| MOT-070 | Peugeot Lionnette GL 10 L | 49cc_2T_automatic_clutch_1977 | `research` | `1977_argentina_import_presentation_by_SAFRAR_documented` |
+| MOT-071 | Peugeot Lionnette GL 10 LC | 49cc_2T_automatic_clutch_1977 | `research` | `1977_argentina_import_presentation_by_SAFRAR_documented` |
+| MOT-072 | Peugeot Lionnette TSAL | 49cc_2T_automatic_clutch_1977 | `research` | `1977_argentina_import_presentation_by_SAFRAR_documented` |
+| MOT-073 | Peugeot Lionnette 103 SVB | 49cc_2T_automatic_clutch_1977_1978 | `research` | `1977_1978_argentina_advertising_and_model_identification_documented` |
+| MOT-074 | Peugeot Lionnette 102 KS | 49cc_2T_automatic_clutch_1977 | `research` | `1977_argentina_import_presentation_by_SAFRAR_documented` |
+| MOT-075 | Jawa 350/634-8 | 343_47cc_parallel_twin_2T_1977 | `research` | `1977_argentina_import_by_Skoda_Platense_and_model_series_documented` |
+| MOT-076 | Jawa Babetta 207/100 | 49cc_2T_automatic_1975_imported_1980 | `research` | `1980_argentina_advertisement_and_importer_documented` |
+| MOT-077 | CZ 250 | 250cc_Czech_imported_1980_exact_variant_pending | `research` | `1980_argentina_advertisement_by_Skoda_Platense_model_suffix_pending` |
+| MOT-078 | CZ 125/175 Trail | 125_or_175cc_export_model_family_mid_1970s | `research` | `period_export_brochure_and_argentina_import_context_candidate` |
+
 ## Reglas de modelado
 - No fusionar motocicletas y scooters en una sola geometría.
 - Registrar año, cilindrada, motor, ruedas, transmisión, escape, guardabarros, tanque, asiento, faros y velocímetro.
@@ -146,3 +156,25 @@ Fuentes:
 - DKW RT 125/150: https://archivodeautos.wordpress.com/2022/11/28/motocicletas-dkw-fabricadas-por-ernesto-c-bessone-s-a-en-el-ano1961/ ; https://archivodeautos.wordpress.com/2022/10/21/dkw-rt-125-y-rt-150-dos-motocicletas-fabricadas-en-el-ano-1962/
 - Veloneta DKW 150: https://www.testdelayer.com.ar/pruebas/dkw-veloneta-150.htm ; https://archivodeautos.wordpress.com/2022/03/28/veloneta-dkw-150-una-motoneta-fabricada-por-ernesto-c-bessone/
 - DKW Moto-Furgón 150, aviso 1962: https://repositorio.bpm.parquedelconocimiento.com/bitstream/handle/bpm/673/ElTerritorio1962-06Octubre.pdf?isAllowed=y&sequence=7#page=8
+
+
+## Importaciones europeas de 1977–1980: Peugeot y Checoslovaquia
+
+### Peugeot Lionnette — SAFRAR
+
+SAFRAR presentó oficialmente el 14 de diciembre de 1977 cinco ciclomotores importados desde Francia y comercializados bajo la denominación Lionnette:
+- GL 10 L y GL 10 LC: el LC agrega luces de giro y freno alimentado por batería.
+- TSAL: carburador Gurtner E12, tanque de 7,5 litros, velocímetro y luces de giro.
+- 103 SVB y 102 KS: diferencias de chasis, horquilla, tanque y asiento; el 103 SVB se volvió a publicitar en 1978 con el piloto Cocho López.
+
+Los cinco modelos usan motor monocilíndrico 2T de 49 cm³ y embrague automático. Se mantienen como activos separados porque los bastidores y equipamientos difieren.
+
+Fuentes: https://archivodeautos.wordpress.com/2025/06/17/lionnette-la-gama-de-ciclomotores-importados-de-peugeot/ ; https://archivodeautos.wordpress.com/2025/05/30/los-ciclomotores-peugeot-y-choco-lopez-en-1978/.
+
+### Jawa / CZ — Škoda Platense
+
+La firma Škoda Platense reintrodujo motocicletas checas Jawa y CZ en Argentina en 1977. Hay evidencia de una Jawa 350 modelo 634 de 1977 en uso en el país y de publicidad/importación de CZ y Jawa por la misma firma. La versión 634-8 se identifica como la variante de 1977; para el modelo 1979 la ficha de folleto da motor bicilíndrico 2T de 343,47 cm³, 23 HP, cuatro marchas, 160 kg y 115–125 km/h. No trasladar automáticamente esas cifras a la 634-8 sin cotejo.
+
+En 1980 Škoda Platense publicitó Jawa 350, CZ 250 y el ciclomotor Jawa Babetta 207/100. La Babetta tiene 49 cm³, 2 HP, transmisión automática, 42 kg y 40 km/h. El folleto Motokov de CZ 125/175 Trail se conserva como candidato, pero no se confirma la venta de ambas variantes en Argentina.
+
+Fuentes: https://www.rvm.com.ar/historia/ ; https://archivodeautos.wordpress.com/2021/06/01/jawa-350-modelo-634-de-checoslovaquia-del-ano-1974/ ; https://archivodeautos.wordpress.com/2020/11/04/jawa-350634-1979.html ; https://archivodeautos.wordpress.com/2021/11/30/jawa-babetta-un-ciclomotor-checoslovaco-de-los-anos-setenta/ ; https://archivodeautos.wordpress.com/2021/12/17/babetta-cz-y-jawa-marcas-importadas-desde-checoslovaquia-en-1980/.
