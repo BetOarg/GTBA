@@ -24,6 +24,7 @@ REQUIRED_FILES = [
     "docs/unreal/contrato-red-vial-carriles.md",
     "docs/unreal/levantamiento-red-vial-palermo.md",
     "Data/Templates/palermo-lane-survey.csv",
+    "Data/Reference/stadium-state-timeline.csv",
     "Data/Schemas/vehicle-profile.schema.json",
     "Data/Schemas/traffic-profile.schema.json",
     "Data/Schemas/lane-network.schema.json",
@@ -90,9 +91,26 @@ with evidence_path.open(encoding="utf-8", newline="") as evidence_file:
             print(f"ROJO: confidence fuera de rango [0, 1] en línea {line_number}.")
             sys.exit(1)
 
+timeline_path = ROOT / "Data/Reference/stadium-state-timeline.csv"
+with timeline_path.open(encoding="utf-8", newline="") as timeline_file:
+    timeline = csv.DictReader(timeline_file)
+    timeline_required = {
+        "stadium_id", "year_or_interval", "component_or_state",
+        "evidence_status", "source_id", "source_url",
+        "modeling_decision", "open_questions",
+    }
+    missing_timeline_columns = timeline_required - set(timeline.fieldnames or [])
+    if missing_timeline_columns:
+        print(f"ROJO: faltan columnas en la cronología de estadios: {sorted(missing_timeline_columns)}")
+        sys.exit(1)
+    for line_number, row in enumerate(timeline, start=2):
+        if None in row or any(not (row.get(key) or "").strip() for key in timeline_required):
+            print(f"ROJO: fila incompleta o mal formada en cronología de estadios, línea {line_number}.")
+            sys.exit(1)
+
 readme = (ROOT / "README.md").read_text(encoding="utf-8")
 if "no existe un proyecto Unreal .uproject" not in readme:
     print("ROJO: README debe distinguir la fundación documental de un proyecto Unreal compilable.")
     sys.exit(1)
 
-print(f"VERDE: estructura documental válida ({len(REQUIRED_FILES)} archivos comprobados) y registro histórico CSV consistente.")
+print(f"VERDE: estructura documental válida ({len(REQUIRED_FILES)} archivos comprobados) registro histórico CSV consistente y cronología de estadios válida.")
