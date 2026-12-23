@@ -38,10 +38,22 @@ Este material es una fuente primaria de cartografía censal de 1970. Puede servi
 - No se ha validado todavía la escala, georreferenciación, resolución de cada hoja ni su error espacial.
 - No se ha verificado una licencia abierta específica para reutilizar las páginas escaneadas o derivados en una distribución comercial. Mantener el PDF como referencia de investigación hasta confirmar derechos y condiciones de reproducción.
 
+## Descarga local automatizada
+
+Se agregó `scripts/download_indec_census_1970.ps1`. El lanzador `scripts/download_all_research_data.ps1` ya lo ejecuta como tercera tarea, junto con los recursos BA Data y las dos imágenes aéreas CC BY 2.5 AR.
+
+El script guarda el PDF y `manifest.json` en `GIS/WorkingData/HistoricalCensus1970/`, valida tamaño y cabecera PDF, calcula SHA-256 y registra la fuente. Ese directorio está excluido de Git. El acceso público al archivo no equivale a una licencia de redistribución comercial; el script deja esta advertencia en el manifiesto y en consola.
+
+No se ha confirmado una descarga real en esta sesión. La ejecución local desde Windows sigue pendiente.
+
 ## Procedimiento de incorporación GIS
 
-1. Obtener el PDF directamente desde el enlace oficial.
-2. Calcular SHA-256 y conservar una copia intacta en `GIS/WorkingData/HistoricalCensus1970/` (directorio local excluido de Git).
+1. Ejecutar el lanzador integral desde la raíz del repositorio:
+   ```powershell
+   Set-ExecutionPolicy -Scope Process Bypass
+   .\scripts\download_all_research_data.ps1
+   ```
+2. Verificar que el PDF se encuentre en `GIS/WorkingData/HistoricalCensus1970/` y que el manifiesto incluya tamaño y SHA-256.
 3. Renderizar las páginas de mapas a resolución suficiente y mantener el PDF original.
 4. Identificar el distrito escolar y las hojas que cubren Palermo, Recoleta, Retiro y el resto del corredor.
 5. Registrar escala, retícula, puntos de control y sistema de referencia si están indicados.
@@ -58,7 +70,8 @@ Este material es una fuente primaria de cartografía censal de 1970. Puede servi
 | PDF accesible mediante enlace del catálogo | VERIFICADO en navegador |
 | Portada y denominación Tomo II | VERIFICADO visualmente |
 | Cobertura de los 21 distritos y contenido de manzanas/calles | DOCUMENTADO por estudio técnico; revisar hoja por hoja |
-| Descarga binaria al entorno local | PENDIENTE; intento de descarga fallido |
+| Script local de descarga y manifiesto | IMPLEMENTADO en rama; no ejecutado |
+| Descarga binaria al entorno local | PENDIENTE |
 | Identificación de hojas del corredor Palermo–Núñez | PENDIENTE |
 | CRS, escala y error de georreferenciación | PENDIENTE |
 | Licencia para uso comercial y redistribución | PENDIENTE |
