@@ -183,3 +183,8 @@ Se adopta el protocolo de [investigación geográfica e histórica 1970–1979](
 ## Extensión territorial del corredor
 
 El corredor de GTBA se extiende hacia el sur hasta **La Boca**. El recorrido territorial completo queda: La Boca → San Telmo → Centro/Microcentro → Retiro → Recoleta → Palermo → Costanera Norte/Aeroparque/Ciudad Universitaria → Belgrano → Núñez. Este atlas sigue siendo una referencia sectorial de Palermo; el sector La Boca se documenta en el marco histórico general y en el inventario de sectores. La inclusión territorial no significa que su geometría esté validada: fachadas, trazas históricas, accesos, circulación y estado de infraestructura siguen PENDIENTES hasta obtener evidencia 1970–1979.
+
+
+## Extremos del mapa jugable
+
+La extensión total del escenario queda fijada entre el **Estadio Monumental de River Plate (Núñez)** y **La Bombonera de Boca Juniors (La Boca)**. Caminito y Vuelta de Rocha son hitos obligatorios del extremo sur. El atlas de Palermo es una sección del corredor, no el límite del mundo. La conexión entre ambos extremos debe conservar continuidad urbana a través de Belgrano, Palermo, Recoleta, Retiro, Centro y San Telmo. No se define todavía una ruta única ni se fijan calles/sentidos históricos sin evidencia.
