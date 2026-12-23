@@ -1,4 +1,5 @@
 from pathlib import Path
+import csv
 import sys
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -56,9 +57,42 @@ if missing:
         print(f" - {path}")
     sys.exit(1)
 
+evidence_path = ROOT / "Data/Templates/historical-evidence-register.csv"
+if not evidence_path.is_file():
+    print("ROJO: falta Data/Templates/historical-evidence-register.csv.")
+    sys.exit(1)
+
+with evidence_path.open(encoding="utf-8", newline="") as evidence_file:
+    reader = csv.DictReader(evidence_file)
+    required_columns = {
+        "entity_id", "entity_type", "sector_id", "source_id", "source_url",
+        "geometry_status", "evidence_level", "confidence", "notes",
+    }
+    missing_columns = required_columns - set(reader.fieldnames or [])
+    if missing_columns:
+        print(f"ROJO: faltan columnas en el registro histórico: {sorted(missing_columns)}")
+        sys.exit(1)
+
+    for line_number, row in enumerate(reader, start=2):
+        if None in row:
+            print(f"ROJO: columnas adicionales o CSV mal formado en línea {line_number}.")
+            sys.exit(1)
+        missing_values = [key for key in required_columns if not (row.get(key) or "").strip()]
+        if missing_values:
+            print(f"ROJO: campos obligatorios vacíos en línea {line_number}: {sorted(missing_values)}")
+            sys.exit(1)
+        try:
+            confidence = float(row["confidence"])
+        except (TypeError, ValueError):
+            print(f"ROJO: confidence no numérico en línea {line_number}.")
+            sys.exit(1)
+        if not 0.0 <= confidence <= 1.0:
+            print(f"ROJO: confidence fuera de rango [0, 1] en línea {line_number}.")
+            sys.exit(1)
+
 readme = (ROOT / "README.md").read_text(encoding="utf-8")
 if "no existe un proyecto Unreal .uproject" not in readme:
     print("ROJO: README debe distinguir la fundación documental de un proyecto Unreal compilable.")
     sys.exit(1)
 
-print(f"VERDE: estructura documental válida ({len(REQUIRED_FILES)} archivos comprobados).")
+print(f"VERDE: estructura documental válida ({len(REQUIRED_FILES)} archivos comprobados) y registro histórico CSV consistente.")
