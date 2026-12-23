@@ -59,6 +59,8 @@ Los datos descargados y resultados de trabajo permanecen en `GIS/WorkingData/` y
 - [Plan de implementación Unreal](docs/unreal/plan-implementacion-vertical-slice.md)
 - [Pipeline Blender → Unreal](docs/unreal/pipeline-blender-vehiculos.md)
 - [Arquitectura de tráfico Unreal](docs/unreal/arquitectura-trafico.md)
+- [Fichas de vehículos prioritarios](docs/unreal/fichas-vehiculos-prioritarios.md)
+- [Blockout Palermo/Libertador](docs/unreal/blockout-palermo-libertador.md)
 - [Investigación y fuentes históricas](docs/investigacion-historica.md)
 - [Investigación cartográfica y aerofotográfica de 1978](docs/investigacion-cartografica-1978.md)
 - [Auditoría de repositorios y fuentes gratuitas](docs/auditoria-recursos-gratuitos.md)
