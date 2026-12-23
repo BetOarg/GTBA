@@ -37,3 +37,18 @@ Al iniciar el modelado, crear `<ID>_<modelo>_<año>/` y su ficha `README.md`. Ma
 - Estado de importación Unreal, QA histórico y rendimiento.
 
 No asumir detalles ausentes: dejarlos como pendientes. No marcar como modelado ni validado sin comprobación.
+
+
+## Evidencia y cronología — LO 1114 en 1977–1979
+
+El LO 1114 tiene una base técnica nacional documentada y aparece asociado a carrocerías argentinas en registros de flotas metropolitanas del período. Para el escenario de 1978, las mejores pistas actuales son:
+
+- Línea 67, Transportes del Tejar: LO 1114/483 con La Favorita (carrocería 1973) en una foto datada aproximadamente 1978–1979; también existe un registro de LO 1114/483 con ALA 1978–1979 para la misma empresa y línea, aunque la fotografía no está fechada.
+- Línea 152, Cooperativa T.T.A. Centenario: LO 1114/483 con El Detalle (carrocería 1977), registro fechado tentativamente en octubre de 1977 y con localidad incierta.
+- Línea 87: LO 1114/483 con Alcorta AL 615, modelo de carrocería 1978, en una fotografía registrada en San Pedro; no es prueba directa de circulación en CABA.
+
+La dirección asistida desde 1978 y las tres batallas indicadas por una fuente secundaria se mantienen como hipótesis técnica de trabajo, pendientes de documentación de fábrica. La opción de caja automática se documenta para 1982, no para el modelo base de 1978.
+
+**Exclusión cronológica:** el Mercedes-Benz OC 1214 frontal se registra como lanzamiento de 1979; no tratarlo como colectivo habitual de 1978. El modelo de referencia para el tránsito porteño de ese año sigue siendo el colectivo convencional con trompa.
+
+Consultar el dossier técnico [BUS-001 — Mercedes-Benz LO 1114](BUS-001_Mercedes-Benz-LO1114/README.md) y la biblioteca de [carrocerías](../Bodies/README.md) para las fuentes y limitaciones completas.
