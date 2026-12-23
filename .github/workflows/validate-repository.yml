@@ -31,6 +31,8 @@ jobs:
         run: python scripts/validate_structure.py
       - name: Validate vehicle asset catalog
         run: python scripts/validate_vehicle_catalog.py
+      - name: Validate environment asset catalog
+        run: python scripts/validate_environment_catalog.py
       - name: Validate vehicle and traffic data profiles
         run: python scripts/validate_data_profiles.py
       - name: Validate lane network graph
