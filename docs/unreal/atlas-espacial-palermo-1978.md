@@ -171,3 +171,10 @@ No se fijan FPS ni consumo de memoria sin mediciones sobre el equipo objetivo.
 - Las fuentes y restricciones de derechos están registradas.
 - Las capas contemporáneas no se etiquetan como históricas.
 - El piloto es compacto y ampliable sin rehacer el mapa maestro.
+
+
+## 11. Marco temporal y evidencia 1970–1979
+
+La referencia histórica del proyecto abarca toda la década de 1970. Cada entidad urbana debe tener una fecha o intervalo de vigencia; no se debe asumir que una imagen de 1970 representa 1978 ni que una imagen de 1978 representa todo el período. La cartografía contemporánea abierta puede servir como base auxiliar, nunca como evidencia histórica automática.
+
+Se adopta el protocolo de [investigación geográfica e histórica 1970–1979](../investigacion-geografica-historica-1970-1979.md), que establece jerarquía de fuentes, revisión individual de licencias, niveles de confianza, registro por entidad y criterios para aprobar un sector. Hasta completar ese procedimiento, la geometría histórica del atlas permanece PENDIENTE y el blockout se considera exclusivamente conceptual.
