@@ -4,7 +4,7 @@ Biblioteca central de modelos históricos del proyecto. El catálogo maestro sig
 
 ## Familias
 
-- [Automóviles](Library/Cars/README.md) — 56 registros
+- [Automóviles](Library/Cars/README.md) — 60 registros
 - [Taxis y configuraciones de servicio](Library/Taxis/README.md) — 7 registros
 - [Chasis de colectivos](Library/Buses/Chassis/README.md) — 5 registros
 - [Carrocerías de colectivos](Library/Buses/Bodies/README.md) — 7 registros
@@ -47,3 +47,7 @@ El nivel A/B/C depende de la función en el juego, no se deduce automáticamente
 Investigación → referencias/licencias → cotas → blockout → exterior → interior → detalles funcionales → materiales → rig/física → LOD/colisiones → exportación → Unreal → QA histórico y rendimiento.
 
 **Estado:** organización documental creada; no implica que los vehículos estén modelados ni validados.
+
+## Investigación histórica
+
+- [Familia IKA / IKA-Renault: cronología, variantes y plan de referencias](../../docs/investigacion-vehiculos-ika.md)

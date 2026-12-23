@@ -175,3 +175,12 @@ En utilitarios y comerciales se amplía con Jeep 4x4, Jeep pick-up, Baqueano y J
 **Criterio de 1978:** Jeep puede ser contemporáneo según variante y unidad; la mayor parte de las líneas discontinuadas (Carabela, Bergantín, Rambler, Dauphine/Gordini, Baqueano/Carguero tempranos) quedan como veteranos de frecuencia baja o estáticos hasta encontrar evidencia de supervivencia en Buenos Aires. No se asignan frecuencias de tráfico por el solo hecho de haber sido fabricados en Argentina. Competición queda fuera del tráfico civil.
 
 Fuentes de partida: [Autohistoria — IKA](https://autohistoria.com.ar/marcas-de-autos/ika/), [Test del Ayer — índice](https://www.testdelayer.com.ar/test.htm), [Test del Ayer — blog](https://www.testdelayer.com.ar/el-blog-de-test-del-ayer.htm), [Unocuarentaytres Ortúzar — archivo IKA](https://unocuarentaytresortuzar.blog/marcas/ika/). Verificar denominación, años y detalles de cada subvariante antes del modelado.
+
+
+## Investigación de familia IKA / IKA-Renault — revisión de cronología
+
+Se incorporó `docs/investigacion-vehiculos-ika.md` como matriz técnica y visual de las familias IKA. La revisión corrige dos errores de clasificación importantes: el Torino 300/300 S es sedán, no existe evidencia suficiente para conservar un supuesto Torino 380 sedán de serie; y el GS 200 corresponde a la evolución presentada en 1973, no a 1972. Se añadieron Renault 850, Torino S/Flotillero, Torino SE y Torino ZX como configuraciones diferenciadas.
+
+El catálogo conserva el Torino Grand Routier 1978–1981 y el ZX 1979–1981 como generaciones de la etapa Renault; el ZX queda explícitamente excluido del parque 1978. La matriz separa variantes de carrocería, mecánica, cronología y uso; antes del modelado se deben cerrar las cotas y las vistas de una unidad patrón.
+
+**Fuentes verificadas para esta revisión:** Autohistoria (cronología de IKA), Autocosmos (gama y mecánicas Torino), AUTOWEB (cronología de versiones), Archivo de autos (gama inicial Torino), TargaSport (generaciones Rambler), Autoweb (Gladiator), UNC (Renault Gordini) y ADEFA (anuarios de producción). Enlaces y límites de uso están en la matriz.

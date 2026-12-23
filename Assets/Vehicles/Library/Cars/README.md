@@ -1,6 +1,6 @@
 # Automóviles — Biblioteca GTBA
 
-**Registros actuales:** 56. Fuente de verdad: [catálogo maestro](../../catalog.csv).
+**Registros actuales:** 60. Fuente de verdad: [catálogo maestro](../../catalog.csv).
 
 | ID | Modelo | Variante/configuración | Prioridad | Estado | Evidencia |
 |---|---|---|---|---|---|
@@ -52,14 +52,18 @@
 | CAR-046 | IKA Renault Dauphine | sedan_1960_1970 | P3 | `backlog` | `needs_1978_survival_evidence` |
 | CAR-047 | IKA Renault Gordini | sedan_1963_1970 | P3 | `backlog` | `needs_1978_survival_evidence` |
 | CAR-048 | IKA Torino | 380_coupe_1966_1970 | P2 | `backlog` | `needs_1978_survival_evidence` |
-| CAR-049 | IKA Torino | 380_sedan_1966_1970 | P3 | `backlog` | `needs_1978_survival_evidence` |
-| CAR-050 | IKA Torino | 300S_coupe_1968 | P3 | `backlog` | `needs_exact_year_and_1978_survival_evidence` |
-| CAR-051 | IKA Torino | GS_200_1972 | P3 | `backlog` | `needs_1978_survival_evidence` |
-| CAR-052 | IKA Torino | TS_coupe_1972_1975 | P2 | `backlog` | `needs_1978_variant_confirmation` |
-| CAR-053 | IKA Torino | L_sedan_1970 | P3 | `backlog` | `needs_1978_survival_evidence` |
-| CAR-054 | IKA Torino | Grand_Routier_1970s | P3 | `backlog` | `needs_exact_year_and_variant_validation` |
+| CAR-049 | IKA Torino | 300 sedán 1966–1968 | P3 | `backlog` | `needs_1978_survival_evidence` |
+| CAR-050 | IKA Torino | 300 S sedán 1967–1970 | P3 | `backlog` | `needs_1978_survival_evidence` |
+| CAR-051 | IKA Torino | GS 200 Coupé 1973 | P3 | `backlog` | `needs_1978_survival_evidence` |
+| CAR-052 | IKA Torino | TS Coupé 1970–1977 | P2 | `backlog` | `needs_1978_survival_evidence` |
+| CAR-053 | IKA Torino | L sedán 1966–1970 | P3 | `backlog` | `needs_1978_survival_evidence` |
+| CAR-054 | IKA-Renault Torino | Grand Routier sedán 1978–1981 | P3 | `backlog` | `needs_year_specific_visual_validation` |
 | CAR-055 | IKA Renault Gordini | TC_competition_1966 | PX | `backlog` | `needs_racing_reference_validation` |
 | CAR-056 | IKA Torino | 380W_Nurburgring_competition_1969 | PX | `backlog` | `needs_racing_reference_validation` |
+| CAR-057 | Renault 850 | sedán 1967–1970 | P3 | `backlog` | `needs_1978_survival_evidence` |
+| CAR-058 | IKA Torino | S / Flotillero sedán 1970–1974 | P3 | `backlog` | `needs_1978_survival_evidence` |
+| CAR-059 | IKA-Renault Torino | SE sedán 1974–1978 | P2 | `backlog` | `needs_1978_variant_confirmation` |
+| CAR-060 | Renault Torino | ZX Coupé 1979–1981 | P3 | `backlog` | `not_present_in_1978` |
 
 ## Otras fichas en investigación
 
@@ -101,3 +105,10 @@ Los Torino 380 W (CAR-040), TSX 1978 (CAR-007), 380, 380 sedán, 300 S, GS 200, 
 La lista histórica no implica que todos circulen habitualmente en Buenos Aires en 1978. Los modelos discontinuados quedan como veteranos de baja frecuencia hasta localizar evidencia porteña fechada.
 
 Fuentes iniciales: [Autohistoria — IKA](https://autohistoria.com.ar/marcas-de-autos/ika/), [Test del Ayer — índice de pruebas](https://www.testdelayer.com.ar/test.htm), [Test del Ayer — blog histórico](https://www.testdelayer.com.ar/el-blog-de-test-del-ayer.htm), [Unocuarentaytres Ortúzar — IKA](https://unocuarentaytresortuzar.blog/marcas/ika/). Las imágenes de terceros son solo referencias; reutilización sujeta a licencia.
+
+
+## Investigación de la familia IKA
+
+- [Matriz histórica y guía de referencias IKA / IKA-Renault](../../../docs/investigacion-vehiculos-ika.md)
+
+La matriz separa generaciones, carrocerías y variantes mecánicas; no implica que todos los vehículos estuvieran en circulación habitual en Buenos Aires en 1978. Las variantes de competición y posteriores a 1978 quedan fuera del tráfico ordinario del escenario.
