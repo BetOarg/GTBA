@@ -116,4 +116,4 @@ CAR-001 (Ford Falcon) y BUS-001 (Mercedes-Benz LO 1114) continúan siendo los ob
 
 Se generó un concepto GLB low-poly a partir de las cotas publicadas de un folleto Ford Motor Argentina y de descripciones específicas de la línea 1978. Se incorporó una ficha de producción y un generador reproducible en `scripts/generate_falcon_1978_standard.py`. El registro de evidencia incorpora cuatro fuentes con su validez temporal y condiciones de uso.
 
-Estado: `concept_generated` / `APPROXIMATED`. Es un modelo conceptual, no una réplica final. El ancho publicado corresponde a carrocería; los espejos amplían los bounds visuales. No se han validado colisiones, UV, LOD, rig de ruedas ni importación Unreal.
+Estado: `blockout` / `APPROXIMATED`. Es un modelo conceptual, no una réplica final. El ancho publicado corresponde a carrocería; los espejos amplían los bounds visuales. No se han validado colisiones, UV, LOD, rig de ruedas ni importación Unreal.
