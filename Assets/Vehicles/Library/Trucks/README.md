@@ -1,6 +1,6 @@
 # Camiones — Biblioteca GTBA
 
-**Registros actuales:** 18. Fuente de verdad: [catálogo maestro](../../catalog.csv).
+**Registros actuales:** 25. Fuente de verdad: [catálogo maestro](../../catalog.csv).
 
 | ID | Modelo | Variante/configuración | Prioridad | Estado | Evidencia |
 |---|---|---|---|---|---|
@@ -22,6 +22,14 @@
 | TRK-016 | Leyland | imported_older_models | P3 | `backlog` | `needs_specific_unit_evidence` |
 | TRK-017 | International | imported_older_models | P3 | `backlog` | `needs_specific_unit_evidence` |
 | TRK-018 | IKA Carguero | one_ton_truck_1960s | P3 | `backlog` | `needs_1978_unit_evidence` |
+
+| TRK-019 | IME Frontalito F-71 | camión frontal liviano 1969–1979 | P2 | `research` | `period_model_family_documented` |
+| TRK-020 | IME O-68 / M-71 | camión frontal mediano 1971–1979 | P2 | `research` | `period_model_family_documented` |
+| TRK-021 | IME SM-81 / M-91 | camión frontal 1974–1979 | P3 | `research` | `period_model_family_documented` |
+| TRK-022 | Dinborg Borgward B-611 | camión frontal 1960–1963 | P3 | `research` | `local_production_plan_and_history` |
+| TRK-023 | Chrysler Dodge D-400 / DP-400 | camión 1959–1972 | P2 | `research` | `adefa_historical_model_table` |
+| TRK-024 | Ford F-350 / F-500 | camión liviano/mediano | P2 | `research` | `period_local_production_reference` |
+| TRK-025 | Mercedes-Benz L-311 / L-312 | camión 1959–1965 | P3 | `research` | `manufacturer_history_documented` |
 
 ## Carpeta individual
 

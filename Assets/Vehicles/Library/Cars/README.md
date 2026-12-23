@@ -65,6 +65,41 @@
 | CAR-059 | IKA-Renault Torino | SE sedán 1974–1978 | P2 | `backlog` | `needs_1978_variant_confirmation` |
 | CAR-060 | Renault Torino | ZX Coupé 1979–1981 | P3 | `backlog` | `not_present_in_1978` |
 
+| CAR-061 | IAME Institec | sedán 1952–1955 | P3 | `research` | `local_series_documented` |
+| CAR-062 | IAME Justicialista | sedán 2 puertas 1953–1955 | P2 | `research` | `official_series_documented` |
+| CAR-063 | IAME Justicialista Sport | coupé plástico 1953–1955 | P2 | `research` | `official_167_units_documented` |
+| CAR-064 | DINFIA Graciela | sedán Wartburg 1956–1961 | P3 | `research` | `production_line_documented` |
+| CAR-065 | De Carlo 600 | BMW 600 1959–1960 | P3 | `research` | `local_assembly_documented` |
+| CAR-066 | De Carlo 700 | BMW 700 1960–1965 | P3 | `research` | `local_production_documented` |
+| CAR-067 | Isard T-300 | microcupé 1959–1965 | P3 | `research` | `local_production_documented` |
+| CAR-068 | Isard T-400 | sedán/coupé 1960–1965 | P3 | `research` | `local_production_documented` |
+| CAR-069 | Isard Royal T-700 | sedán 1960–1965 | P3 | `research` | `local_production_documented` |
+| CAR-070 | Isard 1204 | sedán 2 puertas 1964–1965 | P3 | `research` | `local_production_documented` |
+| CAR-071 | Auto Union 1000 S | sedán 1960–1969 | P2 | `research` | `iasf_production_table` |
+| CAR-072 | Auto Union 1000 Fissore | coupé 1963–1966 | P2 | `research` | `iasf_production_table` |
+| CAR-073 | Auto Union 1000 Universal | rural 1960–1969 | P2 | `research` | `iasf_production_table` |
+| CAR-074 | Autoar Sedan | sedán 1951–1955 | P3 | `research` | `secondary_history_only` |
+| CAR-075 | Autoar NSU Prinz | 1960–1962 | P3 | `research` | `local_assembly_claimed` |
+| CAR-076 | Dinborg Borgward Isabella | sedán 1960–1963 | P3 | `research` | `local_assembly_documented` |
+| CAR-077 | Goliath-Hansa 1100 | sedán 1960–1963 | P3 | `research` | `local_production_documented` |
+| CAR-078 | Bambi | microcupé 1960–1963 | P3 | `research` | `approx_500_units_secondary` |
+| CAR-079 | Alcre Susana 500 | sedán 1961–1962 | P3 | `research` | `low_volume_secondary` |
+| CAR-080 | Alcre Sport Luis 700 | coupé convertible 1961–1962 | P3 | `research` | `low_volume_secondary` |
+| CAR-081 | Cisitalia 750 Spider | deportivo, serie pendiente | P3 | `research` | `production_scope_uncertain` |
+| CAR-082 | Cisitalia Week-End | rural/furgón, producción pendiente | P3 | `research` | `production_scope_uncertain` |
+| CAR-083 | Dinarg D-200 | microauto, serie pendiente | P3 | `research` | `prototype_or_low_series_pending` |
+| CAR-084 | De Carlo SL | BMW 700 modificado 1964–1965 | P3 | `research` | `141_units_secondary` |
+| CAR-085 | De Carlo 1300 | Simca Ariane 1965–1966 | P3 | `research` | `504_units_secondary` |
+| CAR-086 | SIAM Di Tella Traveller | rural 1963–1965 | P2 | `research` | `production_documented` |
+| CAR-087 | SIAM Magnette 1500 | sedán 1963–1964 | P3 | `research` | `production_documented` |
+| CAR-088 | SIAM Magnette 1622 | sedán 1964–1966 | P3 | `research` | `production_documented` |
+| CAR-089 | CIDASA Riley 1500 Fordor | sedán 1966–1967 | P3 | `research` | `production_documented` |
+| CAR-090 | CIDASA Morris 1650 Fordor | sedán 1966–1967 | P3 | `research` | `production_documented` |
+| CAR-091 | CIDASA MG 1650 | sedán 1966–1967 | P3 | `research` | `production_documented` |
+| CAR-092 | CIDASA Morris Traveller | rural 1966–1967 | P3 | `research` | `production_documented` |
+| CAR-093 | CIDASA Riley Pick-up | utilitario 1966–1967 | P3 | `research` | `production_documented` |
+| CAR-094 | Auto Union 1000 Fissore Spyder | deportivo abierto, producción pendiente | P3 | `research` | `production_scope_pending` |
+
 ## Inventario histórico nacional
 
 Ver [inventario histórico de vehículos fabricados o ensamblados en Argentina hasta 1979](../../../../docs/inventario-historico-vehiculos-argentinos-hasta-1979.md). Se agregaron CAR-061 a CAR-094 para fabricantes y modelos históricos de baja escala y terminales locales; los casos dudosos permanecen en `research`.

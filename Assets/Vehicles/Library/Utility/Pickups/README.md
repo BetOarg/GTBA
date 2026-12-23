@@ -1,6 +1,6 @@
 # Pick-ups — Biblioteca GTBA
 
-**Registros actuales:** 9. Fuente de verdad: [catálogo maestro](../../catalog.csv).
+**Registros actuales:** 13. Fuente de verdad: [catálogo maestro](../../catalog.csv).
 
 | ID | Modelo | Variante/configuración | Prioridad | Estado | Evidencia |
 |---|---|---|---|---|---|
@@ -13,6 +13,11 @@
 | UTL-012 | Jeep IKA corto | JA-3UA 4x4 / JA-3UB 4x2; Petitero JA-3CB | P2 | `research` | `needs_1978_exact_variant_evidence` |
 | UTL-013 | Jeep IKA largo | JA-2PA 4x4 / JA-2PB 4x2 pickup | P3 | `backlog` | `needs_1978_exact_variant_evidence` |
 | UTL-014 | IKA Baqueano | pickup derivada de Estanciera, 1961–1963 aprox. | P3 | `backlog` | `needs_exact_production_year_and_1978_survival` |
+
+| UTL-024 | Isard K-700 | pick-up 1962–1964 | P3 | `research` | `local_production_documented` |
+| UTL-025 | Fiat 1500 Multicarga | pick-up 1964–1972 | P2 | `research` | `adefa_model_table` |
+| UTL-026 | Fiat 1600 Multicarga | pick-up 1969–1973 | P3 | `research` | `adefa_model_table` |
+| UTL-027 | Fiat 125 Multicarga | pick-up 1972–1979 | P2 | `research` | `adefa_model_table` |
 
 ## Carpeta individual
 

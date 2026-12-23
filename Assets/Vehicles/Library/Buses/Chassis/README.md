@@ -1,6 +1,6 @@
 # Chasis de colectivos — Biblioteca GTBA
 
-**Registros actuales:** 5. Fuente de verdad: [catálogo maestro](../../catalog.csv).
+**Registros actuales:** 8. Fuente de verdad: [catálogo maestro](../../catalog.csv).
 
 | ID | Modelo | Variante/configuración | Prioridad | Estado | Evidencia |
 |---|---|---|---|---|---|
@@ -9,6 +9,10 @@
 | BUS-010 | Mercedes-Benz LO 911 | period_body_variants | P3 | `backlog` | `needs_1978_survival_evidence` |
 | BUS-011 | Chevrolet C-60 Bedford | local_body_variants | P2 | `backlog` | `needs_exact_chassis_and_body` |
 | BUS-012 | Ford B-600_or_F-600 | local_body_variants | P3 | `backlog` | `needs_exact_model_confirmation` |
+
+| BUS-013 | Mercedes-Benz LO-311 / LO-312 | chasis colectivo 1959–1965 | P3 | `research` | `manufacturer_history_documented` |
+| BUS-014 | Mercedes-Benz O-120 | ómnibus integral años 60 | P3 | `research` | `manufacturer_history_documented` |
+| BUS-015 | Mercedes-Benz O-140 | ómnibus integral 1968–1979 | P2 | `research` | `manufacturer_history_documented` |
 
 ## Carpeta individual
 
