@@ -1,0 +1,145 @@
+# Marco de evidencia geográfica e histórica — Buenos Aires 1970–1979
+
+**Proyecto:** GTBA  
+**Período de reconstrucción:** 1 de enero de 1970–31 de diciembre de 1979  
+**Prioridad:** fidelidad geográfica e histórica verificable  
+**Restricción:** presupuesto cero; fuentes gratuitas y licencias compatibles  
+**Estado:** protocolo de investigación y clasificación. No constituye todavía una reconstrucción geométrica validada.
+
+## 1. Decisión de alcance temporal
+
+GTBA representa una ciudad reconocible dentro de una década, no una mezcla indiferenciada de imágenes de 1970 y 1979. Cada elemento tendrá una fecha o intervalo de vigencia. La fecha de referencia de una escena podrá ser 1970, 1974, 1977, 1978 o 1979, pero no se atribuirá a toda la década un estado observado en un único año.
+
+Cuando la fecha exacta de una característica no esté documentada, se registrará un intervalo (por ejemplo, «existía no más tarde de 1978») y no un año inventado.
+
+## 2. Jerarquía de evidencia
+
+1. **Fuente primaria fechada:** fotografía, plano, documento administrativo, expediente de obra, publicación oficial o registro contemporáneo.
+2. **Fuente institucional de archivo:** catálogo, ficha descriptiva o imagen digital de archivo público con fecha/procedencia.
+3. **Fuente secundaria especializada:** investigación académica o publicación histórica que identifica documentos primarios.
+4. **Referencia visual protegida:** material consultable para observación, pero no reutilizable como textura, fotograma o derivado sin permiso.
+5. **Cartografía contemporánea abierta:** sirve como base geométrica auxiliar; no demuestra por sí misma el estado histórico.
+6. **Reconstrucción artística:** solo para completar vacíos, siempre etiquetada como tal.
+
+La fecha de publicación de una página no debe confundirse con la fecha del documento o imagen que describe.
+
+## 3. Matriz temporal de investigación
+
+| Año | Fuentes/uso identificados | Qué puede aportar | Límite actual |
+|---|---|---|---|
+| 1970 | Cartografía censal INDEC; categoría Wikimedia Commons 1970 | Estructura urbana, nombres y referencias visuales puntuales | La lámina INDEC consultada prohíbe reproducción; las imágenes requieren licencia individual |
+| 1971 | Colección Wikimedia Commons por año | Fotografías puntuales para contraste | Cobertura y derechos se revisan archivo por archivo |
+| 1972 | Colección Wikimedia Commons por año | Evidencia visual puntual | No asumir continuidad con 1970/1971 |
+| 1973 | Colección Wikimedia Commons por año | Evidencia visual puntual | Derechos/procedencia por verificar |
+| 1974 | Colección Wikimedia Commons por año | Evidencia visual puntual | Cobertura limitada; derechos por verificar |
+| 1975 | Colección Wikimedia Commons por año | Evidencia visual puntual | No extrapolar a todo el corredor |
+| 1976 | Colección Wikimedia Commons por año | Evidencia visual puntual | Verificar fecha real, autor y licencia de cada archivo |
+| 1977 | Filmación DiFilm F-00341 y referencias visuales | Palermo, lagos, Libertador y tránsito | Consulta únicamente hasta obtener permiso de reutilización |
+| 1978 | DiFilm C-00243; fotografías aéreas puntuales GCBA en Commons; mosaico GCBA documentado | Evidencia visual del corredor y referencias aéreas de Retiro | DiFilm protegido; mosaico GCBA no confirmado gratuito; dos fotos puntuales no cubren todo el corredor |
+| 1979 | Colección Wikimedia Commons por año | Evidencia visual puntual | Derechos/procedencia por verificar |
+
+**Regla:** la existencia de una categoría anual en Commons solo indica que hay archivos catalogados; no acredita que cada archivo sea exacto, libre o representativo. Revisar la ficha individual y conservar su licencia, autoría y fuente.
+
+## 4. Fuentes gratuitas y su uso permitido
+
+### 4.1 BA Data — geometría contemporánea auxiliar
+
+- [Manzanas](https://data.buenosaires.gob.ar/dataset/juqdkmgo-138): la ficha declara CC BY 2.5 AR y ofrece formatos geográficos.
+- [Calles](https://data.buenosaires.gob.ar/dataset/calles): incluye callejero geográfico y referencias de sentido de circulación; la ficha declara CC BY 2.5 AR.
+- [Portal de datos abiertos](https://buenosaires.gob.ar/innovacionytransformaciondigital/datos-abiertos-de-buenos-aires/bienvenidos-al-portal-de-datos): explica el acceso y la disponibilidad de conjuntos de datos.
+
+Uso en GTBA: base de referencia para identificar trazas, manzanas y topología actual. Antes de derivar geometría distribuible, registrar ficha, recurso concreto, licencia, fecha de descarga, CRS y atribución. No etiquetar estas capas como 1978 ni copiar automáticamente sentidos actuales al grafo histórico.
+
+### 4.2 Wikimedia Commons — fotografías individuales
+
+- [Buenos Aires en los años setenta](https://commons.wikimedia.org/wiki/Category:Buenos_Aires_in_the_1970s)
+- [Buenos Aires 1970](https://commons.wikimedia.org/wiki/Category:1970_in_Buenos_Aires)
+
+Uso: buscar fotografías con ubicación identificable, fecha fiable y licencia compatible. Registrar cada archivo individualmente. No usar la categoría general como permiso global ni asumir que el año en el nombre del archivo está demostrado.
+
+### 4.3 Archivos institucionales
+
+- [Archivo fotográfico de la Ciudad](https://buenosaires.gob.ar/planeamiento/archivo-fotografico): localizar imágenes de calles, edificios, obras, puentes y mobiliario. La disponibilidad de consulta no equivale a permiso de reproducción.
+- [Archivo General de la Nación — Cartografía histórica](https://www.argentina.gob.ar/interior/archivo-general/cartografia-historica): localizar planos y mapas; verificar condiciones de reproducción de cada pieza.
+- [Biblioteca Nacional — Mapoteca y Fototeca](https://www.bn.gov.ar/biblioteca/salas/mapoteca): consulta pública especializada; digitalización y uso deben comprobarse por pieza.
+- [Álbum de imágenes históricas / Archivo Buenos Aires](https://sites.google.com/view/ba-imagenes-historicas/inicio): catálogo georreferenciado de fuentes históricas para investigación; no sustituye la revisión de derechos de cada original.
+
+### 4.4 Fuentes de consulta restringida
+
+- DiFilm 1977–1978: referencias visuales descriptivas, sin extracción o reutilización de fotogramas hasta obtener permiso.
+- INDEC 1970, lámina censal consultada: referencia documental; no copiar, vectorizar ni distribuir derivados sin autorización.
+- Fotografías aéreas históricas GCBA: no considerar gratuitas las imágenes ofrecidas mediante trámite tarifado. Solo incorporar productos si existe una vía gratuita y permiso escrito compatible.
+
+## 5. Unidad de trabajo: entidad histórica
+
+No se aprobará un barrio completo con una sola etiqueta. Cada entidad se registra por separado:
+
+- tramo de calle o avenida;
+- intersección;
+- manzana o frente edilicio;
+- parque, lago, costa o espacio verde;
+- edificio/hito;
+- puente, ferrocarril, estación o infraestructura;
+- mobiliario urbano, señalización y alumbrado.
+
+Campos mínimos del registro maestro:
+
+`entity_id, entity_type, sector_id, valid_from, valid_to, observed_date, source_id, source_url, author, license, attribution, evidence_level, confidence, geometry_status, notes`
+
+Fechas desconocidas quedan vacías; no se completan por intuición. Una misma entidad puede tener varias observaciones de años diferentes.
+
+## 6. Niveles de confianza y reglas
+
+- **A — Confirmado:** evidencia primaria fechada y ubicación inequívoca.
+- **B — Corroborado:** dos o más fuentes independientes consistentes.
+- **C — Probable:** una fuente fiable, pero con ubicación/fecha parcial.
+- **D — Hipótesis:** inferencia razonable aún sin corroboración.
+- **X — Artístico:** solución de diseño que no se presenta como dato histórico.
+
+Los niveles A–D describen confianza histórica; VERIFICADO/APROXIMADO/ARTISTICO/PENDIENTE describen estado de diseño. No son equivalentes y se mantienen como campos separados.
+
+## 7. Procedimiento geográfico
+
+1. Seleccionar un sector y delimitarlo con referencias identificables.
+2. Inventariar fuentes por año, autor, procedencia, licencia y cobertura.
+3. Separar evidencia histórica de cartografía contemporánea.
+4. Identificar elementos persistentes y elementos que cambiaron durante la década.
+5. Registrar cambios con intervalo temporal y fuente, no como una única escena atemporal.
+6. Construir geometría propia solo desde datos reutilizables o levantamiento independiente permitido.
+7. Mantener CRS de origen y transformación documentados; convertir a metros locales antes de Unreal.
+8. Conservar originales, checksums, atribuciones y bitácora de modificaciones.
+9. Validar continuidad espacial, proporciones y relaciones entre hitos.
+10. Marcar vacíos como PENDIENTE; no rellenarlos con falsa precisión.
+
+## 8. Orden de reconstrucción del corredor
+
+1. Retiro y Plaza San Martín: existen referencias aéreas individuales de 1978 con licencia CC BY 2.5 AR; cobertura parcial.
+2. Palermo: combinar evidencia visual 1977–1978 de consulta con fuentes abiertas independientes y geometría auxiliar; no reutilizar material protegido.
+3. Costanera Norte, Aeroparque y Ciudad Universitaria: reconstruir costa e infraestructuras por fecha; evitar extrapolar la lámina censal 1970 al final de la década.
+4. Recoleta y Centro: localizar fotografías y planos fechados antes de fijar fachadas y alineaciones.
+5. San Telmo, Belgrano y Núñez: completar el corredor con el mismo estándar, sin privilegiar el piloto a costa de una continuidad geográfica incoherente.
+
+## 9. Criterios para aprobar un sector
+
+Un sector solo pasa a «base histórica aprobada» cuando:
+- tiene fuentes fechadas y trazables;
+- cada entidad importante tiene año o intervalo;
+- las licencias permiten el uso previsto o la geometría se reconstruyó independientemente;
+- la cartografía contemporánea está identificada como auxiliar;
+- las discrepancias entre fuentes están documentadas;
+- las decisiones artísticas están separadas de la evidencia;
+- la geometría y sus transformaciones pueden reproducirse.
+
+## 10. Estado inicial y próximos pendientes
+
+| Área | Estado |
+|---|---|
+| Protocolo de evidencia 1970–1979 | DOCUMENTADO |
+| Inventario de fuentes gratuitas | PARCIAL |
+| Cobertura anual por sector | PENDIENTE |
+| Licencias individuales de imágenes | PENDIENTE de revisión archivo por archivo |
+| Geometría histórica del corredor | PENDIENTE |
+| Comparación temporal de costa, calles y edificios | PENDIENTE |
+| Blockout histórico aprobado | PENDIENTE |
+
+No se autoriza aún convertir el atlas conceptual en una malla de calles «histórica». La prioridad inmediata es completar la matriz de fuentes por sector y año, empezando por Retiro, Palermo y Costanera Norte, donde ya existen referencias fechadas útiles.
