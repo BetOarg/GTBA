@@ -1,0 +1,5 @@
+asset_id,vehicle_variant,component,source_type,source_title,source_url,source_date,source_license,source_variant_match,overall_length_m,body_width_m,overall_height_m,wheelbase_m,front_track_m,rear_track_m,front_overhang_m,rear_overhang_m,turning_diameter_m,tyre_spec,measurement_method,estimated_error_m,evidence_status,reviewer_notes
+CAR-001,Ford Falcon sedan Argentina 1978,complete_vehicle,,,,,,,,,,,,,,,,,,PENDIENTE,
+BUS-001,Mercedes-Benz LO 1114, bare_chassis,,,,,,,,,,,,,,,,,,PENDIENTE,"Registrar chasis separado de carrocería; confirmar batalla y variante."
+BUS-002,LO 1114 + El Detalle body (variant TBD),body_and_complete_vehicle,,,,,,,,,,,,,,,,,,PENDIENTE,"No asumir compatibilidad/año hasta hallar foto o documento de combinación concreta."
+BUS-003,LO 1114 + La Favorita body (variant TBD),body_and_complete_vehicle,,,,,,,,,,,,,,,,,,PENDIENTE,"No asumir compatibilidad/año hasta hallar foto o documento de combinación concreta."
