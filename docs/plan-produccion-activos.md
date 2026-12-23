@@ -103,3 +103,10 @@ El registro documental y el diseño de producción pueden completarse en GitHub.
 Se incorporó un generador procedural Blender para el kit modular de entorno de diez piezas. El código fuente está en `scripts/generate_environment_blockout_blender.py` y el protocolo de ejecución/aceptación en [produccion-3d-lote-00-entorno.md](unreal/produccion-3d-lote-00-entorno.md).
 
 Estado real: SCRIPT_READY. No se marca ningún activo como modelado, exportado, importado ni validado hasta ejecutar Blender y revisar los archivos generados. Las dimensiones del lote son artísticas/provisionales, no mediciones históricas.
+
+
+## Lote 01 — proxies vehiculares
+
+Se generaron dos proxies GLB: sedán genérico y colectivo genérico. El generador reproducible está en `scripts/generate_vehicle_proxies.py`; el protocolo y limitaciones están en [produccion-3d-lote-01-vehiculos.md](unreal/produccion-3d-lote-01-vehiculos.md).
+
+CAR-001 (Ford Falcon) y BUS-001 (Mercedes-Benz LO 1114) continúan siendo los objetivos históricos de modelado, pero sus registros se marcan como `proxy_generated` / `ARTISTICO` únicamente para señalar que hay un proxy de escala asociado. Los proxies no son esos vehículos ni sus dimensiones de fábrica.
