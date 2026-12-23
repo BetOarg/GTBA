@@ -1,6 +1,6 @@
 # Camiones — Biblioteca GTBA
 
-**Registros actuales:** 27. Fuente de verdad: [catálogo maestro](../../catalog.csv).
+**Registros actuales:** 28. Fuente de verdad: [catálogo maestro](../../catalog.csv).
 
 | ID | Modelo | Variante/configuración | Prioridad | Estado | Evidencia |
 |---|---|---|---|---|---|
@@ -33,6 +33,7 @@
 
 | TRK-026 | Mercedes-Benz LA 1114 | camión todo terreno 4x4 1972–1980 | P2 | `research` | `manufacturer_and_period_model_documented` |
 | TRK-027 | Mercedes-Benz L 1518 | camión pesado 1980 | P2 | `research` | `manufacturer_history_1980` |
+| TRK-028 | Dodge DP-500 | cisterna, unidad de inventario naval año 1978 | P2 | `research` | `1998_Official_Bulletin_Argentine_Navy_vehicle_auction` |
 
 ## Carpeta individual
 
@@ -49,3 +50,14 @@ Al iniciar el modelado, crear `<ID>_<modelo>_<año>/` y su ficha `README.md`. Ma
 - Estado de importación Unreal, QA histórico y rendimiento.
 
 No asumir detalles ausentes: dejarlos como pendientes. No marcar como modelado ni validado sin comprobación.
+
+
+## Evidencia nueva: Dodge DP-500 cisterna
+
+El Boletín Oficial de la República Argentina publicó en 1998 un inventario de vehículos de la Armada Argentina que identifica un **Dodge DP-500 año 1978, configuración cisterna**. Esto permite documentar una variante concreta de servicio pesado, pero no prueba que esa unidad haya circulado por CABA en 1978 ni determina su carrocería exacta, fabricante del tanque, cabina, colores o accesorios. Mantener en investigación hasta localizar fotografía o legajo de la unidad.
+
+- [Boletín Oficial, remate de bienes de la Armada Argentina, 25-09-1998, página 13](https://www4.hcdn.gob.ar/BO/boletin98/1998-09/BO25-09-98leg.pdf#page=13).
+- [MECON: historia técnica de los camiones Mercedes-Benz L 1114 y LA 1114](https://cdi.mecon.gob.ar/greenstone/collect/informac/index/assoc/HASH01dd.dir/doc.pdf#page=31).
+- [ADEFA: producción nacional de camiones Scania, incluidos los L 111, hasta 1978](https://www.adefa.org.ar/upload/anuarios/anuarios_old/1983.pdf#page=10).
+
+**Regla de uso:** una entrada de inventario estatal, un dato de producción o la existencia comercial de un modelo no habilitan por sí solos su aparición como tráfico civil habitual. La decoración, carrocería y frecuencia deben quedar pendientes hasta contar con evidencia de unidad y lugar.

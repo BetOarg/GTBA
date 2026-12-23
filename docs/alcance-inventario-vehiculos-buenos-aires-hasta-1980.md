@@ -65,3 +65,18 @@ Fuentes de consulta:
 - [Revista Colectibondi: LO 1114 El Cóndor 1978/79 de línea 102](https://revistacolectibondi.com.ar/2020/06/10/la-linea-102-tendra-su-colectivo-restaurado-el-cual-pertenecio-originalmente-a-la-empresa/).
 - [Bus América: Mercedes-Benz LO 1114 Biglia 1978, ex Expreso Merlo Norte](https://bus-america.com/galeria/displayimage.php?pid=22311).
 - [Revista Colectibondi: unidad Fram con colores de línea 6](https://revistacolectibondi.com.ar/2024/06/14/avanza-la-restauracion-de-un-mercedes-benz-1114-con-los-colores-de-la-linea-6-original/).
+
+
+## Camiones pesados y vehículos de servicio: nueva evidencia
+
+Se incorpora al catálogo el Dodge DP-500 año 1978 en configuración cisterna, identificado en un inventario de la Armada Argentina publicado en el Boletín Oficial de 1998. La referencia confirma una unidad de flota estatal y una configuración concreta; no demuestra circulación en las calles porteñas durante 1978, ni permite reconstruir tanque, cabina, accesorios o librea. Por eso permanece como candidato de flota de servicio, no como tráfico civil confirmado.
+
+La documentación técnica de MECON describe la evolución local de Mercedes-Benz L 1114 y LA 1114, incluyendo la variante 4x4 lanzada en enero de 1970. ADEFA registra producción argentina de camiones Scania L 111 en sus estadísticas acumuladas hasta 1978. Ambos conjuntos de fuentes acreditan fabricación y cronología, pero no reemplazan fotos de flotas porteñas fechadas.
+
+Fuentes:
+- [Boletín Oficial, inventario de la Armada Argentina, 25-09-1998, p. 13](https://www4.hcdn.gob.ar/BO/boletin98/1998-09/BO25-09-98leg.pdf#page=13).
+- [MECON, Industria automotriz, del tractor y motores, p. 31](https://cdi.mecon.gob.ar/greenstone/collect/informac/index/assoc/HASH01dd.dir/doc.pdf#page=31).
+- [ADEFA, estadísticas de producción automotriz, período 1959/78 y años siguientes, p. 16](https://www.adefa.org.ar/upload/anuarios/anuarios_old/1983.pdf#page=10).
+- [DaimlerChrysler Argentina, cronología de fabricación Mercedes-Benz](https://www.daimlerchrysler.com.ar/argentina.html).
+
+La siguiente fase de investigación debe localizar unidades identificables por matrícula, empresa, organismo, carrocería y fecha en CABA/AMBA. No se asignarán decoraciones genéricas a modelos únicamente por su marca.
