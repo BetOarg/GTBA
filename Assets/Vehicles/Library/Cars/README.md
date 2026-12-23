@@ -82,7 +82,7 @@
 | CAR-075 | Autoar NSU Prinz | 1960–1962 | P3 | `research` | `local_assembly_claimed` |
 | CAR-076 | Dinborg Borgward Isabella | sedán 1960–1963 | P3 | `research` | `local_assembly_documented` |
 | CAR-077 | Goliath-Hansa 1100 | sedán 1960–1963 | P3 | `research` | `local_production_documented` |
-| CAR-078 | Bambi | microcupé 1960–1963 | P3 | `research` | `approx_500_units_secondary` |
+| CAR-078 | Bambi | microcupé 1960–1963 | P3 | `research` | `480_coupe_units_secondary_1960_1963` |
 | CAR-079 | Alcre Susana 500 | sedán 1961–1962 | P3 | `research` | `low_volume_secondary` |
 | CAR-080 | Alcre Sport Luis 700 | coupé convertible 1961–1962 | P3 | `research` | `low_volume_secondary` |
 | CAR-081 | Cisitalia 750 Spider | deportivo, serie pendiente | P3 | `research` | `production_scope_uncertain` |
@@ -110,6 +110,8 @@
 | CAR-103 | Dodge Polara Coupe | coupé, desde 1970 | P2 | `research` | `local_coupe_variant_documented_1978_survival_pending` |
 | CAR-104 | Chevrolet 400 Super Sport | sedán deportivo 1968–1969 | P2 | `research` | `variant_documented_1978_survival_pending` |
 | CAR-105 | Chevrolet 400 Rally Sport | sedán deportivo 1969–1972 | P3 | `research` | `variant_documented_1978_survival_pending` |
+
+| CAR-106 | Heinkel Kabine 154 | Los_Cedros_Argentina_1958_1962 | P3 | `research` | `local_assembly_2962_units_50_percent_integration_secondary` |
 
 ## Inventario histórico nacional
 

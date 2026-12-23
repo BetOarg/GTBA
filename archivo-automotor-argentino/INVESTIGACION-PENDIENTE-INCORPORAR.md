@@ -253,3 +253,18 @@ Hallazgos:
 - **Zanella:** Andina 15-5 Electrónica presentada en enero de 1978; ficha de folleto: 123,48 cm³, 15 HP SAE, cinco marchas, 105 kg. https://archivodeautos.wordpress.com/2025/02/17/zanella-andina-15-5-presentada-en-el-ano-1978/
 
 El detalle técnico, los niveles de certeza y la lista de tareas de documentación 3D están en `motocicletas/INVESTIGACION-MOTOCICLETAS-1950-1980.md`. No se considera probado el uso frecuente en Buenos Aires en 1978 sin evidencia fechada.
+
+
+## Motos importadas y control de CI — 23-12-2026
+
+Se amplió el catálogo con MOT-033 a MOT-054: Yamaha RX 125; Honda CG-125, CBX, CX 500 y CB 400 Twin; Kawasaki GTO 110, Z 440, Z1300, KH 125, KL 125 y KZ 650 B; Suzuki TS 125C, GP 125N y RM 125N; Montesa Capra 125 VE; Ducati 900 SS y la denominación dudosa “Drama SS”; Vespa 125 Primavera y ET3; Yamaha YA5, YD2 y YDS1 Sport de 1961.
+
+Fuentes de importación:
+- Honda CBX y CX 500 publicitadas en Argentina en julio de 1979; Honda CG-125 importada desde mediados de 1979: https://archivodeautos.wordpress.com/2020/10/02/honda-autos-y-motos-importados-a-argentina-en-1979/ ; https://archivodeautos.wordpress.com/2020/09/08/honda-cg-125-motocicleta-importada-a-argentina/
+- Yamaha RX 125 importada por Zanella desde 1979; diferencias por año y potencia pendientes de cotejo: https://archivodeautos.wordpress.com/2025/02/25/yamaha-rx-125-presentada-en-el-ano-1979/
+- Kawasaki y lista de modelos/precios de 1980, distribuidor Alfatex en Av. Corrientes 5350: https://archivodeautos.wordpress.com/2024/09/27/modelos-de-motos-kawasaki-importadas-a-argentina-en-1980/
+- Yamaha YA5, YD2 y YDS1 presentadas en Buenos Aires en 1961: https://archivodeautos.wordpress.com/2022/12/06/yamaha-125-y-250-importadas-a-argentina-en-el-ano-1961/
+- Vespa Primavera/ET3 importadas desde 1979: https://archivodeautos.wordpress.com/2020/10/20/vespa-125-primavera-en-dos-versiones-importada-a-argentina/
+- Piaggio Bravo, importado por Zanella: https://archivodeautos.wordpress.com/2020/12/15/piaggio-bravo-un-ciclomotor-italiano-importado-a-argentina/
+
+Se detectó que CI fallaba en `test_repository_library_is_synchronised`, no en los nuevos registros de motocicletas. Se identificaron seis diferencias históricas en índices: conteo de autos, evidencia de CAR-078 y UTL-028, falta de CAR-106 y UTL-033. Se actualizaron los índices y se preparó nueva ejecución para verificar la corrección.

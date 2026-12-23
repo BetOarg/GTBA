@@ -95,3 +95,54 @@ La fuente especializada señala que SIAM dejó de fabricar 125 D/LD en 1962 y co
 7. Para cada activo 3D, reunir lateral, frente, trasera, tres cuartos, motor, tablero, tanque, asiento, llantas, faros, escape y emblemas. Registrar procedencia y derechos de cada imagen.
 
 **Estado de producción 3D:** no se declara ningún modelo finalizado en esta actualización. Los registros agregados son documentación e investigación.
+
+
+## Segunda ampliación: importadas y modelos comercializados (1961–1980)
+
+### Honda
+
+- **CG-125:** modelo internacional presentado en 1976; importado a Argentina desde mediados de 1979. La ficha publicada describe motor OHV 4T de 124 cm³, 11 HP, cuatro marchas, arranque a patada, 94 kg y ruedas 18 pulgadas. El folleto consultado no tiene fecha impresa; las especificaciones son referencia de versión, no prueba de que cada unidad argentina fuera idéntica.
+- **CBX:** publicidad argentina de julio de 1979 la describe como seis cilindros. Se mantiene la denominación sin sufijo hasta identificar el folleto local.
+- **CX 500:** publicidad argentina de julio de 1979; bicilíndrica en V de 500 cm³.
+- **CB 400 Twin:** un recuerdo editorial de Informoto refiere una unidad importada por un tercero en 1979, antes de que Honda Motor Argentina se estableciera. Candidato de baja certeza; no atribuir al importador oficial.
+
+Fuentes: https://honda.com.ar/honda-argentina.php ; https://archivodeautos.wordpress.com/2020/10/02/honda-autos-y-motos-importados-a-argentina-en-1979/ ; https://archivodeautos.wordpress.com/2020/09/08/honda-cg-125-motocicleta-importada-a-argentina/ ; https://www.informoto.com/revis_s/457.pdf#page=12.
+
+### Yamaha
+
+- **RX 125:** importada desde Japón por Zanella a partir de 1979. Motor monocilíndrico 2T de 123 cm³ y sistema Autolube. La nota técnica de Archivo de autos publica 13 HP para la versión que se vendía en 1980; un propietario de una unidad 1979 afirma que la suya era la 1V0, derivada de 2A0, con 15 HP y freno delantero a disco. Tratar 1979 y 1980 como posibles variantes de mercado hasta cotejar el folleto original.
+- **125 YA5, 250 YD2 y 250 YDS1 Sport:** presentadas en Buenos Aires en 1961 por Motor S.A.; Realmoto S.A. atendía montaje y servicio. La fuente describe 10 HP para YA5, 14,5 HP para YD2 y 20 HP para YDS1 Sport. El texto llama YD2 a la versión estándar y las etiquetas del artículo dicen YD1; mantener la discrepancia abierta. Son supervivientes posibles, no motos de circulación frecuente en 1978.
+
+Fuentes: https://archivodeautos.wordpress.com/2025/02/25/yamaha-rx-125-presentada-en-el-ano-1979/ ; https://archivodeautos.wordpress.com/2022/12/06/yamaha-125-y-250-importadas-a-argentina-en-el-ano-1961/ ; historia de Yamaha: https://global.yamaha-motor.com/stories/history/stories/0008.html.
+
+### Kawasaki, Suzuki y Montesa
+
+El listado argentino de precios cero kilómetro de la revista *Su Auto*, n.º 4, marzo de 1980, citado por Archivo de autos, identifica:
+- Kawasaki KH 125, KL 125, GTO 110, Z 440, Z1300 y KZ 650 B.
+- Suzuki TS 125C, GP 125N y RM 125N.
+- Montesa Capra 125 VE.
+
+La publicidad de Kawasaki de *Parabrisas Corsa* del 22-10-1980 identifica a Alfatex S.A. como distribuidor argentino, con domicilio en Av. Corrientes 5350, Ciudad de Buenos Aires, y anuncia GTO 110, Z 440 y Z1300. La lista de precios demuestra oferta local; no prueba cantidad de unidades ni circulación habitual.
+
+Fuente: https://archivodeautos.wordpress.com/2024/09/27/modelos-de-motos-kawasaki-importadas-a-argentina-en-1980/ ; https://archivodeautos.wordpress.com/2025/02/25/yamaha-rx-125-presentada-en-el-ano-1979/.
+
+### Ducati
+
+Una comparación de precios publicada sobre la publicidad Honda de 1979 menciona Ducati 900 SS y una denominación transcripta como “Ducati Drama SS”. Se conserva esta última como pista literal y queda bloqueada para modelado hasta identificar el modelo exacto. No normalizarla por intuición.
+
+Fuente: https://archivodeautos.wordpress.com/2020/10/02/honda-autos-y-motos-importados-a-argentina-en-1979/.
+
+### Vespa 125 Primavera
+
+Zanella importó desde 1979 Vespa 125 Primavera y Primavera ET3:
+- Ambas: monocilíndrico 2T de 121,16 cm³, cuatro velocidades, 78 kg, neumáticos 3.00 × 10.
+- ET3: tercer transfer, encendido electrónico y diferencias de acabado/tapizado; velocidad máxima declarada 93 km/h frente a 90 km/h de Primavera.
+
+Fuente: https://archivodeautos.wordpress.com/2020/10/20/vespa-125-primavera-en-dos-versiones-importada-a-argentina/.
+
+## Política de representación en GTBA
+
+- Las importadas 1979–1980 se agregan al catálogo de parque potencial; no todas deben aparecer en tráfico automático. Las motos de alto precio, deportivas o de baja disponibilidad tendrán frecuencia muy baja o uso de NPC/colección.
+- La presencia comercial en Buenos Aires (aviso, concesionario o distribuidor) es distinta de la circulación real en calle. La evidencia de frecuencia queda pendiente.
+- Las importadas de 1961 y anteriores a 1978 se reservan como supervivientes raros hasta localizar fotos fechadas o registros.
+- La denominación “Ducati Drama SS”, la identificación Yamaha YD2/YD1 y las variantes exactas de Yamaha RX 125 quedan abiertas.

@@ -1,6 +1,6 @@
 # Utilitarios — Biblioteca GTBA
 
-**Registros actuales:** 18. Fuente de verdad: [catálogo maestro](../../../catalog.csv).
+**Registros actuales:** 19. Fuente de verdad: [catálogo maestro](../../../catalog.csv).
 
 | ID | Modelo | Variante/configuración | Prioridad | Estado | Evidencia |
 |---|---|---|---|---|---|
@@ -18,11 +18,13 @@
 | UTL-021 | Autoar Micropanoramico | minibús 1958–1962 | P3 | `research` | `secondary_history_only` |
 | UTL-022 | Autoar Pickup and Rural | pick-up y rural, años 50 | P3 | `research` | `secondary_history_only` |
 | UTL-023 | Auto Union F-1000 | furgón, pick-up y minibús | P2 | `research` | `IASFSA_market_exit_1969_documented_1979_end_date_contradicted` |
-| UTL-028 | Bambi Pick-up | pick-up 1960–1963 | P3 | `research` | `approx_500_total_secondary` |
+| UTL-028 | Bambi Pick-up | pick-up 1960–1963 | P3 | `research` | `20_units_secondary_1963` |
 | UTL-029 | Citroen AZU and AK | furgones 2CV/3CV 1960–1979 | P2 | `research` | `adefa_model_table` |
 | UTL-030 | Zanella Motocarga | triciclo de carga, años 70 | P3 | `research` | `argentina_product_line_documented_local_circulation_pending` |
 
 | UTL-031 | Mercedes-Benz 220 D Pick-up | El Detalle 2/4 puertas, 1971 | P2 | `research` | `manufacturer_history_1971` |
+
+| UTL-033 | Isard T-700 Kombi | rural_1961_1964 | P3 | `research` | `local_rural_variant_1961_secondary` |
 
 ## Carpeta individual
 
