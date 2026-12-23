@@ -33,6 +33,8 @@ jobs:
         run: python scripts/validate_vehicle_catalog.py
       - name: Validate vehicle and traffic data profiles
         run: python scripts/validate_data_profiles.py
+      - name: Validate lane network graph
+        run: python scripts/validate_lane_network.py
       - name: Compile Python scripts
         run: python -m compileall -q scripts tests
       - name: Run offline tests
