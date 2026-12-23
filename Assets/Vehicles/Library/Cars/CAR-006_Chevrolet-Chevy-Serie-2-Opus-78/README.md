@@ -1,77 +1,88 @@
-# CAR-006 — Chevrolet Chevy Coupé Serie 2 Opus 78
+# CAR-006 — Chevrolet Chevy Coupé Serie 2, gama Opus 78
 
-**Estado:** research / variante histórica definida; frecuencia local pendiente.  
-**Rol:** coupé deportiva contemporánea de 1978. **Nivel objetivo:** B (tráfico cercano); A solo si se selecciona para conducción.
+**Estado histórico:** variante identificada; documentación secundaria contrastada. **Frecuencia en CABA en 1978:** pendiente.
+**Estado de producción:** research. No existe todavía un modelo 3D histórico de producción confirmado.
 
-## Identidad de la variante
+## Identidad
 
 - Fabricante: General Motors de Argentina.
-- Modelo: Chevrolet Chevy Coupé, gama Serie 2 Opus 78.
-- Referencia temporal: gama 1978 presentada en octubre de 1977.
-- Carrocería: coupé hardtop de dos puertas, sin pilar B fijo.
-- No confundir con sedán Chevy, primeras SS Serie 2 ni versiones de otros años.
-- El nombre comercial y los cambios de Opus 78 deben conservarse como una única configuración, no mezclar accesorios de años posteriores.
+- Vehículo: Chevrolet Chevy Coupé Serie 2, año-modelo 1978.
+- «Opus 78» identifica la campaña/gama presentada para 1978; no debe tratarse como un modelo mecánicamente distinto ni confundirse con un emblema oficial independiente.
+- Presentación pública de la gama: octubre de 1977; la revista Corsa N.º 595 (noviembre de 1977) describió la línea 1978.
+- Carrocería: coupé hardtop de dos puertas.
+- Separar visualmente esta configuración de las primeras SS/Serie 2, de los sedanes Super/Malibú y de variantes de otros años.
 
 ## Mecánica de referencia
 
-| Elemento | Especificación de trabajo |
+| Elemento | Configuración documentada para Serie 2 |
 |---|---|
 | Motor | Chevrolet 250, seis cilindros en línea |
 | Cilindrada | 4.097 cm³ |
-| Potencia publicada | 170 HP para Serie 2; verificar norma y condiciones de medición |
-| Caja | Manual de 4 velocidades como configuración de referencia |
+| Potencia publicada | 170 HP/CV según fuente; norma y unidad deben cotejarse con manual de fábrica |
+| Caja | Manual de 4 velocidades como configuración base de trabajo |
 | Tracción | Trasera |
-| Otras opciones | Caja automática, dirección asistida y aire acondicionado solo como opcionales cuando la fuente de unidad lo confirme |
+| Opcionales | Caja automática, dirección de potencia, aire acondicionado y antena eléctrica; confirmar por unidad patrón |
 
-## Dimensiones preliminares
+No convertir un opcional en equipamiento universal. El motor 250 Plus de siete bancadas y el carburador de doble cuerpo aparecen asociados a la Serie 2 en fuentes secundarias; validar el conjunto exacto con el manual correspondiente a la unidad patrón.
 
-- Largo: 4.860 mm.
-- Ancho: 1.843 mm.
-- Alto: aproximadamente 1.400 mm.
-- Batalla: 2.819 mm.
-- Peso de referencia: aproximadamente 1.495 kg.
-- Confirmar cotas y peso con folleto/manual original antes de cerrar escala de producción.
+## Dimensiones de referencia para blockout
 
-## Identidad visual Opus 78
+Las siguientes cotas aparecen publicadas en fichas secundarias y son aptas para iniciar un blockout provisional, no para cerrar tolerancias de producción:
 
-- Frente y parrilla correspondientes a la gama 1978.
-- Carrocería hardtop y proporciones de coupé.
-- Franjas inferiores y emblemas Serie 2 propios de la versión.
-- Faros auxiliares de iodo según la configuración documentada.
-- Butacas anatómicas/reclinables de mayor tamaño y tapizados renovados.
-- Apoyabrazos revisados, tablero y consola rediseñados; alojamiento para pasacasetes.
-- No convertir antena eléctrica, aire acondicionado, dirección asistida o caja automática en equipo estándar sin evidencia.
+| Cota | Valor publicado | Estado |
+|---|---:|---|
+| Largo | 4.860 mm | Secundario; cotejo primario pendiente |
+| Ancho | 1.843 mm | Secundario; cotejo primario pendiente |
+| Alto | 1.400 mm | Secundario; cotejo primario pendiente |
+| Batalla | 2.820 mm | Secundario; cotejo primario pendiente |
+| Trocha delantera | 1.512 mm | Secundario; cotejo primario pendiente |
+| Trocha trasera | 1.509 mm | Secundario; cotejo primario pendiente |
+| Peso | 1.495 kg | Secundario; confirmar versión y condición |
 
-## Despiece funcional
+**Control de calidad:** una ficha consultada presenta «13.980 mm» de altura, un error tipográfico evidente frente a las demás referencias. Se descarta ese valor; no se promedia ni se incorpora al modelo.
 
-1. Carrocería exterior, puertas, capó y tapa de baúl.
-2. Vidrios sin marco y mecanismos de puertas.
-3. Parrilla, paragolpes, faros principales y auxiliares, ópticas traseras.
-4. Motor Chevrolet 250 y vano motor.
-5. Caja, cardán, diferencial y escape.
-6. Tren delantero, eje trasero, suspensión y frenos.
-7. Ruedas, neumáticos y dirección.
-8. Interior completo: butacas, plazas traseras, tablero, instrumental, volante, consola, palanca, pedales, paneles y tapizados.
-9. Elementos animables: ruedas, dirección, puertas, capó, baúl, pedales e instrumental.
+## Rasgos específicos de la gama 1978
 
-## Fuentes
+- Nueva combinación de franjas inferiores y decoración lateral propia de la última evolución.
+- Faros auxiliares de iodo como equipamiento estándar de la Coupé Serie 2 según la nota de época reproducida por Test del Ayer.
+- Butacas delanteras anatómicas/reclinables, tapizados renovados y asientos traseros rediseñados.
+- Apoyabrazos laterales redimensionados.
+- Tablero y consola rediseñados para incorporar equipo de audio/casete.
+- Antena eléctrica, dirección de potencia, aire acondicionado y caja automática: opcionales descritos por la prensa de época; no asumirlos en todas las unidades.
 
-- Archivo de autos, presentación gama Chevy 1978: https://archivodeautos.wordpress.com/2025/09/22/presentacion-de-la-gama-chevy-1978-en-argentina/
-- Archivo de autos, línea Chevy 1978: https://archivodeautos.wordpress.com/2021/05/03/la-linea-chevrolet-chevy-de-general-motors-argentina-para-el-ano-1978/
-- Test del Ayer, prueba Chevrolet Chevy Serie 2: https://www.testdelayer.com.ar/chevyserie2.htm
-- Auto Archivo, Chevrolet Chevy Serie 2 1978: https://autoarchivo.com/chevrolet-chevy-serie-2-1978/
+## Despiece que deberá producirse
 
-Las fotografías de terceros son referencias de investigación, no recursos con licencia de reutilización confirmada.
+1. Carrocería exterior, techo, puertas, capó, baúl, guardabarros y paneles.
+2. Marcos, cristales, burletes y mecanismos de ventanillas.
+3. Parrilla, paragolpes, ópticas, faros auxiliares, molduras, manijas y emblemas.
+4. Motor Chevrolet 250, vano motor y periféricos visibles.
+5. Caja, embrague, cardán, diferencial y escape.
+6. Tren delantero, eje trasero, suspensión, dirección y frenos.
+7. Cuatro ruedas con pivotes independientes.
+8. Habitáculo completo: butacas, plazas traseras, tablero, instrumental, volante, consola, palanca, pedales, paneles y tapizados.
+9. Componentes animables separados cuando corresponda: ruedas, dirección, puertas, capó, baúl, pedales y agujas/instrumentos.
 
-## Pendientes
+## Fuentes consultadas
 
-- [ ] Cotejar dimensiones, peso, potencia y norma de medición con documentación primaria.
-- [ ] Reunir vistas de unidad Opus 78 original: frontal, trasera, ambos laterales, 3/4 e interior.
-- [ ] Confirmar parrilla, insignias, franjas, llantas y tapizados de una única unidad patrón.
-- [ ] Distinguir equipo estándar de opcionales.
-- [ ] Documentar frecuencia en CABA 1978 con evidencia local.
-- [ ] Confirmar licencias de referencias.
+- Test del Ayer, «Presentación de la línea Chevy 1978», transcripción de Corsa N.º 595, noviembre de 1977: https://testdelayer.blogspot.com/2025/04/noticias-de-ayer-presentacion-de-la.html
+- Archivo de autos, «Presentación de la gama Chevy 1978 en Argentina», con referencia al recorte de Clarín del 12/10/1977: https://archivodeautos.wordpress.com/2025/09/22/presentacion-de-la-gama-chevy-1978-en-argentina/
+- Archivo de autos, «La línea Chevrolet Chevy… para el año 1978»: https://archivodeautos.wordpress.com/2021/05/03/la-linea-chevrolet-chevy-de-general-motors-argentina-para-el-ano-1978/
+- Carburando, historia de la Chevy SS/Serie 2 y motor 250 Plus: https://www.carburando.com/notas/chevy-ss-coupe-serie-2-el-emblema-del-mono
+- Monkey Motor, ficha técnica de Chevy Serie 2 (fuente secundaria para cotas): https://www.monkeymotor.net/2021/11/ficha-tecnica-chevrolet-chevy-serie-2.html
+- Auto Archivo, ficha Chevy Serie 2 1978: https://autoarchivo.com/chevrolet-chevy-serie-2-1978/
+- Test del Ayer, historia del Chevy: https://www.testdelayer.com.ar/historia/historia-chevrolet-chevy.htm
 
-## Producción 3D
+Las fuentes web y fotografías se utilizan como referencias de investigación. No se ha confirmado permiso para redistribuir fotografías, escaneos, logotipos o material publicitario. No copiarlos a texturas ni al repositorio sin licencia compatible.
 
-Blender source, GLB/FBX, importación Unreal, materiales, UV, rig, colisiones, LOD, física y QA: pendientes. No hay modelo de producción confirmado.
+## Pendientes históricos
+
+- [ ] Cotejar dimensiones y peso contra manual/ficha de fábrica original.
+- [ ] Confirmar potencia y norma de medición; distinguir HP de CV.
+- [ ] Conseguir vistas ortogonales de una unidad Opus 78 original y registrar procedencia/fecha.
+- [ ] Seleccionar una unidad patrón concreta para evitar mezclar llantas, franjas, emblemas y tapizados de distintas unidades.
+- [ ] Confirmar si la unidad patrón equipa opcionales.
+- [ ] Aportar evidencia de presencia y frecuencia en CABA/AMBA en 1978.
+
+## Estado 3D
+
+Blender maestro, blockout, geometría final, UV/materiales, rig, colisiones, LOD, exportación e importación Unreal: **pendientes**. Esta ficha no implica que exista un activo 3D terminado.
