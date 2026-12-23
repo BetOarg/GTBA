@@ -80,6 +80,10 @@ Los estados iniciales son **PENDIENTE**. No hay funcionalidades de juego impleme
 
 **Arquitectura de tráfico:** [Red de carriles y tráfico IA](unreal/arquitectura-trafico.md).
 
+**Fichas de activos prioritarios:** [Falcon, taxi, autos y LO 1114](unreal/fichas-vehiculos-prioritarios.md).
+
+**Diseño del nivel piloto:** [Blockout Palermo/Libertador](unreal/blockout-palermo-libertador.md).
+
 **Producción de modelos 3D:** [Registro de activos 3D](registro-activos-3d.md).
 
 **Catálogo estructurado:** [Assets/Vehicles/catalog.csv](../Assets/Vehicles/catalog.csv), validado automáticamente en CI.
