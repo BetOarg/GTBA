@@ -129,3 +129,10 @@ Se añadió un GLB derivado con interior de blockout para probar cámara de cond
 La biblioteca se encuentra en `Assets/Vehicles/Library/`, con índices por familia y enlaces al catálogo maestro. Cada activo tendrá carpeta individual al comenzar su producción, identificada por el ID estable. La ficha individual registrará evidencia, cotas, vistas, derechos, fuente Blender, exportaciones y QA.
 
 Niveles A/B/C describen el detalle requerido por función jugable y no sustituyen las prioridades P0–P3. Los archivos binarios se incorporan solo después de generarse y verificarse; no se crean placeholders que puedan confundirse con entregables.
+
+
+## Primeras fichas individuales de la biblioteca
+
+Se han creado dossiers para CAR-001 (Ford Falcon Standard 1978), CAR-013 (Dodge 1500 M 1.8 Rural 1978), CAR-039 (Peugeot 504 TN 1978) y BUS-001 (familia de chasis LO 1114). El resto de los 92 registros permanece en sus índices por familia y se convertirá en dossier individual al iniciar su investigación/modelado.
+
+Se corrigió el estado de CAR-013 y CAR-039 a `research`: sus investigaciones y scripts/documentación no equivalen a GLB generado. En particular, el script Dodge Rural no tiene ejecución/archivo resultante confirmados; no se atribuye una validación no comprobada.
