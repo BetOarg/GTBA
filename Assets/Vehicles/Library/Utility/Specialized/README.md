@@ -26,9 +26,9 @@
 
 | UTL-033 | Isard T-700 Kombi | rural_1961_1964 | P3 | `research` | `local_rural_variant_1961_secondary` |
 
-| UTL-034 | DKW Moto-Furgón | 125cc_cargo_three_wheeler_or_motofurgon | P2 | `research` |
-| UTL-035 | DKW Moto-Furgón | 150cc_cargo_motofurgon_1962 | P2 | `research` |
-| UTL-036 | Zanella Z-Carga | 175cc_motocarga_early_1970s | P2 | `research` |
+| UTL-034 | DKW Moto-Furgón | 125cc_cargo_three_wheeler_or_motofurgon | P2 | `research` | `argentina_license_product_line_documented_body_variants_pending` |
+| UTL-035 | DKW Moto-Furgón | 150cc_cargo_motofurgon_1962 | P2 | `research` | `1962_period_advertisement_350kg_payload_documented` |
+| UTL-036 | Zanella Z-Carga | 175cc_motocarga_early_1970s | P2 | `research` | `1971_zero_km_price_listing_documented_exact_body_pending` |
 
 ## Carpeta individual
 
