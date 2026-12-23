@@ -40,6 +40,8 @@ No utilizar grados geográficos como unidades del mundo Unreal. Mantener coorden
 
 ## Recursos y automatización
 
-Higgsfield MCP/Bridge podrá asistir en la generación y transferencia de recursos si las funciones y licencias vigentes lo permiten. No se considera un sustituto del editor Unreal, del pipeline de importación ni de las pruebas del juego.
+El flujo debe funcionar con herramientas locales gratuitas y recursos públicos cuya licencia permita el uso previsto. No depender de servicios de generación, transferencia, almacenamiento, APIs, GPU remota ni agentes externos de pago. Las herramientas auxiliares solo se incorporarán tras verificar su costo, licencia, compatibilidad y necesidad real.
 
-GPU remota será opcional para tareas pesadas. El proyecto debe poder abrirse, editarse y compilarse en una estación compatible sin depender de una sesión remota específica.
+## Restricción de hardware
+
+Diseñar primero una escena pequeña y medible. Limitar la simulación física completa al vehículo del jugador y a los NPC cercanos; utilizar movimiento simplificado, pooling, LOD y actualización escalonada para el tráfico lejano. La calidad gráfica y el tamaño de los sectores se decidirán mediante mediciones, no por valores supuestos.
