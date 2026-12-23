@@ -268,3 +268,18 @@ Fuentes de importación:
 - Piaggio Bravo, importado por Zanella: https://archivodeautos.wordpress.com/2020/12/15/piaggio-bravo-un-ciclomotor-italiano-importado-a-argentina/
 
 Se detectó que CI fallaba en `test_repository_library_is_synchronised`, no en los nuevos registros de motocicletas. Se identificaron seis diferencias históricas en índices: conteo de autos, evidencia de CAR-078 y UTL-028, falta de CAR-106 y UTL-033. Se actualizaron los índices y se preparó nueva ejecución para verificar la corrección.
+
+
+## Zanella histórica y DKW Bessone — 23-12-2026
+
+Se agregan MOT-055 a MOT-069: Zanella 100 Turismo/Super Sport, 125 Turismo/Super Sport, Ponderosa 175, RFZ 200, RZ 125 E, Rutera 125; Gilera 180 TC; DKW RT 125 Turismo, De Lujo y Gran Sport; DKW RT 150 De Lujo; Veloneta DKW 150 y 125. Se agregan UTL-034 a UTL-036: DKW Moto-Furgón 125, DKW Moto-Furgón 150 y Zanella Z-Carga 175.
+
+Fuentes:
+- Zanella 100/125, publicidad de 1961 y motor 125 de 123,6 cm³/6,5 HP: https://archivodeautos.wordpress.com/2022/08/26/zanella-125-turismo-y-super-sport-del-ano-1961-de-zanella-hnos/
+- Lista de precios 0 km de 1971: https://www.docdroid.net/file/download/RQNMku0/parabrisas-corsa-19710208-250-pdf.pdf#page=50
+- Zanella RFZ 200 y RZ 125 E en precios 1980: https://archivodeautos.wordpress.com/2025/02/25/yamaha-rx-125-presentada-en-el-ano-1979/
+- DKW RT 125/150 bajo licencia de Ernesto C. Bessone: https://archivodeautos.wordpress.com/2022/11/28/motocicletas-dkw-fabricadas-por-ernesto-c-bessone-s-a-en-el-ano1961/ ; https://archivodeautos.wordpress.com/2022/10/21/dkw-rt-125-y-rt-150-dos-motocicletas-fabricadas-en-el-ano-1962/
+- Veloneta DKW 150: https://www.testdelayer.com.ar/pruebas/dkw-veloneta-150.htm ; https://archivodeautos.wordpress.com/2022/03/28/veloneta-dkw-150-una-motoneta-fabricada-por-ernesto-c-bessone/
+- Moto-Furgón DKW 125/150, carga útil 350 kg para el 150: https://repositorio.bpm.parquedelconocimiento.com/bitstream/handle/bpm/673/ElTerritorio1962-06Octubre.pdf?isAllowed=y&sequence=7#page=8
+
+CI: se corrige el conteo del índice de motocicletas de 32 a 69 y se incorporan las nuevas fichas. El catálogo distingue motocicletas, scooters y vehículos comerciales de tres ruedas.

@@ -146,3 +146,34 @@ Fuente: https://archivodeautos.wordpress.com/2020/10/20/vespa-125-primavera-en-d
 - La presencia comercial en Buenos Aires (aviso, concesionario o distribuidor) es distinta de la circulación real en calle. La evidencia de frecuencia queda pendiente.
 - Las importadas de 1961 y anteriores a 1978 se reservan como supervivientes raros hasta localizar fotos fechadas o registros.
 - La denominación “Ducati Drama SS”, la identificación Yamaha YD2/YD1 y las variantes exactas de Yamaha RX 125 quedan abiertas.
+
+
+## Tercera ampliación: gamas Zanella y DKW Bessone
+
+### Zanella 100 y 125 (1961)
+
+La publicidad de *Parabrisas* n.º 4, febrero de 1961, distingue cuatro modelos: Zanella 100 Turismo, 100 Super Sport, 125 Turismo y 125 Super Sport. La empresa había comenzado armando Ceccato 100 cm³ desde 1957 y construyó planta de producción en Caseros en 1960. Las 125 Turismo y Super Sport empleaban motor de 123,6 cm³, dos tiempos y 6,5 HP a 5.200 rpm. En diciembre de 1963 la integración nacional se informaba en torno al 80%. Las cuatro denominaciones quedan como fichas separadas; las diferencias de carrocería, tanque, asiento y equipamiento se deben confirmar con la publicidad original antes del modelado.
+
+Fuentes: https://archivodeautos.wordpress.com/2022/08/26/zanella-125-turismo-y-super-sport-del-ano-1961-de-zanella-hnos/ ; https://archivodeautos.wordpress.com/2017/02/20/zanella-125-del-ano-1963/.
+
+### Zanella 1971–1980
+
+La lista de motocicletas cero kilómetro publicada por *Parabrisas Corsa* en febrero de 1971 menciona Ponderosa 175 y Rutera 125. La misma lista menciona Gilera 180 TC. Estos registros prueban oferta nacional en ese año, no presencia porteña individual. La Zanella Z-Carga 175 aparece también en la lista; por tratarse de un vehículo de carga, se separó al catálogo UTL.
+
+En el listado de precios de marzo de 1980, la RFZ 200 aparece como la motocicleta nacional más cara de la comparación; la RZ 125 E aparece como alternativa nacional de 125 cm³. La denominación RZ 125 E se mantiene provisional frente a la variante escrita RZE 125 en otras transcripciones.
+
+### DKW — Ernesto C. Bessone
+
+Ernesto C. Bessone S.A. fue fabricante local bajo licencia, representante e importador DKW para América Latina. La división de motocicletas no debe confundirse con IASFSA, que fabricó los automóviles y utilitarios Auto Union. La planta y las etapas de fabricación aparecen asociadas a San Martín, Ciudad Madero y Villa Zagala en distintas fuentes; se deja la ubicación industrial precisa pendiente de resolver.
+
+La gama local documentada:
+- RT 125 Turismo: presentada en 1961, volante magnético.
+- RT 125 De Lujo: presentada en 1961, dínamo, bobina, disyuntor y batería.
+- RT 125 Gran Sport: anunciada en 1962.
+- RT 150 De Lujo: anunciada en 1962, caja de tres velocidades.
+- Veloneta DKW 150: desde 1963; la versión de 1964 tiene motor 148,9 cm³, 8,2 HP, tres marchas, ruedas 4.00 x 8, bastidor tubular central, 110 kg y capacidad admisible de 170 kg.
+- Veloneta 125: versión alemana importada, distinta de la 150 desarrollada localmente.
+
+En octubre de 1962 un aviso de *El Territorio* anunciaba Moto-Furgón DKW 125 y 150 cm³. Para el 150 informaba 350 kg de carga útil y 100 km con 3 litros. Se incorporan ambos como utilitarios separados de las motos y motonetas.
+
+Fuentes: https://archivodeautos.wordpress.com/2022/11/28/motocicletas-dkw-fabricadas-por-ernesto-c-bessone-s-a-en-el-ano1961/ ; https://archivodeautos.wordpress.com/2022/10/21/dkw-rt-125-y-rt-150-dos-motocicletas-fabricadas-en-el-ano-1962/ ; https://www.testdelayer.com.ar/pruebas/dkw-veloneta-150.htm ; https://archivodeautos.wordpress.com/2022/03/28/veloneta-dkw-150-una-motoneta-fabricada-por-ernesto-c-bessone/ ; https://repositorio.bpm.parquedelconocimiento.com/bitstream/handle/bpm/673/ElTerritorio1962-06Octubre.pdf?isAllowed=y&sequence=7#page=8.

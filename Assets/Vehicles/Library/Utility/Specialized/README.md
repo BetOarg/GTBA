@@ -1,6 +1,6 @@
 # Utilitarios — Biblioteca GTBA
 
-**Registros actuales:** 19. Fuente de verdad: [catálogo maestro](../../../catalog.csv).
+**Registros actuales:** 22. Fuente de verdad: [catálogo maestro](../../../catalog.csv).
 
 | ID | Modelo | Variante/configuración | Prioridad | Estado | Evidencia |
 |---|---|---|---|---|---|
@@ -25,6 +25,10 @@
 | UTL-031 | Mercedes-Benz 220 D Pick-up | El Detalle 2/4 puertas, 1971 | P2 | `research` | `manufacturer_history_1971` |
 
 | UTL-033 | Isard T-700 Kombi | rural_1961_1964 | P3 | `research` | `local_rural_variant_1961_secondary` |
+
+| UTL-034 | DKW Moto-Furgón | 125cc_cargo_three_wheeler_or_motofurgon | P2 | `research` |
+| UTL-035 | DKW Moto-Furgón | 150cc_cargo_motofurgon_1962 | P2 | `research` |
+| UTL-036 | Zanella Z-Carga | 175cc_motocarga_early_1970s | P2 | `research` |
 
 ## Carpeta individual
 

@@ -1,6 +1,6 @@
 # Motocicletas y motonetas — Biblioteca GTBA
 
-**Registros actuales:** 32. Fuente de verdad: [catálogo maestro](../../catalog.csv).
+**Registros actuales:** 69. Fuente de verdad: [catálogo maestro](../../catalog.csv).
 
 Esta carpeta separa motocicletas, motonetas/scooters y vehículos motorizados de carga liviana. La presencia comercial en Argentina no demuestra por sí sola circulación en Buenos Aires: cada registro conserva esa verificación como pendiente cuando no hay evidencia local fechada.
 
@@ -59,6 +59,22 @@ Esta carpeta separa motocicletas, motonetas/scooters y vehículos motorizados de
 | MOT-053 | Yamaha 250 YD2 | 250cc_twin_1961_import_name_discrepancy | `research` | `1961_Buenos_Aires_launch_documented_model_suffix_conflict` |
 | MOT-054 | Yamaha 250 YDS1 Sport | 250cc_twin_2T_1961_import_Motor_SA | `research` | `1961_Buenos_Aires_launch_and_importer_documented_1978_survival_pending` |
 
+| MOT-055 | Zanella 100 Turismo | Ceccato_100cc_2T_1961 | `research` | `1961_argentina_advertisement_model_documented_1978_survival_pending` |
+| MOT-056 | Zanella 100 Super Sport | Ceccato_100cc_2T_1961 | `research` | `1961_argentina_advertisement_model_documented_1978_survival_pending` |
+| MOT-057 | Zanella 125 Turismo | 123_6cc_2T_1961 | `research` | `1961_argentina_advertisement_and_1963_local_content_documented` |
+| MOT-058 | Zanella 125 Super Sport | 123_6cc_2T_1961 | `research` | `1961_argentina_advertisement_and_1963_local_content_documented` |
+| MOT-059 | Zanella Ponderosa 175 | 175cc_2T_early_1970s | `research` | `1971_zero_km_price_listing_and_period_references_documented_local_frequency_pending` |
+| MOT-060 | Zanella RFZ 200 | 200cc_1979_1980_price_listing | `research` | `1980_argentina_price_list_and_local_model_documented_exact_specs_pending` |
+| MOT-061 | Zanella RZ 125 E | 125cc_1980_price_listing | `research` | `1980_argentina_price_list_and_local_model_documented_exact_specs_pending` |
+| MOT-062 | Zanella Rutera 125 | 125cc_early_1970s | `research` | `1971_zero_km_price_listing_documented_variant_specs_pending` |
+| MOT-063 | Gilera 180 TC | 180cc_touring_1971 | `research` | `1971_zero_km_price_listing_documented_exact_model_specs_pending` |
+| MOT-064 | DKW RT 125 Turismo | 122_2cc_2T_1961 | `research` | `argentina_license_production_and_1961_advertisement_documented_1978_survival_pending` |
+| MOT-065 | DKW RT 125 De Lujo | 122_2cc_2T_1961 | `research` | `argentina_license_production_and_1961_advertisement_documented_1978_survival_pending` |
+| MOT-066 | DKW RT 125 Gran Sport | 122_2cc_2T_1962 | `research` | `argentina_license_production_and_1962_advertisement_documented_1978_survival_pending` |
+| MOT-067 | DKW RT 150 De Lujo | 150cc_2T_1962 | `research` | `argentina_license_production_and_1962_advertisement_documented_1978_survival_pending` |
+| MOT-068 | DKW Veloneta 150 | 148_9cc_2T_local_1963_1964 | `research` | `argentina_local_development_and_period_test_documented_1978_survival_pending` |
+| MOT-069 | DKW Veloneta 125 | 125cc_imported_from_Germany | `research` | `argentina_import_history_documented_local_survival_pending` |
+
 ## Reglas de modelado
 - No fusionar motocicletas y scooters en una sola geometría.
 - Registrar año, cilindrada, motor, ruedas, transmisión, escape, guardabarros, tanque, asiento, faros y velocímetro.
@@ -103,3 +119,30 @@ Fuentes:
 - Yamaha 1961: https://archivodeautos.wordpress.com/2022/12/06/yamaha-125-y-250-importadas-a-argentina-en-el-ano-1961/
 - Vespa Primavera: https://archivodeautos.wordpress.com/2020/10/20/vespa-125-primavera-en-dos-versiones-importada-a-argentina/
 - Piaggio Bravo: https://archivodeautos.wordpress.com/2020/12/15/piaggio-bravo-un-ciclomotor-italiano-importado-a-argentina/
+
+
+## Fabricación local: Zanella y DKW Bessone
+
+La oferta de Zanella en 1961 se desglosa en 100 Turismo, 100 Super Sport, 125 Turismo y 125 Super Sport. La publicidad de *Parabrisas* n.º 4 (febrero de 1961) distingue las cuatro variantes. La 125 empleaba un motor de 123,6 cm³ y 6,5 HP; una referencia de *Parabrisas* n.º 37 (diciembre de 1963) situaba la integración de partes nacionales en torno al 80%. No fusionar Turismo y Super Sport en una sola ficha hasta comparar fotografías y equipamiento.
+
+La lista de precios de motocicletas cero kilómetro de *Parabrisas Corsa* de 1971 incluye Zanella Ponderosa 175 y Rutera 125, además de Gilera 180 TC. Para 1980, la revista *Su Auto* n.º 4 registra Zanella RFZ 200 y RZ 125 E como modelos nacionales. La RFZ 200 se cita como la más costosa de producción nacional; no trasladar al modelo especificaciones no verificadas.
+
+### DKW / Ernesto C. Bessone
+
+Ernesto C. Bessone fabricó motocicletas DKW bajo licencia desde fines de 1959/1960, separadamente de IASFSA (fabricante de automóviles Auto Union). La gama local incluyó:
+- RT 125 Turismo y De Lujo desde 1961; la Turismo tenía volante magnético y la De Lujo dínamo, bobina, disyuntor y batería.
+- RT 125 Gran Sport anunciada en 1962.
+- RT 150 De Lujo, fabricada localmente y anunciada en 1962.
+- Veloneta DKW 150, lanzada hacia 1963 y documentada en pruebas de 1964. Su motor de 148,9 cm³ y 8,2 HP era un desarrollo local; caja de tres marchas, ruedas 4.00 x 8, bastidor tubular central y 110 kg sin accesorios.
+- Veloneta 125: versión alemana importada; no confundir con la 150 local.
+
+La prensa de 1962 también publicitaba Moto-Furgón DKW de 125 y 150 cm³. El aviso de *El Territorio* de octubre de 1962 atribuye 350 kg de carga útil al modelo 150. Se registra en el catálogo de utilitarios, no como motocicleta urbana.
+
+Fuentes:
+- Zanella 100/125 Turismo y Super Sport: https://archivodeautos.wordpress.com/2022/08/26/zanella-125-turismo-y-super-sport-del-ano-1961-de-zanella-hnos/
+- Zanella 125 SS, datos técnicos: https://archivodeautos.wordpress.com/2017/02/20/zanella-125-del-ano-1963/
+- Zanella Ponderosa 175, Rutera 125 y Z-Carga 175, lista 0 km 1971: https://www.docdroid.net/file/download/RQNMku0/parabrisas-corsa-19710208-250-pdf.pdf#page=50
+- Zanella RFZ 200 y RZ 125 E, precios 1980: https://archivodeautos.wordpress.com/2025/02/25/yamaha-rx-125-presentada-en-el-ano-1979/
+- DKW RT 125/150: https://archivodeautos.wordpress.com/2022/11/28/motocicletas-dkw-fabricadas-por-ernesto-c-bessone-s-a-en-el-ano1961/ ; https://archivodeautos.wordpress.com/2022/10/21/dkw-rt-125-y-rt-150-dos-motocicletas-fabricadas-en-el-ano-1962/
+- Veloneta DKW 150: https://www.testdelayer.com.ar/pruebas/dkw-veloneta-150.htm ; https://archivodeautos.wordpress.com/2022/03/28/veloneta-dkw-150-una-motoneta-fabricada-por-ernesto-c-bessone/
+- DKW Moto-Furgón 150, aviso 1962: https://repositorio.bpm.parquedelconocimiento.com/bitstream/handle/bpm/673/ElTerritorio1962-06Octubre.pdf?isAllowed=y&sequence=7#page=8
