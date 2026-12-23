@@ -54,6 +54,12 @@ El ejemplar 94 de *AUTOCLUB* (ACA), diciembre de 1977, página impresa 57, publi
 
 Uso: referencia visual frontal y evidencia de equipamiento/cronología. La toma es oblicua, no ortográfica ni calibrada; sirve para cotejar la organización del frente, no para escalar ni derivar geometría. El ejemplar digital no concede derechos de reutilización: no extraer ni incluir la foto como textura o asset. No extrapolar faros de yodo al Chevy Super.
 
+## Fotografías de prensa argentina, octubre–noviembre de 1977
+
+Archivo de autos atribuye reproducciones de tres diarios porteños: *Clarín* (12/10/1977, gama completa), *La Nación* (17/10/1977, Coupé Serie 2 en vista lateral de tres cuartos) y *La Prensa* (07/11/1977, detalles de interior/tablero/consola y frente/ópticas). Fuente: https://archivodeautos.wordpress.com/2021/05/03/la-linea-chevrolet-chevy-de-general-motors-argentina-para-el-ano-1978/.
+
+Jerarquía de uso: La Nación aporta la silueta lateral histórica más útil; Clarín sirve para comparar la presentación de la gama; La Prensa ayuda a identificar disposición del habitáculo y faros. Todas son reproducciones pequeñas/tramadas, con perspectiva y marca de agua; no son planos ortogonales ni están calibradas. No medir proporciones ni escalarlas. No descargar, quitar marcas de agua, redistribuir ni usar como texturas: los derechos no están aclarados. Se necesita consultar originales de diario o conseguir material con permiso.
+
 ## Orden de modelado
 
 1. Bloquear envolvente general, suelo y cuatro ruedas con posición de ejes respaldada por referencia.

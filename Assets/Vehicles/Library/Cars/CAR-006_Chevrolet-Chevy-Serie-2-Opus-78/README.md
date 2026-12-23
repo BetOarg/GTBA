@@ -98,6 +98,18 @@ El número 94 de la revista *AUTOCLUB* (Automóvil Club Argentino), año XVII, d
 - La dirección de potencia se documenta como novedad de la línea, pero debe conservarse como configuración/equipamiento a confirmar para la unidad patrón.
 - El ejemplar se identifica como exclusivo para socios del ACA y «prohibida su venta». La consulta digital no concede derechos de reproducción ni redistribución. No copiar la fotografía al repositorio ni usarla como textura.
 
+## Fotografías de prensa argentina, octubre–noviembre de 1977
+
+Archivo de autos publicó reproducciones de fotografías atribuidas a tres diarios porteños. La nota identifica sus fechas y publicaciones originales:
+
+- **Clarín, 12/10/1977:** imagen panorámica de la gama con los tres modelos. Sirve para comparar la presentación frontal y trasera de la familia, pero la reproducción es pequeña, tramada y compuesta; no es una vista ortogonal.
+- **La Nación, 17/10/1977:** fotografía de la Coupé Chevy Serie 2 en vista lateral de tres cuartos. Es la referencia local más útil localizada hasta ahora para leer la silueta, la relación techo/ventanillas, el volumen de los guardabarros y la decoración lateral. La perspectiva, el tramado de prensa y la resolución impiden usarla como plano o medir proporciones con precisión.
+- **La Prensa, 07/11/1977:** collage de detalles de la línea, con interior/tablero y consola, además de primeros planos del frente y de las ópticas auxiliares. Es evidencia contemporánea para disposición de mandos y faros, no una plantilla dimensional.
+
+Fuente de las reproducciones y atribución a los diarios: https://archivodeautos.wordpress.com/2021/05/03/la-linea-chevrolet-chevy-de-general-motors-argentina-para-el-ano-1978/ (Mauricio Uldane / Archivo de autos). Las imágenes contienen marca de agua del archivo. No se ha consultado aún el ejemplar original de cada diario ni se ha confirmado permiso de reproducción. No descargar ni incorporar las imágenes al repositorio, no eliminar marcas de agua, no usarlas como texturas ni derivar geometría precisa de ellas.
+
+**Resultado práctico:** la imagen de *La Nación* permite un cotejo lateral histórico adicional; el collage de *La Prensa* aporta evidencia visual del habitáculo y del frente. Aún faltan una vista lateral ortogonal calibrada, una trasera específica de la coupé y cotas de centros de rueda/voladizos.
+
 ## Despiece de producción
 
 1. Carrocería exterior, techo, puertas, capó, baúl, guardabarros, bajos y paneles.
