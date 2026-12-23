@@ -6,7 +6,7 @@
 
 La transcripción del folleto de Chrysler Fevre Argentina publicada por Archivo de autos asigna a la Rural estas cotas: **4.267 × 1.588 × 1.365 mm**, batalla **2.489 mm**, trocha delantera **1.290 mm** y trasera **1.303 mm**. Son datos secundarios transcritos; cotejar el folleto original antes de congelar dimensiones.
 
-El modelo usa como referencia el largo, ancho y batalla publicados. El ancho visual exportado supera la cota de carrocería por espejos y ruedas; las cotas del GLB no sustituyen la ficha dimensional. La trocha y el diámetro de rueda del modelo son aproximaciones.
+Las cotas publicadas se usarán como referencia del blockout. Todavía no hay bounds de GLB verificados. La trocha y el diámetro de rueda del futuro modelo deberán contrastarse con documentación específica.
 
 ## Rasgos incluidos
 
@@ -36,13 +36,14 @@ python scripts/generate_dodge_1500_rural_1978.py
 
 Salida: `Build/3D/Vehicles/CAR-013_Dodge_1500_M18_Rural_1978_Blockout.glb (directorio ignorado por Git)`.
 
-El script está disponible en el repositorio, pero no se ha confirmado su ejecución ni la existencia de un GLB resultante. Las cantidades de componentes, vértices y bounds que el script o una ficha puedan anticipar no se consideran resultados hasta ejecutar y reabrir el archivo. El ZIP del lote pasó la prueba de integridad.
+El script está disponible en el repositorio, pero no se ha confirmado su ejecución ni la existencia de un GLB resultante. Las cantidades de componentes, vértices y bounds que el script o una ficha puedan anticipar no se consideran resultados hasta ejecutar y reabrir el archivo. No hay ZIP de este activo verificado.
 
 ## Estado de integración
 
-- GLB generado: **VERDE**.
-- Estructura y bounds finitos: **VERDE**.
-- ZIP íntegro: **VERDE**.
+- Script versionado: **VERDE**.
+- GLB generado y reabierto: **PENDIENTE**.
+- Estructura y bounds finitos: **PENDIENTE**.
+- ZIP de entrega: **PENDIENTE**.
 - Fidelidad de carrocería: **PENDIENTE** de referencias visuales completas.
 - UV, materiales PBR, colisiones, LOD, pivotes funcionales de puertas/portón, ruedas/suspensión: **PENDIENTE**.
 - Importación Unreal Engine y prueba en escena: **PENDIENTE**; no se ha ejecutado.

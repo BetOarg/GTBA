@@ -10,7 +10,7 @@
 - Llantas deportivas 5½ × 15; neumáticos 165 HR × 15 según la prueba 1978.
 - Elementos descritos: faros dobles, volante deportivo, butacas delanteras reclinables, cinco instrumentos circulares, consola y asiento trasero con apoyabrazos.
 - Fuente técnica: [Test del Ayer — Peugeot 504 TN](https://www.testdelayer.com.ar/pruebas/peugeot-504/peugeot-504-tn.htm).
-- Ficha comparativa: [variantes 1978](../../../../../../docs/unreal/variantes-vehiculos-1978-dodge-rural-peugeot-504-tn.md).
+- Ficha comparativa: [variantes 1978](../../../../../docs/unreal/variantes-vehiculos-1978-dodge-rural-peugeot-504-tn.md).
 
 ## Producción
 - Fuente Blender: pendiente.
