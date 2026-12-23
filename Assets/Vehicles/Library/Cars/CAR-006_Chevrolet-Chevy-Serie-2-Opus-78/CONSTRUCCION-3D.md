@@ -40,6 +40,14 @@ Estas dimensiones definen la envolvente general, no la posición de cada panel. 
 
 La ficha del Museo Científico Tecnológico de la Facultad de Ciencias Exactas, Físicas y Naturales de la Universidad Nacional de Córdoba documenta la evolución del motor Chevrolet 250 y su aplicación en la Coupé Chevy Serie 2 Opus. Corrobora la configuración 250 7B, cilindrada, diámetro/carrera, compresión, potencia, par y carburador Holley RX 7214-A. Sus imágenes corresponden a una pieza museística del motor y sirven para estudiar componentes mecánicos; no aportan cotas ni geometría de la carrocería. Fuente: https://fcefyn.unc.edu.ar/facultad/general/museos-fcefyn/museo-cientifico-tecnologico/colecciones/motores-automotrices/motor-chevrolet-250/.
 
+## Jerarquía de documentación de carrocería
+
+La generación de origen es el Chevrolet Nova 1968. Priorizar, en este orden: documentación GM/Nova 1968 (folleto, Fisher Body, assembly manual y ficha de dimensiones); documentación local de Chevy/Serie 2; fotografías de prensa argentinas de 1977; y unidades supervivientes como contraste. El testimonio de Jorge Ferreyra Basso es clave para distinguir el diseño original estadounidense de las intervenciones locales de la Serie 2.
+
+No usar el Nova 1973 como plantilla de carrocería: recibió cambios de frente y ventanilla trasera respecto de la generación/estilo 1968 que conservó la Chevy argentina. Su manual Fisher puede orientar procedimientos generales de servicio, pero no paneles, cristales ni geometría exterior. El manual Fisher 1968 es una pista más adecuada, aún no inspeccionada y localizada solo en una oferta comercial.
+
+El folleto Nova 1968 publica una batalla de 111 pulgadas (2.819,4 mm), cercana a los 2.819 mm publicados para la Chevy argentina. Esta coincidencia apoya la relación de arquitectura, pero no demuestra identidad de carrocería ni permite derivar voladizos, trochas, altura, parabrisas o paneles. Las cotas argentinas mantienen prioridad.
+
 ## Orden de modelado
 
 1. Bloquear envolvente general, suelo y cuatro ruedas con posición de ejes respaldada por referencia.
