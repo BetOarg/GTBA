@@ -136,3 +136,22 @@ Niveles A/B/C describen el detalle requerido por función jugable y no sustituye
 Se han creado dossiers para CAR-001 (Ford Falcon Standard 1978), CAR-013 (Dodge 1500 M 1.8 Rural 1978), CAR-039 (Peugeot 504 TN 1978) y BUS-001 (familia de chasis LO 1114). El resto de los 92 registros permanece en sus índices por familia y se convertirá en dossier individual al iniciar su investigación/modelado.
 
 Se corrigió el estado de CAR-013 y CAR-039 a `research`: sus investigaciones y scripts/documentación no equivalen a GLB generado. En particular, el script Dodge Rural no tiene ejecución/archivo resultante confirmados; no se atribuye una validación no comprobada.
+
+
+## Repriorización aprobada — tres coupés emblemáticas
+
+La prioridad de producción documental y de investigación queda actualizada por decisión del proyecto. Este orden reemplaza la selección anterior cuando haya conflicto:
+
+1. **CAR-006 — Chevrolet Chevy Coupé Serie 2 Opus 78:** versión local de la gama 1978; contemporánea al escenario.
+2. **CAR-010 — Dodge GTX Coupé V8 318 1978:** configuración V8 318; no mezclar con GTX Slant-Six ni Dodge RT.
+3. **CAR-040 — IKA Torino 380 W Coupé:** modelo de 1966–1970, tratado como veterano superviviente en 1978 y de aparición excepcional, no como tráfico común.
+
+CAR-007 queda reservado a **Torino TSX Coupé 1978**, independiente del 380 W. La Dodge 1500 Rural CAR-013 se mantiene en su dossier y catálogo, pero queda postergada para una etapa posterior.
+
+### Criterio común de producción
+
+Para cada uno de los tres modelos prioritarios, objetivo de detalle A/B/C se decidirá por función; la ficha debe contemplar carrocería, interior, tablero e instrumental, vano/motor, ruedas, luces, partes móviles, materiales, colisiones, LOD y preparación de conducción. No se declara asset terminado por completar la investigación documental.
+
+### Estado de entrega
+
+Se crearon fichas documentales iniciales y se actualizaron el índice y el catálogo. **No se generaron modelos 3D nuevos, archivos Blender, GLB/FBX ni integración Unreal** en este cambio. La siguiente etapa es cerrar referencias visuales/licencias y cotas por variante antes de construir geometría.

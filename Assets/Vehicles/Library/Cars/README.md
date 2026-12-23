@@ -1,6 +1,6 @@
 # Automóviles — Biblioteca GTBA
 
-**Registros actuales:** 39. Fuente de verdad: [catálogo maestro](../../catalog.csv).
+**Registros actuales:** 40. Fuente de verdad: [catálogo maestro](../../catalog.csv).
 
 | ID | Modelo | Variante/configuración | Prioridad | Estado | Evidencia |
 |---|---|---|---|---|---|
@@ -9,11 +9,11 @@
 | CAR-003 | Ford Falcon | Sprint | P2 | `backlog` | `needs_variant_validation` |
 | CAR-004 | Chevrolet 400 | sedan | P2 | `backlog` | `needs_1978_evidence` |
 | CAR-005 | Chevrolet Chevy | sedan | P1 | `backlog` | `needs_variant_validation` |
-| CAR-006 | Chevrolet Chevy | Coupe | P1 | `backlog` | `needs_variant_validation` |
-| CAR-007 | IKA-Renault Torino | 380_TS_GS_Grand_Routier_by_year | P1 | `backlog` | `needs_exact_year` |
+| CAR-006 | Chevrolet Chevy | Coupé Serie 2 Opus 78 | P1 | `research` | `1978_variant_documented_local_frequency_pending` |
+| CAR-007 | IKA-Renault Torino | TSX coupé 1978 | P1 | `research` | `1978_variant_documented_local_frequency_pending` |
 | CAR-008 | Dodge Polara | sedan | P2 | `backlog` | `needs_variant_validation` |
 | CAR-009 | Dodge Coronado | sedan | P2 | `backlog` | `needs_variant_validation` |
-| CAR-010 | Dodge GTX | Coupe | P2 | `backlog` | `needs_variant_validation` |
+| CAR-010 | Dodge GTX | Coupé V8 318 1978 | P1 | `research` | `1978_variant_documented_local_frequency_pending` |
 | CAR-011 | Dodge RT | Coupe | P2 | `backlog` | `needs_variant_validation` |
 | CAR-012 | Dodge 1500 | sedan_1978_redesign | P1 | `backlog` | `needs_1978_variant_confirmation` |
 | CAR-013 | Dodge 1500 | Rural | P1 | `backlog` | `1978_period_test_confirmed_local_frequency_pending` |
@@ -43,6 +43,15 @@
 | CAR-037 | SIAM Di Tella 1500 | sedan | P3 | `backlog` | `needs_1978_evidence` |
 | CAR-038 | SIAM Argenta | sedan | P3 | `backlog` | `needs_1978_evidence` |
 | CAR-039 | Peugeot 504 | TN_1978 | P1 | `backlog` | `1978_period_test_confirmed_local_frequency_pending` |
+| CAR-040 | IKA Torino | 380 W Coupé 1966–1970 | P1 | `research` | `model_documented_1978_survival_pending` |
+
+## Modelos prioritarios y fichas individuales
+
+- [CAR-006 — Chevrolet Chevy Coupé Serie 2 Opus 78](CAR-006_Chevrolet-Chevy-Serie-2-Opus-78/README.md)
+- [CAR-010 — Dodge GTX Coupé V8 318 1978](CAR-010_Dodge-GTX-V8-318-1978/README.md)
+- [CAR-040 — IKA Torino 380 W Coupé](CAR-040_IKA-Torino-380W/README.md)
+
+CAR-007 queda reservado específicamente para Torino TSX 1978. CAR-040 es un modelo de producción anterior y solo podrá aparecer en 1978 como ejemplar superviviente, sujeto a evidencia local.
 
 ## Carpeta individual
 

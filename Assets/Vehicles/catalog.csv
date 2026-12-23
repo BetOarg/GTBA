@@ -4,11 +4,11 @@ CAR-002,car,Ford Falcon,Rural,contemporary,traffic_and_utility,P2,backlog,needs_
 CAR-003,car,Ford Falcon,Sprint,contemporary,traffic_and_sport,P2,backlog,needs_variant_validation,Year-specific trim
 CAR-004,car,Chevrolet 400,sedan,veteran_survivor,traffic_and_taxi,P2,backlog,needs_1978_evidence,Do not imply new in 1978
 CAR-005,car,Chevrolet Chevy,sedan,contemporary,traffic,P1,backlog,needs_variant_validation,Separate from coupe
-CAR-006,car,Chevrolet Chevy,Coupe,contemporary,traffic_and_sport,P1,backlog,needs_variant_validation,Separate asset
-CAR-007,car,IKA-Renault Torino,380_TS_GS_Grand_Routier_by_year,contemporary_or_veteran,traffic_and_sport,P1,backlog,needs_exact_year,Split each verified body/trim
+CAR-006,car,Chevrolet Chevy,Coupe_Serie_2_Opus_78,contemporary,player_and_traffic,P1,research,1978_variant_documented_local_frequency_pending,Prioridad emblemática aprobada; hardtop 2 puertas; no confundir con sedán ni primeras SS Serie 2.
+CAR-007,car,IKA-Renault Torino,TSX_coupe_1978,contemporary,traffic_and_sport,P1,research,1978_variant_documented_local_frequency_pending,Separado del Torino 380W; TSX es la referencia deportiva contemporánea para el parque 1978.
 CAR-008,car,Dodge Polara,sedan,contemporary_or_veteran,traffic,P2,backlog,needs_variant_validation,Argentina-specific details
 CAR-009,car,Dodge Coronado,sedan,contemporary_or_veteran,traffic,P2,backlog,needs_variant_validation,Separate trim
-CAR-010,car,Dodge GTX,Coupe,contemporary_or_veteran,traffic_and_sport,P2,backlog,needs_variant_validation,Separate coupe
+CAR-010,car,Dodge GTX,Coupe_V8_318_1978,contemporary,player_and_traffic,P1,research,1978_variant_documented_local_frequency_pending,Prioridad emblemática aprobada; motor V8 318; no mezclar con GTX Slant-Six ni Dodge RT.
 CAR-011,car,Dodge RT,Coupe,contemporary_or_veteran,traffic_and_sport,P2,backlog,needs_variant_validation,Exact version/year
 CAR-012,car,Dodge 1500,sedan_1978_redesign,contemporary,traffic,P1,backlog,needs_1978_variant_confirmation,Use local 1978 details
 CAR-013,car,Dodge 1500,Rural,contemporary,traffic_and_utility,P1,research,1978_period_test_confirmed_local_frequency_pending,Historical research and generator script are present; GLB generation and validation are NOT confirmed. Rural dimensions remain secondary transcription pending original brochure cotejo; local CABA frequency pending.
@@ -91,3 +91,4 @@ EMG-003,emergency,MAN-Metz,fire_engine_pumper,service_vehicle,fire_service,P2,ba
 EMG-004,emergency,other_fire_support,period_vehicle_if_documented,service_vehicle,fire_support,P3,backlog,needs_local_evidence,Optional support unit
 EMG-005,emergency,other_ambulance,period_vehicle_if_documented,service_vehicle,ambulance,P3,backlog,needs_local_evidence,Only after period photo/record
 EMG-006,emergency,other_police_vehicle,period_vehicle_if_documented,service_vehicle,police_patrol,P3,backlog,needs_local_evidence,Only after period photo/record
+CAR-040,car,IKA Torino,380W_coupe_1966_1970,veteran_survivor_candidate,rare_traffic_and_showcase,P1,research,model_documented_1978_survival_pending,Modelo histórico independiente; usar especificación de calle documentada y no las modificaciones de competición de Nürburgring.
