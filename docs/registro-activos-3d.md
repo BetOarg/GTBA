@@ -327,3 +327,10 @@ No se da por confirmada ninguna combinación chasis/carrocería/línea/interno s
 - Referencia técnica de una autobomba MAN argentina (moderna; útil solo para entender la arquitectura funcional de una autobomba, no como modelo visual de 1978): https://rephip.unr.edu.ar/server/api/core/bitstreams/9c400ee1-fc66-43ec-9ebe-70e0b5d00ef2/content#page=55
 
 **Nota de verificación:** la evidencia disponible respalda el uso argentino de Rambler Cross Country como ambulancia y la existencia de camiones MAN vinculados a cuerpos de bomberos. Todavía no alcanza para fijar la unidad exacta, carrocería, insignias ni cuartel de Buenos Aires en 1978.
+
+
+## Biblioteca por familias
+
+La biblioteca organizada por familias se encuentra en `Assets/Vehicles/Library/`. Cada índice enumera los IDs existentes y conserva el estado del catálogo. Al iniciar un modelo, crear su carpeta individual con ficha técnica, referencias/licencias, fuente Blender y exportaciones separadas.
+
+Los niveles A/B/C se asignan según función (conducible, tráfico cercano, fondo/estático), no automáticamente por prioridad P0–P3. La aceptación exige verificación histórica, fuente editable, exportación e importación comprobadas y QA de rendimiento.

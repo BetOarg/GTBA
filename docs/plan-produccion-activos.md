@@ -122,3 +122,10 @@ Estado: `blockout` / `APPROXIMATED`. Es un modelo conceptual, no una réplica fi
 ## Interior de cabina — CAR-001
 
 Se añadió un GLB derivado con interior de blockout para probar cámara de conducción: asientos delanteros y traseros, tablero, volante, palanca, consola, paneles de puertas y pedales. El interior es provisional y no representa el acabado original de fábrica. Requiere referencias visuales de cabina 1978 antes de cualquier refinamiento histórico.
+
+
+## Biblioteca central de vehículos (estructura creada)
+
+La biblioteca se encuentra en `Assets/Vehicles/Library/`, con índices por familia y enlaces al catálogo maestro. Cada activo tendrá carpeta individual al comenzar su producción, identificada por el ID estable. La ficha individual registrará evidencia, cotas, vistas, derechos, fuente Blender, exportaciones y QA.
+
+Niveles A/B/C describen el detalle requerido por función jugable y no sustituyen las prioridades P0–P3. Los archivos binarios se incorporan solo después de generarse y verificarse; no se crean placeholders que puedan confundirse con entregables.

@@ -1,0 +1,28 @@
+# Pick-ups — Biblioteca GTBA
+
+**Registros actuales:** 6. Fuente de verdad: [catálogo maestro](../../catalog.csv).
+
+| ID | Modelo | Variante/configuración | Prioridad | Estado | Evidencia |
+|---|---|---|---|---|---|
+| UTL-001 | Ford F-100 | Punta_de_Diamante | P2 | `backlog` | `needs_year_confirmation` |
+| UTL-002 | Ford F-100 | La Loba | P2 | `backlog` | `needs_year_confirmation` |
+| UTL-003 | Chevrolet C-10 Brava | local_pickup | P2 | `backlog` | `needs_variant_validation` |
+| UTL-004 | Dodge D-100_D-200 | local_pickup | P3 | `backlog` | `needs_model_year_validation` |
+| UTL-008 | IKA Gladiator | pickup | P3 | `backlog` | `needs_variant_validation` |
+| UTL-010 | Peugeot 404 Pick-up T4B | local_pickup | P3 | `backlog` | `needs_year_confirmation` |
+
+## Carpeta individual
+
+Al iniciar el modelado, crear `<ID>_<modelo>_<año>/` y su ficha `README.md`. Mantener dentro `Source/`, `Exports/GLB/`, `Exports/Unreal/` y `References/` cuando existan archivos reales.
+
+## Ficha mínima obligatoria
+
+- Año y variante exactos.
+- Cotas verificadas, batalla, trochas y configuración mecánica.
+- Vistas frontal, trasera, lateral, tres cuartos e interior.
+- Fuentes fechadas y licencia/procedencia.
+- Exterior, interior, ruedas, luces, materiales y partes móviles.
+- Archivo Blender, exportaciones, escala, pivote, colisiones y LOD.
+- Estado de importación Unreal, QA histórico y rendimiento.
+
+No asumir detalles ausentes: dejarlos como pendientes. No marcar como modelado ni validado sin comprobación.
