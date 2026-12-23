@@ -1,6 +1,6 @@
 # Motocicletas y motonetas — Biblioteca GTBA
 
-**Registros actuales:** 16. Fuente de verdad: [catálogo maestro](../../catalog.csv).
+**Registros actuales:** 20. Fuente de verdad: [catálogo maestro](../../catalog.csv).
 
 Esta carpeta separa motocicletas, motonetas/scooters y vehículos motorizados de carga liviana. La presencia comercial en Argentina no demuestra por sí sola circulación en Buenos Aires: cada registro conserva esa verificación como pendiente cuando no hay evidencia local fechada.
 
@@ -29,3 +29,15 @@ Esta carpeta separa motocicletas, motonetas/scooters y vehículos motorizados de
 - Para motonetas, documentar carrocería envolvente, plataforma y posición de motor/transmisión.
 - Crear modelos 3D solo después de confirmar una variante visual concreta.
 - No incluir modelos presentados después de 1980 en el tráfico del período.
+
+
+## Ciclomotores incorporados
+
+| ID | Modelo | Variante/configuración | Estado | Evidencia |
+|---|---|---|---|---|
+| MOT-017 | Zanella 50 T | Piaggio_technology_50cc_1970s | `research` | `period_model_and_local_factory_documented` |
+| MOT-018 | Zanella 50 V1 | 49cc_two_stroke_pedals_late_1979 | `research` | `1979_press_presentation_documented` |
+| MOT-019 | Piaggio Ciao | imported_from_1979 | `research` | `local_import_history_candidate` |
+| MOT-020 | Piaggio Bravo | imported_from_1979 | `research` | `local_import_history_candidate` |
+
+El Zanella 50 T se registra como ciclomotor de los años setenta. El 50 V1 se presenta a fines de 1979. Piaggio Ciao y Bravo quedan como candidatos importados desde 1979: su disponibilidad comercial no confirma circulación porteña sin evidencia adicional.

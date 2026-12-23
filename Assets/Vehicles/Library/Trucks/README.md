@@ -1,6 +1,6 @@
 # Camiones — Biblioteca GTBA
 
-**Registros actuales:** 25. Fuente de verdad: [catálogo maestro](../../catalog.csv).
+**Registros actuales:** 27. Fuente de verdad: [catálogo maestro](../../catalog.csv).
 
 | ID | Modelo | Variante/configuración | Prioridad | Estado | Evidencia |
 |---|---|---|---|---|---|
@@ -30,6 +30,9 @@
 | TRK-023 | Chrysler Dodge D-400 / DP-400 | camión 1959–1972 | P2 | `research` | `adefa_historical_model_table` |
 | TRK-024 | Ford F-350 / F-500 | camión liviano/mediano | P2 | `research` | `period_local_production_reference` |
 | TRK-025 | Mercedes-Benz L-311 / L-312 | camión 1959–1965 | P3 | `research` | `manufacturer_history_documented` |
+
+| TRK-026 | Mercedes-Benz LA 1114 | camión todo terreno 4x4 1972–1980 | P2 | `research` | `manufacturer_and_period_model_documented` |
+| TRK-027 | Mercedes-Benz L 1518 | camión pesado 1980 | P2 | `research` | `manufacturer_history_1980` |
 
 ## Carpeta individual
 

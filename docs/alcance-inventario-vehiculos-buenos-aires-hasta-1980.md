@@ -48,3 +48,7 @@ Esta ampliación incorpora candidatos adicionales al CSV. No constituye un inven
 Se incorporan carroceras con establecimientos registrados en Capital Federal y el conurbano: CEAP, Ottaviano, Eivar, Splendid, González, Bi-Met, Bus Carrocerías, Suyai, La Buena Estrella, Limetal, Industrias Alcar y El Diseño. El registro oficial de terminales de carrocerías del DNRPA permite localizar fabricantes y distinguirlos de las terminales de chasis. No demuestra por sí solo que una variante determinada haya circulado en CABA: cada modelo queda pendiente de fotografía fechada o registro de flota.
 También se registran el Ford B-7000 carrozado por El Detalle en 1979 y el Mercedes-Benz OC 1214 introducido en 1979; no se trasladan automáticamente al escenario de 1978.
 Se agrega la pick-up Mercedes-Benz 220 D con carrocería El Detalle (1971; dos y cuatro puertas), un caso de vehículo comercial desarrollado durante las restricciones a la importación.
+
+## Ciclomotores y camiones de cierre de período
+Se añaden Zanella 50 T y Zanella 50 V1. El 50 V1 fue presentado a fines de 1979; el 50 T se documenta en folletería de los años setenta. Piaggio Ciao y Bravo se registran como candidatos de importación desde 1979 y quedan pendientes de prueba de circulación en Buenos Aires.
+Se incorporan Mercedes-Benz LA 1114 4x4 (desde 1972; con usos civiles y militares) y L 1518 (actualización del L 1517 en 1980). Su cronología debe respetarse por escena: el L 1518 solo corresponde al año 1980.
