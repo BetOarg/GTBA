@@ -44,7 +44,9 @@ Write-Host ""
 if ($Failures.Count -gt 0) {
     Write-Host "RESULTADO: PARCIAL. Una o más descargas requieren revisión."
     $Failures | Format-Table -AutoSize
-    exit 1
+    $global:LASTEXITCODE = 1
+    throw "Una o más descargas fallaron. Revisar los mensajes anteriores."
 }
 Write-Host "RESULTADO: ambas descargas terminaron sin errores. Revisar los manifiestos antes de procesar los datos."
-exit 0
+$global:LASTEXITCODE = 0
+return
