@@ -8,11 +8,11 @@
 | UTL-002 | Ford F-100 | La Loba | P2 | `backlog` | `needs_year_confirmation` |
 | UTL-003 | Chevrolet C-10 Brava | local_pickup | P2 | `backlog` | `needs_variant_validation` |
 | UTL-004 | Dodge D-100_D-200 | local_pickup | P3 | `backlog` | `needs_model_year_validation` |
-| UTL-008 | IKA Gladiator | pickup | P3 | `backlog` | `needs_variant_validation` |
+| UTL-008 | Jeep IKA Gladiator | T80 / T-1000, nafta y diésel | P2 | `research` | `needs_1978_exact_variant_and_visual_confirmation` |
 | UTL-010 | Peugeot 404 Pick-up T4B | local_pickup | P3 | `backlog` | `needs_year_confirmation` |
-| UTL-012 | IKA Jeep | CJ_4x4_1956_1978 | P3 | `backlog` | `needs_1978_unit_and_variant_evidence` |
-| UTL-013 | IKA Jeep | pickup_1956_1960 | P3 | `backlog` | `needs_1978_survival_evidence` |
-| UTL-014 | IKA Baqueano | 500_1000_1959_1961 | P3 | `backlog` | `needs_1978_survival_evidence` |
+| UTL-012 | Jeep IKA corto | JA-3UA 4x4 / JA-3UB 4x2; Petitero JA-3CB | P2 | `research` | `needs_1978_exact_variant_evidence` |
+| UTL-013 | Jeep IKA largo | JA-2PA 4x4 / JA-2PB 4x2 pickup | P3 | `backlog` | `needs_1978_exact_variant_evidence` |
+| UTL-014 | IKA Baqueano | pickup derivada de Estanciera, 1961–1963 aprox. | P3 | `backlog` | `needs_exact_production_year_and_1978_survival` |
 
 ## Carpeta individual
 

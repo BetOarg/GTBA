@@ -150,3 +150,14 @@ Los rangos marcados “aprox.” deben cerrarse con anuarios ADEFA, catálogos d
 - Se añaden CAR-057 Renault 850, CAR-058 Torino S/Flotillero sedán, CAR-059 Torino SE sedán y CAR-060 Torino ZX coupé (posterior a 1978).
 
 **Estado final de esta investigación:** cronología y arquitectura de familias documentadas a nivel inicial. No hay modelos Blender, GLB/FBX ni importaciones Unreal nuevos confirmados por esta actualización.
+
+
+## 10. Correcciones y descomposición de utilitarios
+
+**Jeep IKA:** JA-3UA (corto 4x4), JA-3UB (corto 4x2), JA-2PA (pickup larga 4x4), JA-2PB (pickup larga 4x2) y JA-3CB Petitero (corto 4x2 con mayor equipamiento). Batalla de referencia: 2.057 mm corto y 2.654 mm pickup larga. Motor Continental 4L-151 de 2.480 cm³ y caja de tres marchas en unidad de prueba; no modelar motores Ford adaptados como fábrica. Fuentes: [Autocosmos](https://noticias.autocosmos.com.ar/2024/08/15/autos-clasicos-de-argentina-ika-jeep), [Test del Ayer](https://testdelayer.com.ar/pruebas/ika-jeep.htm).
+
+**Estanciera:** Rural, Furgón Utilitario y Baqueano son carrocerías distintas. El furgón pertenece a la familia Estanciera. Producción hasta 1970; motor Continental y variantes Tornado desde 1965. Fuentes: [Archivo de autos](https://archivodeautos.blogspot.com/2014/10/los-utilitarios-de-ika-renault.html), [Test del Ayer](https://www.testdelayer.com.ar/ikaestanciera.htm), [Revista Biogenesis](https://www.biogenesis.com.ar/uploads/molino/pdf/revista-16.pdf).
+
+**Gladiator:** producción 1963–marzo 1978. Primera serie, T80 y T-1000 requieren frentes y carrocerías diferenciados. T-1000 asociada al Tornado 233 3.818 cm³; existió versión diésel Perkins 4-203. Los datos mecánicos intermedios T80 presentan discrepancias; no cerrar sin manual. Fuente: [Clarín](https://www.clarin.com/autos/jeep-gladiator-legendaria-innovadora-pickup-argentina-cumpliria-60-anos_0_ykOsAMfM3D.html).
+
+**Evidencia:** suficiente para separar familias y crear dossiers; insuficiente para presencia local, frecuencia o cotas completas de una unidad 1978.

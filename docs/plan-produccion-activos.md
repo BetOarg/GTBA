@@ -184,3 +184,8 @@ Se incorporó `docs/investigacion-vehiculos-ika.md` como matriz técnica y visua
 El catálogo conserva el Torino Grand Routier 1978–1981 y el ZX 1979–1981 como generaciones de la etapa Renault; el ZX queda explícitamente excluido del parque 1978. La matriz separa variantes de carrocería, mecánica, cronología y uso; antes del modelado se deben cerrar las cotas y las vistas de una unidad patrón.
 
 **Fuentes verificadas para esta revisión:** Autohistoria (cronología de IKA), Autocosmos (gama y mecánicas Torino), AUTOWEB (cronología de versiones), Archivo de autos (gama inicial Torino), TargaSport (generaciones Rambler), Autoweb (Gladiator), UNC (Renault Gordini) y ADEFA (anuarios de producción). Enlaces y límites de uso están en la matriz.
+
+
+## IKA — descomposición de utilitarios
+
+Se preparan dossiers independientes para UTL-007 Estanciera, UTL-008 Gladiator, UTL-012 Jeep IKA corto, UTL-013 Jeep IKA largo, UTL-014 Baqueano y UTL-015 Estanciera Utilitario. Corrección: el Furgón Utilitario pertenece a Estanciera, no a Jeep. JA-3UA/UB/CB y JA-2PA/PB se separan por chasis y tracción. Gladiator primera serie, T80 y T-1000 se tratan como generaciones visuales diferentes. La documentación basta para separar familias, pero no para cerrar presencia, frecuencia, cotas completas ni unidad patrón de CABA 1978. No se generaron modelos 3D en esta actualización.

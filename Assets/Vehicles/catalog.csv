@@ -80,8 +80,8 @@ UTL-003,pickup,Chevrolet C-10 Brava,local_pickup,contemporary_or_veteran,utility
 UTL-004,pickup,Dodge D-100_D-200,local_pickup,needs_exact_year_validation,utility_and_traffic,P3,backlog,needs_model_year_validation,Separate models
 UTL-005,utility,IME Rastrojero Diesel,pickup,contemporary_or_veteran,utility_and_traffic,P2,backlog,needs_variant_validation,Separate from van
 UTL-006,utility,IME Rastrojero Diesel,van,contemporary_or_veteran,utility_and_traffic,P2,backlog,needs_variant_validation,Separate body
-UTL-007,utility,IKA Estanciera,rural_or_van,contemporary_or_veteran,utility_and_traffic,P3,backlog,needs_variant_validation,Confirm exact body
-UTL-008,pickup,IKA Gladiator,pickup,contemporary_or_veteran,utility_and_traffic,P3,backlog,needs_variant_validation,Confirm exact year
+UTL-007,utility,IKA Estanciera,rural_passenger_or_panel_utilitario_1957_1970,veteran_survivor,utility_and_static,P2,research,needs_1978_survival_and_body_evidence,Separar rural de pasajeros y furgón Utilitario; ambas carrocerías discontinuadas antes de 1978.
+UTL-008,pickup,Jeep IKA Gladiator,T80_1967_1971_or_T1000_1970_1978,contemporary_or_veteran,utility_and_traffic,P2,research,needs_1978_exact_variant_and_visual_confirmation,Separar primera serie T80 y T1000; producción terminó marzo de 1978; motores nafta/Perkins según versión.
 UTL-009,utility,Citroen 3CV AK,AK400_cargo_van,period_variant_pending,utility_and_traffic,P2,backlog,needs_exact_local_name,Do not label as IES Carga in 1978
 UTL-010,pickup,Peugeot 404 Pick-up T4B,local_pickup,needs_1978_evidence,utility_and_traffic,P3,backlog,needs_year_confirmation,Validate local configuration
 UTL-011,utility,IES Carga,post_1983_model,not_valid_for_1978,excluded_from_1978_scope,PX,excluded,confirmed_later_than_period,Retain record to prevent accidental inclusion
@@ -108,10 +108,10 @@ CAR-053,car,IKA Torino,L_sedan_1966_1970,veteran_survivor,rare_traffic_and_stati
 CAR-054,car,IKA-Renault Torino,Grand_Routier_sedan_1978_1981,contemporary_or_post_1978,traffic_and_static,P3,backlog,needs_year_specific_visual_validation,Versión sedán de la etapa final; cronología 1978–1981. Emblema Renault y cambios de trompa corresponden al ciclo 1979 en adelante.
 CAR-055,car,IKA Renault Gordini,TC_competition_1966,veteran_competition,track_or_static_display,PX,backlog,needs_racing_reference_validation,Competition-only historic variant; not ordinary 1978 traffic.
 CAR-056,car,IKA Torino,380W_Nurburgring_competition_1969,veteran_competition,track_or_static_display,PX,backlog,needs_racing_reference_validation,Competition specification distinct from street 380 W CAR-040; no race modifications on road asset.
-UTL-012,pickup,IKA Jeep,CJ_4x4_1956_1978,contemporary_or_veteran,utility_and_service,P3,backlog,needs_1978_unit_and_variant_evidence,Argentine Jeep family; identify exact short-wheelbase body and year.
-UTL-013,pickup,IKA Jeep,pickup_1956_1960,veteran_survivor,utility_and_static,P3,backlog,needs_1978_survival_evidence,Early Jeep pickup body; distinct from Baqueano and Gladiator.
-UTL-014,pickup,IKA Baqueano,500_1000_1959_1961,veteran_survivor,utility_and_static,P3,backlog,needs_1978_survival_evidence,Light pickup derived from Jeep family; preserve 500/1000 variants pending validation.
-UTL-015,utility,IKA Jeep,Furgon_Utilitario_1959_1960s,veteran_survivor,utility_and_static,P3,backlog,needs_1978_survival_evidence,Closed utility body; separate from pickup and Estanciera.
+UTL-012,pickup,Jeep IKA,short_wheelbase_JA-3UA_4x4_or_JA-3UB_4x2_1956_1978,contemporary_or_veteran,utility_and_service,P2,research,needs_1978_exact_variant_evidence,Chasis corto CJ-5 local; 4x4 JA-3UA o 4x2 JA-3UB; Petitero JA-3CB se documenta aparte en ficha.
+UTL-013,pickup,Jeep IKA,long_wheelbase_JA-2PA_4x4_or_JA-2PB_4x2_1956_1978,contemporary_or_veteran,utility_and_service,P3,backlog,needs_1978_exact_variant_evidence,Pickup de chasis largo; JA-2PA doble tracción y JA-2PB simple; no confundir con Baqueano ni Gladiator.
+UTL-014,pickup,IKA Baqueano,Estanciera_derived_pickup_1961_1963,veteran_survivor,utility_and_static,P3,backlog,needs_exact_production_year_and_1978_survival,Pickup derivada de Estanciera, reemplazada por Gladiator; intervalo aproximado sujeto a cotejo.
+UTL-015,utility,IKA Estanciera,Utilitario_panel_van_1957_1970,veteran_survivor,utility_and_static,P3,backlog,needs_1978_survival_and_body_evidence,Corrección: el Furgón Utilitario pertenece a Estanciera; no es carrocería Jeep independiente.
 TRK-018,truck,IKA Carguero,one_ton_truck_1960s,veteran_survivor,truck_and_static,P3,backlog,needs_1978_unit_evidence,IKA light truck; confirm exact chassis/body and production years plus 1978 survival.
 CAR-057,car,Renault 850,sedan_1967_1970,veteran_survivor,rare_traffic_and_static,P3,backlog,needs_1978_survival_evidence,Variante local del Dauphine con denominación 850; mantenerla separada de Dauphine y Gordini.
 CAR-058,car,IKA Torino,S_Flotillero_sedan_1970_1974,veteran_survivor,rare_traffic_and_static,P3,backlog,needs_1978_survival_evidence,Versión sedán 3.0; denominación S hasta 1973 y Flotillero desde 1974 según cronología secundaria.
