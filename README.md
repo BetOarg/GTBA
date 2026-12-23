@@ -1,12 +1,12 @@
-# GTBA — Buenos Aires 1978
+# GTBA — Buenos Aires 
 
-**GTBA** es un videojuego de conducción arcade y mundo abierto ambientado en la Ciudad de Buenos Aires de 1978.
+**GTBA** es un videojuego de conducción arcade y mundo abierto ambientado en la Ciudad de Buenos Aires decada 197o.
 
 El proyecto busca reconstruir una ciudad históricamente documentada y jugable, con vehículos de época, tráfico, exploración, carreras y misiones. El mundo tendrá ambientaciones de día y de noche, manteniendo la continuidad geográfica entre barrios.
 
 ## Dirección del proyecto
 
-- **Escenario:** Buenos Aires, Argentina, alrededor de 1978.
+- **Escenario:** Buenos Aires, Argentina, alrededor de 1970.
 - **Eje geográfico:** desde San Telmo hacia el norte, conectando el centro con el corredor de Avenida del Libertador hasta Núñez.
 - **Zonas destacadas:** San Telmo, Microcentro, Retiro, Recoleta, Palermo, Bosques de Palermo, lagos, Rosedal, Costanera Norte, Belgrano y Núñez.
 - **Motor previsto:** Unreal Engine 5.
