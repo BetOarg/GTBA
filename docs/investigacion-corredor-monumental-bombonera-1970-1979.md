@@ -332,3 +332,28 @@ Los campos de coordenadas y precisión deben permanecer vacíos hasta disponer d
 - Identificar fuentes abiertas y licenciables para puntos homólogos en Belgrano/Núñez, Recoleta y La Boca.
 - Comparar imágenes aéreas CC BY 2.5 AR de 1978 con capas contemporáneas únicamente como ayuda de localización, manteniendo las diferencias temporales.
 - Publicar un primer GeoPackage solo después de validar CRS, cobertura, licencias y puntos de control; no generar todavía la red de carriles.
+
+
+## 12. Verificación de fechas en el inventario individual del Archivo IIAC
+
+La consulta del inventario público de la subserie de transporte del Fondo Daniel Merle permitió precisar fechas de algunas pistas que antes estaban registradas solo por título:
+
+| Código IIAC | Título de catálogo | Fecha publicada | Uso en GTBA |
+|---|---|---|---|
+| AR IIAC 11-01-01-06-01-0002 | Transporte constitución | 19-07-1977 | Pista de 1977; inspeccionar contenido y localización antes de atribuirla a una calle o línea concreta |
+| AR IIAC 11-01-01-06-01-0003 | Transporte colectivo | 15-07-1977 | Potencial referencia de vehículos y transporte contemporáneo; contenido exacto pendiente de inspección |
+| AR IIAC 11-01-01-06-01-0001 | Retiro, Constitución | 02-07-1980 | Posterior al año objetivo; usar solo como comparación de continuidad si se prueba que el elemento no cambió |
+| AR IIAC 11-01-01-06-02-0007 | Descartes. Costanera Sur y Norte | 1980 | Posterior al año objetivo; no usar como prueba directa de la costa de 1978 |
+| AR IIAC 11-01-01-06-02-0008 | Palermo/San Telmo | 10-1980 | Posterior al año objetivo; no usar como prueba directa de la escena 1978 |
+| AR IIAC 11-01-01-06-01-0007 | Imágenes aéreas del puerto desde la vuelta de Rocha | Fecha no visible en el resultado consultado | Pista prioritaria para localizar originales; no atribuir año ni escala hasta abrir ficha completa |
+
+La subserie de transporte está descrita como 1977–2004. Ese intervalo general no debe confundirse con la fecha de cada unidad documental. El inventario individual identifica explícitamente varias piezas de 1980, por lo que se excluyen como evidencia directa de 1978. La ficha de la subserie indica que el fondo conserva imágenes digitales, pero los originales son de Daniel Merle y los derechos de uso deben tramitarse con el Archivo IIAC: archivoiiac@untref.edu.ar.
+
+**Decisión:** priorizar las dos unidades de julio de 1977 para inspección, por cercanía temporal al escenario; solicitar fecha y ficha completa de las imágenes aéreas de Vuelta de Rocha; mantener las unidades de 1980 como comparación temporal secundaria, nunca como sustituto de evidencia 1978.
+
+Fuentes de catálogo:
+- [IIAC — Subserie Fotografías relacionadas al transporte](https://archivoiiac.untref.edu.ar/fotografias-relacionadas-al-transporte).
+- [IIAC — inventario de la serie Daniel Merle, resultados con fechas y códigos](https://archivoiiac.untref.edu.ar/informationobject/browse?collection=10432857&mediatypes=137&onlyMedia=1&page=4&sort=lastUpdated&sortDir=asc&topLod=0&view=table).
+- [IIAC — resultados de inventario, ficha Transporte colectivo y otras unidades](https://archivoiiac.untref.edu.ar/informationobject/browse?genres=10433060&media=print&onlyMedia=1&page=2&sort=relevance&sortDir=asc&topLod=0&view=table).
+
+La inspección de imágenes y el permiso de reproducción siguen pendientes. El catálogo por sí solo no permite describir modelos de colectivos, calles, encuadres ni detalles visibles.
