@@ -30,26 +30,27 @@ Los estados iniciales son **PENDIENTE**. No hay funcionalidades de juego impleme
 
 **Aceptación:** datos reales con procedencia/licencia registrada, CRS verificado, geometrías revisadas, origen medido y exportación reproducible. Los scripts incorporados no equivalen a una ejecución ni a validación histórica.
 
-## Fase 2 — Validación de motor y vertical slice de conducción
-- [x] Documentar los requisitos oficiales de hardware y la prueba local de compatibilidad.
-- [ ] Ejecutar diagnóstico de CPU, RAM, GPU, VRAM, disco y versiones instaladas.
-- [ ] Abrir un proyecto vacío en la versión de Unreal instalada, si existe.
-- [ ] Medir una escena mínima y compilar una build Windows de prueba.
-- [ ] Si Unreal no es viable, comparar Godot con el mismo prototipo mínimo antes de cambiar de motor.
-- [ ] Aprobar motor y versión con evidencia de ejecución local.
-- [ ] Crear proyecto de juego real.
-- [ ] Implementar vehículo original y controles arcade.
-- [ ] Comparar Chaos Vehicles y KinetiForge si Unreal queda aprobado.
-- [ ] Añadir cámara, colisiones y recorrido de prueba.
-- [ ] Integrar un sector urbano pequeño.
-- [ ] Añadir estados día y noche.
-- [ ] Modelar y validar el primer vehículo jugable con ficha histórica.
-- [x] Inventariar permanentemente modelos y variantes en Assets/Vehicles/catalog.csv.
-- [x] Definir estados de producción, evidencia y criterios de aceptación.
-- [x] Añadir validación automática del catálogo al CI.
-- [ ] Incorporar primer vehículo de tráfico y primer colectivo con carrocería documentada.
+## Fase 2 — Unreal Engine 5 y vertical slice de conducción
+- [x] Elegir Unreal Engine 5 como motor del proyecto.
+- [x] Definir la arquitectura inicial del vertical slice.
+- [x] Especificar el pipeline Blender → Unreal para vehículos.
+- [x] Diseñar la red de carriles, estados de IA, semáforos y paradas.
+- [x] Definir estructura lógica de carpetas y convenciones de nombres.
+- [x] Documentar requisitos de hardware y prueba local de compatibilidad.
+- [ ] Confirmar versión instalada de Unreal y toolchain cuando se tenga acceso al PC.
+- [ ] Crear proyecto Unreal C++ real y compilar una build vacía Windows.
+- [ ] Implementar vehículo jugador y controles arcade con Chaos Vehicles.
+- [ ] Añadir cámara, colisiones, audio y luces.
+- [ ] Construir el mapa piloto Palermo/Libertador.
+- [ ] Modelar e integrar Ford Falcon del jugador.
+- [ ] Implementar tráfico cercano y semáforos.
+- [ ] Incorporar taxi Peugeot 504, Fiat 128 y Chevrolet Chevy.
+- [ ] Integrar LO 1114 con carrocería documentada y parada.
+- [ ] Añadir peatones básicos.
+- [ ] Añadir perfiles día y noche.
+- [ ] Medir rendimiento, memoria y estabilidad en el equipo objetivo.
 
-**Aceptación:** build Windows ejecutable y prueba de conducción documentada. El primer corte visual debe incluir tránsito reconocible de 1978, no solo un auto aislado.
+**Aceptación:** proyecto Unreal real, build Windows reproducible, Falcon conducible, tráfico mínimo funcional y métricas de prueba registradas. No marcar por documentación solamente.
 
 ## Fase 3 — Corredor urbano
 - [ ] Extender hacia Recoleta y Palermo.
@@ -61,8 +62,8 @@ Los estados iniciales son **PENDIENTE**. No hay funcionalidades de juego impleme
 **Aceptación:** recorrido continuo entre sectores implementados, con rendimiento medido.
 
 ## Fase 4 — Mundo vivo
-- [ ] Simular flujos de tráfico offline con SUMO.
-- [ ] Implementar tráfico NPC dentro del motor aprobado.
+- [ ] Simular flujos de tráfico offline con SUMO si aporta valor al pipeline.
+- [ ] Ampliar tráfico NPC dentro de Unreal.
 - [ ] Implementar peatones y navegación peatonal.
 - [ ] Semáforos y reglas de circulación.
 - [ ] Colectivos con rutas, paradas, puertas y ascenso/descenso.
@@ -72,6 +73,12 @@ Los estados iniciales son **PENDIENTE**. No hay funcionalidades de juego impleme
 - [ ] Audio ambiental de época.
 
 **Especificación de vehículos y tráfico:** [Vehículos y tránsito — Buenos Aires, 1978](vehiculos-y-transito-1978.md).
+
+**Plan de Unreal:** [Implementación del vertical slice](unreal/plan-implementacion-vertical-slice.md).
+
+**Pipeline de modelos:** [Blender → Unreal](unreal/pipeline-blender-vehiculos.md).
+
+**Arquitectura de tráfico:** [Red de carriles y tráfico IA](unreal/arquitectura-trafico.md).
 
 **Producción de modelos 3D:** [Registro de activos 3D](registro-activos-3d.md).
 
