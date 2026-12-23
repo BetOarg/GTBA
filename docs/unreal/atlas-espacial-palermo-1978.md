@@ -29,7 +29,7 @@ El corredor maestro es continuo y se organiza de sur a norte:
 6. Parque 3 de Febrero: Bosques, lagos, Rosedal, Planetario y Monumento a los Españoles.
 7. Hipódromo y borde norte de Palermo.
 8. Costanera Norte, Aeroparque y Ciudad Universitaria.
-9. Belgrano y Núñez como extensión norte.
+9. Belgrano / Bajo Belgrano y Núñez como extensión norte; el Monumental está administrativamente en Belgrano, junto al límite con Núñez.
 
 La conexión entre estos sectores se conserva en el mapa maestro aunque cada etapa jugable se construya por bloques.
 
@@ -187,4 +187,9 @@ El corredor de GTBA se extiende hacia el sur hasta **La Boca**. El recorrido ter
 
 ## Extremos del mapa jugable
 
-La extensión total del escenario queda fijada entre el **Estadio Monumental de River Plate (Núñez)** y **La Bombonera de Boca Juniors (La Boca)**. Caminito y Vuelta de Rocha son hitos obligatorios del extremo sur. El atlas de Palermo es una sección del corredor, no el límite del mundo. La conexión entre ambos extremos debe conservar continuidad urbana a través de Belgrano, Palermo, Recoleta, Retiro, Centro y San Telmo. No se define todavía una ruta única ni se fijan calles/sentidos históricos sin evidencia.
+La extensión total del escenario queda fijada entre el **Estadio Monumental de River Plate (Belgrano / Bajo Belgrano, límite con Núñez)** y **La Bombonera de Boca Juniors (La Boca)**. Caminito y Vuelta de Rocha son hitos obligatorios del extremo sur. El atlas de Palermo es una sección del corredor, no el límite del mundo. La conexión entre ambos extremos debe conservar continuidad urbana a través de Belgrano, Palermo, Recoleta, Retiro, Centro y San Telmo. No se define todavía una ruta única ni se fijan calles/sentidos históricos sin evidencia.
+
+
+### Precisión administrativa del extremo norte
+
+El nombre coloquial «Monumental de Núñez» no debe confundirse con el barrio administrativo: el sitio oficial de Turismo de Buenos Aires indica que el estadio se ubica entre Belgrano y Núñez y que técnicamente está en Belgrano. El sector de referencia se denomina Belgrano / Bajo Belgrano, límite con Núñez.
