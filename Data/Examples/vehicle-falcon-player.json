@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.0",
+  "asset_id": "CAR-001",
+  "identity": {
+    "manufacturer": "Ford",
+    "model": "Falcon",
+    "variant": "Sedán; serie y configuración argentina exacta pendientes de verificación",
+    "market": "Argentina",
+    "year_from": null,
+    "year_to": null,
+    "year_status": "partial",
+    "notes": "Vehículo candidato del jugador. No fijar detalles de carrocería, motor o dimensiones sin referencias fechadas."
+  },
+  "dimensions_m": null,
+  "simulation": {
+    "tier": "player",
+    "physics": "chaos_vehicle",
+    "collision_profile": "simple"
+  },
+  "handling": {
+    "tuning_basis": "artistic_tuning",
+    "tuning_status": "draft",
+    "notes": "Sin parámetros numéricos todavía. Calibrar en Unreal cuando se confirme versión, malla, ruedas y centro de masa."
+  },
+  "evidence": {
+    "status": "partial",
+    "references": [],
+    "review_notes": "La presencia de la familia Falcon está respaldada en el período amplio; falta cerrar la variante exacta de 1978 para el modelo del jugador."
+  }
+}
