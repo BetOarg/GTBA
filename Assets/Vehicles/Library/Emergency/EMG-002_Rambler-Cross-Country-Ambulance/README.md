@@ -39,3 +39,12 @@ La ficha publicada para Rambler Classic Cross Country 660 1967 informa motor Tor
 - [Test del Ayer — Cross Country 660, prueba de 1964](https://www.testdelayer.com.ar/pruebas/ika-rambler/ika-rambler-classic-cross-country.htm)
 
 Las fuentes y sus imágenes no se redistribuyen sin verificar sus licencias.
+
+
+## Unidad documentada fuera de CABA: Santa Teresita
+
+El libro *Huellas y vivencias: 70 años de Santa Teresita* (2016), en el testimonio “La primera ambulancia” de Juan Franco Zaiacometti, relata que antes de 1978 una asociación de comerciantes compró una camioneta Rambler Cross Country para utilizarla como ambulancia comunitaria. Describe su guarda y la organización de los traslados.
+
+Esta referencia confirma una conversión real de la familia Cross Country antes de 1978, pero corresponde a Santa Teresita, Partido de La Costa. No prueba que esa unidad fuera porteña ni permite copiar su adaptación o librea a una ambulancia de CABA. Se conserva como referencia de uso y conversión, no como vehículo confirmado para el tráfico de Buenos Aires.
+
+- [*Huellas y vivencias*, Biblioteca Popular Alfonsina Storni, 2016, p. 84](https://www.avataresletras.com/marta-mutti/huellas-vivencias.pdf#page=81).

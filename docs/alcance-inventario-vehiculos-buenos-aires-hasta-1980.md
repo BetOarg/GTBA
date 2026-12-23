@@ -93,3 +93,32 @@ Fuentes:
 - [DaimlerChrysler Argentina: cronología de fabricación L 608 D y L 1517](https://www.daimlerchrysler.com.ar/argentina.html).
 - [Camión Argentino: Ford F-600 1968–1974, ficha técnica](https://camionargentino.blogspot.com/2012/07/ford-f-600-1968-1974.html).
 - [V8: Ford F-600, generaciones argentinas 1959–1990](https://v8.com.ar/notas/camiones-ford-f600-v8/).
+
+
+## Vehículos de emergencia y municipales: nuevas evidencias
+
+### Patrulleros Ford Falcon
+
+Un registro audiovisual de DiFilm fechado en 1970 muestra e identifica un patrullero Ford Falcon de la comisaría 24ª de la Policía Federal Argentina en calles porteñas. Confirma el uso policial del Falcon en Buenos Aires durante el período, pero no define la versión, librea ni equipamiento de un patrullero de 1978. Para el juego, el Falcon policial permanece como candidato de servicio; su configuración 1978 requiere imágenes fechadas adicionales.
+
+Fuente: [DiFilm — Operativo policial en calles porteñas y Gran Buenos Aires, 1970](https://www.youtube.com/watch?v=Bvb6tJAQSgY).
+
+### Autobomba MAN 16.168 de la Policía Federal
+
+BOS-Fahrzeuge identifica una MAN 16.168 como autobomba/tanque de Bomberos PFA en Buenos Aires, fabricada y puesta en servicio en 1972, con baja registrada entre 2011 y 2021. El período de servicio incluye 1978. El fabricante de la carrocería no está identificado; no atribuirla a Metz, Ziegler o Bachert sin evidencia adicional. La MAN-Metz 1957 de Bomberos Voluntarios de Mercedes es otra unidad, de otra localidad y no debe mezclarse con esta.
+
+Fuente: [BOS-Fahrzeuge — MAN 16.168, Bomberos PFA](https://bos-fahrzeuge.info/einsatzfahrzeuge/46884/Buenos_Aires_-_Bomberos_PFA_-_TLF_-_2013_aD/photo/46886).
+
+### Ambulancia Rambler Cross Country
+
+El libro *Huellas y vivencias: 70 años de Santa Teresita* (2016), p. 84, documenta que antes de 1978 una asociación de comerciantes de Santa Teresita adquirió una Rambler Cross Country para ambulancia comunitaria. Es evidencia de una conversión real fuera de CABA; no confirma presencia en Buenos Aires capital ni la librea de un servicio porteño.
+
+Fuente: [Biblioteca Popular Alfonsina Storni — *Huellas y vivencias*, p. 84](https://www.avataresletras.com/marta-mutti/huellas-vivencias.pdf#page=81).
+
+### Flota municipal de máquinas viales
+
+El Decreto municipal 4549/1978, publicado el 28 de julio de 1978, confirma que la Municipalidad de Buenos Aires disponía de máquinas viales de distintas marcas y modelos y que evaluaba una renovación parcial. La norma crea una comisión técnica para seleccionar tipos y marcas, pero no detalla las unidades finalmente elegidas. Sirve para justificar maquinaria y vehículos municipales en el ecosistema de la ciudad, no para asignar modelos, colores ni insignias sin fuentes adicionales.
+
+Fuente: [Boletín Oficial de la Ciudad — Decreto 4549/1978](https://boletinoficial.buenosaires.gob.ar/normativaba/norma/59601).
+
+**Criterio de inclusión:** los patrulleros y la MAN PFA cuentan con evidencia porteña, pero con diferente precisión temporal. La Rambler ambulancia está documentada en otra localidad y queda fuera de la selección porteña hasta encontrar una unidad local. La norma municipal acredita una flota, no modelos concretos. No redistribuir fotos o video de archivo sin autorización de sus titulares.
