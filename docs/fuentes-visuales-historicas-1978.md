@@ -62,3 +62,26 @@ El script está preparado, pero la descarga desde el entorno de esta sesión no 
 3. No inventar geometría georreferenciada a partir de fotografías oblicuas o recortes.
 4. Palermo seguirá como piloto de blockout con datos espaciales contemporáneos y verificación histórica independiente.
 5. Cada asset derivado deberá registrar fuente, fecha, licencia, atribución, modificaciones y estado histórico: VERIFICADO / APROXIMADO / ARTÍSTICO / PENDIENTE.
+
+
+## Nuevas referencias documentales: 1970 y 1978
+
+### Cartografía censal de 1970
+
+Se localizó un documento técnico que identifica explícitamente los planos cartográficos utilizados por INDEC para el Censo Nacional de Población y Vivienda de 1970: planos de los 21 distritos escolares de Capital Federal, subdivisiones en fracciones y numeración censal de manzanas. También menciona un plano de Capital Federal a escala 1:10.000 con población por manzana del Censo 1960 y el plano de barrios aprobado en 1968.
+
+Fuente documental: https://iadb-ezshare-prod.s3.amazonaws.com/IDBDocsPublic/EZIDB0000556-1285524479-22442?AWSAccessKeyId=AKIA2UJKEGX4V4T7GFYG&Expires=1797842819&Signature=%2BiqzfQMHM5hXLGNujh2eg4vvXd4%3D&response-cache-control=No-cache&response-content-disposition=attachment%3B+filename%3DInforme+Final+-+Banco+de+Datos+de+Vivienda+-+Desarrollo+Urbano_belgrano-Parque+A.brown+-+AR0092-AR0106+-+Argentina.pdf&response-content-type=application%2Fpdf
+
+**Valor para GTBA:** puede aportar una estructura histórica de manzanas, subdivisiones y nomenclatura censal próxima a 1978. La fuente consultada es un informe que describe esos planos, no los planos originales listos para GIS. Hay que localizar los originales, identificar su custodio, escala, cobertura y derechos antes de digitalizarlos.
+
+### Filmación DiFilm — Avenida 9 de Julio y Libertador, 1978
+
+Se localizó otra filmación fechada en 1978: [Obras terminadas del proyecto de la Avenida 9 de Julio](https://www.youtube.com/watch?v=bGquqOo84sM), código B-05045, duración 2:59. La ficha describe obras y demoliciones en el corredor de 9 de Julio, tránsito por Carlos Pellegrini y vistas de Avenida del Libertador al 500.
+
+**Valor para GTBA:** referencia para el aspecto de las avenidas, pavimentos, carteles, edificios, densidad de tránsito y flota de fines de los setenta en el centro/Retiro. No sustituye una fotografía aérea ni debe extraerse/reutilizarse dentro del juego sin permiso de DiFilm.
+
+La filmación general de Buenos Aires 1978 (código C-00243) sigue siendo la referencia visual más directa para Bosques de Palermo, Planetario, Avenida del Libertador, River y Costanera. Ambas fichas identifican el archivo DiFilm y un contacto de licenciamiento; se mantienen como referencias de consulta, no como archivos descargables libres.
+
+### Discrepancia sobre el mapa oficial municipal
+
+Las fuentes institucionales consultadas describen el Mapa Oficial 2009 como actualización de una publicación de 1970; otra documentación de Planeamiento señala que el mapa digital oficial de 2008 reemplazó la versión en papel cuya última actualización manual databa de 1980. No deben tratarse estas fechas como equivalentes: pueden referirse a edición de la publicación, fecha de base y última actualización manual. Se mantiene **PENDIENTE** localizar la edición impresa/digital exacta y sus metadatos.
