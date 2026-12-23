@@ -203,3 +203,39 @@ Esta sección registra hechos comprobados en fuentes de fábrica o fuentes hist�
 - Ficha añadida: CAR-072. El rango anterior 1963–1966 del catálogo queda señalado como no respaldado; mantener la cronología anual abierta hasta revisar fuente primaria.
 
 **Límite común:** los hallazgos prueban fabricación/ensamblaje en Argentina, no presencia ni frecuencia en CABA en 1978. No se obtuvieron derechos de reproducción de imágenes. Ninguno de estos vehículos tiene modelo 3D final confirmado.
+
+
+
+## Cotejo documental: microautos Isard, Heinkel, NSU y Bambi (23-12-2026)
+
+### Isard / Hans Glas
+- Isard Argentina inició producción en 1959 con T-300; T-400 (293/392 cm³, 15/20 CV según Autocosmos) y Royal T-700 (688 cm³, 30 CV) ampliaron la gama.
+- T-700 Kombi rural aparece como variante desde 1961 en Autohistoria; la K-700 es pickup distinta, documentada por Autocosmos entre 1962 y 1964. Se separa como UTL-033 y UTL-024 respectivamente.
+- Isard 1204 se agregó en 1964 con motor 1.189 cm³ y 53 CV; 550 unidades informadas.
+- Producción agregada publicada: T-300/T-400 2.864 unidades; T-700 aproximadamente 12.000; 1204 550. No asignar el total T-700 a sedán, rural y pickup sin desagregación.
+- Fuentes: https://especiales.autocosmos.com.ar/autos-clasicos-argentina/noticias/2025/05/08/autos-clasicos-de-argentina-isard ; https://autohistoria.com.ar/marcas-de-autos/isard/
+- Dossiers: CAR-067 a CAR-070; UTL-033. Las fechas de cese de cada variante necesitan fuente primaria.
+
+### Heinkel Kabine 154 / Los Cedros
+- Los Cedros comercializó unidades armadas desde febrero de 1958; en 1959 se aprobaron planes de producción local. El montaje se realizaba en General Pacheco.
+- Heinkel Kabine 154: monocilíndrico 198 cm³, cuatro tiempos, 10 hp; tracción trasera por cadena, caja de cuatro marchas, puerta frontal de acceso, carrocería autoportante.
+- Autohistoria informa 2.962 unidades totales hasta 1962 y 50 % de integración nacional. No usar el plan inicial de producción (550 + 1.100) como producción efectiva.
+- Fuente: https://autohistoria.com.ar/marcas-de-autos/heinkel/
+- Ficha nueva: CAR-106. Presencia en CABA en 1978 no verificada.
+
+### Autoar NSU Prinz
+- Autoar obtuvo licencia NSU en 1959; fabricación iniciada en julio de 1960. El modelo argentino se diferenciaba por emblema Autoar frontal y paragolpes reforzado de una pieza.
+- Prinz y Prinz 30: motor trasero transversal bicilíndrico 583 cm³; 24 hp / 34 hp respectivamente según compresión. La caja de cuatro marchas solo era totalmente sincronizada en Prinz 30.
+- Autohistoria dice cese en 1962 con 2.432 unidades; Clarín dice 1963 con el mismo total. Se conserva discrepancia 1962/1963 en el catálogo.
+- Fuentes: https://autohistoria.com.ar/marcas-de-autos/nsu-prinz/ ; https://www.clarin.com/autos/historias-autos-raros-fabricaron-hace-60-anos-argentina_0_yKj1SZLPM.html
+- Dossier CAR-075. Presencia en CABA en 1978 no verificada.
+
+### Bambi / Fábrica de Automotores Utilitarios
+- Producción iniciada el 12-05-1960 en Ciudadela; versión local del Fuldamobil S-7.
+- Cupé: motor Sachs 200 de 192 cm³, dos tiempos, 10,2 hp, motor/transmisión traseros; carrocería de fibra/resina sobre bastidor tubular; 3.200 × 1.400 × 1.300 mm según Autohistoria.
+- Pick-up Sporty, presentada en julio de 1963, tenía cabina abierta de dos plazas, caja trasera y carga útil de 300 kg.
+- Autohistoria estima 480 cupés y 20 Sporty hasta 1963. Se corrigen las descripciones de CAR-078 y UTL-028 para reflejar cantidades separadas, sin afirmar certeza de fuente primaria.
+- Fuente: https://autohistoria.com.ar/marcas-de-autos/bambi/
+- Dossiers: CAR-078 y UTL-028.
+
+**Límite de uso GTBA:** ninguno de estos modelos se considera circulación habitual de Buenos Aires en 1978. Se conservan como supervivientes potenciales de baja frecuencia, pendientes de evidencia porteña fechada. La documentación no incluye geometría 3D ni derechos de redistribución de fotografías.

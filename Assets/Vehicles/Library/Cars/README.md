@@ -1,6 +1,6 @@
 # Automóviles — Biblioteca GTBA
 
-**Registros actuales:** 105. Fuente de verdad: [catálogo maestro](../../catalog.csv).
+**Registros actuales:** 106. Fuente de verdad: [catálogo maestro](../../catalog.csv).
 
 | ID | Modelo | Variante/configuración | Prioridad | Estado | Evidencia |
 |---|---|---|---|---|---|
@@ -178,3 +178,17 @@ Fuentes iniciales: [Autohistoria — IKA](https://autohistoria.com.ar/marcas-de-
 - [Matriz histórica y guía de referencias IKA / IKA-Renault](../../../../docs/investigacion-vehiculos-ika.md)
 
 La matriz separa generaciones, carrocerías y variantes mecánicas; no implica que todos los vehículos estuvieran en circulación habitual en Buenos Aires en 1978. Las variantes de competición y posteriores a 1978 quedan fuera del tráfico ordinario del escenario.
+
+## Microautos y fabricantes de baja escala — dossiers
+
+- [CAR-067 — Isard T-300](CAR-067_Isard-T-300-1959-1965/README.md)
+- [CAR-068 — Isard T-400](CAR-068_Isard-T-400-1960-1965/README.md)
+- [CAR-069 — Isard Royal T-700](CAR-069_Isard-Royal-T-700-1960-1965/README.md)
+- [CAR-070 — Isard 1204](CAR-070_Isard-1204-1964-1965/README.md)
+- [CAR-075 — Autoar NSU Prinz / Prinz 30](CAR-075_Autoar-NSU-Prinz-1960-1963/README.md)
+- [CAR-078 — Bambi microcupé](CAR-078_Bambi-Fuldamobil-S7-1960-1963/README.md)
+- [CAR-106 — Heinkel Kabine 154](CAR-106_Heinkel-Kabine-154-1958-1962/README.md)
+- [UTL-028 — Bambi Pick-up Sporty](../Utility/UTL-028_Bambi-Pickup-Sporty-1963/README.md)
+- [UTL-033 — Isard T-700 Kombi](../Utility/UTL-033_Isard-T-700-Kombi-1961-1964/README.md)
+
+**Distinciones de carrocería:** Isard T-700 Kombi es la rural y no debe confundirse con la pickup K-700 (UTL-024). Bambi cupé y Pick-up Sporty son carrocerías diferentes. El Heinkel Kabine es un modelo distinto de los Isard aunque Los Cedros se fusionara posteriormente con Isard Argentina.
