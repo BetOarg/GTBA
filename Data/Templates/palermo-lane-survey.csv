@@ -1,0 +1,1 @@
+segment_id,street_name,from_intersection,to_intersection,travel_direction,carriageway,proposed_lane_count,lane_width_m,width_evidence,allowed_vehicle_classes,turns_in,turns_out,signal_id,bus_stop_id,source_url,source_date,source_license,geometry_status,notes
