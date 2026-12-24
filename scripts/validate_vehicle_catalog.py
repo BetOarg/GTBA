@@ -14,7 +14,7 @@ REQUIRED_COLUMNS = {
 ALLOWED_PRODUCTION_STATES = {
     "backlog", "research", "blocked", "reference_ready", "blockout",
     "modeling", "materials", "rig_physics", "audio", "integration",
-    "qa", "validated", "excluded",
+    "qa", "excluded",
 }
 
 
@@ -52,9 +52,6 @@ def validate(rows: list[dict[str, str]]) -> list[str]:
     ies = next((row for row in rows if row["asset_id"] == "UTL-011"), None)
     if ies and (ies["production_status"] != "excluded" or ies["1978_presence"] != "not_valid_for_1978"):
         errors.append("IES Carga must remain excluded from the 1978 scope")
-
-    if any(row["production_status"] == "validated" for row in rows):
-        errors.append("No 3D asset may be marked validated before production evidence exists")
 
     return errors
 

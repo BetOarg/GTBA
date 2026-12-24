@@ -32,6 +32,15 @@ class VehicleCatalogTests(unittest.TestCase):
         }
         self.assertTrue(any("invalid production_status" in error for error in MODULE.validate([row])))
 
+    def test_validated_is_not_a_catalog_state(self):
+        row = {
+            "asset_id": "TEST-002", "category": "car", "base_model": "Example",
+            "variant_or_configuration": "sedan", "1978_presence": "unknown",
+            "role": "traffic", "priority": "P3", "production_status": "validated",
+            "evidence_status": "needs_research", "notes": "test",
+        }
+        self.assertTrue(any("invalid production_status" in error for error in MODULE.validate([row])))
+
 
 if __name__ == "__main__":
     unittest.main()

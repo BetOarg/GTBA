@@ -136,19 +136,9 @@ La aceptación final requiere medir en el equipo objetivo o en un perfil clarame
 
 ## 12. Puertas de aceptación
 
+Estas son etapas detalladas del dossier individual; no son valores directos del campo `production_status` del catálogo. Su mapeo al estado resumido está documentado en [pipeline-blender-vehiculos.md](pipeline-blender-vehiculos.md).
+
 Un vehículo no avanza de etapa sin evidencia:
-
-1. **Research:** variante y fuentes identificadas.
-2. **Reference ready:** vistas y procedencia suficientes.
-3. **Dimensions ready:** cotas cotejadas o incertidumbre explícita.
-4. **Blockout:** proporciones aprobadas.
-5. **Modeling:** exterior, interior y mecánica visible terminados al nivel acordado.
-6. **Source complete:** .blend editable organizado y reabrible.
-7. **Exported:** exportación reabrible, escala y pivotes correctos.
-8. **Unreal imported:** importación verificada en motor identificado.
-9. **QA passed:** fidelidad visual, funcionalidad y rendimiento comprobados.
-
-No marcar una etapa como completada por una descripción, imagen conceptual, proxy genérico o archivo que no haya sido inspeccionado.
 
 ## 13. Registro de entrega
 

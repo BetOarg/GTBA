@@ -145,9 +145,22 @@ Para cada automóvil:
 - [ ] Rendimiento medido en el hardware objetivo o perfil representativo.
 - [ ] Estado del catálogo actualizado con evidencia real.
 
-## 11. Estados de producción
+## 11. Estados de producción y etapas de aceptación
 
-Usar estados separados y verificables: `research`, `reference_ready`, `dimensions_ready`, `blockout`, `modeling`, `source_complete`, `exported`, `unreal_imported`, `qa_passed`. No adelantar un estado por tener solo documentación o un proxy.
+El campo `production_status` de `Assets/Vehicles/catalog.csv` es un **estado resumido de producción**, no el registro de cada puerta de aceptación. Sus valores permitidos se validan en `scripts/validate_vehicle_catalog.py`; no introducir allí etiquetas de etapa como `dimensions_ready`, `source_complete`, `exported`, `unreal_imported` o `qa_passed`.
+
+Las puertas detalladas se registran en el dossier individual del vehículo, con evidencia y fecha. Para mantener coherencia, usar este mapeo resumido en el catálogo:
+
+| Etapa detallada del dossier | `production_status` resumido |
+|---|---|
+| Research | `research` |
+| Reference ready / Dimensions ready | `reference_ready` |
+| Blockout | `blockout` |
+| Modeling | `modeling` (o `materials` / `rig_physics` según la tarea activa) |
+| Source complete / Exported / Unreal imported | `integration` |
+| QA passed | `qa` |
+
+`validated` no es un estado permitido del catálogo: la aceptación final se expresa con `qa` y con el checklist completo del dossier. No adelantar ninguna etapa por tener solo documentación, imagen conceptual o proxy genérico.
 
 ## 12. Fuentes y licencias
 
