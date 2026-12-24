@@ -46,7 +46,7 @@ No son duplicados exactos, pero cada fila debe dividirse antes de asignar produc
 6. No borrar carpetas, referencias ni manifiestos hasta verificar que ningún otro documento los utiliza.
 
 
-## 7. Colectivos: combinaciones chasis + carrocería con evidencia fechada
+## 6. Colectivos: combinaciones chasis + carrocería con evidencia fechada
 
 Para el colectivo no alcanza con catalogar la carrocera de forma aislada: el activo histórico debe ser la combinación de chasis, batalla, carrocería, distribución de asientos y año. Los siguientes registros sirven como referencias de configuración; no implican que todas las unidades fueran comunes en CABA.
 
@@ -75,12 +75,12 @@ Para el colectivo no alcanza con catalogar la carrocera de forma aislada: el act
 - [S15] Bus América, «C.E.A.P. - Distancia entre ejes» (LO 1114/517, línea 273, 1978): https://bus-america.com/galeria/displayimage.php?album=247&pid=13863
 - [S16] Revista Colectibondi, «Galería con todos los colectivos restaurados hasta la fecha»: https://revistacolectibondi.com.ar/2019/02/03/para-fanaticos-la-galeria-con-todos-los-colectivos-restaurados-hasta-la-fecha-2/
 
-## 5. Criterio de cierre
+## 7. Criterio de cierre
 
 Un caso se cierra solo con: decisión explícita, fuentes citadas, ID canónico, variantes/alias resueltos, índices sincronizados y validación automatizada. Hasta entonces permanece **PENDIENTE**, no se considera un duplicado eliminado.
 
 
-## 6. Evidencia revisada y decisiones provisionales (23-12-2026)
+## 5. Evidencia revisada y decisiones provisionales (23-12-2026)
 
 Esta actualización no modifica el catálogo maestro. Eleva algunos casos desde hipótesis genérica a decisión documental provisional, y deja explícitos los límites:
 
