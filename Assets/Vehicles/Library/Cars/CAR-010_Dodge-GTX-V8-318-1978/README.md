@@ -83,7 +83,7 @@ D5 es un foro que copia Wikipedia en español. No alcanza para elevar un dato po
 ## 8. Contradicciones
 
 1. **Batalla.** La ficha FIA 1615 indica 2.819 mm (111 pulgadas); se adopta esa cota en lugar de la cifra secundaria de 2.810 mm. Wikipedia [D6] publica 2.910 mm, incompatible con la homologación. La ficha FIA corresponde a la GTX homologada en 1971 y es base dimensional, no prueba de que todas las cotas se mantuvieran idénticas en 1978.
-2. **Potencia.** 212 CV en 1970 [D1]; 224 CV en otra nota sobre la unidad de 1970 [D7]; 230 en la última etapa [D2, D4].
+2. **Potencia y alimentación.** Las fuentes citan 212 CV para 1970 [D1], 224 CV para otra unidad de 1970 [D7] y 230 HP para una etapa posterior [D2, D4]. No hay aquí una ficha primaria específica de la GTX 1978 que cierre potencia, carburador y compresión. La homologación 1615 refleja una configuración base de 1971 (Carter BBD y 8,5:1), mientras que D2 describe una unidad de 1976 con Holley 7227. No transferir ninguno de esos componentes a la unidad 1978 sin fuente de año.
 3. **Aceleración 0–100.** D1 da 13,8 s en el texto y 10,2 s en su tabla. Además, esa tabla llama «seis cilindros en línea» al motor V8. No usar esas cifras para ajustar la física.
 
 ## 9. Homologación FIA: base técnica y límites
