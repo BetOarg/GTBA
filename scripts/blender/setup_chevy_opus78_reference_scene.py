@@ -52,8 +52,8 @@ root["wheelbase_m"] = WHEELBASE_M
 root["front_track_m"] = FRONT_TRACK_M
 root["rear_track_m"] = REAR_TRACK_M
 root["ground_clearance_m"] = GROUND_CLEARANCE_M
-root["coordinate_system"] = "X transverse; Y forward; Z up"
-root["datum"] = "rear axle station at Y=0; Z position intentionally unresolved"
+root["coordinate_system"] = "X forward; Y left; Z up (Blender local)"
+root["datum"] = "rear axle station at X=0; Z position intentionally unresolved"
 root["warning"] = "No body envelope placement, wheel radius, overhang, or hub height is inferred."
 
 # Plan-view station markers. Their Z coordinate is deliberately zero as a
@@ -62,9 +62,9 @@ stations = [
     ("REAR", 0.0, REAR_TRACK_M),
     ("FRONT", WHEELBASE_M, FRONT_TRACK_M),
 ]
-for label, y, track in stations:
+for label, x, track in stations:
     half_track = track / 2.0
-    for side, x in (("LEFT", -half_track), ("RIGHT", half_track)):
+    for side, y in (("LEFT", half_track), ("RIGHT", -half_track)):
         marker = get_or_create_empty(
             "CAR006_%s_%s_TRACK_MARKER_PLAN_ONLY" % (label, side),
             "SPHERE",
@@ -99,15 +99,15 @@ def get_or_create_curve(name, points):
 
 get_or_create_curve(
     "CAR006_CENTRELINE_PLAN_ONLY",
-    [(0.0, -0.25, 0.0), (0.0, WHEELBASE_M + 0.25, 0.0)],
+    [(-0.25, 0.0, 0.0), (WHEELBASE_M + 0.25, 0.0, 0.0)],
 )
 get_or_create_curve(
     "CAR006_REAR_AXLE_STATION_PLAN_ONLY",
-    [(-REAR_TRACK_M / 2.0, 0.0, 0.0), (REAR_TRACK_M / 2.0, 0.0, 0.0)],
+    [(0.0, -REAR_TRACK_M / 2.0, 0.0), (0.0, REAR_TRACK_M / 2.0, 0.0)],
 )
 get_or_create_curve(
     "CAR006_FRONT_AXLE_STATION_PLAN_ONLY",
-    [(-FRONT_TRACK_M / 2.0, WHEELBASE_M, 0.0), (FRONT_TRACK_M / 2.0, WHEELBASE_M, 0.0)],
+    [(WHEELBASE_M, -FRONT_TRACK_M / 2.0, 0.0), (WHEELBASE_M, FRONT_TRACK_M / 2.0, 0.0)],
 )
 
 scene["CAR006_reference_setup"] = "measurement scaffold only; no 3D vehicle geometry"

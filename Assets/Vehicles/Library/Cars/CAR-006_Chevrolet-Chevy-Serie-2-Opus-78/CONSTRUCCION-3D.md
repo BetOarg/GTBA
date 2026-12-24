@@ -7,7 +7,7 @@ Construir un activo fiel a la Chevrolet Chevy Coupé Serie 2, gama Opus 78. La p
 ## Configuración de escena
 
 - Blender, unidades métricas, escala 1.0.
-- Ejes locales: X transversal, Y longitudinal hacia el frente, Z arriba.
+- Ejes locales Blender: +X longitudinal hacia el frente, +Y transversal hacia la izquierda, +Z arriba.
 - Origen: centro del eje trasero sobre el plano del suelo.
 - Escala de trabajo: 1 unidad Blender = 1 metro.
 - Nombre raíz: VEH_CAR006_Chevy_Serie2_Opus78.
@@ -134,8 +134,8 @@ Script disponible: scripts/blender/setup_chevy_opus78_reference_scene.py.
 
 El script prepara una colección no destructiva con:
 - unidades métricas y escala 1:1;
-- datum longitudinal en la estación del eje trasero (Y=0);
-- estación delantera a la batalla publicada de 2,819 m;
+- datum longitudinal en la estación del eje trasero (X=0);
+- estación delantera en X=2,819 m, según la batalla publicada;
 - marcadores de trocha delantera y trasera según las cifras publicadas;
 - línea central y líneas de estación de ejes;
 - propiedades de escena con cotas generales publicadas.

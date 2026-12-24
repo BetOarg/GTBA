@@ -78,3 +78,12 @@ Fuente: https://dev.epicgames.com/documentation/unreal-engine/hardware-and-softw
 3. Escribir el exportador de Blender y probarlo con una pieza de calibración: un cubo de 1 m con marcas de frente, izquierda y arriba.
 4. Importar el Falcon corregido como prueba de escala, ejes y pivotes.
 5. Recién entonces cerrar el primer vehículo patrón.
+
+
+## 6. Revisión cruzada de coordenadas — corrección
+
+La inspección directa de `scripts/vehicle_glb.py`, los generadores y `scripts/blender/setup_chevy_opus78_reference_scene.py` muestra que la descripción anterior mezclaba dos convenciones: los generadores ya usan `+X) adelante, `+Y) izquierda y `+Z) arriba, mientras que el estándar y el andamiaje Chevy describían `+Y) adelante. Además, la matriz GLB anterior enviaba el lado izquierdo local a `+X) de glTF, que corresponde al lado derecho.
+
+**Convención canónica fijada:** Blender local `+X) adelante, `+Y) izquierda, `+Z) arriba. glTF `+Z) adelante, `+X) derecha, `+Y) arriba. La conversión correcta es `(x, y, z) → (-y, z, x)`; es una rotación propia y preserva la lateralidad. La prueba automatizada ahora exige que la rueda izquierda quede en `-X) glTF y el eje delantero hacia `+Z).
+
+El andamiaje de la Chevy se alinea con esta convención: eje trasero en `X=0), eje delantero en `X=batalla), y trochas sobre el eje `Y). Esto corrige la orientación del plano de referencia, pero no crea geometría del vehículo ni valida Blender/Unreal. La validación automatizada del código queda pendiente de CI tras este commit.

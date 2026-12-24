@@ -11,8 +11,10 @@ from pathlib import Path
 import numpy as np
 import trimesh
 
-# (x, y, z) del generador -> (y, z, x) de glTF. Es una rotación pura, sin espejo.
-SOURCE_TO_GLTF = np.array([[0, 1, 0, 0], [0, 0, 1, 0], [1, 0, 0, 0], [0, 0, 0, 1]], dtype=float)
+# Blender local: +X adelante, +Y izquierda, +Z arriba.
+# glTF: +Z adelante, +X derecha, +Y arriba. Por eso izquierda pasa a -X.
+# La transformación es una rotación propia (determinante +1), sin reflexión.
+SOURCE_TO_GLTF = np.array([[0, -1, 0, 0], [0, 0, 1, 0], [1, 0, 0, 0], [0, 0, 0, 1]], dtype=float)
 
 
 def build_scene(parts, metadata: dict | None = None) -> trimesh.Scene:

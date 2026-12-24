@@ -8,7 +8,7 @@ Crear vehículos originales en Blender, editables y optimizados para Unreal Engi
 
 El estándar completo está en [estandar-produccion-vehiculos-3d.md](estandar-produccion-vehiculos-3d.md).
 
-> Auditoría con ejecución real: [auditoria-pipeline-2026-12-23.md](auditoria-pipeline-2026-12-23.md). Hay dos decisiones abiertas: el eje frontal en Blender y los nombres de estado.
+> Auditoría con ejecución real: [auditoria-pipeline-2026-12-23.md](auditoria-pipeline-2026-12-23.md). La convención de ejes queda fijada en esta documentación; la normalización de estados sigue pendiente.
 
 ## 2. Orden de producción acordado
 
@@ -26,7 +26,7 @@ El Ford Falcon Standard CAR-001 y los proxies previos son antecedentes técnicos
 ## 3. Unidades, ejes y origen
 
 - Trabajar en Blender con unidades métricas y registrar las cotas fuente en milímetros/metros.
-- Convención local Blender: Z arriba, Y longitudinal hacia el frente, X transversal; documentar el lado izquierdo/derecho de cada componente.
+- Convención local Blender: +X longitudinal hacia el frente, +Y transversal hacia la izquierda, +Z arriba; documentar el lado izquierdo/derecho de cada componente.
 - Origen del vehículo: centro del eje trasero en el plano del suelo. Mantenerlo estable en todas las variantes de la misma plataforma.
 - Las ruedas tendrán origen/pivote individual en el centro geométrico de su eje.
 - Aplicar transformaciones antes de exportar.

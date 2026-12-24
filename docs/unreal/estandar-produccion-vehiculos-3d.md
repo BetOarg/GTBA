@@ -91,7 +91,7 @@ El detalle interno no visible en gameplay puede simplificarse en los derivados, 
 ## 7. Convenciones Blender
 
 - Unidades métricas; documentar escala de escena.
-- Z arriba, Y longitudinal hacia el frente, X transversal.
+- Blender local: +X longitudinal hacia el frente, +Y transversal hacia la izquierda, +Z arriba.
 - Origen raíz en el centro del eje trasero y plano del suelo.
 - Pivote de cada rueda en su centro de rotación.
 - Nombres legibles con prefijo de familia/función y lado/posición.

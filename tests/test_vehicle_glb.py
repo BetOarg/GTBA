@@ -46,8 +46,10 @@ class VehicleGlbTests(unittest.TestCase):
         self.assertAlmostEqual(length, 4.0, places=5)
         self.assertAlmostEqual(scene.bounds[0][1], 0.0, places=5)
         pivot = scene.graph.get("wheel_front_left")[0][:3, 3]
-        for value, expected in zip(pivot, (0.9, 0.3, 1.4)):
+        for value, expected in zip(pivot, (-0.9, 0.3, 1.4)):
             self.assertAlmostEqual(value, expected, places=5)
+        self.assertLess(pivot[0], 0.0, "la rueda izquierda debe quedar a la izquierda en glTF")
+        self.assertGreater(pivot[2], 0.0, "el eje delantero debe quedar hacia +Z en glTF")
         self.assertEqual(len(data["materials"]), 1)
 
     def test_generators_run_from_a_clean_copy_and_stand_upright(self):
