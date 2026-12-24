@@ -137,3 +137,14 @@ Una fuente secundaria especializada propone fabricación entre 1961 y 1962, moto
 - [ADEFA, *Industria Automotriz Argentina 1978*, tabla de producción por modelo, Ford Motor Argentina](https://www.adefa.org.ar/upload/anuarios/anuarios_old/1978.pdf#page=8). La tabla informa 816 unidades en 1959/72 y ninguna en 1973–1977.
 - [ADEFA, *Anuario 1983*, tabla de comerciales Ford](https://www.adefa.org.ar/upload/anuarios/anuarios_old/1983.pdf#page=7). Informa 816 unidades F-500 nafta acumuladas en 1959/78 y ninguna en 1979–1983.
 - [Camión Argentino, «Ford F-500»](https://camionargentino.blogspot.com/2013/02/ford-f-500.html). Fuente secundaria para fecha aproximada, motor y dimensiones; requiere cotejo con folleto Ford de época.
+
+
+## Identificación retrospectiva de compactadores: inventario municipal de 1996
+
+La Ordenanza 50.877, publicada en el Boletín Oficial porteño el 5 de noviembre de 1996, autorizó donar a la Municipalidad de Colonia (San Bartolomé, Córdoba) dos vehículos de la Ciudad identificados explícitamente como compactadores: un **Dodge DP-800** (motor PA6.646.488, chasis 88D00142F, dominio C-888.680) y un **Mercedes-Benz 1112** (motor 341911-10-000774, chasis 341005-10-008717, dominio C-256.901), además de una caja compactadora.
+
+Es un documento primario valioso para identificar dos combinaciones de camión compactador que integraron el patrimonio municipal porteño al menos hasta 1996. **No demuestra** que esas unidades, ni modelos idénticos, circularan en 1978; tampoco fecha su adquisición ni permite atribuirlas a la flota Dodge de los años sesenta. La Ordenanza queda fuera del período jugable y se usa solo como pista de identificación retrospectiva, no como prueba de tráfico 1978.
+
+- [Boletín Oficial de la Ciudad de Buenos Aires, 05-11-1996, Ordenanza 50.877, pág. 543](https://documentosboletinoficial.buenosaires.gob.ar/publico/19961105.pdf#page=3).
+
+**Decisión:** no abrir una ficha de vehículo 1978 ni cambiar TRK-008 a DP-800 por esta evidencia. Mantener DP-800 y Mercedes-Benz 1112 como identificaciones municipales posteriores, útiles para buscar legajos de compra, fotografías de flota y números de motor/chasis.
