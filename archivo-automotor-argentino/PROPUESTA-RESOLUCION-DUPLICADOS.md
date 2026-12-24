@@ -151,3 +151,13 @@ La documentación histórica del Corralón Municipal de Floresta permite separar
 - Boletín Municipal de la Ciudad de Buenos Aires, 16-11-1978, pág. 39.484, Disposición 166-DTOV-78, aprobación del compactador Sucken: https://boletinoficialpdf.buenosaires.gob.ar/util/imagen.php?idf=1&idn=315037#page=3
 
 **Estado:** investigación documental ampliada; chasis portador, carrocería completa, operador y circulación efectiva en 1978 siguen PENDIENTES.
+
+
+### Inventario municipal posterior: Dodge DP-800 y Mercedes-Benz 1112 (1996)
+
+La Ordenanza 50.877, publicada el 05-11-1996, identifica dos vehículos compactadores pertenecientes a la Ciudad y donados a la Municipalidad de Colonia, Córdoba: Dodge DP-800 (motor PA6.646.488, chasis 88D00142F, dominio C-888.680) y Mercedes-Benz 1112 (motor 341911-10-000774, chasis 341005-10-008717, dominio C-256.901), además de una caja compactadora. Es evidencia primaria de que esas dos configuraciones formaban parte del patrimonio municipal porteño en 1996, pero queda fuera del corte histórico 1978 y no fecha su adquisición. No permite afirmar que fueran los camiones Dodge de los años sesenta ni que circularan en 1978.
+
+- Boletín Oficial de la Ciudad de Buenos Aires, 05-11-1996, Ordenanza 50.877, pág. 543: https://documentosboletinoficial.buenosaires.gob.ar/publico/19961105.pdf#page=3
+
+**Decisión:** no modificar TRK-008 ni crear un modelo de tráfico 1978 a partir de este documento. Usar números de motor/chasis para buscar legajos y fotografías originales.
+
