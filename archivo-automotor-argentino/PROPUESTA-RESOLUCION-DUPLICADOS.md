@@ -45,6 +45,36 @@ No son duplicados exactos, pero cada fila debe dividirse antes de asignar produc
 5. Ejecutar validador de catálogo, validador de biblioteca, lint y búsquedas de enlaces/IDs repetidos.
 6. No borrar carpetas, referencias ni manifiestos hasta verificar que ningún otro documento los utiliza.
 
+
+## 7. Colectivos: combinaciones chasis + carrocería con evidencia fechada
+
+Para el colectivo no alcanza con catalogar la carrocera de forma aislada: el activo histórico debe ser la combinación de chasis, batalla, carrocería, distribución de asientos y año. Los siguientes registros sirven como referencias de configuración; no implican que todas las unidades fueran comunes en CABA.
+
+| Configuración documentada | Evidencia disponible | Tratamiento |
+|---|---|---|
+| Mercedes-Benz LO 1114/483 + El Indio Campeón 78 10068 | Plano de carrocería presentado ante el M.O.S.P.; 1978, 21 asientos. La fuente muestra el plano, no una unidad de línea identificada. [S11] | Candidato fuerte de carrocería 1978; registrar como configuración de 21 asientos. La apertura de puerta eléctrica que aparece en el plano requiere confirmar si fue estándar o prototipo. |
+| Mercedes-Benz LO 1114/483 + El Indio | Fotografía publicada en *El Transportista*; carrocería 1977, línea 39 de Buenos Aires, unidad urbana documentada en 1977. [S12] | Evidencia de uso en CABA antes del período; sirve como referencia visual de la generación, pero no es automáticamente el mismo Campeón 78. |
+| Mercedes-Benz LO 1114/483 + El Detalle | Carrocería 1977, 21 asientos, línea 152, interno 33; ubicación indicada como Martínez y fecha probable octubre de 1977. [S13] | Referencia fechada de AMBA. No trasladar a CABA sin confirmar recorrido/fecha de la unidad. |
+| Mercedes-Benz LO 1114/483 + La Favorita | Carrocería 1973, 21 asientos, línea 67, interno 19; la ficha del archivo propone 1978–1979 como fecha de la fotografía, con incertidumbre explícita. [S14] | Evidencia de una unidad porteña probable en el límite 1978–79; conservar como candidata y no como prueba definitiva de fecha. |
+| Mercedes-Benz LO 1114/517 + C.E.A.P. | Ficha de archivo: 1978, 21 asientos, línea 273 de La Plata. En el debate técnico de la misma página hay discrepancia sobre la batalla efectiva y la distribución de ventanillas. [S15] | No fijar la geometría del bastidor ni la batalla usando solo la ficha. Solicitar plano/foto ortogonal o ficha Mercedes del chasis. |
+| Mercedes-Benz LO 1114 + El Cóndor | Catálogo de colectivos restaurados identifica unidades de líneas 102 y 175 como El Cóndor 1978; falta aún localizar una ficha individual con número de chasis, batalla y carrocería. [S16] | Pista de combinación 1978 CABA; no elevar a configuración cerrada hasta recuperar foto/registro individual. |
+
+### Consecuencia para el catálogo
+
+- Mantener BUS-001 como familia de chasis LO 1114, pero no usar su GLB proxy como modelo histórico.
+- Las filas BUS-002 a BUS-008, BUS-021 a BUS-032 y BUS-035 en adelante identifican carrocerías/fabricantes, no vehículos completos intercambiables.
+- Para producción 3D, abrir un dossier por combinación comprobada (por ejemplo, LO1114-483_ElIndio_Campeon78_21p) y documentar en él el chasis, la batalla, la carrocera, los asientos, las puertas y la unidad de referencia. No inventar una combinación solo porque la carrocera aparece en el catálogo.
+- Las imágenes de archivo se usan como referencias de investigación; no se incorporan al juego ni al repositorio como texturas sin licencia.
+
+### Fuentes
+
+- [S11] Bus América, «Mercedes-Benz LO1114 - El Indio Campeón 78 10068»: https://bus-america.com/galeria/displayimage.php?album=5&pid=4643
+- [S12] Bus América, «Mercedes-Benz LO 1114/483 - El Indio» (línea 39, 1977): https://bus-america.com/galeria/displayimage.php?pid=12234
+- [S13] Bus América, «Mercedes-Benz LO 1114 - El Detalle - Centenario» (línea 152, 1977): https://bus-america.com/galeria/displayimage.php?pid=5476
+- [S14] Bus América, «Mercedes-Benz LO 1114 - La Favorita - Transp. Del Tejar» (línea 67, fecha propuesta 1978–1979): https://bus-america.com/galeria/displayimage.php?album=831&pid=48262
+- [S15] Bus América, «C.E.A.P. - Distancia entre ejes» (LO 1114/517, línea 273, 1978): https://bus-america.com/galeria/displayimage.php?album=247&pid=13863
+- [S16] Revista Colectibondi, «Galería con todos los colectivos restaurados hasta la fecha»: https://revistacolectibondi.com.ar/2019/02/03/para-fanaticos-la-galeria-con-todos-los-colectivos-restaurados-hasta-la-fecha-2/
+
 ## 5. Criterio de cierre
 
 Un caso se cierra solo con: decisión explícita, fuentes citadas, ID canónico, variantes/alias resueltos, índices sincronizados y validación automatizada. Hasta entonces permanece **PENDIENTE**, no se considera un duplicado eliminado.
