@@ -51,6 +51,22 @@ A partir de 1980 aparecen documentos de importadores, avisos y presentaciones lo
 | Datsun / Marubeni Maquinarias S.A. | Datsun 180 SX, coupé de tres puertas, publicitado en Argentina en 1980. | Publicidad publicada en *Parabrisas-Corsa*; el importador local se identifica como Marubeni Maquinarias. | Candidato 1980; falta evidencia de patentamiento o foto porteña de una unidad. |
 | Mercedes-Benz / Automotores y Servicios S.A. | Camiones frontales pesados 2626 S y 2632 S importados; publicidad de *Clarín* del 26-03-1980. | Importador con domicilio legal en Av. Santa Fe 879, Ciudad de Buenos Aires; comercialización por concesionarios en Avellaneda y Lanús. Un boletín ACARA citado por la fuente registra 160 unidades en 1981 para el grupo 2626 S/2632 S/1926 S, sin desglose por modelo. | Incorporar como candidatos de camión importado 1980–1981; no usar el total 160 como cantidad exclusiva de 2626/2632. |
 
+### Camiones y semipesados importados: ampliación 1979–1980
+
+Los documentos de época muestran que la apertura afectó también al transporte pesado. Esta categoría debe tener su propio filtro de frecuencia: un camión anunciado/importado no equivale a una flota habitual en las calles porteñas.
+
+| Marca / modelo | Fecha y datos documentados | Importador / presencia en Buenos Aires | Tratamiento |
+|---|---|---|---|
+| Fiat 160 N / T | Presentado a la prensa a fines de 1979; importado desde Italia. Tres distancias entre ejes: 3.480, 4.090 y 4.710 mm. ACARA informa 118 entregas en 1980, 27 en 1981 y 47 en 1982 (192 en total). Motor 10.308 cm³, 210 CV DIN. | Fiat Diesel S.A. Argentina lo comercializó en el país; la fuente no desglosa jurisdicción de las entregas. | Candidato fuerte para el parque argentino de 1980 por volumen (118 unidades nacionales); falta localizar unidades porteñas. |
+| Mack DM 600 S | Regreso de Mack a Argentina en 1979; motor Maxidyne diésel, potencias ofrecidas de 180–250 HP SAE. | Representante Distribuidora Mack S.A., Av. Juan B. Justo 905, Ciudad de Buenos Aires. Presente en EXPOMÓVIL, Predio Ferial de Palermo, 31-08 a 30-09-1979. | Comercialización porteña documentada; candidato de transporte pesado excepcional. |
+| Steyr 91 K35 | Publicidad de llegada al país en *Clarín*, 30-07-1980. La familia 91 incluía S35, K35, F50 y K29 según ejes/chasis/cabina; el aviso identifica K35. Motor turbo diésel de 9.720 cm³ y 292 HP SAE según datos del importador. | Importador Nortorf S.A.I.C., Av. San Martín 1.358, Lanús Oeste. | Oferta local en AMBA confirmada; cantidad de unidades y presencia en CABA pendientes. |
+| White RC2-L42T-TB / RB-M64-TB y Autocar | Publicidad de *Clarín*, 26-11-1980; cabinas frontales rebatibles, convencionales y convencionales dormitorio. White RB-M64-TB y RC2-L42T-TB aparecen identificados; la gama Autocar no queda desglosada en la transcripción. Motor Caterpillar 3406 turbo, 14.637 cm³, 280–380 HP SAE según configuración. | Importador Promovial, Av. Fondo de la Legua 1.232, Martínez. La publicidad menciona doce concesionarias en diez provincias; no se asume que todas fueran porteñas. | Candidatos de camión pesado importado 1980; no crear variante Autocar sin modelo/foto específica. |
+| Renault GR 231 Turbo / TR 280 Turbo | Comercializados con marca Renault desde 1980; importados desde Francia. GR 231: 5.925 cm³, 215 CV; TR 280: 6.770 cm³, 266 CV. Ambos podían cargar 19 t y arrastrar 19 t. GR 231 se ofrecía como chasis largo de carga o corto tractor; TR 280 como tractor corto. | Renault Argentina los presentó a la prensa en abril de 1980. ACARA registra cinco unidades de cada modelo en 1981; la fuente no conoce entregas 1980. | Oferta nacional confirmada; frecuencia muy baja. Mantener en candidatos, no en tráfico común. |
+| Mercedes-Benz 1926 S | Camión frontal con motor V8 OM 402, 280 HP SAE y cabina dormitorio de dos cuchetas; publicidad en *El Gráfico Auto '80*, impresa el 04-12-1980. | Importador/concesionario Aguirre Mastro y Cía., Av. Belgrano 2.394, Ciudad de Buenos Aires. | Oferta porteña confirmada; candidato de baja frecuencia. |
+| Mercedes-Benz 2626 S / 2632 S | Publicidad en *Clarín*, 26-03-1980. 2626 S: V8 diésel, 260 CV DIN; 2632 S: V10 diésel, 320 CV DIN. | Importador Automotores y Servicios S.A., Av. Santa Fe 879, CABA; venta mediante concesionarios en Avellaneda y Lanús. ACARA informa 160 unidades en 1981 agrupando estos modelos con el 1926 S, sin desglose. | Oferta AMBA confirmada; no atribuir las 160 unidades a un modelo específico ni a 1980. |
+
+La misma fuente de White/Autocar menciona precios de Kenworth K100 y Mack MC 686 P, pero sin detallar en esa nota el importador, la cantidad o la distribución de unidades. Se conservan como **pistas de investigación**, no como modelos aprobados para el tráfico.
+
 ### Modelos anunciados al cierre de 1980 que no deben adelantarse de año
 
 - **Honda Prelude:** publicidad de Honda Motor de Argentina en *Clarín* del 30-12-1980 para el modelo año 1981. Es una pista de lanzamiento, no prueba de circulación durante todo 1980.
@@ -125,5 +141,13 @@ No sumar automáticamente los modelos de la tabla nacional al tráfico. En espec
 - Archivo de autos, «Datsun 180 SX comercializado en Argentina en el año 1980»: https://archivodeautos.blogspot.com/2024/08/datsun-180-sx-comercializado-en.html?hl=en_US.
 - Archivo de autos, «Mercedes-Benz 2626 S y 2632 S importado por un concesionario oficial»: https://archivodeautos.wordpress.com/2022/09/16/mercedes-benz-2626-s-y-2632-s-importado-por-un-concesionario-oficial/.
 - Archivo de autos, «Sumario de junio de 2025» (Ferrari GTB/GTS y Lionnette): https://archivodeautos.wordpress.com/2025/06/30/sumario-de-junio-de-2025/.
+
+- Archivo de autos, «Mercedes-Benz 2626 S y 2632 S importado por un concesionario oficial»: https://archivodeautos.wordpress.com/2022/09/16/mercedes-benz-2626-s-y-2632-s-importado-por-un-concesionario-oficial/.
+- Archivo de autos, «Mercedes-Benz 1926 S importado por Aguirre Mastro del año 1980»: https://archivodeautos.blogspot.com/2021/11/mercedes-benz-1926-s-importado-por.html.
+- Archivo de autos, «Renault GR 231 Turbo y Renault TR 280 Turbo dos camiones importados»: https://archivodeautos.wordpress.com/2022/02/22/renault-gr-231-turbo-y-renault-tr-280-turbo-dos-camiones-importados/.
+- Archivo de autos, «White y Autocar, dos marcas de camiones importadas en 1980»: https://archivodeautos.wordpress.com/2021/04/09/white-y-autocar-dos-marcas-de-camiones-importadas-en-1980/.
+- Archivo de autos, «Camión Steyr 91 de 1980»: https://archivodeautos.wordpress.com/2019/09/06/camion-steyr-91-de-1980/.
+- Archivo de autos, «Camiones Mack en Argentina»: https://archivodeautos.wordpress.com/2017/03/10/camiones-mack-en-argentina/.
+- Archivo de autos, «Fiat 160, importado desde Italia»: https://archivodeautos.blogspot.com/2020/08/fiat-160-importado-desde-italia.html.
 
 Las reproducciones de *Su Auto*, diarios y avisos son fuentes de consulta, no recursos libres. No se incorporaron imágenes ni se usaron como texturas.
