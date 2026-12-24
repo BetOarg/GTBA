@@ -12,9 +12,9 @@ import numpy as np
 import trimesh
 
 # Blender local: +X adelante, +Y izquierda, +Z arriba.
-# glTF: +Z adelante, +X derecha, +Y arriba. Por eso izquierda pasa a -X.
-# La transformación es una rotación propia (determinante +1), sin reflexión.
-SOURCE_TO_GLTF = np.array([[0, -1, 0, 0], [0, 0, 1, 0], [1, 0, 0, 0], [0, 0, 0, 1]], dtype=float)
+# glTF: +Y arriba; sus cámaras miran hacia -Z. El frente pasa a -Z
+# y la izquierda a -X. Es una rotación propia, sin reflexión.
+SOURCE_TO_GLTF = np.array([[0, -1, 0, 0], [0, 0, 1, 0], [-1, 0, 0, 0], [0, 0, 0, 1]], dtype=float)
 
 
 def build_scene(parts, metadata: dict | None = None) -> trimesh.Scene:
