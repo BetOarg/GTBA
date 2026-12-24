@@ -82,14 +82,25 @@ La ficha técnica disponible para la generación 1968–1974 documenta cabina co
 **Precaución:** las fichas de producto sirven para geometría y cronología; no prueban por sí solas la frecuencia de cada configuración en las calles de Buenos Aires.
 
 
-## Recolección municipal: Dodge compactadores porteños
+## Recolección municipal porteña: Dodge compactadores y cronología del servicio
 
-La investigación histórica del Corralón Municipal de Floresta, publicada por el Ministerio de Educación de la Ciudad, identifica camiones recolectores-compactadores Dodge de color naranja en circulación desde los años sesenta. También describe la alternancia entre servicios municipales y concesionados, y la posterior delegación del servicio de limpieza a CEAMSE desde 1977. Las ordenanzas de 1979 consolidaron la tercerización; MANLIBA como operador exclusivo corresponde a partir de los años ochenta.
+La investigación barrial del Corralón Municipal de Floresta, elaborada por Mabel Sampaolo a partir de testimonios y memoria local, identifica camiones recolectores-compactadores Dodge de color naranja circulando por el barrio desde los años sesenta. La misma fuente introduce una limitación decisiva para el corte 1978: durante los años setenta coexistían servicios municipales y recorridos concesionados a la empresa Maipú; los trabajadores municipales tenían base en el Corralón, mientras Maipú cubría otros recorridos.
 
-Para 1978, registrar Dodge compactadores como familia histórica porteña, pero mantener sin resolver el modelo/chasis exacto, fabricante de la compactadora, empresa operadora y librea de cada unidad. No convertir la referencia genérica en un Dodge DP-800 o Dodge 800 importado: esa identificación aún no está probada para estos compactadores.
+El relato también indica que, durante un nuevo intento de reprivatización, camiones Dodge pertenecientes a la Municipalidad fueron abandonados bajo el argumento de que no funcionaban. Los trabajadores ocuparon el predio y lograron sostener la municipalización de su servicio. En agosto de 1977 se ratificó el convenio que creó CEAMSE y la ex Municipalidad delegó el servicio de limpieza; en 1979 se aprobaron nuevas normas que impulsaron la tercerización. La prestación exclusiva de MANLIBA corresponde a partir de los años ochenta, no a 1978.
 
-- [Ministerio de Educación de la Ciudad — Mabel Sampaolo, “El Corralón”](https://buenosaires.gob.ar/areas/educacion/cepa/ensayos_seleccionados.pdf#page=16).
-- [Transcripción digital del trabajo de investigación](https://studylib.es/doc/3351325/trabajo-de-investigaci%C3%B3n-realizado-por-mabel-sampaolo-sob...).
+**Decisión histórica para GTBA:**
+- La existencia de compactadores Dodge anaranjados en Buenos Aires durante los años sesenta está documentada por la fuente barrial.
+- La presencia de Dodge en servicio activo y en circulación habitual durante 1978 **no está demostrada**. La fuente sugiere que algunos vehículos municipales habían quedado abandonados; no identifica cuáles ni fecha el episodio con precisión.
+- En el corte estricto de 1978, no incluir un Dodge compactador como tráfico activo habitual sin una fotografía fechada, registro municipal o evidencia de unidad operativa. Puede conservarse como candidato para un patio/taller o escena estática, sujeto a evidencia visual.
+- No asignar automáticamente los Dodge a Maipú, CEAMSE ni a otro operador. Tampoco inferir que todos los recorridos municipales fueron tercerizados en 1977.
+- No convertir la mención genérica de Dodge en un DP-600, DP-800 o Dodge 800 importado: el chasis y la serie continúan sin identificar.
+
+### Fuente y alcance
+
+- [Mabel Sampaolo, «El Corralón», investigación de historia barrial de Floresta, reproducida digitalmente](https://studylib.es/doc/3351325/trabajo-de-investigaci%C3%B3n-realizado-por-mabel-sampaolo-sob...). Los pasajes pertinentes describen Dodge compactadores anaranjados desde los años sesenta; servicios municipales y concesionados durante los setenta; abandono de camiones municipales durante una nueva tentativa de privatización; creación de CEAMSE en agosto de 1977; y tercerización posterior a las ordenanzas de 1979.
+- [Asamblea de Floresta — historia del Corralón Municipal](https://www.la-floresta.com.ar/corralon.htm). Resumen local de la fuente de historia barrial; confirma la referencia a camiones Dodge municipales abandonados en los años setenta y la resistencia de trabajadores a la reprivatización.
+
+**Nivel de confianza:** medio para la historia del servicio y la presencia histórica de Dodge; insuficiente para un modelo, carrocería, operador o unidad circulando en CABA durante 1978.
 
 
 ## Pista de investigación: Dodge 800 y compactadoras Wyne
