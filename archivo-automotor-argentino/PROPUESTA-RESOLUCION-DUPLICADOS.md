@@ -20,9 +20,9 @@ No son duplicados exactos, pero cada fila debe dividirse antes de asignar produc
 
 | Registro | Problema | Resolución |
 |---|---|---|
-| CAR-033 | Valiant II, III y IV en una sola fila. | Separar por generación con fechas y diferencias de carrocería; mantener el ID actual para la variante que se documente primero y asignar IDs nuevos a las otras. |
-| TRK-004 | Mercedes-Benz L 1514, L 1517 y L 1521 agrupados. | Una fila por modelo/chasis y configuración; no asumir que comparten cabina, motor o ejes. |
-| TRK-010 | Fiat 619 N1 y T1 agrupados. | Separar N1/T1 y rígido/tractor solo cuando la fuente confirme denominación y configuración. |
+| CAR-033 | Valiant II, III y IV en una sola fila. Valiant I/V-200 y II comparten carrocería Plymouth; III y IV derivan del Dodge Dart y comparten casco básico con cambios de trompa, cola, capot y baúl. [S6] | Separar en tres configuraciones históricas: II (misma carrocería que V-200, motor/cambio de 1963), III (nueva carrocería desde 1964) y IV (revisión de carrocería desde 1966). Reutilizar la estructura central III/IV, pero modelar paneles exteriores y detalles propios; mantener GT/Coronado como acabados/versiones sobre la base correspondiente. |
+| TRK-004 | Mercedes-Benz L 1514, L 1517 y L 1521 agrupados. Las fuentes sitúan L 1517 desde 1974, L 1514 desde 1977 y L 1521 desde 1979; sus motores y transmisiones difieren. El L 1514 1978 ofrece variantes L/LK y tres batallas; el L 1517 recibe cabina nueva en 1979; L 1521 usa OM 355/5 de cinco cilindros. [S7] | Separar por modelo y año. Para 1978 priorizar L/LK 1514 y L 1517; registrar L 1521 como incorporación 1979, fuera del tráfico 1978 estricto. No tratar L 1518 (1980) como sinónimo: es una evolución del 1517. Las variantes L rígido y LK volcador comparten cabina pero requieren bastidor/caja y accesorios distintos. |
+| TRK-010 | Fiat 619 N1 y T1 agrupados. Un documento oficial de 1972 distingue el 619 N1 como camión de dos ejes para caja de carga y acoplado, y el 619 T1 como tractor de dos ejes para semirremolque; ambos usan motor Fiat diésel de 260 CV en esa ficha. [S8] | Separar las configuraciones N1 y T1 en catálogo/activos. Reutilizar cabina y frente si la serie/año lo confirma; diferenciar chasis, quinta rueda, caja y equipamiento. No asumir que comparten batalla ni configuración exacta para 1978 sin folleto del año. |
 | TRK-024 | Ford F-350 y F-500 agrupados. | Separar por modelo y generación/cabina; validar años y motorizaciones locales. |
 | MOT-010 | Vespa 150 y 150 GS agrupadas. | Separar si se confirman diferencias de carrocería, motor o serie; de lo contrario, usar una fila de familia con variantes documentadas, no dos activos geométricos. |
 | MOT-078 | CZ 125 y 175 Trail agrupadas. | No asignar al parque local hasta demostrar importación/venta argentina anterior a 1981; luego separar variantes si difieren físicamente. |
@@ -66,5 +66,9 @@ Esta actualización no modifica el catálogo maestro. Eleva algunos casos desde 
 - [S2] Archivo de autos, «Zanella 125 Turismo y Super Sport del año 1961»: https://archivodeautos.wordpress.com/2022/08/26/zanella-125-turismo-y-super-sport-del-ano-1961-de-zanella-hnos/
 - [S3] Citroën Club Buenos Aires, «Historia Argentina»: https://www.citroclub.com.ar/historia.htm ; Archivo de autos, «IES Carga 1983»: https://archivodeautos.blogspot.com/2019/11/ies-carga-1983.html
 - [S4] Uno Cuarenta y Tres Ortúzar, «IKA Estanciera – Servicio IKA – 1965»: https://unocuarentaytresortuzar.blog/2022/08/14/ika-estanciera-servicio-ika-1965/
+
+- [S6] Archivo de autos, «Los diferentes Valiant argentinos»: https://archivodeautos.wordpress.com/2014/12/28/los-diferentes-valiant-argentinos/ ; Clarín, «Valiant, el auto con alas»: https://www.clarin.com/autos/valiant-auto-alas-cautivo-diseno-vanguardia_0_POkIcOk61Y.html
+- [S7] Archivo de autos, «Mercedes-Benz L/LK 1514 1978» (fuente: folleto Mercedes-Benz Argentina 1978): https://archivodeautos.wordpress.com/2020/11/11/mercedes-benz-l-lk-1514-1978/ ; Daimler Chrysler Argentina, cronología histórica: https://www.daimlerchrysler.com.ar/argentina.html
+- [S8] Ministerio de Hacienda y Finanzas, *Argentina en cifras*, n.º 52, agosto de 1972, sección Fiat Concord, pp. 15–18: https://cdi.mecon.gob.ar/greenstone/collect/informac/index/assoc/HASH01dc/8eed4f32.dir/doc.pdf
 - [S5] Archivo de autos, «Cupé Fiat 800»: https://archivodeautos.wordpress.com/2015/11/09/cupe-fiat-800/ ; Stellantis Media, «Fiat celebra sus 100 años de historia en el país»: https://www.media.stellantis.com/ar-es/fiat/press/fiat-celebra-sus-100-anos-de-historia-en-el-pais
 
