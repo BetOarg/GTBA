@@ -31,17 +31,19 @@ D5 es un foro que copia Wikipedia en español. No alcanza para elevar un dato po
 | Largo | 5.024 mm | D3, D6 | DOCUMENTADO, coinciden |
 | Ancho | 1.904 mm | D3 (75 pulgadas) | DOCUMENTADO |
 | Alto | 1.425 mm | Ficha anterior; D3 da 56 pulgadas (1.422 mm) | DOCUMENTADO |
-| Batalla | **2.810 mm** | D3 (110,6 pulgadas = 2.809 mm) | DOCUMENTADO; ver contradicción 1 |
+| Batalla | **2.819 mm** | D8, D9 | DOCUMENTADO en homologación FIA 1615 (base 1971); sustituye la cifra secundaria de 2.810 mm |
 | Suma de voladizos | 2.214 mm | Cálculo: largo − batalla | Reparto PENDIENTE |
 | Peso | 1.590 kg | D1 | DOCUMENTADO para 1970 |
 | Llantas | 14 pulgadas | D2 | DOCUMENTADO para 1976 |
-| Trochas, neumáticos, despeje | — | — | PENDIENTE |
+| Trocha delantera | 1.435,1 mm | D9 | DOCUMENTADO en homologación FIA 1615 (base 1971) |
+| Trocha trasera | 1.460,5 mm | D9 | DOCUMENTADO en homologación FIA 1615 (base 1971) |
+| Neumáticos y despeje | — | — | PENDIENTE para la unidad 1978 |
 
 ## 4. Mecánica
 
 | Elemento | Dato | Fuente |
 |---|---|---|
-| Motor | V8 318, 5.210 cm³ (99,3 × 88 mm), válvulas a la cabeza, botadores hidráulicos | D1 |
+| Motor | V8 318, 5.210 cm³ (99,31 × 84 mm), válvulas a la cabeza, botadores hidráulicos | D1 |
 | Potencia 1978 | 230 HP SAE, valor de trabajo | D2 (1976), D4 |
 | Carburador | Holley 7227 | D2 (1976) |
 | Caja | Manual de 4 marchas al piso; reversa con gatillo en la palanca | D1 |
@@ -80,11 +82,17 @@ D5 es un foro que copia Wikipedia en español. No alcanza para elevar un dato po
 
 ## 8. Contradicciones
 
-1. **Batalla.** Wikipedia [D6] da 2.910 mm. D3 da 110,6 pulgadas (2.809 mm), que coincide con los 2.810 de esta ficha. Se mantiene 2.810.
+1. **Batalla.** La ficha FIA 1615 indica 2.819 mm (111 pulgadas); se adopta esa cota en lugar de la cifra secundaria de 2.810 mm. Wikipedia [D6] publica 2.910 mm, incompatible con la homologación. La ficha FIA corresponde a la GTX homologada en 1971 y es base dimensional, no prueba de que todas las cotas se mantuvieran idénticas en 1978.
 2. **Potencia.** 212 CV en 1970 [D1]; 224 CV en otra nota sobre la unidad de 1970 [D7]; 230 en la última etapa [D2, D4].
 3. **Aceleración 0–100.** D1 da 13,8 s en el texto y 10,2 s en su tabla. Además, esa tabla llama «seis cilindros en línea» al motor V8. No usar esas cifras para ajustar la física.
 
-## 9. Fuentes (consulta: 23-12-2026)
+## 9. Homologación FIA: base técnica y límites
+
+La ficha FIA 1615 identifica la Dodge GTX argentina, grupo 2, motor V8 de 5.210 cm³ y homologación desde el 02-04-1971. La hoja dimensional registra batalla 2.819 mm, trocha delantera 1.435,1 mm, trasera 1.460,5 mm, largo 5.024,12 mm, ancho 1.904,49 mm y alto 1.425,95 mm. También describe carrocería autoportante de acero, dos puertas, suspensión delantera por barras de torsión, trasera por elásticos semielípticos, frenos de disco delanteros y tambor trasero, y motor 318 con diámetro 99,31 mm y carrera 84 mm [D8, D9].
+
+**Límite de aplicación:** es la homologación de base de 1971, no un folleto ni ficha de fabricación del año 1978. Sus dimensiones son una referencia mucho más sólida que las fichas web secundarias, pero deben cotejarse con una unidad 1978 antes de congelar la geometría. El peso FIA de 1.430 kg excluye combustible y herramientas, mientras que los 1.590 kg de D1 corresponden a una prueba de carretera de 1970; no son mediciones directamente comparables. La homologación indica carburador Carter BBD 47495-BBD49595 y compresión 8,5:1 en su configuración de base; D2 describe una unidad 1976 con Holley 7227. No elegir el carburador ni la compresión de la unidad 1978 hasta conseguir documentación específica.
+
+## 10. Fuentes (consulta: 23-12-2026)
 
 | Ref. | Fuente | Cómo se revisó |
 |---|---|---|
@@ -95,6 +103,8 @@ D5 es un foro que copia Wikipedia en español. No alcanza para elevar un dato po
 | D5 | For B Bodies Only, copia de Wikipedia en español: https://www.forbbodiesonly.com/moparforum/threads/argentina-gtx.168884/page-2 | Página consultada |
 | D6 | Wikipedia: https://www.Wikipedia.org/wiki/Dodge_GTX | Solo extracto |
 | D7 | Parabrisas, colección: https://parabrisas.perfil.com/noticias/novedades/dodge-gtx-v8-coleccion-argentina-impecable-autos.phtml | Solo extracto |
+| D8 | FIA Historic Database, Dodge GTX, homologación 1615: https://historicdb.fia.com/car/dodge-gtx | Ficha oficial de homologación; identifica país, cilindrada, grupo y vigencia |
+| D9 | FIA, ficha de homologación 1615, Grupo 2: https://historicdb.fia.com/sites/default/files/car_attachment/1601081701/homologation_form_number_1615_group_2.pdf | Documento consultado; cotas, trochas, motor y componentes homologados para la base de 1971 |
 
 Citadas en la versión anterior y no revisadas en esta sesión:
 
@@ -106,11 +116,11 @@ Citadas en la versión anterior y no revisadas en esta sesión:
 
 La ficha FIA es la mejor pista para trochas y cotas de carrocería, porque suele traerlas medidas.
 
-## 10. Derechos
+## 11. Derechos
 
 Fotos, folletos y textos de terceros se usan solo para consulta. No se copió ninguna imagen al repositorio y ninguna fuente tiene licencia abierta identificada. Emblemas y logotipos: modelar la forma solo si se confirma el derecho de uso. Detalle en [References/manifest.csv](References/manifest.csv).
 
-## 11. Antes de pasar a `reference_ready`
+## 12. Antes de pasar a `reference_ready`
 
 - [ ] Folleto o manual Chrysler Fevre 1978.
 - [ ] Confirmar butacas, consola y tapizado de 1978.

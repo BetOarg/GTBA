@@ -76,3 +76,9 @@ Estados de producción 3D se gestionan por separado. Investigación DOCUMENTADA 
 3. Consultar el catálogo maestro antes de crear un registro.
 4. Verificar cada fuente original y su licencia.
 5. Actualizar la ficha existente o proponer una nueva sin duplicar modelos.
+
+
+## Auditorías y ampliaciones recientes
+
+- [Importados y circulación en Buenos Aires, 1978–1980](IMPORTADOS-CIRCULACION-BUENOS-AIRES-1978-1980.md): apertura legal de 1979, volúmenes y primer cruce entre importaciones por modelo y patentamientos por jurisdicción.
+- [Propuesta de resolución de duplicados y registros mezclados](PROPUESTA-RESOLUCION-DUPLICADOS.md): clasificación sin fusiones ni eliminaciones automáticas.

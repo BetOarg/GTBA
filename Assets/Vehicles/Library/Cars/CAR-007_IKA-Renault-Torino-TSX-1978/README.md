@@ -6,7 +6,7 @@
 
 - Coupé hardtop de 2 puertas, Renault Argentina, planta Santa Isabel (Córdoba).
 - Unidad patrón propuesta: TSX 1978 anterior al rediseño, caja ZF de 4 marchas.
-- La TSX reemplazó a las TS y GS en 1976 y se vendió hasta 1979 [A1, A2]. **Corrección:** el catálogo decía 1974–1979.
+- La producción de la TSX (sigla 628) comenzó el 3 de junio de 1975 y terminó el 31 de mayo de 1979. Su presentación pública/comercial se documenta en abril de 1976; por eso no deben confundirse inicio de fabricación y año de lanzamiento [A9, A10]. Para GTBA 1978 se conserva la configuración previa al rediseño de 1979.
 - Es la única coupé de la gama desde 1976 y ya no tiene versión de tres carburadores [A2].
 
 ## 2. Qué no corresponde a 1978
@@ -41,8 +41,8 @@ A3 es la ficha específica de la TSX, por eso se adopta. A4 describe el Torino e
 | Motor | Torino 233, 6 cilindros en línea, 7 bancadas, árbol de levas a la cabeza | A3 |
 | Cilindrada | 3.770 cm³ (84,9 × 111,1 mm) | A3 |
 | Compresión | 8,25:1 | A3 |
-| Carburador | Holley 2300 C, uno solo | A3 |
-| Potencia | 200 CV a 4.300 rpm; A5 indica 4.500 rpm | A3, A5 |
+| Carburador | Carter ABD 2053-S, una unidad de doble boca | A9, A10 |
+| Potencia | 200 HP SAE a 4.500 rpm | A9, A10 |
 | Par | 330 Nm a 3.000 rpm | A3 |
 | Caja | ZF de 4 marchas al piso: 3,54 / 2,31 / 1,50 / 1,00; reversa 3,15 | A3 |
 | Diferencial | 3,31, deslizamiento limitado | A3 |
@@ -94,14 +94,26 @@ No reutilizar piezas de CAR-040 (380 W) sin cotejo: la trompa y el tablero son d
 | A6 | Autocosmos, 12-12-2024: https://noticias.autocosmos.com.ar/2024/12/12/autos-clasicos-de-argentina-ika-renault-torino | Solo extracto |
 | A7 | Parabrisas, publicidad de la TSX: https://parabrisas.perfil.com/noticias/novedades/torino-tsx-publicidad-comercial-avioneta-coupe-gs-1976-renault-200-kmh.phtml | Página consultada |
 | A8 | Parabrisas, 40 años del adiós: https://parabrisas.perfil.com/noticias/novedades/torino-40-anos-ciclo-vida-historia-argentina-fin-fabricacion-30-diciembre.phtml | Solo extracto |
+| A9 | Federación del Torino, modelos fabricados, ficha TSX (sigla 628): https://www.federaciondeltorino.com.ar/modelos_fabricados_serie_fuori_serie/0052_modelos_bsghkepdkaxzvshwywoshqpvmczmskymaywoypqkuepuswhgabznxmcoepgkhapqwqmabzuewkdhhazmxbcvndhamwmeuak.html | Cronología, carburador, potencia y producción total de la versión; fuente especializada de club/federación |
+| A10 | Archivo de autos, «Torino TSX presentado en el año 1976», 22-12-2025: https://archivodeautos.wordpress.com/2025/12/22/torino-tsx-presentado-en-el-ano-1976/ | Reproducción y transcripción de recorte de La Nación del 19-04-1976; distingue presentación y comienzo de fabricación |
+| A11 | ADEFA, *Industria Automotriz Argentina 1978*, tabla por modelo y año, sección Renault Argentina: https://adefa.org.ar/upload/anuarios/anuarios_old/1978.pdf | Tabla de producción: TSX, 1.470 (1976), 3.106 (1977), total 4.576 hasta 1977 |
 
-La versión anterior de esta ficha citaba 3.106 TSX fabricadas en 1977 según ADEFA 1978 (https://adefa.org.ar/upload/anuarios/anuarios_old/1978.pdf). El PDF es un escaneo sin texto y no pude confirmar la cifra: queda PENDIENTE de lectura visual.
+El Anuario ADEFA 1978 permite leer la tabla de producción por modelo y año: registra 1.470 TSX en 1976 y 3.106 en 1977, acumulado de 4.576 unidades hasta 1977. La tabla no aporta producción de 1978. La cifra total de 6.661 unidades entre 1975 y 1979 procede de la ficha de modelo de la Federación del Torino y debe mantenerse diferenciada del corte ADEFA (A9, A11).
 
-## 9. Derechos
+## 9. Cronología y control de versión
+
+- Inicio de fabricación: 03-06-1975.
+- Presentación pública/comercial documentada: abril de 1976 (recorte de *La Nación*, 19-04-1976).
+- Fin de fabricación: 31-05-1979.
+- Total de la versión 628 TSX: 6.661 unidades según la Federación del Torino.
+- ADEFA 1978 registra 1.470 unidades en 1976 y 3.106 en 1977. El total de 4.576 es el acumulado hasta 1977, no la producción total de la vida del modelo.
+- Para la unidad 1978, la ficha adopta un carburador Carter ABD 2053-S y 200 HP SAE a 4.500 rpm. No trasladar las cifras de versiones anteriores ni confundir la TSX con la ZX introducida en septiembre de 1978.
+
+## 10. Derechos
 
 Fotos, folletos y textos de terceros se usan solo para consulta. No se copió ninguna imagen al repositorio y ninguna fuente tiene licencia abierta identificada. Emblemas y logotipos: modelar la forma solo si se confirma el derecho de uso. Detalle en [References/manifest.csv](References/manifest.csv).
 
-## 10. Antes de pasar a `reference_ready`
+## 11. Antes de pasar a `reference_ready`
 
 - [ ] Folleto o manual Renault Argentina 1977–1978.
 - [ ] Voladizos, altura de cintura y diámetro de rueda con fuente.

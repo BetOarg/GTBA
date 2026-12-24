@@ -23,37 +23,37 @@
 
 ## Registro inicial de familias
 
-Las filas son unidades de trabajo. Cada una debe convertirse en una ficha individual con año, variante, referencia, licencia y estado.
+**Identificadores:** el único origen de los IDs de activos es `Assets/Vehicles/catalog.csv`. Esta tabla se mantiene deliberadamente sin IDs para evitar colisiones y referencias obsoletas; antes de producir, resolver cada familia contra el catálogo maestro.
 
-| ID | Familia / activo | Variantes a investigar | Nivel inicial | Prioridad |
-|---|---|---|---|---|
-| CAR-001 | Ford Falcon | sedán; Rural; Sprint; detalles de año | P0 | Máxima |
-| CAR-002 | Peugeot 504 | sedán; taxi; variantes locales | P1 | Alta |
-| CAR-003 | Fiat 128 | primera serie; Europa; IAVA con año validado | P1 | Alta |
-| BUS-001 | Mercedes-Benz LO 1114 | chasis y carrocerías argentinas independientes | P1 | Máxima |
-| BUS-002 | Chevrolet C-60 Bedford | chasis/motor y carrocería documentados | P2 | Media |
-| BUS-003 | Mercedes-Benz LO 1112 | unidad veterana y carrocería fechada | P2 | Media |
-| BUS-004 | Mercedes-Benz LO 911 | unidad veterana y carrocería fechada | P2 | Baja |
-| TAX-001 | Taxi porteño | Peugeot 404; negro/amarillo; taxímetro y cartel | P1 | Alta |
-| TAX-002 | Taxi veterano | SIAM Di Tella 1500 | P2 | Baja |
-| TRK-001 | Mercedes-Benz L 1114 | camión/caja y configuración de ejes | P2 | Alta |
-| TRK-002 | Ford F-600 / F-700 | cabina, caja, chasis y ejes | P2 | Media |
-| TRK-003 | Fiat 619 | N1/T1; tractor o rígido según variante | P2 | Media |
-| UTL-001 | Ford F-100 | Punta de Diamante / La Loba, años por validar | P1 | Media |
-| UTL-002 | Rastrojero Diesel | pick-up y furgón | P2 | Media |
-| UTL-003 | Chevrolet C-10 Brava | versiones de época | P2 | Media |
-| CAR-010 | Chevrolet Chevy | sedán y Coupé como activos separados | P1 | Alta |
-| CAR-004 | Torino | sedán y coupé; 380/TS/GS/Grand Routier según año | P1 | Alta |
-| CAR-005 | Dodge | Polara/Coronado/GTX/RT como variantes separadas | P1/P2 | Alta |
-| CAR-006 | Fiat 600 | E/R/S según año | P2 | Media |
-| CAR-007 | Renault 12 | variante local de 1978 | P2 | Media |
-| CAR-008 | Dodge 1500 | variante local de 1978 | P2 | Media |
-| CAR-009 | Chevrolet 400 | veterano, uso taxi/particular | P2 | Baja |
-| UTL-004 | Peugeot 404 Pick-up (la T4B es un modelo distinto: catálogo UTL-032) | caja y detalles locales | P2 | Media |
-| UTL-005 | IKA Estanciera / Gladiator | rural, furgón y pick-up según modelo | P2 | Baja |
-| TRK-004 | Scania L 110 / L 111 | trompudo; cabina y configuración local | P2 | Media |
-| TRK-005 | Mercedes-Benz L 608 D | reparto liviano | P2 | Media |
-| TRK-006 | Fiat 697 / MB L 1514-1521 | pesado, puerto y larga distancia | P3 | Baja |
+| Familia / activo | Variantes a investigar | Nivel inicial | Prioridad |
+|---|---|---|---|
+| Ford Falcon | sedán; Rural; Sprint; detalles de año | P0 | Máxima |
+| Peugeot 504 | sedán; taxi; variantes locales | P1 | Alta |
+| Fiat 128 | primera serie; Europa; IAVA con año validado | P1 | Alta |
+| Mercedes-Benz LO 1114 | chasis y carrocerías argentinas independientes | P1 | Máxima |
+| Chevrolet C-60 / Bedford | chasis/motor y carrocería documentados | P2 | Media |
+| Mercedes-Benz LO 1112 | unidad veterana y carrocería fechada | P2 | Media |
+| Mercedes-Benz LO 911 | unidad veterana y carrocería fechada | P2 | Baja |
+| Taxi Peugeot 404 | negro/amarillo; taxímetro y cartel | P1 | Alta |
+| Taxi SIAM Di Tella 1500 | configuración veterana | P2 | Baja |
+| Mercedes-Benz L 1114 | camión/caja y configuración de ejes | P2 | Alta |
+| Ford F-600 / F-700 | cabina, caja, chasis y ejes por variante | P2 | Media |
+| Fiat 619 | N1/T1; tractor o rígido según variante | P2 | Media |
+| Ford F-100 | Punta de Diamante / La Loba, años por validar | P1 | Media |
+| Rastrojero Diesel | pick-up y furgón | P2 | Media |
+| Chevrolet C-10 Brava | versiones de época | P2 | Media |
+| Chevrolet Chevy | sedán y Coupé como activos separados | P1 | Alta |
+| IKA-Renault Torino | 380W, TSX, ZX y sedanes por año | P1 | Alta |
+| Dodge | Polara/Coronado/GTX/RT como variantes separadas | P1/P2 | Alta |
+| Fiat 600 | E/R/S según año | P2 | Media |
+| Renault 12 | variante local de 1978 | P2 | Media |
+| Dodge 1500 | variante local de 1978 | P2 | Media |
+| Chevrolet 400 | veterano, uso taxi/particular | P2 | Baja |
+| Peugeot 404 Pick-up / T4B | distinguir 404 Pick-up y T4B según catálogo | P2 | Media |
+| IKA Estanciera / Gladiator | rural, furgón y pick-up según modelo | P2 | Baja |
+| Scania L 110 / L 111 | cabina y configuración local | P2 | Media |
+| Mercedes-Benz L 608 D | reparto liviano | P2 | Media |
+| Fiat 697 / Mercedes-Benz L 1514–1521 | pesados, puerto y larga distancia | P3 | Baja |
 
 La tabla no es un ranking de abundancia histórica. Es una secuencia de producción recomendada para una primera versión y se debe corregir con evidencia.
 
