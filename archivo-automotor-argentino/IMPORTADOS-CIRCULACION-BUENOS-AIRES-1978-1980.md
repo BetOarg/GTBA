@@ -37,7 +37,27 @@ Ejemplos de modelos que el cuadro identifica a nivel nacional:
 
 Los conteos son importaciones nacionales de julio a diciembre de 1979, no unidades presentes simultáneamente en la calle ni unidades patentadas en CABA. No se extrapolan al año 1978.
 
-## 3. Cruce geográfico disponible: patentamientos 1979
+## 3. Evidencia de oferta comercial y distribución en Buenos Aires durante 1980
+
+A partir de 1980 aparecen documentos de importadores, avisos y presentaciones locales que permiten ampliar el inventario hasta el final del período. Son pruebas de oferta/comercialización en Argentina o Buenos Aires; no equivalen a un registro de circulación callejera de una unidad específica.
+
+| Marca / importador | Modelos y evidencia 1980 | Vínculo local | Decisión preliminar |
+|---|---|---|---|
+| Toyota / Grandío y López S.A. | Celica Coupé y Liftback; Corona Liftback; Carina; Corolla Liftback y sedán; Crown. También Hi-Lux nafta/diésel, Stout, Hi-Ace, Land Cruiser y camión Dyna. Cressida aparece desde 1981, por lo que queda fuera del corte 1980. | Red de 110 concesionarios en 1980; salón de exposición en Av. Figueroa Alcorta 7706–7746, Núñez, frente al Monumental; depósitos y predios en Godoy Cruz y Av. Coronel Roca. | Oferta comercial local confirmada. Priorizar Celica, Corolla, Corona y Hi-Lux para búsqueda de unidades fotografiadas; no asignar frecuencias. |
+| Daihatsu / Dumpex S.A. | Publicidad de seis modelos en *Clarín*, 20-02-1980; Daihatsu Charmant sedán de cuatro puertas anunciado en *Clarín* el 14-08-1980. La nota del anuncio de febrero no transcribe los seis nombres, así que no completar la gama por deducción. | El aviso de febrero incluye concesionarios oficiales en Ciudad de Buenos Aires y Gran Buenos Aires. | Charmant es candidato específico; resto de la gama pendiente de transcripción de la publicidad original. |
+| Alfa Romeo / Juventus S.A.I.C.I.F. | Alfa Romeo Alfetta GT 1.6 y Alfasud Sprint Veloce aparecen en publicidad de *Auto '80* de *El Gráfico*, 04-12-1980. La revista *Su Auto* n.º 13 (diciembre de 1980) listaba diez modelos de las dos marcas. | Importador con domicilio en Santiago del Estero 141, Martínez, provincia de Buenos Aires. | Candidatos de baja frecuencia, con oferta local confirmada; buscar registros/fotos de unidades en CABA/AMBA. |
+| Volkswagen / red Dodge–Volkswagen | Volkswagen 1300 L y Passat LS / LSE, importados desde Brasil y presentados a la prensa en abril de 1980. | La presentación fue cubierta por *La Nación* el 21-04-1980 y se organizó a través de la red local de concesionarios Dodge–Volkswagen. | Modelos y fecha confirmados; comprobar distribución y presencia en calle antes de incorporarlos al tráfico. |
+| Mazda / Cirlafin S.A. | Mazda 323 presentado hacia fines de 1980. | Presentación en el salón Tudor del Hotel Claridge, Ciudad de Buenos Aires. | Oferta local y presentación porteña confirmadas; variante de carrocería y primeras entregas pendientes. |
+| Datsun / Marubeni Maquinarias S.A. | Datsun 180 SX, coupé de tres puertas, publicitado en Argentina en 1980. | Publicidad publicada en *Parabrisas-Corsa*; el importador local se identifica como Marubeni Maquinarias. | Candidato 1980; falta evidencia de patentamiento o foto porteña de una unidad. |
+| Mercedes-Benz / Automotores y Servicios S.A. | Camiones frontales pesados 2626 S y 2632 S importados; publicidad de *Clarín* del 26-03-1980. | Importador con domicilio legal en Av. Santa Fe 879, Ciudad de Buenos Aires; comercialización por concesionarios en Avellaneda y Lanús. Un boletín ACARA citado por la fuente registra 160 unidades en 1981 para el grupo 2626 S/2632 S/1926 S, sin desglose por modelo. | Incorporar como candidatos de camión importado 1980–1981; no usar el total 160 como cantidad exclusiva de 2626/2632. |
+
+### Modelos anunciados al cierre de 1980 que no deben adelantarse de año
+
+- **Honda Prelude:** publicidad de Honda Motor de Argentina en *Clarín* del 30-12-1980 para el modelo año 1981. Es una pista de lanzamiento, no prueba de circulación durante todo 1980.
+- **Toyota Cressida:** la fuente de la red Toyota lo sitúa a partir de 1981; excluirlo del inventario 1980.
+- **Camiones Mercedes-Benz 2626 S / 2632 S:** la publicidad es de marzo de 1980, pero el dato de 160 incorporaciones citado corresponde a 1981 y agrupa tres modelos. Mantener la fecha y la cantidad separadas.
+
+## 4. Cruce geográfico disponible: patentamientos 1979
 
 El mismo trabajo reproduce un cuadro de patentamientos de automóviles importados entre enero y diciembre de 1979, por marca y jurisdicción. El cuadro permite observar presencia de marcas en Capital Federal y Gran Buenos Aires, pero **no cruza la jurisdicción con el modelo específico**.
 
@@ -59,14 +79,14 @@ Fuente: cuadro de patentamientos reproducido por [Archivo de autos](https://arch
 
 **Interpretación:** el cruce sirve para priorizar búsquedas de fotografías, avisos y registros locales. No permite afirmar, por ejemplo, que los 455 Toyota Celica 1.6 importados fueron patentados en Capital Federal. El dato de 65 patentamientos Toyota en Capital Federal abarca la marca completa.
 
-## 4. Casos anteriores a la apertura: excepciones, no flota común
+## 5. Casos anteriores a la apertura: excepciones, no flota común
 
 - **Mercedes-Benz:** Archivo de autos documenta que algunas unidades de automóviles ingresaron entre 1956–1958 y también durante las décadas de 1960 y 1970 bajo regímenes especiales, en cantidades reducidas. La importación masiva comenzó en 1979. El aviso de Clarín del 18-05-1979 presenta el Mercedes-Benz 230 importado para la nueva etapa, no prueba una unidad en Buenos Aires en 1978. Fuente: https://archivodeautos.wordpress.com/2025/03/28/mercedes-benz-anunciando-sus-modelos-importados-en-1979/.
 - **Ferrari GTB/GTS:** Archivo de autos informa material de prensa recibido del importador en 1979. Es evidencia de actividad comercial/importadora en 1979, no de presencia porteña en 1978. Fuente: https://archivodeautos.wordpress.com/2025/06/30/sumario-de-junio-de-2025/.
 - **Mercedes-Benz 170 SD:** la empresa argentina armó unidades mediante kits SKD en la etapa temprana. No clasificarlas automáticamente como automóviles importados terminados; separar ensamble local de importación completa.
 - **Peugeot Lionnette:** la gama de ciclomotores se presentó a fines de 1977, antes de la apertura de importación de automóviles. Se debe investigar por separado del catálogo de autos.
 
-## 5. Reglas para incorporar importados al catálogo GTBA
+## 6. Reglas para incorporar importados al catálogo GTBA
 
 Una fila nueva solo se crea cuando se dispone de:
 
@@ -79,23 +99,31 @@ Una fila nueva solo se crea cuando se dispone de:
 
 No sumar automáticamente los modelos de la tabla nacional al tráfico. En especial, Ferrari, Lotus, Lamborghini, Rolls-Royce, Porsche y deportivos de importación particular solo podrían aparecer como unidades excepcionales si se documenta una presencia local concreta.
 
-## 6. Pendientes priorizados
+## 7. Pendientes priorizados
 
 - [ ] Consultar el informe completo de *Su Auto* n.º 4 (marzo de 1980) y cotejar transcripción/modelos con los cuadros originales.
 - [ ] Localizar fotografías porteñas fechadas de Toyota, Honda, Ford importados, Mercedes-Benz, BMW, Alfa Romeo y GM entre 1979 y 1980.
 - [ ] Identificar cuáles de los patentamientos de Capital Federal corresponden a modelos concretos.
 - [ ] Investigar importaciones especiales anteriores a 1979 con foco en Mercedes-Benz y deportivos de colección.
 - [ ] Conseguir series de importación y patentamiento 1980 por modelo y jurisdicción.
+- [ ] Identificar entregas/registraciones concretas de Toyota, Daihatsu, Alfa Romeo, Volkswagen, Mazda, Datsun y camiones Mercedes-Benz en CABA/AMBA.
 - [ ] Mantener la lista de importados de 1978 como **PENDIENTE** hasta encontrar casos concretos; la escala nacional (458 ventas importadas) exige tratamiento de muy baja frecuencia.
 - [ ] Cuando una unidad se confirme, incorporarla al catálogo maestro con ID nuevo, sin duplicar marcas/modelos nacionales ni alterar registros existentes.
 
-## 7. Fuentes y derechos
+## 8. Fuentes y derechos
 
 - Ley 21.932, texto oficial: https://www.argentina.gob.ar/normativa/nacional/ley-21932-17690/texto.
 - ADEFA, Anuario 2025, ventas históricas por origen: https://www.adefa.org.ar/upload/anuarios/anuario2025/5.pdf.
 - Pérez Almansi, Bruno, «La reconfiguración asimétrica de la industria automotriz argentina (1976–2001)», Anuario CEEED: https://ojs.economicas.uba.ar/CEEED/article/download/1977/2793/6802?inline=1.
 - Archivo de autos, «Autos importados a Argentina durante el año 1979»: https://archivodeautos.wordpress.com/2024/09/05/autos-importados-a-argentina-durante-el-ano-1979/.
 - Archivo de autos, «Mercedes-Benz anunciando sus modelos importados en 1979»: https://archivodeautos.wordpress.com/2025/03/28/mercedes-benz-anunciando-sus-modelos-importados-en-1979/.
+- Archivo de autos, «Grandío y López, importador de Toyota»: https://archivodeautos.wordpress.com/2019/06/18/grandio-y-lopez-importador-de-toyota/.
+- Archivo de autos, «Daihatsu y modelos importados en 1980»: https://archivodeautos.blogspot.com/2025/08/daihatsu-y-modelos-importados-en-1980.html.
+- Archivo de autos, «Los Alfa Romeo importados en 1980»: https://archivodeautos.blogspot.com/2020/07/los-alfa-romeo-importados-en-1980.html.
+- Archivo de autos, «Los Volkswagen importados en el año 1980»: https://archivodeautos.blogspot.com/2021/02/los-volkswagen-importados-en-el-ano-1980.html.
+- Archivo de autos, «Mazda 323 y presentación en el mercado argentino en 1980»: https://archivodeautos.blogspot.com/2025/03/mazda-323-y-presentacion-en-el-mercado-argentino-en-1980.html.
+- Archivo de autos, «Datsun 180 SX comercializado en Argentina en el año 1980»: https://archivodeautos.wordpress.com/2024/08/09/datsun-180-sx-comercializado-en-argentina-en-el-ano-1980/.
+- Archivo de autos, «Mercedes-Benz 2626 S y 2632 S importado por un concesionario oficial»: https://archivodeautos.wordpress.com/2022/09/16/mercedes-benz-2626-s-y-2632-s-importado-por-un-concesionario-oficial/.
 - Archivo de autos, «Sumario de junio de 2025» (Ferrari GTB/GTS y Lionnette): https://archivodeautos.wordpress.com/2025/06/30/sumario-de-junio-de-2025/.
 
 Las reproducciones de *Su Auto*, diarios y avisos son fuentes de consulta, no recursos libres. No se incorporaron imágenes ni se usaron como texturas.
