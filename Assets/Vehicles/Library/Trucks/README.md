@@ -100,7 +100,7 @@ El relato también indica que, durante un nuevo intento de reprivatización, cam
 - [Mabel Sampaolo, «El Corralón», investigación de historia barrial de Floresta, reproducida digitalmente](https://studylib.es/doc/3351325/trabajo-de-investigaci%C3%B3n-realizado-por-mabel-sampaolo-sob...). Los pasajes pertinentes describen Dodge compactadores anaranjados desde los años sesenta; servicios municipales y concesionados durante los setenta; abandono de camiones municipales durante una nueva tentativa de privatización; creación de CEAMSE en agosto de 1977; y tercerización posterior a las ordenanzas de 1979.
 - [Asamblea de Floresta — historia del Corralón Municipal](https://www.la-floresta.com.ar/corralon.htm). Resumen local de la fuente de historia barrial; confirma la referencia a camiones Dodge municipales abandonados en los años setenta y la resistencia de trabajadores a la reprivatización.
 
-**Nivel de confianza:** medio para la historia del servicio y la presencia histórica de Dodge; insuficiente para un modelo, carrocería, operador o unidad circulando en CABA durante 1978.
+**Nivel de confianza:** medio para la historia del servicio y la presencia histórica de Dodge; insuficiente para un modelo, carrocería, operador o unidad circulando en CABA durante 1978. La resolución documental consolidada y las fuentes se registran también en [la auditoría del Archivo Automotor Argentino, sección 9](../../../../archivo-automotor-argentino/PROPUESTA-RESOLUCION-DUPLICADOS.md#9-vehículos-municipales-y-recolección-de-residuos-en-buenos-aires-1978).
 
 
 ## Pista de investigación: Dodge 800 y compactadoras Wyne
