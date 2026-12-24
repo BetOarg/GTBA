@@ -84,6 +84,8 @@ La ficha técnica disponible para la generación 1968–1974 documenta cabina co
 
 ## Recolección municipal porteña: Dodge compactadores y cronología del servicio
 
+<sub>Revisión documental: 24-12-2026. El corte de circulación se mantiene en PENDIENTE hasta identificar una unidad operativa en 1978.</sub>
+
 La investigación barrial del Corralón Municipal de Floresta, elaborada por Mabel Sampaolo a partir de testimonios y memoria local, identifica camiones recolectores-compactadores Dodge de color naranja circulando por el barrio desde los años sesenta. La misma fuente introduce una limitación decisiva para el corte 1978: durante los años setenta coexistían servicios municipales y recorridos concesionados a la empresa Maipú; los trabajadores municipales tenían base en el Corralón, mientras Maipú cubría otros recorridos.
 
 El relato también indica que, durante un nuevo intento de reprivatización, camiones Dodge pertenecientes a la Municipalidad fueron abandonados bajo el argumento de que no funcionaban. Los trabajadores ocuparon el predio y lograron sostener la municipalización de su servicio. En agosto de 1977 se ratificó el convenio que creó CEAMSE y la ex Municipalidad delegó el servicio de limpieza; en 1979 se aprobaron nuevas normas que impulsaron la tercerización. La prestación exclusiva de MANLIBA corresponde a partir de los años ochenta, no a 1978.
