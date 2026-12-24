@@ -126,3 +126,28 @@ Esta actualización no modifica el catálogo maestro. Eleva algunos casos desde 
 - [S8] Ministerio de Hacienda y Finanzas, *Argentina en cifras*, n.º 52, agosto de 1972, sección Fiat Concord, pp. 15–18: https://cdi.mecon.gob.ar/greenstone/collect/informac/index/assoc/HASH01dc/8eed4f32.dir/doc.pdf
 - [S5] Archivo de autos, «Cupé Fiat 800»: https://archivodeautos.wordpress.com/2015/11/09/cupe-fiat-800/ ; Stellantis Media, «Fiat celebra sus 100 años de historia en el país»: https://www.media.stellantis.com/ar-es/fiat/press/fiat-celebra-sus-100-anos-de-historia-en-el-pais
 
+
+
+## 9. Vehículos municipales y recolección de residuos en Buenos Aires (1978)
+
+La documentación histórica del Corralón Municipal de Floresta permite separar tres hechos que no deben confundirse:
+
+1. **Dodge compactadores anaranjados:** la historia oral/barrial sitúa su circulación desde los años sesenta. La misma investigación advierte que durante los años setenta coexistían recorridos municipales y concesionados a la empresa Maipú. También relata que camiones Dodge municipales fueron abandonados durante una nueva tentativa de reprivatización, y que los trabajadores ocuparon el Corralón para sostener la municipalización de su servicio.
+2. **Reorganización institucional:** la fuente fecha en agosto de 1977 la ratificación del convenio que creó CEAMSE y la delegación del servicio de limpieza por la ex Municipalidad. Las ordenanzas de 1979 consolidaron el marco de tercerización; la prestación exclusiva de MANLIBA corresponde a partir de los años ochenta.
+3. **Compactador Sucken:** la Disposición municipal 166-DTOV-78, fechada el 20-09-1978 y publicada el 16-11-1978, aprobó para su uso un equipo compactador de residuos marca Sucken, fabricado en Argentina por Carlos Manuel Casal. El acto administrativo no identifica el camión portador ni un operador o recorrido.
+
+### Decisión para el inventario y el juego
+
+- No identificar los Dodge municipales como DP-600, DP-800 o Dodge 800 sin documento de chasis/fotografía inequívoca.
+- No asumir que los Dodge anaranjados continuaban circulando normalmente en 1978: la investigación describe abandono de unidades durante la década y no fecha su eventual retorno ni identifica vehículos operativos concretos.
+- No modelar el compactador Sucken como un camión completo ni asociarlo a un Dodge. Es un equipo carrozador aprobado, independiente del chasis portador.
+- Para tráfico activo de 1978, exigir evidencia de unidad operativa y recorrido porteño. Mientras tanto, Dodge compactador queda como candidato de escena estática/depot; Sucken como equipo industrial/compactador documentado pero sin portador identificado.
+- No crear un ID nuevo de vehículo hasta identificar el chasis. Si se confirma una combinación, registrar el camión base y el equipo de compactación como componentes/configuración vinculados, no como un modelo genérico ambiguo.
+
+### Fuentes
+
+- Mabel Sampaolo, «El Corralón», investigación de historia barrial de Floresta, reproducida digitalmente: https://studylib.es/doc/3351325/trabajo-de-investigaci%C3%B3n-realizado-por-mabel-sampaolo-sob...
+- Asamblea de Floresta, «El Corralón Municipal del barrio de Floresta»: https://www.la-floresta.com.ar/corralon.htm
+- Boletín Municipal de la Ciudad de Buenos Aires, 16-11-1978, pág. 39.484, Disposición 166-DTOV-78, aprobación del compactador Sucken: https://boletinoficialpdf.buenosaires.gob.ar/util/imagen.php?idf=1&idn=315037#page=3
+
+**Estado:** investigación documental ampliada; chasis portador, carrocería completa, operador y circulación efectiva en 1978 siguen PENDIENTES.
