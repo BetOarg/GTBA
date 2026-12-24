@@ -1,0 +1,71 @@
+# Biblioteca de vehículos — GTBA / Buenos Aires 1978
+
+Biblioteca central de modelos históricos del proyecto. El catálogo maestro sigue siendo `catalog.csv`; esta carpeta organiza la investigación, producción y entregas. **Total actual: 311 registros**, distribuidos por familia:
+
+## Familias
+
+- [Automóviles](Library/Cars/README.md) — 106 registros
+- [Taxis y configuraciones de servicio](Library/Taxis/README.md) — 7 registros
+- [Chasis de colectivos](Library/Buses/Chassis/README.md) — 15 registros
+- [Carrocerías de colectivos](Library/Buses/Bodies/README.md) — 23 registros
+- [Camiones](Library/Trucks/README.md) — 28 registros
+- [Pick-ups](Library/Utility/Pickups/README.md) — 14 registros
+- [Utilitarios especializados](Library/Utility/Specialized/README.md) — 22 registros
+- [Emergencias](Library/Emergency/README.md) — 6 registros
+- [Motocicletas, motonetas y ciclomotores](Library/Motorcycles/README.md) — 88 registros
+- [Tractores y maquinaria agrícola](Library/Agricultural/README.md) — 2 registros
+
+Los conteos son los índices vigentes de la rama de trabajo y deben mantenerse sincronizados con `catalog.csv`. Chasis y carrocerías de colectivos son inventarios separados, no duplicados de una misma unidad.
+
+## Archivos por vehículo
+
+Cada modelo tendrá una carpeta propia cuando comience su producción, nombrada con su ID estable, por ejemplo `CAR-006_Chevrolet-Chevy-Serie-2-Opus-78`. Dentro se conservarán, cuando existan entregas reales:
+
+- `Source/`: archivo editable Blender (.blend) y recursos propios vinculados.
+- `Exports/GLB/`: exportación autocontenida para inspección/intercambio.
+- `Exports/Unreal/`: FBX u otro formato de importación validado.
+- `References/`: inventario de enlaces, fechas, notas, derechos y licencias; no copiar material protegido sin permiso.
+- `README.md`: ficha histórica, decisiones de modelado, versiones y checklist de aceptación.
+
+No crear archivos binarios vacíos ni declarar entregas inexistentes. Las carpetas de producción se crean al existir una entrega real.
+
+## Niveles de detalle
+
+- **A — Maestro detallado:** exterior e interior completos, vano motor, trenes, habitáculo, tablero, materiales, piezas móviles y documentación. Es el nivel objetivo del archivo fuente para los vehículos emblemáticos.
+- **B — Juego cercano:** derivado optimizado del maestro, con exterior e interior visibles, ruedas/luces funcionales, colisiones y LOD.
+- **C — Fondo/estático:** derivado de menor coste, con silueta y rasgos identificatorios conservados.
+
+El maestro detallado no se degrada para cumplir el presupuesto del juego: las versiones optimizadas se derivan de él. El nivel A/B/C depende de la función en el juego, no se deduce automáticamente de la prioridad P0–P3 del catálogo.
+
+## Reglas históricas y técnicas
+
+- 1978 es el año de referencia; vehículos más antiguos solo como supervivientes documentados.
+- No inferir frecuencia en CABA por producción nacional o por una prueba periodística.
+- No mezclar variantes de años distintos ni combinar piezas de diferentes restylings.
+- En colectivos, chasis y carrocería son registros/activos separados.
+- Taxi, patrullero, ambulancia y autobomba requieren evidencia de configuración y librea.
+- Registrar procedencia, fecha y licencia de cada referencia. No redistribuir fotos protegidas sin permiso.
+- Distinguir medidas verificadas, medidas publicadas aún no cotejadas y aproximaciones artísticas.
+
+## Pipeline de producción
+
+Investigación de variante → selección de unidad patrón → referencias y derechos → cotas → blockout dimensional → carrocería exterior → interior → vano motor y conjuntos mecánicos visibles → piezas funcionales → materiales/UV → rig y colisiones → LOD → exportación → Unreal → QA histórico, visual y de rendimiento.
+
+## Primera tanda de automóviles emblemáticos
+
+Orden de producción acordado:
+
+1. **CAR-006 — Chevrolet Chevy Coupé Serie 2 Opus 78.**
+2. **CAR-010 — Dodge GTX Coupé V8 318, 1978.**
+3. **CAR-007 — IKA-Renault Torino TSX Coupé, 1978.**
+4. **CAR-003 — Ford Falcon Sprint, modelo 1973.**
+
+El Falcon Standard conceptual existente se conserva como antecedente de pipeline, no reemplaza al Sprint ni altera este orden. El Dodge 1500 queda fuera de esta primera tanda.
+
+## Documentación de producción
+
+- [Estándar de producción 3D de vehículos](../../docs/unreal/estandar-produccion-vehiculos-3d.md)
+- [Pipeline Blender → Unreal](../../docs/unreal/pipeline-blender-vehiculos.md)
+- [Lote 01 — proxies y conceptos existentes](../../docs/unreal/produccion-3d-lote-01-vehiculos.md)
+
+**Estado:** organización documental e inventario creados; no implica que los vehículos estén modelados ni validados.

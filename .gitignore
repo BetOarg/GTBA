@@ -1,0 +1,61 @@
+# Unreal Engine generated data
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+.vs/
+.vscode/
+*.sln
+*.suo
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+
+# Unreal local/user files
+*.user
+*.userprefs
+*.uproject.user
+*.uplugin.user
+
+# Blender
+*.blend1
+*.blend2
+.blender/
+__pycache__/
+*.py[cod]
+
+# GIS temporary and cache data
+GIS/WorkingData/
+**/.qgis/
+**/qgis.db
+*.gpkg-wal
+*.gpkg-shm
+*.aux.xml
+*.ovr
+*.tmp
+*.cache
+/cache/
+/tmp/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+credentials/
+
+# Locally downloaded historical reference imagery (keep originals out of public Git)
+GIS/ReferenceImages/
+
+# Generated local 3D production outputs
+Build/3D/

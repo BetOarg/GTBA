@@ -1,0 +1,299 @@
+# Investigación reciente pendiente de cotejo e incorporación
+
+**Corte documental:** 23-12-2026  
+**Estado:** pistas recopiladas en conversaciones de investigación; no todas fueron cotejadas directamente contra sus documentos originales ni incorporadas al catálogo.  
+**Regla:** no convertir esta lista en nuevas filas CSV sin revisar el catálogo y validar las fuentes.
+
+> **Cotejo parcial del 23-12-2026:** ver [AUDITORIA-2026-12-23.md](AUDITORIA-2026-12-23.md). Corrige lo dicho abajo sobre Polara Coupé/RT, el cierre de la 404 Pick-up y la denominación 770/800. El texto original se conserva como antecedente.
+
+## Modelos clásicos solicitados para ampliar la biblioteca (23-12-2026)
+
+Estos modelos se incorporan al plan de trabajo con fichas separadas. La presencia concreta y frecuencia en CABA/AMBA durante 1978 debe documentarse por separado: fabricación o comercialización nacional no prueba por sí sola circulación habitual en Buenos Aires.
+
+### Peugeot
+- **Peugeot 403 sedán** (CAR-027 ya existente): modelo histórico prioritario. Ensamblaje argentino iniciado en 1958 y fabricación local desde 1960; continuidad hasta 1965. Para GTBA 1978 tratarlo como veterano superviviente, no como producción contemporánea. No duplicar el registro.
+- Investigar familiar, furgoneta y pick-up como carrocerías distintas. La **T4B** es una pick-up argentina derivada, no un 403 sedán con caja agregada; cotejar contra el registro UTL existente.
+- Fuentes: https://www.media.stellantis.com/ar-es/peugeot/press/el-peugeot-403-festejo-sus-70-anos-en-autoclasica-2025 ; https://especiales.autocosmos.com.ar/autos-clasicos-argentina/noticias/2025/10/02/autos-clasicos-de-argentina-peugeot-403 ; https://www.media.stellantis.com/ar-es/peugeot/press/planta-palomar-su-historia
+
+### Fiat
+- **Fiat 1100 D sedán** (CAR-021 ya existente): producido localmente desde 1960. Las fuentes secundarias consultadas discrepan sobre el año final (1963/1964); resolver con ADEFA y documentación de fábrica. En 1978, veterano superviviente. No duplicar el registro.
+  - https://especiales.autocosmos.com.ar/autos-clasicos-argentina/noticias/2024/12/19/autos-clasicos-de-argentina-fiat-1100
+  - https://www.media.stellantis.com/ar-es/fiat/press/60-anos-del-fiat-1500
+- **Fiat 1500 Coupé Vignale** (CAR-095): carrocería argentina de dos puertas, distinta del sedán, familiar y Multicarga. Documentar primera silueta coupé y evolución fastback/restyling como variantes visuales; periodo aproximado 1966–1970.
+  - https://www.autoweb.com.ar/2023/09/01/fiat-festeja-los-60-anos-del-1500-en-la-argentina/
+  - https://especiales.autocosmos.com.ar/autos-clasicos-argentina/noticias/2024/10/31/autos-clasicos-de-argentina-fiat-1500
+- **Fiat 1600 Sport** (CAR-096): coupé fastback sucesora de la 1500 Coupé; periodo inicial 1970–1972. Diferenciar de Fiat 1600 sedán (CAR-019) y Fiat 1600 Multicarga (UTL-026).
+- **Fiat 125 Sport** (CAR-097): evolución de la 1600 Sport, comercializada hasta 1978 según fuente especializada. Prioridad alta para el parque de época; verificar series, interiores y presencia local.
+  - https://www.autoweb.com.ar/2022/09/01/el-fiat-125-cumple-50-anos-en-la-argentina/
+  - https://test.autoweb.com.ar/2021/10/25/ocho-coupes-historicas-fabricadas-en-la-argentina/
+- **Fiat 800 Coupé** (CAR-098) y **Fiat 800 Spider** (CAR-099): registrar carrocerías separadas, ambas de la gama argentina de los años sesenta. No confundir con Fiat 850 europeo ni con Fiat 600.
+  - https://noticias.autocosmos.com.ar/2019/05/23/asi-fueron-los-100-anos-de-fiat-en-argentina
+
+**Criterio de modelado:** cada coupé debe tener carrocería, cristales, puertas, interior, tablero, butacas, paneles y tren motriz propios según versión. No generar un sedán convertido quitando puertas. Para 1978, la 125 Sport es contemporánea; 1500/1600 Sport, 800 y 1100 son veteranos/supervivientes cuya densidad de tráfico queda pendiente de evidencia.
+
+## Cotejo documental: Peugeot 403 y Fiat clásicos (23-12-2026)
+
+Esta sección registra hechos comprobados en fuentes de fábrica o fuentes históricas consultadas. No equivale a prueba de circulación de cada unidad en CABA durante 1978.
+
+### Peugeot 403
+- I.A.F.A. comenzó el ensamblaje argentino en 1958 y la fabricación local en Berazategui en 1960. La producción continuó bajo SAFRA/SAFRAR hasta 1965, cuando fue reemplazado por el 404.
+- La fuente consultada estima unas 22.000 unidades 403 argentinas. La cifra de 15.878 corresponde a la pick-up T4B y no debe sumarse o atribuirse al sedán.
+- Mecánica de referencia de la versión argentina: 1.5 litros, 58 CV, caja manual de cuatro marchas con palanca al volante. Confirmar cambios de serie antes de modelar.
+- Fuentes: https://especiales.autocosmos.com.ar/autos-clasicos-argentina/noticias/2025/10/02/autos-clasicos-de-argentina-peugeot-403 ; https://www.media.stellantis.com/ar-es/peugeot/press/planta-palomar-su-historia
+
+### Fiat 1100 D
+- La tabla histórica oficial de Fiat Argentina registra 23.152 unidades entre 1960 y 1963. Se adopta 1960–1963 como cronología de producción local; la referencia 1960–1964 de algunas fuentes secundarias puede incluir ventas, matriculación o redondeos.
+- La variante argentina era 1100 D sedán de cuatro puertas, motor 1.089 cm³ y 43 CV, tracción trasera y caja de cuatro marchas con palanca al volante.
+- Fuentes: https://www.media.stellantis.com/ar-es/fiat/press/fiat-celebra-sus-100-anos-de-historia-en-el-pais ; https://especiales.autocosmos.com.ar/autos-clasicos-argentina/noticias/2024/12/19/autos-clasicos-de-argentina-fiat-1100
+
+### Coupés y spider Fiat
+- **1500 Coupé Vignale:** producción 1966–1970, 5.228 unidades según registro histórico especializado. La carrocería tiene frente, puertas, techo, laterales y cola propios. En 1968 aparece el restyling fastback; en 1969 adopta el motor 1.6 y luego la denominación 1600 Sport.
+- **1600 Sport:** fastback de desarrollo local, lanzado en 1970; no es la carrocería del 1500 Coupé Vignale ni un 1600 sedán con dos puertas menos.
+- **125 Sport:** evolución comercial de la 1600 Sport desde 1972. La fuente AUTOWEB estima casi 10.000 coupés producidas hasta 1978. Se debe resolver con fuentes de época el año exacto de cierre y los cambios por serie.
+- **770/800 Coupé y Spider:** Fiat registra estos modelos en la gama nacional entre 1965 y 1970, con 7.807 unidades agregadas para la familia 700/800 Coupé y Spider. Se separan los tipos de carrocería y las cilindradas para la biblioteca 3D; la cifra agregada no permite inferir cuántas fueron 770, 800, coupé o spider.
+- Fuentes: https://www.media.stellantis.com/ar-es/fiat/press/fiat-celebra-sus-100-anos-de-historia-en-el-pais ; https://www.media.stellantis.com/ar-es/fiat/press/60-anos-del-fiat-1500 ; https://www.autoweb.com.ar/2022/09/01/el-fiat-125-cumple-50-anos-en-la-argentina/ ; https://test.autoweb.com.ar/2021/10/25/ocho-coupes-historicas-fabricadas-en-la-argentina/ ; https://especiales.autocosmos.com.ar/autos-clasicos-argentina/noticias/2024/10/31/autos-clasicos-de-argentina-fiat-1500
+
+### Pendiente antes de producción 3D
+1. Reunir folletos/manuales y fotos de época de cada versión argentina, priorizando vistas frontal, trasera, lateral, interior, tablero, vano motor y detalles de llantas/insignias.
+2. Resolver diferencias anuales de Fiat 1500 Coupé, 1600 Sport y 125 Sport.
+3. Confirmar presencia y frecuencia de 403, 1100, 1500/1600/125 Sport y 770/800 en CABA/AMBA en 1978 mediante fotos fechadas, registros de flota o prensa local.
+4. No usar una única malla para 1500 Vignale y 1600/125 Sport: sus carrocerías y paneles son diferentes.
+5. No asignar cantidad de 770 frente a 800 ni de coupés frente a spiders con el total agrupado de Fiat.
+
+## Segunda tanda de coupés y versiones deportivas argentinas (23-12-2026)
+
+### Ford Taunus Coupé GT
+- Se presentó el 30 de enero de 1975; el lanzamiento tuvo 101 unidades de fabricación previa a fines de 1974.
+- La carrocería coupé fastback de dos puertas fue desarrollada para la gama argentina y es distinta del sedán cuatro puertas. En 1978 corresponde **GT**, motor 2.3 OHC; no confundir con la **GT SP**, cuya versión potenciada aparece en 1979.
+- La placa de identificación del Taunus argentino codifica la carrocería 53 para coupé GT y el año U para 1978; permite distinguirla de los sedanes L/GXL/Ghia.
+- Referencias: https://clubtaunus.com.ar/Historia_Taunus-Arg.htm ; https://www.clubtaunus.com.ar/Despiece/Placa_Identificacion.htm ; https://www.autoweb.com.ar/2024/10/09/el-ford-taunus-argentino-cumple-50-anos/
+
+### Dodge Polara Coupé, RT y GTX
+- La línea coupé nacional se lanzó en 1970 como **Polara Coupé**; luego la denominación evolucionó a **RT**, mientras que la **GTX** constituyó la variante de mayor potencia y podía equipar el V8 318.
+- La carrocería es un desarrollo argentino: dos puertas, vidrios sin marco y techo/cola específicos. No se debe usar la geometría del sedán.
+- El catálogo ya incluye Dodge GTX (CAR-010) y RT (CAR-011). Se incorpora Polara Coupé (CAR-103) como variante histórica diferenciada, sin duplicar las otras.
+- Para 1978 priorizar GTX y RT según configuración de año; la Polara Coupé temprana debe tratarse como superviviente y no como producción contemporánea.
+- Referencias: https://noticias.autocosmos.com.ar/2024/11/07/autos-clasicos-de-argentina-linea-dodge ; https://test.autoweb.com.ar/2021/10/25/ocho-coupes-historicas-fabricadas-en-la-argentina/
+
+### Chevrolet 400 Super Sport y Rally Sport
+- El Chevrolet 400 recibió la variante **Súper Sport (SS)** en 1968, con motor 250 de seis cilindros, caja ZF de cuatro marchas y equipamiento deportivo específico.
+- En 1969, con la llegada de la línea Chevy, la gama 400 se reordenó y apareció la denominación **Rally Sport (RS)**, ofrecida con distintas combinaciones mecánicas según año.
+- Se incorporan como variantes históricas del CAR-004, no como carrocerías nuevas. Se deben registrar parrilla, emblemas, llantas, instrumental, butacas, consola y tren motriz por año.
+- No trasladar insignias SS a un RS ni suponer que todo Chevrolet 400 con motor 250 es un SS.
+- Referencia de época y contexto: https://www.motordigital.com.ar/revista/017.pdf#page=34
+
+### Prioridad GTBA 1978
+1. Taunus Coupé GT: modelo vigente en 1978, con versión SP todavía no correspondiente a ese año.
+2. Dodge GTX V8 / RT: coupés nacionales vigentes; confirmar configuración y detalles visuales exactos de 1978.
+3. Chevrolet 400 SS / RS: supervivientes de una gama discontinuada; circulación local en 1978 pendiente de fotografías fechadas o registros.
+4. Dodge Polara Coupé temprana: conservar como variante de archivo, con presencia de 1978 pendiente.
+
+**Regla de catálogo:** las variantes deportivas de un sedán (Chevrolet 400 SS/RS) se documentan como fichas de configuración vinculadas al modelo base; las coupés con carrocería propia (Taunus, Dodge Polara/RT/GTX) requieren activos 3D separados. Ningún registro nuevo equivale a modelo 3D terminado.
+
+## Motocicletas y motonetas
+
+### Zanella
+- Andina 15-5 Electrónica, presentada en 1978. Datos preliminares publicados: motor 2T 123,48 cm³, 15 HP SAE, cinco marchas y 105 kg. Verificar folleto original, especificación y disponibilidad efectiva.
+  - https://archivodeautos.wordpress.com/2020/11/25/zanella-andina-15-5-electronica-1978/
+  - https://archivodeautos.wordpress.com/2025/02/17/zanella-andina-15-5-presentada-en-el-ano-1978/
+- Sapucai 15-5: modelo de mediados de los setenta; probable superviviente en circulación en 1978, no asumir producción en ese año.
+- Chacarera 15-5: separar de Sapucai por uso y geometría; confirmar especificación local.
+- Surumpio 18-5: familia de orientación motocross presentada desde 1976; confirmar variante y datos de fábrica.
+  - https://revistamotor.com.ar/contenido/785/motos-historicas-en-argentina
+- Ceccato, G-150 y otros modelos Zanella/Gilera ya aparecen en el catálogo; comprobar sus IDs antes de proponer variantes.
+
+### IAME y Siambretta
+- IAME Puma cuarta serie, 98 y 125 cm³, producción 1959–1966; en 1978 solo como superviviente antiguo.
+  - https://museo.unc.edu.ar/
+- Siambretta 125 D/LD, 175 TV y 175 AV: separar por generación y carrocería; producción argentina terminada en los años sesenta, posible circulación residual en 1978.
+- Siambretta Motofurgón: investigar como vehículo comercial separado, con caja abierta, caja cerrada y cabina cerrada/caja abierta. No tratarlo como una simple scooter con accesorio.
+  - https://www.citroclub.com.ar/historia.htm
+- Gilera Giubileo 150/175/200 y 200 Gran Turismo: cronología y variantes exactas pendientes. La transición de gestión a Libertador Motors en 1978 no demuestra que todas las variantes Giubileo siguieran en producción.
+  - https://www.gilera.com.ar/
+
+## Automóviles y deportivos
+
+- Fiat 128 IAVA: distinguir TV Franja Ancha (1973–77), TV Doble Línea (1977–78) y Europa (desde 1978). No mezclar franjas, spoilers, instrumental ni tapizados.
+  - https://www.fiat128delsur.com.ar/iava/
+  - https://www.fiat128delsur.com.ar/produccion-en-argentina/
+  - https://especiales.autocosmos.com.ar/autos-clasicos-argentina/noticias/2024/09/19/autos-clasicos-de-argentina-fiat-iava
+- Renault 12 Alpine primera serie: presentado en 1978; distinguirlo del R12 común y de la segunda serie posterior. Datos publicados: 1.397 cm³, 110 HP SAE; confirmar contra prueba original.
+  - https://www.testdelayer.com.ar/pruebas/renault-12-alpine.htm
+  - https://archivodeautos.wordpress.com/2018/08/01/renault-12-alpine-1978/
+- Dodge 1500 GT-100: fabricación 1977–78; distinguir GT-100 de GT-90 y Dodge 1500 común. Verificar si corresponde mantenerlo como variante de producción 1978 o como unidades supervivientes.
+  - https://www.testdelayer.com.ar/dodge1500gt100.htm
+  - https://archivodeautos.wordpress.com/2016/07/04/dodge-1500-gt-100/
+- Opel K-180 Rally: presentado en 1977 y presente en la gama de la época; confirmar configuración local 1978 y frecuencia porteña.
+  - https://testdelayer.com.ar/industria/opel-k-180-rally.htm
+- Ford Taunus GT 2.3: separar GT, GXL y L; transmisión automática opcional desde agosto de 1978 según fuente especializada. No usar el GT SP de 1979 en escenas 1978.
+  - https://www.clubtaunus.com.ar/taunusGT74.htm
+  - https://www.clubtaunus.com.ar/Historia_Taunus-Arg.htm
+
+## Utilitarios, furgones y camionetas
+
+- Rastrojero P-68: estudiar pick-up, furgón integral, rural y ambulancia; no asumir que todas las carrocerías compartían estructura.
+- Rastrojero P-70: variante con caja de madera; confirmar nomenclatura, año y diferencias.
+- Rastrojero F-71 Frontalito: camión frontal y posibles carrocerías especiales; cotejar ficha de fábrica.
+- Rastrojero C-76 doble cabina y P-69 chasis para carrozar: verificar cronología y configuración exacta.
+  - Fuente institucional de partida: https://www.argentina.gob.ar/
+- Jeep IKA: separar corto, largo, Petitero y carguero; no confundir con Gladiator. Confirmar chasis JA-3UA/UB/CB y JA-2PA/PB, tracción y años.
+  - https://archivodeautos.blogspot.com/2014/02/los-jeeps-carrozados-en-argentina.html
+- IKA Estanciera: producción terminada en 1970; en 1978 solo como superviviente. Distinguir Rural, Furgón Utilitario y Baqueano.
+- Fiat 125 Multicarga: producción desde 1973; separar de Fiat 1600 Multicarga anterior.
+- Peugeot 404 Pick-up: producción 1973–79; diferenciar motorización y carrocería.
+- Ford Falcon Ranchero: Standard y Deluxe; no reutilizar sin cambios la carrocería de la berlina.
+- Mercedes-Benz 220 D Pick-up: versiones de cabina simple y doble, transformación local; producción 1971–76, posible superviviente en 1978.
+- Citroën AK y AK 400: carrocerías de furgón diferentes; comprobar la procedencia de unidades y su presencia porteña.
+- Renault 4F/4F6: furgón nacional; distinguir de la pick-up argentina posterior.
+- Mercedes-Benz L 608 D: separar chasis, furgón, caja, minibús y ambulancia. La carrocería debe documentarse individualmente.
+- Rastrojero Conosur/S-73: sedán de cuatro puertas de baja producción; posible superviviente/taxi, no asumir frecuencia.
+- Chevrolet Brava, Dodge D-100/D-200, Ford F-350 y Mercedes-Benz L 1517: candidatos de carga; confirmar versiones y evidencia porteña.
+
+## Colectivos, minibuses y carrocerías
+
+- Mercedes-Benz LO 1114: mantener separados chasis y carrocerías. Candidatas de investigación: CEAP, DIC, El Detalle, El Indio, ALA, San Miguel, La Favorita, El Cóndor y otras carroceras. No asumir compatibilidad o presencia en 1978 sin unidad identificada.
+- Fuentes de publicidad contemporánea reproducida:
+  - https://archivodeautos.blogspot.com/
+  - https://bus-america.com/galeria/displayimage.php?album=831&pid=48262
+  - https://bus-america.com/galeria/displayimage.php?album=154&pid=63368
+- LO 608 D minibús: estudiar carrocerías Vangieri, El Indio, Alcorta y Suyai, pero diferenciar una referencia de otra provincia de una unidad porteña.
+- Mercedes-Benz OC 1214: introducción desde 1979; no incluirlo como típico de 1978 sin prueba de unidad y fecha.
+- El Indio Campeón '78: revisar cronología y proyecto de línea 60; no presentarlo como servicio regular de 1978 sin evidencia.
+
+## Servicios y vehículos especiales
+
+- Rastrojero ambulancia: carrocería metálica especial; identificar fabricante y unidad patrón.
+- Mercedes-Benz 220 D, Peugeot 404 y L 608 D ambulancia: candidatos, todavía sin evidencia suficiente de unidad porteña y conversión exacta.
+- Bomberos: investigar Mercedes-Benz 1113/1114, Ford F-350 y MAN-Metz; los ejemplares de otras localidades sirven para estudiar plataforma, no prueban circulación en CABA.
+- Camiones de residuos: distinguir camión portador del compactador. La Disposición 166-DTOV-78 identifica equipo Sucken fabricado por Carlos Manuel Casal, pero no identifica el chasis del camión.
+
+## Fuentes recurrentes para cotejo
+
+- Test del Ayer: https://www.testdelayer.com.ar/marcas.htm y https://www.testdelayer.com.ar/test.htm
+- Autohistoria: https://autohistoria.com.ar/hitos-de-la-historia-automotriz-argentina/ y https://autohistoria.com.ar/marcas-de-autos/
+- Archivo de autos: https://archivodeautos.blogspot.com/
+- BusAmerica: https://bus-america.com/galeria/
+- Club Taunus Argentina: https://www.clubtaunus.com.ar/
+
+## Reglas de incorporación
+
+1. Comprobar si el modelo y la variante ya existen en Assets/Vehicles/catalog.csv.
+2. Leer el dossier existente antes de crear otro.
+3. Verificar enlaces y abrir la fuente original, no citar solo el resumen de esta lista.
+4. Registrar fecha de producción, año-modelo, fecha de prueba y fecha de fotografía por separado.
+5. No convertir una fuente de Argentina en general en evidencia de circulación en Buenos Aires.
+6. Añadir una fila al catálogo solo después de determinar si corresponde un modelo, una variante, una carrocería o una configuración de servicio.
+
+
+## Cotejo documental: De Carlo y Auto Union Fissore (23-12-2026)
+
+### De Carlo / Metalmecánica
+- Metalmecánica operó en José C. Paz y produjo/ensambló localmente los De Carlo 600 y 700, derivados de BMW; el 700 Glamour era un sedán de dos puertas con motor bóxer trasero de 697 cm³.
+- De Carlo SL fue un rediseño local del 700, presentado en 1964; los cambios incluyeron capó, guardabarros, faros y paragolpes. Autocosmos informa 141 unidades SL, mientras Infobae da 9.060 unidades agregadas para 700 Glamour + SL. No asignar las 9.060 al SL ni a un solo año/modelo.
+- El De Carlo 1300 (basado en Simca Ariane) produjo 504 unidades según Autocosmos. Ya está catalogado como CAR-085; no duplicar.
+- No se verificó circulación específica en CABA en 1978; conservar como supervivientes de baja frecuencia.
+- Fuentes: https://especiales.autocosmos.com.ar/autos-clasicos-argentina/noticias/2025/05/15/autos-clasicos-de-argentina-de-carlo ; https://www.infobae.com/autos/2020/08/09/de-munich-a-jose-c-paz-la-historia-del-auto-que-salvo-del-abismo-a-bmw-y-tuvo-su-version-local-en-argentina/ ; https://noticias.autocosmos.com.ar/2020/06/11/de-carlo-700-el-bmw-que-se-fabrico-en-argentina
+- Fichas añadidas: CAR-066, CAR-084. Las fuentes no aportan cotas suficientes para modelado fiel.
+
+### Auto Union 1000 SE Fissore
+- Coupé de serie corta basada en el Auto Union 1000 S, con carrocería especial de Fissore.
+- Hay una discrepancia en la distribución anual: Archivo de autos transcribe 281 unidades en 1962, sin cifra en 1963, 288 en 1964 y 132 en 1965 (total 701); el estudio académico de Vicentin presenta 280 en 1963, 288 en 1964 y 132 en 1965 (total 700). Autocosmos informa 701 unidades entre 1962 y 1965 y señala el vacío ADEFA de 1963.
+- No resolver la diferencia por inferencia: consultar anuarios ADEFA originales y preservar ambas lecturas.
+- Fuentes: https://archivodeautos.wordpress.com/2020/06/08/auto-union-1000-sport-coupe-fissore-de-1963/ ; https://dialnet.unirioja.es/descarga/articulo/5635577.pdf ; https://especiales.autocosmos.com.ar/autos-clasicos-argentina/noticias/2025/04/10/autos-clasicos-de-argentina-dkw-auto-union
+- Ficha añadida: CAR-072. El rango anterior 1963–1966 del catálogo queda señalado como no respaldado; mantener la cronología anual abierta hasta revisar fuente primaria.
+
+**Límite común:** los hallazgos prueban fabricación/ensamblaje en Argentina, no presencia ni frecuencia en CABA en 1978. No se obtuvieron derechos de reproducción de imágenes. Ninguno de estos vehículos tiene modelo 3D final confirmado.
+
+
+
+## Cotejo documental: microautos Isard, Heinkel, NSU y Bambi (23-12-2026)
+
+### Isard / Hans Glas
+- Isard Argentina inició producción en 1959 con T-300; T-400 (293/392 cm³, 15/20 CV según Autocosmos) y Royal T-700 (688 cm³, 30 CV) ampliaron la gama.
+- T-700 Kombi rural aparece como variante desde 1961 en Autohistoria; la K-700 es pickup distinta, documentada por Autocosmos entre 1962 y 1964. Se separa como UTL-033 y UTL-024 respectivamente.
+- Isard 1204 se agregó en 1964 con motor 1.189 cm³ y 53 CV; 550 unidades informadas.
+- Producción agregada publicada: T-300/T-400 2.864 unidades; T-700 aproximadamente 12.000; 1204 550. No asignar el total T-700 a sedán, rural y pickup sin desagregación.
+- Fuentes: https://especiales.autocosmos.com.ar/autos-clasicos-argentina/noticias/2025/05/08/autos-clasicos-de-argentina-isard ; https://autohistoria.com.ar/marcas-de-autos/isard/
+- Dossiers: CAR-067 a CAR-070; UTL-033. Las fechas de cese de cada variante necesitan fuente primaria.
+
+### Heinkel Kabine 154 / Los Cedros
+- Los Cedros comercializó unidades armadas desde febrero de 1958; en 1959 se aprobaron planes de producción local. El montaje se realizaba en General Pacheco.
+- Heinkel Kabine 154: monocilíndrico 198 cm³, cuatro tiempos, 10 hp; tracción trasera por cadena, caja de cuatro marchas, puerta frontal de acceso, carrocería autoportante.
+- Autohistoria informa 2.962 unidades totales hasta 1962 y 50 % de integración nacional. No usar el plan inicial de producción (550 + 1.100) como producción efectiva.
+- Fuente: https://autohistoria.com.ar/marcas-de-autos/heinkel/
+- Ficha nueva: CAR-106. Presencia en CABA en 1978 no verificada.
+
+### Autoar NSU Prinz
+- Autoar obtuvo licencia NSU en 1959; fabricación iniciada en julio de 1960. El modelo argentino se diferenciaba por emblema Autoar frontal y paragolpes reforzado de una pieza.
+- Prinz y Prinz 30: motor trasero transversal bicilíndrico 583 cm³; 24 hp / 34 hp respectivamente según compresión. La caja de cuatro marchas solo era totalmente sincronizada en Prinz 30.
+- Autohistoria dice cese en 1962 con 2.432 unidades; Clarín dice 1963 con el mismo total. Se conserva discrepancia 1962/1963 en el catálogo.
+- Fuentes: https://autohistoria.com.ar/marcas-de-autos/nsu-prinz/ ; https://www.clarin.com/autos/historias-autos-raros-fabricaron-hace-60-anos-argentina_0_yKj1SZLPM.html
+- Dossier CAR-075. Presencia en CABA en 1978 no verificada.
+
+### Bambi / Fábrica de Automotores Utilitarios
+- Producción iniciada el 12-05-1960 en Ciudadela; versión local del Fuldamobil S-7.
+- Cupé: motor Sachs 200 de 192 cm³, dos tiempos, 10,2 hp, motor/transmisión traseros; carrocería de fibra/resina sobre bastidor tubular; 3.200 × 1.400 × 1.300 mm según Autohistoria.
+- Pick-up Sporty, presentada en julio de 1963, tenía cabina abierta de dos plazas, caja trasera y carga útil de 300 kg.
+- Autohistoria estima 480 cupés y 20 Sporty hasta 1963. Se corrigen las descripciones de CAR-078 y UTL-028 para reflejar cantidades separadas, sin afirmar certeza de fuente primaria.
+- Fuente: https://autohistoria.com.ar/marcas-de-autos/bambi/
+- Dossiers: CAR-078 y UTL-028.
+
+**Límite de uso GTBA:** ninguno de estos modelos se considera circulación habitual de Buenos Aires en 1978. Se conservan como supervivientes potenciales de baja frecuencia, pendientes de evidencia porteña fechada. La documentación no incluye geometría 3D ni derechos de redistribución de fotografías.
+
+
+## Investigación de motocicletas — ampliación cotejada (23-12-2026)
+
+Se amplió el catálogo sin abordar carroceros de pequeña escala. Nuevas fichas: Tehuelche 75 Sport/Super Sport; Gilera Giubileo 175, Extra 200, Gran Turismo 200, 185 Spring Country, 215 SP, Macho 200 S/L y B-300; IAME Puma quinta serie 200; SIAM Siambretta 48. Los rangos Gilera proceden de una recopilación secundaria y quedan pendientes de cotejo con folletos/manuales de época.
+
+Hallazgos:
+- **Puma:** la UNC documenta cinco series; la tercera no pasó de prototipo, la cuarta tuvo 98 y 125 cm³, y la quinta 200 cm³ con pocas unidades. https://fcefyn.unc.edu.ar/facultad/general/museos-fcefyn/museo-cientifico-tecnologico/colecciones/motores-automotrices/moto-puma-cuarta-serie/
+- **Tehuelche:** diseño argentino; 75 cm³ 4T con árbol de levas a la cabeza; producción 1957–1964; Sport y Super Sport. Presencia porteña 1978 no demostrada. https://www.lanueva.com/nota/2014-6-29-0-13-0-moto-tehuelche
+- **Gilera:** la historia oficial respalda producción local desde los años cincuenta y cambio de gestión a Libertador Motors en 1978; cronologías exactas de modelos se mantienen como evidencia secundaria. https://gilera.com.ar/conocenos/ ; https://motosantiguas-javier.blogspot.com/p/gilera.html
+- **Siambretta:** producción bajo licencia, planta de Avellaneda; 125 D/LD, 175 TV, 150 LD, 48 y Motofurgón con tres carrocerías. https://www.clarin.com/autos/siam-famosa-marca-heladeras-creo-di-tella-1500-continua-legado-motos_0_TwTTEq28LR.html ; https://www.elsiambrettista.com.ar/nota/historia-de-la-siambretta
+- **Zanella:** Andina 15-5 Electrónica presentada en enero de 1978; ficha de folleto: 123,48 cm³, 15 HP SAE, cinco marchas, 105 kg. https://archivodeautos.wordpress.com/2025/02/17/zanella-andina-15-5-presentada-en-el-ano-1978/
+
+El detalle técnico, los niveles de certeza y la lista de tareas de documentación 3D están en `motocicletas/INVESTIGACION-MOTOCICLETAS-1950-1980.md`. No se considera probado el uso frecuente en Buenos Aires en 1978 sin evidencia fechada.
+
+
+## Motos importadas y control de CI — 23-12-2026
+
+Se amplió el catálogo con MOT-033 a MOT-054: Yamaha RX 125; Honda CG-125, CBX, CX 500 y CB 400 Twin; Kawasaki GTO 110, Z 440, Z1300, KH 125, KL 125 y KZ 650 B; Suzuki TS 125C, GP 125N y RM 125N; Montesa Capra 125 VE; Ducati 900 SS y la denominación dudosa “Drama SS”; Vespa 125 Primavera y ET3; Yamaha YA5, YD2 y YDS1 Sport de 1961.
+
+Fuentes de importación:
+- Honda CBX y CX 500 publicitadas en Argentina en julio de 1979; Honda CG-125 importada desde mediados de 1979: https://archivodeautos.wordpress.com/2020/10/02/honda-autos-y-motos-importados-a-argentina-en-1979/ ; https://archivodeautos.wordpress.com/2020/09/08/honda-cg-125-motocicleta-importada-a-argentina/
+- Yamaha RX 125 importada por Zanella desde 1979; diferencias por año y potencia pendientes de cotejo: https://archivodeautos.wordpress.com/2025/02/25/yamaha-rx-125-presentada-en-el-ano-1979/
+- Kawasaki y lista de modelos/precios de 1980, distribuidor Alfatex en Av. Corrientes 5350: https://archivodeautos.wordpress.com/2024/09/27/modelos-de-motos-kawasaki-importadas-a-argentina-en-1980/
+- Yamaha YA5, YD2 y YDS1 presentadas en Buenos Aires en 1961: https://archivodeautos.wordpress.com/2022/12/06/yamaha-125-y-250-importadas-a-argentina-en-el-ano-1961/
+- Vespa Primavera/ET3 importadas desde 1979: https://archivodeautos.wordpress.com/2020/10/20/vespa-125-primavera-en-dos-versiones-importada-a-argentina/
+- Piaggio Bravo, importado por Zanella: https://archivodeautos.wordpress.com/2020/12/15/piaggio-bravo-un-ciclomotor-italiano-importado-a-argentina/
+
+Se detectó que CI fallaba en `test_repository_library_is_synchronised`, no en los nuevos registros de motocicletas. Se identificaron seis diferencias históricas en índices: conteo de autos, evidencia de CAR-078 y UTL-028, falta de CAR-106 y UTL-033. Se actualizaron los índices y se preparó nueva ejecución para verificar la corrección.
+
+
+## Zanella histórica y DKW Bessone — 23-12-2026
+
+Se agregan MOT-055 a MOT-069: Zanella 100 Turismo/Super Sport, 125 Turismo/Super Sport, Ponderosa 175, RFZ 200, RZ 125 E, Rutera 125; Gilera 180 TC; DKW RT 125 Turismo, De Lujo y Gran Sport; DKW RT 150 De Lujo; Veloneta DKW 150 y 125. Se agregan UTL-034 a UTL-036: DKW Moto-Furgón 125, DKW Moto-Furgón 150 y Zanella Z-Carga 175.
+
+Fuentes:
+- Zanella 100/125, publicidad de 1961 y motor 125 de 123,6 cm³/6,5 HP: https://archivodeautos.wordpress.com/2022/08/26/zanella-125-turismo-y-super-sport-del-ano-1961-de-zanella-hnos/
+- Lista de precios 0 km de 1971: https://www.docdroid.net/file/download/RQNMku0/parabrisas-corsa-19710208-250-pdf.pdf#page=50
+- Zanella RFZ 200 y RZ 125 E en precios 1980: https://archivodeautos.wordpress.com/2025/02/25/yamaha-rx-125-presentada-en-el-ano-1979/
+- DKW RT 125/150 bajo licencia de Ernesto C. Bessone: https://archivodeautos.wordpress.com/2022/11/28/motocicletas-dkw-fabricadas-por-ernesto-c-bessone-s-a-en-el-ano1961/ ; https://archivodeautos.wordpress.com/2022/10/21/dkw-rt-125-y-rt-150-dos-motocicletas-fabricadas-en-el-ano-1962/
+- Veloneta DKW 150: https://www.testdelayer.com.ar/pruebas/dkw-veloneta-150.htm ; https://archivodeautos.wordpress.com/2022/03/28/veloneta-dkw-150-una-motoneta-fabricada-por-ernesto-c-bessone/
+- Moto-Furgón DKW 125/150, carga útil 350 kg para el 150: https://repositorio.bpm.parquedelconocimiento.com/bitstream/handle/bpm/673/ElTerritorio1962-06Octubre.pdf?isAllowed=y&sequence=7#page=8
+
+CI: se corrige el conteo del índice de motocicletas de 32 a 69 y se incorporan las nuevas fichas. El catálogo distingue motocicletas, scooters y vehículos comerciales de tres ruedas.
+
+
+## Peugeot Lionnette, Jawa y CZ — 23-12-2026
+
+Se incorporan MOT-070 a MOT-078: Peugeot Lionnette GL10 L/LC, TSAL, 103 SVB, 102 KS; Jawa 350/634-8; Jawa Babetta 207/100; CZ 250; y CZ 125/175 Trail como familia candidata. La gama Lionnette fue presentada por SAFRAR en diciembre de 1977; Škoda Platense reintrodujo Jawa y CZ en 1977 y publicó modelos en 1980.
+
+Fuentes: https://archivodeautos.wordpress.com/2025/06/17/lionnette-la-gama-de-ciclomotores-importados-de-peugeot/ ; https://archivodeautos.wordpress.com/2025/05/30/los-ciclomotores-peugeot-y-choco-lopez-en-1978/ ; https://www.rvm.com.ar/historia/ ; https://archivodeautos.wordpress.com/2021/11/30/jawa-babetta-un-ciclomotor-checoslovaco-de-los-anos-setenta/ ; https://archivodeautos.wordpress.com/2021/12/17/babetta-cz-y-jawa-marcas-importadas-desde-checoslovaquia-en-1980/.
+
+
+## Puch, Yamaha RD, Moto Guzzi y Honda de competición — 23-12-2026
+
+Se agregan MOT-079 a MOT-088: Puch Maxi; Yamaha RD 400D y RD 400F; Moto Guzzi V7, V35, V50, California 750 y 850 Le Mans; Honda C110 y CB92 Benly Super Sport. La evidencia distingue importación argentina, presencia en CABA y participación deportiva, sin asumir que son equivalentes.
+
+Fuentes: https://archivodeautos.blogspot.com/p/suscripcion.html ; https://www.informoto.com/notic_m/fbtw.html?not=29062 ; https://www.informoto.com/_includes/viewer.php?c=25099&s=notic ; https://archivodeautos.wordpress.com/2023/11/14/yamaha-rd-400f-de-dos-tiempos-del-ano-1979/ ; https://www.informoto.com/revis_s/470.pdf#page=46 ; https://www.elsiambrettista.com.ar/nota/12-horas-en-motoneta.

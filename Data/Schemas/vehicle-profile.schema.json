@@ -1,0 +1,83 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/BetOarg/GTBA/blob/main/Data/Schemas/vehicle-profile.schema.json",
+  "title": "GTBA vehicle profile",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "asset_id", "identity", "simulation", "handling", "evidence"],
+  "properties": {
+    "schema_version": { "type": "string", "const": "1.0" },
+    "asset_id": { "type": "string", "pattern": "^(CAR|TAX|BUS|TRK|UTL|EMG|MOT|AGR)-[0-9]{3}$" },
+    "identity": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["model", "variant", "year_status"],
+      "properties": {
+        "manufacturer": { "type": ["string", "null"] },
+        "model": { "type": "string", "minLength": 1 },
+        "variant": { "type": "string", "minLength": 1 },
+        "market": { "type": "string", "default": "Argentina" },
+        "year_from": { "type": ["integer", "null"], "minimum": 1900, "maximum": 2100 },
+        "year_to": { "type": ["integer", "null"], "minimum": 1900, "maximum": 2100 },
+        "year_status": { "enum": ["verified", "partial", "unverified"] },
+        "notes": { "type": "string" }
+      }
+    },
+    "dimensions_m": {
+      "type": ["object", "null"],
+      "additionalProperties": false,
+      "properties": {
+        "length": { "type": ["number", "null"], "exclusiveMinimum": 0 },
+        "width": { "type": ["number", "null"], "exclusiveMinimum": 0 },
+        "height": { "type": ["number", "null"], "exclusiveMinimum": 0 },
+        "wheelbase": { "type": ["number", "null"], "exclusiveMinimum": 0 }
+      }
+    },
+    "simulation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["tier", "physics"],
+      "properties": {
+        "tier": { "enum": ["player", "nearby_traffic", "distant_traffic", "static"] },
+        "physics": { "enum": ["chaos_vehicle", "simplified", "kinematic", "none"] },
+        "collision_profile": { "enum": ["detailed", "simple", "proxy", "none"] }
+      }
+    },
+    "handling": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["tuning_basis", "tuning_status"],
+      "properties": {
+        "tuning_basis": { "enum": ["artistic_tuning", "measured_vehicle_data"] },
+        "tuning_status": { "enum": ["draft", "calibrating", "calibrated", "validated"] },
+        "max_speed_kmh": { "type": "number", "exclusiveMinimum": 0 },
+        "acceleration_0_100_s": { "type": "number", "exclusiveMinimum": 0 },
+        "steering_scale": { "type": "number", "exclusiveMinimum": 0 },
+        "brake_scale": { "type": "number", "exclusiveMinimum": 0 },
+        "notes": { "type": "string" }
+      }
+    },
+    "evidence": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["status", "references"],
+      "properties": {
+        "status": { "enum": ["unverified", "partial", "reviewed", "validated"] },
+        "references": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["url", "supports"],
+            "properties": {
+              "url": { "type": "string", "format": "uri" },
+              "date": { "type": ["string", "null"] },
+              "supports": { "type": "string", "minLength": 1 }
+            }
+          }
+        },
+        "review_notes": { "type": "string" }
+      }
+    }
+  }
+}

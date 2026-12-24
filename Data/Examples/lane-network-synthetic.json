@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "network_id": "synthetic-lane-network-test",
+  "sector_id": "synthetic-validation-only",
+  "coordinate_space": "local_blockout_m",
+  "source_status": "synthetic_fixture",
+  "notes": "Fixture artificial para probar referencias y continuidad del grafo. No representa calles, orientación ni medidas reales de Palermo.",
+  "nodes": [
+    { "id": "N_START", "position_m": [0, 0], "kind": "spawn" },
+    { "id": "N_SIGNAL", "position_m": [40, 0], "kind": "control" },
+    { "id": "N_END", "position_m": [80, 10], "kind": "despawn" }
+  ],
+  "lanes": [
+    {
+      "id": "L_IN",
+      "from_node": "N_START",
+      "to_node": "N_SIGNAL",
+      "points_m": [[0, 0], [20, 0], [40, 0]],
+      "width_m": 3.2,
+      "direction": "forward",
+      "allowed_vehicle_classes": ["car", "taxi", "bus", "truck", "utility", "emergency"],
+      "lane_role": "general"
+    },
+    {
+      "id": "L_OUT",
+      "from_node": "N_SIGNAL",
+      "to_node": "N_END",
+      "points_m": [[40, 0], [60, 5], [80, 10]],
+      "width_m": 3.2,
+      "direction": "forward",
+      "allowed_vehicle_classes": ["car", "taxi", "bus", "truck", "utility", "emergency"],
+      "lane_role": "general"
+    }
+  ],
+  "connections": [
+    { "id": "C_STRAIGHT", "from_lane": "L_IN", "to_lane": "L_OUT", "movement": "straight", "priority": "signal_controlled" }
+  ],
+  "signals": [
+    { "id": "SIG_TEST", "node_id": "N_SIGNAL", "controlled_incoming_lanes": ["L_IN"], "timing_profile": "prototype_artistic_timing" }
+  ],
+  "stops": [
+    { "id": "STOP_TEST", "lane_id": "L_OUT", "offset_ratio": 0.45, "service": "bus" }
+  ]
+}
