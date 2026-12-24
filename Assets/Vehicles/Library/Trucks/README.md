@@ -1,6 +1,6 @@
 # Camiones — Biblioteca GTBA
 
-**Registros actuales:** 28. Fuente de verdad: [catálogo maestro](../../catalog.csv).
+**Registros actuales:** 29. Fuente de verdad: [catálogo maestro](../../catalog.csv).
 
 | ID | Modelo | Variante/configuración | Prioridad | Estado | Evidencia |
 |---|---|---|---|---|---|
@@ -28,7 +28,8 @@
 | TRK-021 | IME SM-81 / M-91 | camión frontal 1974–1979 | P3 | `research` | `period_model_family_documented` |
 | TRK-022 | Dinborg Borgward B-611 | camión frontal 1960–1963 | P3 | `research` | `local_production_plan_and_history` |
 | TRK-023 | Chrysler Dodge D-400 / DP-400 | camión 1959–1972 | P2 | `research` | `adefa_historical_model_table` |
-| TRK-024 | Ford F-350 / F-500 | camión liviano/mediano | P2 | `research` | `period_local_production_reference` |
+| TRK-024 | Ford F-350 | generaciones 1968–82; cabina y tren motriz por serie | P2 | `research` | `period_local_production_reference` |
+| TRK-029 | Ford F-500 | camión superviviente de producción anterior a 1973 | P3 | `research` | `ADEFA_1959_1972_816_units_no_1973_1977_production` |
 | TRK-025 | Mercedes-Benz L-311 / L-312 | camión 1959–1965 | P3 | `research` | `manufacturer_history_documented` |
 
 | TRK-026 | Mercedes-Benz LA 1114 | camión todo terreno 4x4 1972–1980 | P2 | `research` | `manufacturer_and_period_model_documented` |
@@ -109,3 +110,17 @@ La disposición no identifica el camión portador, su chasis, capacidad, sistema
 - [Boletín Oficial de la Ciudad, página 39.484, 16-11-1978, Disposición 166-DTOV-78](https://boletinoficialpdf.buenosaires.gob.ar/util/imagen.php?idf=1&idn=315037#page=3).
 
 **Estado:** evidencia primaria de homologación del equipo en 1978; asociación con un chasis, operador y unidad porteña concreta pendiente. No se crea un nuevo ID de camión hasta identificar el vehículo portador.
+
+## Ford F-500: separar del F-350 y clasificar como superviviente
+
+La tabla primaria de producción por modelo de ADEFA en el anuario *Industria Automotriz Argentina 1978* registra **816 Ford F-500** en la columna acumulada **1959/72** y guiones (sin producción) para cada año de 1973 a 1977. El anuario 1983 vuelve a registrar 816 unidades acumuladas en 1959/78 y ninguna producción en 1979–1983. La lectura prudente es que el F-500 argentino fue un modelo de producción anterior a 1973; su presencia en el juego de 1978 solo puede tratarse como superviviente, no como camión nuevo de línea.
+
+Una fuente secundaria especializada propone fabricación entre 1961 y 1962, motor Ford V8 292 de 4.785 cm³ y dimensiones de una configuración concreta. Esos datos son pistas útiles para localizar el folleto original, pero no deben convertirse todavía en cotas maestras ni en un modelo 3D definitivo. La presencia de unidades en CABA/AMBA en 1978, carrocería de carga, variantes de cabina y frecuencia local siguen pendientes.
+
+**Decisión de catálogo:** TRK-024 queda limitado al Ford F-350 y sus generaciones; TRK-029 identifica por separado el Ford F-500 como superviviente histórico. No compartir malla ni detalles de cabina entre ambos sin cotejo de documentación.
+
+### Fuentes
+
+- [ADEFA, *Industria Automotriz Argentina 1978*, tabla de producción por modelo, Ford Motor Argentina](https://www.adefa.org.ar/upload/anuarios/anuarios_old/1978.pdf#page=8). La tabla informa 816 unidades en 1959/72 y ninguna en 1973–1977.
+- [ADEFA, *Anuario 1983*, tabla de comerciales Ford](https://www.adefa.org.ar/upload/anuarios/anuarios_old/1983.pdf#page=7). Informa 816 unidades F-500 nafta acumuladas en 1959/78 y ninguna en 1979–1983.
+- [Camión Argentino, «Ford F-500»](https://camionargentino.blogspot.com/2013/02/ford-f-500.html). Fuente secundaria para fecha aproximada, motor y dimensiones; requiere cotejo con folleto Ford de época.
