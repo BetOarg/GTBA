@@ -84,7 +84,7 @@ La ficha técnica disponible para la generación 1968–1974 documenta cabina co
 
 ## Recolección municipal porteña: Dodge compactadores y cronología del servicio
 
-<sub>Revisión documental: 24-12-2026. El corte de circulación se mantiene en PENDIENTE hasta identificar una unidad operativa en 1978.</sub>
+*Revisión documental: 24-12-2026. La circulación activa en 1978 sigue PENDIENTE; la evidencia municipal posterior de 1996 se conserva solo como pista retrospectiva.*
 
 La investigación barrial del Corralón Municipal de Floresta, elaborada por Mabel Sampaolo a partir de testimonios y memoria local, identifica camiones recolectores-compactadores Dodge de color naranja circulando por el barrio desde los años sesenta. La misma fuente introduce una limitación decisiva para el corte 1978: durante los años setenta coexistían servicios municipales y recorridos concesionados a la empresa Maipú; los trabajadores municipales tenían base en el Corralón, mientras Maipú cubría otros recorridos.
 
