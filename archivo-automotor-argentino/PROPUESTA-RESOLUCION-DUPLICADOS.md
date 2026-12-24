@@ -75,7 +75,27 @@ Para el colectivo no alcanza con catalogar la carrocera de forma aislada: el act
 - [S15] Bus América, «C.E.A.P. - Distancia entre ejes» (LO 1114/517, línea 273, 1978): https://bus-america.com/galeria/displayimage.php?album=247&pid=13863
 - [S16] Revista Colectibondi, «Galería con todos los colectivos restaurados hasta la fecha»: https://revistacolectibondi.com.ar/2019/02/03/para-fanaticos-la-galeria-con-todos-los-colectivos-restaurados-hasta-la-fecha-2/
 
-## 7. Criterio de cierre
+
+## 7. Taxis porteños: separar modelo base de configuración de servicio
+
+| Modelo | Evidencia de uso como taxi | Decisión |
+|---|---|---|
+| Ford Falcon | Una tabla oficial de valuación fiscal publicada en el Boletín Oficial de CABA identifica explícitamente Ford Falcon TAXI para años modelo 1977, 1978, 1979 y 1980. [S17] | TAX-003 queda confirmado como configuración de taxi para el período. El modelo base debe usar la variante de carrocería/año correspondiente; no convertir todas las unidades Falcon en taxis. |
+| SIAM Di Tella 1500 | De las primeras 14.500 unidades producidas, 3.870 se destinaron a taxis. Fuentes históricas lo sitúan como taxi porteño característico de los años 60 y comienzos de los 70; la producción terminó en 1967. [S18] | TAX-004 se mantiene como taxi histórico/superviviente excepcional, no como taxi común de 1978. La combinación negra/techo amarillo fue reglamentada para CABA en 1966 según la fuente histórica consultada. |
+| Renault 12 | Fuentes históricas confirman que el R12 fue usado como taxi y que la marca ofreció una variante más rudimentaria destinada a ese servicio; falta fechar con precisión su incorporación a la flota porteña. [S19] | No crear todavía una fila de taxi nueva ni asignarlo masivamente a 1978. Mantener la carrocería estándar y taxi como configuración pendiente de evidencia fechada. |
+| Peugeot 504 | La evidencia consultada sitúa su popularización como taxi más adelante; no prueba una flota común en 1978. [S20] | Mantener TAX-002 como pendiente para 1978; no inferir frecuencia por su popularidad posterior. |
+| Fiat 1500 / 125 | No apareció evidencia suficiente que confirme cuál de los dos modelos corresponde al registro TAX-007 ni su presencia como taxi porteño de 1978. | Mantener TAX-007 bloqueado para modelado hasta identificar modelo exacto y foto/registro de unidad. |
+
+La librea negra con techo amarillo identifica el servicio porteño, pero no es una carrocería distinta. Debe implementarse como configuración/material y equipamiento del vehículo base (cartel, taxímetro, interiores y detalles), no como un segundo modelo geométrico salvo que la versión de fábrica tenga diferencias físicas.
+
+### Fuentes
+
+- [S17] Boletín Oficial de la Ciudad de Buenos Aires, tabla de valuación fiscal con Ford Falcon TAXI para años 1977–1985: https://documentosboletinoficial.buenosaires.gob.ar/publico/20160211ax.pdf
+- [S18] Centro Argentino de Ingenieros, informe histórico SIAM Di Tella; y Autocosmos, «SIAM Di Tella»: https://www.cai.org.ar/wp-content/uploads/actividades/2018/201801_SIDERURG.pdf ; https://especiales.autocosmos.com.ar/autos-clasicos-argentina/noticias/2025/04/25/autos-clasicos-de-argentina-siam-di-tella
+- [S19] Clarín, «Renault 12: un clásico que conquistó a las familias argentinas»: https://www.clarin.com/autos/renault-12-clasico-conquisto-familias-argentinas_0_dOf4T9c5M.html
+- [S20] Clarín, «Peugeot 504: el auto para la clase alta que supo popularizarse»: https://www.clarin.com/autos/peugeot-504-auto-clase-alta-supo-popularizarse_0_ejCgvACLt.amp.html
+
+## 8. Criterio de cierre
 
 Un caso se cierra solo con: decisión explícita, fuentes citadas, ID canónico, variantes/alias resueltos, índices sincronizados y validación automatizada. Hasta entonces permanece **PENDIENTE**, no se considera un duplicado eliminado.
 
