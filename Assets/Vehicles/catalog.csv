@@ -31,7 +31,7 @@ CAR-029,car,Citroen 3CV,sedan,contemporary,traffic,P2,backlog,needs_variant_vali
 CAR-030,car,Citroen Ami 8,sedan,contemporary_or_veteran,traffic,P3,backlog,needs_1978_evidence,Confirm local presence
 CAR-031,car,Citroen Mehari,utility,contemporary_or_veteran,traffic,P3,backlog,needs_1978_evidence,Confirm local presence
 CAR-032,car,Opel K-180,sedan,contemporary,traffic,P2,backlog,needs_variant_validation,Local model details
-CAR-033,car,Valiant II_III_IV,sedan,veteran_survivor,traffic,P3,backlog,needs_1978_evidence,Keep separate year variants
+CAR-033,car,Valiant II_III_IV,sedan,veteran_survivor,traffic,P3,backlog,needs_1978_evidence,"Familia pendiente de desglosar: Valiant II comparte carrocería con V-200; III y IV comparten casco base pero cambian trompa, cola, capot y baúl. GT/Coronado son versiones. No modelar como una sola generación."
 CAR-034,car,Ford Taunus,L_GXL_sedan,contemporary,traffic,P2,backlog,needs_variant_validation,Sedán 4 puertas. La GT es la coupé y se documenta en CAR-102; la GT SP es de 1979.
 CAR-035,car,Ford Fairlane,sedan,contemporary_or_veteran,traffic,P3,backlog,needs_1978_evidence,Low-frequency
 CAR-036,car,Fiat 133,sedan,contemporary,traffic,P2,backlog,needs_variant_validation,Local 1978 detail
@@ -60,13 +60,13 @@ BUS-012,bus_chassis,Ford B-600_or_F-600,local_body_variants,needs_1978_evidence,
 TRK-001,truck,Mercedes-Benz L 1114,box_flatbed_or_tipper,contemporary,truck_and_delivery,P1,backlog,needs_variant_validation,Separate cargo bodies
 TRK-002,truck,Mercedes-Benz L 911,rigid_truck,veteran_or_contemporary_by_variant,truck,P2,backlog,needs_1978_evidence,Confirm exact variant
 TRK-003,truck,Mercedes-Benz L 608 D,light_delivery_Terrabusi_fleet_example_1978_body_variant_unconfirmed,documented_1978_Argentina_fleet_CABA_unconfirmed,commercial_delivery,P1,research,1978_Clarín_advertisement_Terrabusi_fleet,Publicidad publicada en Clarín el 29-06-1978 identifica L 608 D en flota de Terrabusi; la empresa tenía planta en General Pacheco. Colores históricos naranja y blanco según archivo; carrocería exacta y recorridos en CABA pendientes.
-TRK-004,truck,Mercedes-Benz L 1514_L1517_L1521,rigid_or_tractor,needs_exact_year_validation,heavy_truck,P3,backlog,needs_model_year_validation,Split models after evidence
+TRK-004,truck,Mercedes-Benz L 1514_L1517_L1521,rigid_or_tractor,needs_exact_year_validation,heavy_truck,P3,backlog,needs_model_year_validation,"Separar L 1514 (desde 1977; L/LK, OM352, varias batallas), L 1517 (desde 1974; turbo y evolución de cabina 1979) y L 1521 (desde 1979; OM355/5). L 1518 corresponde a 1980, evolución del 1517."
 TRK-005,truck,Ford F-600,1968_1974_and_1973_1983_generations_engine_and_body_variants,contemporary_by_generation,commercial_and_service_truck,P2,research,Argentine_production_history_and_period_technical_sheet,"Ford Argentina produjo generaciones F-600 desde 1959; la serie 1968-1974 ofreció V8 292 naftero o Perkins 6-305/6-354 y varias batallas. Separar cabina/generación, motor y carrozado; no asumir configuración porteña sin foto o registro."
 TRK-006,truck,Ford F-700_F-7000,cargo_body,needs_exact_year_validation,truck,P3,backlog,needs_model_year_validation,Confirm local designation
 TRK-007,truck,Chevrolet C-60_C-70,cargo_body,contemporary_or_veteran,truck,P2,backlog,needs_variant_validation,Separate chassis variants
 TRK-008,truck,Dodge DP-600_DP-800,cargo_body,needs_exact_year_validation,truck,P3,backlog,needs_model_year_validation,Confirm local model
 TRK-009,truck,Bedford J6,rigid_truck,veteran_survivor,truck,P3,backlog,needs_1978_evidence,Older fleet remnant
-TRK-010,truck,Fiat 619,N1_T1_rigid_or_tractor,contemporary_or_veteran,port_and_heavy_truck,P2,backlog,needs_exact_variant_validation,Do not conflate N1/T1
+TRK-010,truck,Fiat 619,N1_T1_rigid_or_tractor,contemporary_or_veteran,port_and_heavy_truck,P2,backlog,needs_exact_variant_validation,"Separar 619 N1 (rígido para caja y acoplado) de 619 T1 (tractor para semirremolque). Documento oficial de 1972 confirma ambas configuraciones; cabina común posible, chasis y equipamiento distintos."
 TRK-011,truck,Fiat 697,heavy_rigid_or_tractor,needs_exact_year_validation,heavy_truck,P3,backlog,needs_model_year_validation,Confirm local variant
 TRK-012,truck,Scania L 110,tractor_or_rigid,needs_exact_year_validation,heavy_truck,P3,backlog,needs_model_year_validation,Confirm local production/variant
 TRK-013,truck,Scania L 111,tractor_or_rigid,contemporary_from_1976,heavy_truck,P2,backlog,needs_variant_validation,Confirm body and cab details
