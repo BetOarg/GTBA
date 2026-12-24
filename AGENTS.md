@@ -6,7 +6,7 @@ Estas reglas se aplican a todo el repositorio y a cualquier agente que colabore.
 - Antes de cada sesión de escritura, consultar el estado real de GitHub: rama, HEAD, PR y diferencias con main.
 - Trabajar únicamente en una rama de trabajo explícitamente indicada. Nunca desarrollar directamente en main.
 - No modificar, sincronizar, rebasar, forzar ni fusionar main por iniciativa propia.
-- La PR #1 de GTBA está abierta y divergida respecto de main. No intentar resolver esa divergencia ni fusionarla sin autorización explícita del propietario.
+- La PR #1 de GTBA fue fusionada el 24-12-2026. Cualquier instrucción histórica que la describa como abierta o divergida está obsoleta; verificar siempre el estado actual de GitHub antes de actuar sobre una PR.
 - Antes de actualizar una referencia Git, usar una operación con expected SHA/lease. Si falla, detenerse, volver a inspeccionar y no reintentar a ciegas.
 - No usar create_file si el conector no garantiza la rama indicada. Para nuevos archivos, preferir Git Data API con árbol basado en el tree SHA del HEAD y actualización de referencia con expected SHA.
 - No borrar ramas, archivos, activos ni historial sin autorización expresa.
