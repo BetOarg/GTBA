@@ -100,6 +100,18 @@ El catálogo maestro ya contiene los candidatos identificados; esta sección con
 | Kawasaki GTO 110, Z 440 y Z1300 | Alfatex S.A., distribuidor argentino, tenía domicilio en Av. Corrientes 5350, CABA. Publicidad de *Parabrisas-Corsa* del 22-10-1980; GTO 110 con precio publicado. El listado de *Su Auto* de marzo de 1980 registra además KH 125, KL 125, Suzuki TS 125C, GP 125N y RM 125N, entre otros modelos importados. | MOT-038 a MOT-047 permanecen como modelos ofertados/importados; el domicilio del distribuidor demuestra presencia comercial, no que cada variante se patentara o circulara en CABA. RM y Capra son deportivas/enduro, no tráfico urbano genérico. |
 | Jawa 350/634 y CZ | La historia del importador Škoda Platense sitúa el reingreso de Jawa y CZ en 1977; la documentación argentina de 1980 identifica modelos CZ pero requiere cerrar variante exacta. | MOT-075 a MOT-078 siguen con evidencia comercial/modelo parcial; confirmar unidades y configuración local antes de elevar frecuencia. |
 
+#### Evidencia de propiedad porteña posterior al período
+
+Un aviso de venta de *Parabrisas-Corsa* n.º 894 (19–25 de julio de 1983), sección «Motocicletas — Venta», ofrece una **«ZANELLA RZF 200» modelo 80**, de único dueño y con domicilio de la unidad en **Moreno 2191, Capital Federal**. Esto documenta que una unidad anunciada como modelo 1980 estaba en manos de un propietario porteño y se ofrecía usada en 1983. No fija la fecha de primera circulación y la transcripción «RZF» no coincide exactamente con «RFZ» del catálogo: por eso MOT-060 conserva el nombre RFZ como pendiente de cotejo, sin crear otra fila ni declarar equivalencia definitiva.
+
+El mismo aviso ofrece una «KAWA 650 cc» modelo 1979, original, con teléfono consignado como «Bs.As.», pero no identifica la variante ni da una dirección de la unidad. No permite asociarla con certeza a MOT-043 (Kawasaki KZ 650 B) ni probar que estuviera radicada en CABA.
+
+La revista *Corsa* n.º 675 (9–15 de mayo de 1979) publica un anuncio de Salatino, Baña & Cía. como distribuidor oficial Suzuki, con concesionarios en Juan B. Justo 7747, Belgrano 2310 y Av. La Plata 444, Capital Federal, además de puntos de Ramos Mejía, San Fernando, San Miguel, Merlo y Lomas de Zamora. Es evidencia contemporánea de red comercial Suzuki en CABA/AMBA; el anuncio no permite identificar con certeza el modelo ilustrado ni atribuir cada motocicleta del catálogo a esa red.
+
+**Fuentes adicionales:**
+- [*Parabrisas-Corsa* n.º 894, 19–25-07-1983, pp. 53–54: aviso Zanella RZF 200 y Kawasaki 650](https://www.docdroid.net/file/download/kOHjNnV/parabrisas-corsa-19830725-894-pdf.pdf#page=50).
+- [*Parabrisas-Corsa* n.º 675, 9–15-05-1979, p. 7: publicidad y red Suzuki](https://www.docdroid.net/file/download/Rjajpyn/parabrisas-corsa-19790515-675-pdf.pdf#page=7).
+
 **Fuentes:**
 - [Honda Argentina — cronología institucional](https://www.honda.com.ar/honda-argentina.php).
 - [Archivo de autos — Honda CG-125 importada](https://archivodeautos.wordpress.com/2020/09/08/honda-cg-125-motocicleta-importada-a-argentina/).
