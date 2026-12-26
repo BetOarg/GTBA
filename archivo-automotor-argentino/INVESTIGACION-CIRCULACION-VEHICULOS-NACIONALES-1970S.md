@@ -1623,3 +1623,25 @@ Esta tanda resuelve cuatro pendientes de identificación y variantes. Se reutili
 - Renault 6 GTL: https://especiales.autocosmos.com.ar/autos-clasicos-argentina/noticias/2025/08/14/autos-clasicos-de-argentina-renault-6
 
 **Control de conservación:** se actualizaron notas de siete IDs existentes sin cambiar sus identificadores ni eliminar filas. No se fusionaron registros.
+
+
+## 2.33 Revisión de identidad: Scania L111 y familia Fiat 770/800 (26-12-2026)
+
+### Scania L111 — TRK-013 y TRK-039
+
+- La planta de Colombres, Tucumán, inició actividad industrial en 1976; el primer Scania L111 argentino salió de línea el 1-12-1976. El modelo se fabricó hasta 1982 y la producción total publicada para la familia L/LT 111 D/DS fue de 2.306 unidades.
+- La documentación de fábrica y la historia técnica distinguen L111 (configuración 4×2) y LT111 (configuraciones tractoras 6×2/6×4 según versión). También hay motores DN11 atmosférico y DS11 turbo; no atribuir DS11 a todas las unidades.
+- ADEFA desglosa las variantes L111/42 D11, L111/42 DS11, L111/54 D11, L111/54 DS11 y L111/35 D/DS11 para los años 1978–1982. Esto demuestra que el rótulo genérico «L111» abarca más de una batalla/configuración y motorización.
+- **TRK-039** describe el camión L111 4×2 1976–1982 y es el registro con configuración más específica. **TRK-013** conserva una descripción genérica tractor/rígido sin batalla ni motorización resueltas. No son todavía dos mallas confirmadas ni se puede afirmar que sean dos modelos independientes.
+- Resolución provisional: mantener ambos IDs; documentar TRK-013 como ficha genérica/familia y TRK-039 como configuración específica 4×2. No fusionar, eliminar ni cambiar identificadores. Antes de crear activos 3D, cotejar placas de identificación, distancia entre ejes, cabina y configuración de eje; registrar LT111 por separado solo si el catálogo ya tiene o se autoriza un ID adecuado.
+- Fuentes: Scania Argentina (historia institucional, primer L111 y cronología) https://es.linkedin.com/posts/scania_argentina_scaniaargentina-scanial111-historiascania-activity-7401243708148453377-fB7B ; Autohistoria https://autohistoria.com.ar/marcas-de-autos/scania/ ; ADEFA, anuario 1982, cuadro de producción L111/42, L111/54 y L111/35 https://adefa.org.ar/upload/anuarios/anuarios_old/1982.pdf#page=10 ; Planeta Camión, variantes L/LT y motores D/DS11 https://www.planetacamion.com.ar/scania-l-111-el-yacare-naranja/.
+
+### Fiat 770/800 Coupé y Spider — CAR-098 a CAR-101
+
+- La historia industrial publicada por Fiat/Stellantis agrupa la producción argentina como **Fiat 700/800 Coupé y Spider**, 1965–1970, con 7.807 unidades totales en El Palomar. La cifra es agregada: no permite separar 770 de 800 ni coupés de spiders.
+- La evidencia histórica secundaria consultada identifica la **770 Coupé** en 1965 y la **800 Coupé** y **800 Spider** desde 1966. No se encontró respaldo suficiente para una 770 Spider argentina de serie.
+- **CAR-098** conserva la familia Coupé 800 e incluye la referencia cronológica a la 770 Coupé; **CAR-100** conserva la denominación específica Fiat 770 Coupé y ya advierte que puede ser alias/variante de la familia CAR-098. **CAR-099** representa la 800 Spider, carrocería abierta distinta. **CAR-101** conserva la hipótesis «770 Spider» sin evidencia suficiente.
+- Resolución provisional: mantener los cuatro IDs sin fusionar ni borrar. Tratar CAR-098/CAR-100 como posible solapamiento de identidad histórica y no producir dos mallas Coupé hasta cotejar carrocería y diferencias de serie. Mantener CAR-099 como carrocería Spider separada. CAR-101 permanece PENDIENTE y no debe usarse para modelado o tráfico hasta hallar fuente de época.
+- Fuentes: Fiat/Stellantis, tabla histórica de producción nacional https://www.media.stellantis.com/ar-es/fiat/press/fiat-celebra-sus-100-anos-de-historia-en-el-pais ; AUTOWEB, tabla de modelos producidos https://www.autoweb.com.ar/2019/05/22/100-anos-todos-los-modelos-que-fiat-produjo-en-la-argentina/.
+
+**Control de conservación:** esta revisión no crea ni modifica IDs de catálogo. Se mantienen TRK-013, TRK-039 y CAR-098 a CAR-101. No se fusionan registros; las relaciones quedan documentadas para revisión futura.
