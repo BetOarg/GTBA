@@ -1,5 +1,13 @@
 # Archivo Automotor Argentino
 
+## Criterio vigente de inclusión del Archivo Automotor Argentino
+
+Desde el 25-12-2026, la inclusión de un vehículo de época **no requiere una prueba individual de circulación en CABA/AMBA**. Los modelos correspondientes a la época y al mercado argentino se consideran candidatos válidos para el inventario de vehículos que pudieron formar parte del parque de Buenos Aires.
+
+La prioridad es la industria nacional: fabricación, ensamble/licencia, carrozado y transformación local. Se conserva la cobertura secundaria de importados ya registrados, sin abrir nuevas líneas extensas mientras haya familias nacionales relevantes pendientes. La ventana principal es 1970–1979; también se incluyen modelos anteriores cuando sean relevantes para reconstruir el parque de la década. GTBA conserva su ambientación jugable específica en 1978, pero ese año no limita el archivo.
+
+Registrar por separado cronología, origen industrial, mecánica, variantes, carrocerías, disponibilidad comercial y referencias visuales. La evidencia porteña concreta puede enriquecer una ficha, pero su ausencia **no bloquea la inclusión**. No afirmar como hecho documentado la presencia de una unidad específica si no existe evidencia que lo respalde. Este criterio reemplaza cualquier instrucción anterior que exigiera fotos, patentamientos o pruebas locales para incorporar cada modelo.
+
 ## Propósito
 
 Base de conocimiento histórica, técnica y visual de vehículos vinculados con Argentina, diseñada para reutilizarse en distintos proyectos: videojuegos, simuladores, museos virtuales, documentación, restauración, investigación y bibliotecas 3D.
@@ -11,9 +19,9 @@ GTBA es el primer consumidor de esta investigación, no su límite. El archivo d
 - Cobertura de vehículos fabricados o carrozados en Argentina.
 - También incluye vehículos importados que efectivamente circularon en Buenos Aires; el origen nacional no es requisito para pertenecer al inventario.
 - Automóviles, coupés, rurales, taxis, camionetas, utilitarios, furgones, camiones, colectivos, minibuses, motocicletas, motonetas, ciclomotores, vehículos de emergencia, servicio público, transporte y maquinaria.
-- **Ventana histórica principal: década de 1970 (1-1-1970 a 31-12-1979).** El criterio es la circulación efectiva en Buenos Aires durante esos años, no la fecha de fabricación del vehículo.
-- **Incluye vehículos de décadas anteriores** —por ejemplo, modelos de los años veinte, treinta, cuarenta, cincuenta o sesenta— siempre que exista evidencia de que seguían circulando en CABA/AMBA durante los años setenta. Deben clasificarse como supervivientes de parque, unidades de servicio, transporte público, trabajo, colección u otra condición documentada; no se presume su frecuencia.
-- Los vehículos presentados o fabricados en 1970–1979 también requieren evidencia de presencia local cuando se los quiera incorporar al parque porteño.
+- **Ventana histórica principal: década de 1970 (1-1-1970 a 31-12-1979).** Se inventarían los modelos de época correspondientes al mercado argentino; no se exige prueba individual de circulación en Buenos Aires para incluir cada modelo.
+- **Incluye vehículos de décadas anteriores** cuando sean relevantes para reconstruir el parque de los setenta. Se puede documentar su supervivencia local, pero no es requisito de inclusión ni se presume su frecuencia.
+- Los vehículos presentados o fabricados en 1970–1979 pueden incorporarse como candidatos de época sin prueba individual de presencia local.
 - Los modelos posteriores a 1979 quedan fuera de la ventana principal; pueden anotarse en un apéndice de continuidad si resultan relevantes, sin mezclarlos con el inventario de la década.
 - GTBA es uno de los proyectos consumidores y conserva su escenario jugable particular en Buenos Aires de 1978. Ese año no limita el alcance temporal del Archivo Automotor Argentino.
 - La presencia local, la frecuencia y la configuración de cada unidad se investigan por separado.
@@ -70,8 +78,8 @@ Al independizar el archivo, migrar también el catálogo maestro, los dossiers y
 ## Estados de evidencia
 
 - VERIFICADO: corroborado con evidencia adecuada para la afirmación concreta.
-- DOCUMENTADO: existe una fuente identificable que respalda el dato, pero falta corroboración independiente o prueba de presencia local.
-- PLAUSIBLE: compatible con la época y el contexto, sin evidencia local suficiente.
+- DOCUMENTADO: existe una fuente identificable que respalda la afirmación concreta; la ausencia de prueba de presencia local no bloquea la inclusión del modelo.
+- PLAUSIBLE: compatible con la época y el contexto, pero todavía sin respaldo suficiente para algún dato concreto de identidad, cronología, mecánica o variante.
 - HIPÓTESIS: interpretación provisional que debe ponerse a prueba.
 - PENDIENTE: dato sin verificar o fuente todavía no revisada.
 
