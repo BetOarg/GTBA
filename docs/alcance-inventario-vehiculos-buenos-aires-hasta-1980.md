@@ -1,7 +1,21 @@
-# Alcance ampliado del inventario de vehículos de Buenos Aires (hasta 1980)
+# Alcance del inventario de vehículos de Buenos Aires durante la década de 1970
 
 ## Objetivo
-Registrar los vehículos terrestres motorizados que circularon en la Ciudad de Buenos Aires y el área metropolitana entre los primeros años documentables y el 31 de diciembre de 1980. El catálogo sirve para la biblioteca histórica y para seleccionar el parque móvil del escenario de GTBA.
+Registrar los vehículos terrestres motorizados que circularon en la Ciudad de Buenos Aires y el área metropolitana entre el 1 de enero de 1970 y el 31 de diciembre de 1979. La fecha de fabricación no limita la inclusión: también se documentan vehículos de décadas anteriores si existe evidencia de que seguían circulando en Buenos Aires durante los años setenta. El catálogo sirve como archivo histórico reutilizable y como fuente para distintos proyectos, entre ellos GTBA, cuya ambientación jugable específica corresponde a 1978.
+
+## Prioridad y criterio de procedencia industrial
+
+**Prioridad de trabajo: industria nacional argentina.** El inventario debe dedicar primero el esfuerzo de investigación a vehículos fabricados, ensamblados bajo licencia, carrozados o transformados en Argentina. Esto incluye automóviles, motos, utilitarios, pick-ups, camiones, chasis y carrocerías de colectivos, vehículos especiales y maquinaria de fabricantes locales.
+
+Los vehículos terminados importados no son el foco de ampliación. Se conservan como referencias secundarias únicamente cuando exista evidencia de circulación en CABA/AMBA durante 1970–1979. Los modelos importados de décadas anteriores solo se incluyen si se demuestra que seguían circulando en ese período. No deben competir con modelos nacionales por prioridad de investigación o producción 3D.
+
+Clasificar el origen industrial de cada registro como:
+1. Fabricación nacional.
+2. Ensamble o producción bajo licencia en Argentina.
+3. Carrocería, adaptación o transformación realizada por fabricante/taller argentino.
+4. Importado terminado (secundario; requiere evidencia porteña independiente).
+
+No considerar “nacional” un vehículo solo porque fue vendido por un representante local, ni atribuir fabricación argentina a una marca extranjera sin documentación de planta, licencia, ensamble o carrozado.
 
 ## Categorías obligatorias
 - Automóviles, rurales, cupés y deportivos.
@@ -24,11 +38,12 @@ El catálogo diferencia:
 La existencia en el mercado argentino no demuestra circulación en Buenos Aires. Los registros sin evidencia local concreta permanecen en investigación y no deben alimentar automáticamente el tráfico.
 
 ## Reglas temporales
-- Corte inclusivo: 31-12-1980.
-- La ambientación jugable principal de 1978 usa un subconjunto específico; el catálogo general conserva vehículos que circularon en años anteriores del período.
-- Un modelo discontinuado antes de 1978 solo puede aparecer como superviviente, unidad de servicio excepcional, vehículo estático o elemento histórico si se documenta su permanencia.
-- Un modelo lanzado en 1979–1980 no se debe colocar en escenas fechadas en 1978.
-- No proyectar hacia atrás modelos de 1981 en adelante.
+- Ventana principal inclusiva: 1-1-1970 a 31-12-1979.
+- La década de fabricación no determina la inclusión: un vehículo de 1920, 1930, 1940, 1950 o 1960 puede formar parte del inventario si hay evidencia de circulación porteña durante los años setenta.
+- Para los modelos anteriores a 1970, registrar su condición en la década: parque activo, transporte público, trabajo/servicio, unidad ocasional, superviviente o estático. No inferir que eran habituales.
+- Los modelos lanzados en 1970–1979 deben fecharse por variante y año para evitar mezclar restylings o generaciones.
+- Los modelos posteriores a 1979 quedan fuera del inventario principal; si se conservan por continuidad histórica, deben ir identificados en un apéndice 1980+.
+- GTBA utiliza un subconjunto temporal concreto de 1978; no imponer ese filtro al archivo general.
 
 ## Transporte público
 Separar colectivo convencional, ómnibus integral y trolebús. No considerar intercambiables un chasis y una carrocería: documentar fabricante, modelo de chasis, carrocero, año aproximado, línea/empresa y localidad cuando sea posible. Las combinaciones no confirmadas permanecen como hipótesis.
@@ -44,14 +59,14 @@ Separar colectivo convencional, ómnibus integral y trolebús. No considerar int
 ## Estado
 Esta ampliación incorpora candidatos adicionales al CSV. No constituye un inventario exhaustivo ni prueba por sí sola la presencia de cada motocicleta/motoneta en CABA. La siguiente auditoría debe priorizar flotas de colectivos y carroceros, parque de camiones, vehículos de reparto, motos y motonetas, vehículos de emergencia y municipales.
 
-## Ampliación de carrocerías y vehículos 1979–1980
+## Ampliación de carrocerías y vehículos de cierre de década (1979 y notas 1980)
 Se incorporan carroceras con establecimientos registrados en Capital Federal y el conurbano: CEAP, Ottaviano, Eivar, Splendid, González, Bi-Met, Bus Carrocerías, Suyai, La Buena Estrella, Limetal, Industrias Alcar y El Diseño. El registro oficial de terminales de carrocerías del DNRPA permite localizar fabricantes y distinguirlos de las terminales de chasis. No demuestra por sí solo que una variante determinada haya circulado en CABA: cada modelo queda pendiente de fotografía fechada o registro de flota.
-También se registran el Ford B-7000 carrozado por El Detalle en 1979 y el Mercedes-Benz OC 1214 introducido en 1979; no se trasladan automáticamente al escenario de 1978.
+También se registran el Ford B-7000 carrozado por El Detalle en 1979 y el Mercedes-Benz OC 1214 introducido en 1979; su presencia corresponde al cierre de la década y no se traslada automáticamente a escenas fechadas en 1978.
 Se agrega la pick-up Mercedes-Benz 220 D con carrocería El Detalle (1971; dos y cuatro puertas), un caso de vehículo comercial desarrollado durante las restricciones a la importación.
 
 ## Ciclomotores y camiones de cierre de período
 Se añaden Zanella 50 T y Zanella 50 V1. El 50 V1 fue presentado a fines de 1979; el 50 T se documenta en folletería de los años setenta. Piaggio Ciao y Bravo se registran como candidatos de importación desde 1979 y quedan pendientes de prueba de circulación en Buenos Aires.
-Se incorporan Mercedes-Benz LA 1114 4x4 (desde 1972; con usos civiles y militares) y L 1518 (actualización del L 1517 en 1980). Su cronología debe respetarse por escena: el L 1518 solo corresponde al año 1980.
+Se incorporan Mercedes-Benz LA 1114 4x4 (desde 1972; con usos civiles y militares). El L 1518 (1980) queda como nota de continuidad posterior, fuera de la ventana principal de 1970–1979.
 
 ## Evidencia de carrocerías en flotas del área metropolitana
 - El Cóndor: unidades Mercedes-Benz LO 1114 de las líneas porteñas 65 y 102 identificadas como carrozadas en 1978/79.

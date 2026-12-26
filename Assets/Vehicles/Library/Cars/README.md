@@ -1,12 +1,16 @@
 # Automóviles — Biblioteca GTBA
 
-**Registros actuales:** 106. Fuente de verdad: [catálogo maestro](../../catalog.csv).
+**Registros actuales:** 116. Fuente de verdad: [catálogo maestro](../../catalog.csv).
+
+## Criterio vigente de inclusión
+
+No se exige prueba individual de circulación en CABA/AMBA para incluir un modelo de época correspondiente al mercado argentino. La prioridad es la industria nacional; los importados se conservan como referencias secundarias. Las notas de presencia local pendiente no bloquean la inclusión del modelo, pero tampoco autorizan a afirmar que una unidad, variante, operador o decoración concreta está documentada. Para el modelado, seguir exigiendo referencias suficientes de identidad y geometría.
 
 | ID | Modelo | Variante/configuración | Prioridad | Estado | Evidencia |
 |---|---|---|---|---|---|
-| CAR-001 | Ford Falcon | sedan | P0 | `blockout` | `APPROXIMATED` |
-| CAR-002 | Ford Falcon | Rural | P2 | `backlog` | `needs_variant_validation` |
-| CAR-003 | Ford Falcon | Sprint 1973–1977 (pre-restyling 1978) | P2 | `research` | `launch_1973_confirmed` |
+| CAR-001 | Ford Falcon | sedán 1962–1979, Standard/Deluxe/Futura/Taxi por serie | P0 | `blockout` | `APPROXIMATED` |
+| CAR-002 | Ford Falcon | Rural 1968–1979, Deluxe/Futura y luego Standard/Deluxe | P2 | `research` | `local_body_family_and_period_trims_documented` |
+| CAR-003 | Ford Falcon | Sprint 1973–1979, series 1973 y restyling 1978 | P2 | `research` | `launch_1973_and_1978_series_documented` |
 | CAR-004 | Chevrolet 400 | sedan | P2 | `backlog` | `needs_1978_evidence` |
 | CAR-005 | Chevrolet Chevy | sedan | P1 | `backlog` | `needs_variant_validation` |
 | CAR-006 | Chevrolet Chevy | Coupé Serie 2 Opus 78 | P1 | `research` | `1978_variant_documented_local_frequency_pending` |
@@ -15,34 +19,34 @@
 | CAR-009 | Dodge Coronado | sedan | P2 | `backlog` | `needs_variant_validation` |
 | CAR-010 | Dodge GTX | Coupé V8 318 1978 | P1 | `research` | `1978_variant_documented_local_frequency_pending` |
 | CAR-011 | Dodge RT | Coupe | P2 | `backlog` | `needs_variant_validation` |
-| CAR-012 | Dodge 1500 | sedan_1978_redesign | P1 | `backlog` | `needs_1978_variant_confirmation` |
+| CAR-012 | Dodge 1500 | sedán 1978 / variante GT-100 | P1 | `research` | `period_test_and_specification_documented` |
 | CAR-013 | Dodge 1500 | Rural | P1 | `research` | `1978_period_test_confirmed_local_frequency_pending` |
 | CAR-014 | Fiat 600 | E_R_S_by_year | P2 | `backlog` | `needs_variant_validation` |
-| CAR-015 | Fiat 128 | first_series | P1 | `backlog` | `needs_variant_validation` |
-| CAR-016 | Fiat 128 | Europa | P1 | `backlog` | `needs_1978_variant_confirmation` |
-| CAR-017 | Fiat 128 IAVA | TV_or_Europa_by_year | P2 | `backlog` | `needs_exact_year` |
+| CAR-015 | Fiat 128 | sedán primera serie 1971–1978 | P1 | `research` | `local_production_and_period_versions_documented` |
+| CAR-016 | Fiat 128 | Europa sedán desde 1978 | P1 | `research` | `1978_local_restyle_documented` |
+| CAR-017 | Fiat 128 IAVA | TV 1100 / TV 1300 / Europa por serie | P2 | `research` | `period_IAVA_variants_and_technical_features_documented` |
 | CAR-018 | Fiat 1500 | sedan | P2 | `backlog` | `needs_1978_evidence` |
 | CAR-019 | Fiat 1600 | sedan | P2 | `backlog` | `needs_1978_evidence` |
 | CAR-020 | Fiat 125 | sedan | P2 | `backlog` | `needs_variant_validation` |
 | CAR-021 | Fiat 1100 | sedan | P3 | `research` | `local_production_23152_units_1960_1963_1978_presence_pending` |
 | CAR-022 | Renault 12 | sedan | P1 | `backlog` | `needs_variant_validation` |
 | CAR-023 | Renault 4 | 4L_or_4S | P2 | `backlog` | `needs_variant_validation` |
-| CAR-024 | Renault 6 | sedan | P3 | `backlog` | `needs_1978_evidence` |
-| CAR-025 | Peugeot 404 | sedan | P1 | `backlog` | `needs_variant_validation` |
-| CAR-026 | Peugeot 504 | sedan | P1 | `backlog` | `needs_variant_validation` |
+| CAR-024 | Renault 6 | sedán / GTL M1400 1978 | P2 | `research` | `1978_GTL_local_variant_and_engine_documented` |
+| CAR-025 | Peugeot 404 | sedán 404 S / 404 D / Grand Prix | P1 | `research` | `local_production_and_1970s_variants_documented` |
+| CAR-026 | Peugeot 504 | sedán Standard / línea X / 2000 / TN / Diesel | P1 | `research` | `manufacturer_history_and_1970s_versions_documented` |
 | CAR-027 | Peugeot 403 | sedan | P3 | `research` | `assembly_1958_local_manufacture_1960_to_1965_1978_presence_pending` |
 | CAR-028 | Citroen 2CV | sedan | P2 | `backlog` | `needs_variant_validation` |
 | CAR-029 | Citroen 3CV | sedan | P2 | `backlog` | `needs_variant_validation` |
 | CAR-030 | Citroen Ami 8 | sedan | P3 | `backlog` | `needs_1978_evidence` |
 | CAR-031 | Citroen Mehari | utility | P3 | `backlog` | `needs_1978_evidence` |
-| CAR-032 | Opel K-180 | sedan | P2 | `backlog` | `needs_variant_validation` |
+| CAR-032 | Opel K-180 | sedán / Rally / LX 1976–1978 | P2 | `research` | `1977_period_advertisement_and_contemporary_Corsa_test` |
 | CAR-033 | Valiant II_III_IV | sedan | P3 | `backlog` | `needs_1978_evidence` |
 | CAR-034 | Ford Taunus | sedán L / GXL | P2 | `backlog` | `needs_variant_validation` |
 | CAR-035 | Ford Fairlane | sedan | P3 | `backlog` | `needs_1978_evidence` |
 | CAR-036 | Fiat 133 | sedan | P2 | `backlog` | `needs_variant_validation` |
 | CAR-037 | SIAM Di Tella 1500 | sedan | P3 | `backlog` | `needs_1978_evidence` |
-| CAR-038 | SIAM Argenta | sedan | P3 | `backlog` | `needs_1978_evidence` |
-| CAR-039 | Peugeot 504 | TN_1978 | P1 | `research` | `1978_period_test_confirmed_local_frequency_pending` |
+
+| CAR-039 | Peugeot 504 | TN 1977–1978 | P1 | `research` | `1977_TN_launch_and_1978_period_test_documented` |
 | CAR-040 | IKA Torino | 380 W Coupé 1966–1970 | P1 | `research` | `model_documented_1978_survival_pending` |
 | CAR-041 | Kaiser Carabela | sedan_1958_1961 | P3 | `backlog` | `needs_1978_survival_evidence` |
 | CAR-042 | Kaiser Bergantin | sedan_1960_1962 | P3 | `backlog` | `needs_1978_survival_evidence` |
@@ -113,6 +117,16 @@
 
 | CAR-106 | Heinkel Kabine 154 | Los_Cedros_Argentina_1958_1962 | P3 | `research` | `local_assembly_2962_units_50_percent_integration_secondary` |
 
+| CAR-107 | Fiat 128 IAVA TV 1100 | conversión deportiva 1.1, 1971–1973 | P2 | `research` | `period_model_family_documented` |
+| CAR-108 | Fiat 128 IAVA TV 1300 | franja ancha / doble línea / triple línea | P2 | `research` | `period_model_family_documented` |
+| CAR-109 | Fiat 128 IAVA Europa | TV 1300 Europa, 1978–1982 | P1 | `research` | `period_model_family_documented` |
+| CAR-110 | Torino Lutteral Comahue | 175 KB / 175 TT / GTA 175 KB | P2 | `research` | `period_model_family_documented` |
+| CAR-111 | Torino Lutteral Comahue SST | 1977–1979 | P2 | `research` | `period_model_family_documented` |
+| CAR-112 | Torino Lutteral Safari | conversión rural | P3 | `research` | `period_model_family_documented` |
+| CAR-113 | IME Conosur / Rastrojero S-73 | sedán cuatro puertas, taxi y particular 1975–1977 | P2 | `research` | `production_716_units_1975_1977_documented` |
+| CAR-114 | Fiat 125 Familiar | rural/familiar 1973–1982 | P2 | `research` | `manufacturer_model_family_documented` |
+| CAR-115 | Renault 12 Break | rural nacional, lanzamiento 1973/1974 | P1 | `research` | `national_production_documented_launch_year_disagreement` |
+
 ## Inventario histórico nacional
 
 Ver [inventario histórico de vehículos fabricados o ensamblados en Argentina hasta 1979](../../../../docs/inventario-historico-vehiculos-argentinos-hasta-1979.md). Se agregaron CAR-061 a CAR-094 para fabricantes y modelos históricos de baja escala y terminales locales; los casos dudosos permanecen en `research`.
@@ -147,7 +161,7 @@ La variante confirmada para este registro es Sprint 1973, primera etapa previa a
 
 CAR-007 queda reservado específicamente para Torino TSX 1978. CAR-040 es un modelo de producción anterior y solo podrá aparecer en 1978 como ejemplar superviviente, sujeto a evidencia local.
 
-## Carpeta individual
+## Ford Falcon argentino — matriz de versiones 1962–1979\n\nLa familia se documenta completa por series, carrocerías y ópticas en [Ford Falcon Argentina 1962–1979](../../../../archivo-automotor-argentino/FORD-FALCON-ARGENTINA-1962-1979.md). Resumen visual: 1962–1969 faros redondos simples; 1970–1972 Taxi/Standard con faros redondos simples y Deluxe/Futura con cuatro faros redondos; 1973–1977 Taxi/Standard con faros redondos y Deluxe/Futura/Sprint con cuatro faros cuadrados; 1978–1979 Taxi/Standard y Ranchero (ambas terminaciones), más Rural Standard, conservan faros redondos bajo marcos cuadrados plásticos, mientras sedán Deluxe/Futura/Sprint y Rural Deluxe usan ópticas rectangulares. La Ranchero y la Rural tienen carrocerías propias.\n\n**Alcance del registro:** no se crean IDs por cada acabado/año. CAR-001, CAR-002 y CAR-003 conservan su identidad estable y se amplían sus variantes documentadas. El proxy GLB de CAR-001 no equivale a un Falcon histórico validado.\n\n## Carpeta individual
 
 Al iniciar el modelado, crear `<ID>_<modelo>_<año>/` y su ficha `README.md`. Mantener dentro `Source/`, `Exports/GLB/`, `Exports/Unreal/` y `References/` cuando existan archivos reales.
 
@@ -194,3 +208,10 @@ La matriz separa generaciones, carrocerías y variantes mecánicas; no implica q
 - [UTL-033 — Isard T-700 Kombi](../Utility/UTL-033_Isard-T-700-Kombi-1961-1964/README.md)
 
 **Distinciones de carrocería:** Isard T-700 Kombi es la rural y no debe confundirse con la pickup K-700 (UTL-024). Bambi cupé y Pick-up Sporty son carrocerías diferentes. El Heinkel Kabine es un modelo distinto de los Isard aunque Los Cedros se fusionara posteriormente con Isard Argentina.
+
+| CAR-116 | Renault 12 Alpine | sedán deportivo VEFRA 1978–1980 | P1 | `research` | `official_manufacturing_certificate_404_units_1977_1979` |
+
+| CAR-117 | Fiat 1500 Familiar | rural nacional 1964–1972 | P2 | `research` | `manufacturer_model_family_and_production_total_documented` |
+
+
+**Corrección de clasificación:** el ID histórico `CAR-038` se conserva, pero la SIAM Argenta es una pick-up, no un sedán. Su primera serie (Austin A55 derivada, ensamblada) se encuentra ahora en el índice de pick-ups; la segunda serie de diseño local se registra como `UTL-040`. No se elimina ni renumera CAR-038.

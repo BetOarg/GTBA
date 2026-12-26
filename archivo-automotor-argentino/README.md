@@ -1,5 +1,13 @@
 # Archivo Automotor Argentino
 
+## Criterio vigente de inclusión del Archivo Automotor Argentino
+
+Desde el 25-12-2026, la inclusión de un vehículo de época **no requiere una prueba individual de circulación en CABA/AMBA**. Los modelos correspondientes a la época y al mercado argentino se consideran candidatos válidos para el inventario de vehículos que pudieron formar parte del parque de Buenos Aires.
+
+La prioridad es la industria nacional: fabricación, ensamble/licencia, carrozado y transformación local. Se conserva la cobertura secundaria de importados ya registrados, sin abrir nuevas líneas extensas mientras haya familias nacionales relevantes pendientes. La ventana principal es 1970–1979; también se incluyen modelos anteriores cuando sean relevantes para reconstruir el parque de la década. GTBA conserva su ambientación jugable específica en 1978, pero ese año no limita el archivo.
+
+Registrar por separado cronología, origen industrial, mecánica, variantes, carrocerías, disponibilidad comercial y referencias visuales. La evidencia porteña concreta puede enriquecer una ficha, pero su ausencia **no bloquea la inclusión**. No afirmar como hecho documentado la presencia de una unidad específica si no existe evidencia que lo respalde. Este criterio reemplaza cualquier instrucción anterior que exigiera fotos, patentamientos o pruebas locales para incorporar cada modelo.
+
 ## Propósito
 
 Base de conocimiento histórica, técnica y visual de vehículos vinculados con Argentina, diseñada para reutilizarse en distintos proyectos: videojuegos, simuladores, museos virtuales, documentación, restauración, investigación y bibliotecas 3D.
@@ -9,11 +17,26 @@ GTBA es el primer consumidor de esta investigación, no su límite. El archivo d
 ## Alcance
 
 - Cobertura de vehículos fabricados o carrozados en Argentina.
-- También incluye vehículos importados que efectivamente circularon en Buenos Aires; el origen nacional no es requisito para pertenecer al inventario.
+- También conserva vehículos importados correspondientes a la época y al mercado argentino como referencias secundarias; no se exige prueba individual de circulación porteña para incluirlos como candidatos.
 - Automóviles, coupés, rurales, taxis, camionetas, utilitarios, furgones, camiones, colectivos, minibuses, motocicletas, motonetas, ciclomotores, vehículos de emergencia, servicio público, transporte y maquinaria.
-- Ventana histórica ampliada: vehículos que circularon en Buenos Aires hasta 1980, incluyendo modelos fabricados antes de ese período que todavía podían encontrarse en la calle.
-- Foco inicial de GTBA: Buenos Aires de 1978, día y noche.
+- **Ventana histórica principal: década de 1970 (1-1-1970 a 31-12-1979).** Se incluyen en el inventario los modelos de época correspondientes al mercado argentino; no se exige prueba individual de circulación en Buenos Aires para incluir cada modelo.
+- **Incluye vehículos de décadas anteriores** cuando sean relevantes para reconstruir el parque de los setenta. Se puede documentar su supervivencia local, pero no es requisito de inclusión ni se presume su frecuencia.
+- Los vehículos presentados o fabricados en 1970–1979 pueden incorporarse como candidatos de época sin prueba individual de presencia local.
+- Los modelos posteriores a 1979 quedan fuera de la ventana principal; pueden anotarse en un apéndice de continuidad si resultan relevantes, sin mezclarlos con el inventario de la década.
+- GTBA es uno de los proyectos consumidores y conserva su escenario jugable particular en Buenos Aires de 1978. Ese año no limita el alcance temporal del Archivo Automotor Argentino.
 - La presencia local, la frecuencia y la configuración de cada unidad se investigan por separado.
+
+## Prioridad de investigación
+
+La prioridad principal es la industria nacional argentina. Se investigan primero los vehículos fabricados, ensamblados bajo licencia, carrozados o transformados en el país, incluyendo terminales grandes, fabricantes de menor escala, carroceros, talleres y productores de motocicletas.
+
+Los importados correspondientes a la época y al mercado argentino se conservan como categoría secundaria de contexto histórico, sin desplazar la prioridad de la industria nacional. La importación, publicidad, representación comercial o venta no demuestra la presencia documentada de una unidad concreta ni su frecuencia; esa cautela no bloquea la inclusión del modelo como candidato de época. No se debe ampliar la línea importada mientras queden familias, modelos o variantes nacionales relevantes sin documentar.
+
+Cada ficha debe indicar explícitamente su vínculo industrial con Argentina:
+- **Fabricación nacional:** producción local del vehículo o modelo.
+- **Ensamble/licencia:** fabricación o montaje local bajo licencia o con componentes importados.
+- **Carrozado/transformación nacional:** chasis o conjunto base sobre el que una firma argentina produjo una carrocería o adaptación identificable.
+- **Importado:** vehículo terminado de origen extranjero, conservado como referencia secundaria cuando corresponda a la época y al mercado argentino; la prueba porteña individual no es requisito de inclusión.
 
 ## Estado de alojamiento
 
@@ -35,6 +58,10 @@ Hasta que se realice la separación del repositorio:
 
 No mantener catálogos paralelos mientras el catálogo maestro siga alojado en GTBA. Los documentos de este directorio organizan la metodología, las fuentes y los hallazgos pendientes de cotejo.
 
+## Conservación de registros
+
+- [Política de conservación de registros e identificadores](POLITICA-CONSERVACION-REGISTROS.md): prohíbe eliminar registros, renumerar IDs o fusionar posibles duplicados sin conservar su identidad e historial.
+
 ## Estructura prevista
 
 - README.md: propósito, alcance y navegación.
@@ -51,8 +78,8 @@ Al independizar el archivo, migrar también el catálogo maestro, los dossiers y
 ## Estados de evidencia
 
 - VERIFICADO: corroborado con evidencia adecuada para la afirmación concreta.
-- DOCUMENTADO: existe una fuente identificable que respalda el dato, pero falta corroboración independiente o prueba de presencia local.
-- PLAUSIBLE: compatible con la época y el contexto, sin evidencia local suficiente.
+- DOCUMENTADO: existe una fuente identificable que respalda la afirmación concreta; la ausencia de prueba de presencia local no bloquea la inclusión del modelo.
+- PLAUSIBLE: compatible con la época y el contexto, pero todavía sin respaldo suficiente para algún dato concreto de identidad, cronología, mecánica o variante.
 - HIPÓTESIS: interpretación provisional que debe ponerse a prueba.
 - PENDIENTE: dato sin verificar o fuente todavía no revisada.
 
@@ -79,6 +106,8 @@ Estados de producción 3D se gestionan por separado. Investigación DOCUMENTADA 
 
 
 ## Auditorías y ampliaciones recientes
+
+- [Investigación de circulación de vehículos nacionales en Buenos Aires durante los setenta](INVESTIGACION-CIRCULACION-VEHICULOS-NACIONALES-1970S.md): modelos nacionales, cronologías, especificaciones y variantes para el archivo de época; no altera por sí solo el catálogo maestro.
 
 - [Importados y circulación en Buenos Aires, 1978–1980](IMPORTADOS-CIRCULACION-BUENOS-AIRES-1978-1980.md): apertura legal de 1979, volúmenes y primer cruce entre importaciones por modelo y patentamientos por jurisdicción.
 - [Propuesta de resolución de duplicados y registros mezclados](PROPUESTA-RESOLUCION-DUPLICADOS.md): clasificación sin fusiones ni eliminaciones automáticas.

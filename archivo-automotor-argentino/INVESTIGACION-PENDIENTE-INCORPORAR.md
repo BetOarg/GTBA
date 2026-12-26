@@ -1,5 +1,16 @@
 # Investigación reciente pendiente de cotejo e incorporación
 
+## Criterio vigente de inclusión del Archivo Automotor Argentino
+
+Desde el 25-12-2026, la inclusión de un vehículo de época **no requiere una prueba individual de circulación en CABA/AMBA**. Los modelos correspondientes a la época y al mercado argentino se consideran candidatos válidos para el inventario de vehículos que pudieron formar parte del parque de Buenos Aires.
+
+La prioridad es la industria nacional: fabricación, ensamble/licencia, carrozado y transformación local. Se conserva la cobertura secundaria de importados ya registrados, sin abrir nuevas líneas extensas mientras haya familias nacionales relevantes pendientes. La ventana principal es 1970–1979; también se incluyen modelos anteriores cuando sean relevantes para reconstruir el parque de la década. GTBA conserva su ambientación jugable específica en 1978, pero ese año no limita el archivo.
+
+Registrar por separado cronología, origen industrial, mecánica, variantes, carrocerías, disponibilidad comercial y referencias visuales. La evidencia porteña concreta puede enriquecer una ficha, pero su ausencia **no bloquea la inclusión**. No afirmar como hecho documentado la presencia de una unidad específica si no existe evidencia que lo respalde. Este criterio reemplaza cualquier instrucción anterior que exigiera fotos, patentamientos o pruebas locales para incorporar cada modelo.
+
+**Nota de conservación:** las frases antiguas de este documento que condicionan la inclusión a evidencia CABA/AMBA se mantienen como antecedente de la metodología anterior. No deben interpretarse como tareas obligatorias ni como bloqueos del inventario.
+
+
 **Corte documental:** 23-12-2026  
 **Estado:** pistas recopiladas en conversaciones de investigación; no todas fueron cotejadas directamente contra sus documentos originales ni incorporadas al catálogo.  
 **Regla:** no convertir esta lista en nuevas filas CSV sin revisar el catálogo y validar las fuentes.
@@ -297,3 +308,210 @@ Fuentes: https://archivodeautos.wordpress.com/2025/06/17/lionnette-la-gama-de-ci
 Se agregan MOT-079 a MOT-088: Puch Maxi; Yamaha RD 400D y RD 400F; Moto Guzzi V7, V35, V50, California 750 y 850 Le Mans; Honda C110 y CB92 Benly Super Sport. La evidencia distingue importación argentina, presencia en CABA y participación deportiva, sin asumir que son equivalentes.
 
 Fuentes: https://archivodeautos.blogspot.com/p/suscripcion.html ; https://www.informoto.com/notic_m/fbtw.html?not=29062 ; https://www.informoto.com/_includes/viewer.php?c=25099&s=notic ; https://archivodeautos.wordpress.com/2023/11/14/yamaha-rd-400f-de-dos-tiempos-del-ano-1979/ ; https://www.informoto.com/revis_s/470.pdf#page=46 ; https://www.elsiambrettista.com.ar/nota/12-horas-en-motoneta.
+
+## Resoluciones documentales incorporadas después del corte (26-12-2026)
+
+Los siguientes puntos ya no deben tratarse como pendientes de identificación básica. Sus dudas restantes se indican por separado:
+
+- **Renault 12 Alpine:** incorporado como CAR-116; véase sección 2.30 del dossier nacional. La cifra oficial de 404 unidades hasta 05-05-1979 y la estimación secundaria de 493 hasta 1980 se conservan como cifras de alcance diferente/no reconciliadas.
+- **Fiat 1500 Familiar:** incorporado como CAR-117; véase sección 2.31. Producción documentada desde fines de 1964 hasta 1972, 24.661 unidades; carrocería separada del sedán y de Multicarga.
+- **Opel K-180 Rally/LX:** variantes documentadas en CAR-032 y sección 2.31. Rally desde 1976, LX desde 1977; el Rally tiene piezas y equipamiento diferenciados. No se crea ID por ser variantes de acabado sobre la misma carrocería base.
+- **Dodge 1500 GT-100:** variante documentada en CAR-012 y sección 2.31; prueba contemporánea disponible. Producción total y cronología exacta de cierre siguen pendientes.
+- **Ford Falcon Ranchero 1978:** UTL-038 actualizado con restyling y opciones de motor/carga; véase sección 2.31.
+
+Estos cierres no equivalen a fichas 3D terminadas. Siguen pendientes las referencias ortogonales, dimensiones de carrocería por serie, interiores, derechos de uso de imágenes y validación de geometría.
+
+- **Fiat 128 / IAVA:** cotejadas primera serie, Europa y variantes TV 1100/1300 (CAR-015/016/017; CAR-107–109); ver sección 2.32. Inicio del TV 1100 conserva discrepancia 1971/1972.
+- **Peugeot 404:** documentadas variantes 404 S, 404 D y Grand Prix; sedán, rural, pick-up y furgón mantienen carrocerías/IDs separados (CAR-025; UTL-010/032); ver sección 2.32.
+- **Peugeot 504:** documentadas línea X, motor 2.0, TN 1977 y diésel 1979; la pick-up local comienza en 1983, fuera de la ventana (CAR-026/039); ver sección 2.32.
+- **Renault 6 GTL:** documentada la versión 1978 con motor M1400 1.397 cm³ y 60 CV (CAR-024); ver sección 2.32.
+
+
+## Revisión de posibles duplicados — actualización 26-12-2026
+
+Se cotejaron parcialmente dos grupos sin fusionar registros:
+
+- **Scania L111 — TRK-013 / TRK-039:** TRK-013 queda como descripción genérica tractor/rígido; TRK-039 identifica una configuración L111 4×2. ADEFA diferencia L111/42, L111/54 y L111/35 con motores D11/DS11. Se conserva la relación familia/configuración y queda pendiente identificar batalla, cabina y motorización de TRK-013 antes de modelar.
+- **Fiat 770/800 — CAR-098 a CAR-101:** Fiat/Stellantis informa 7.807 unidades agregadas de 700/800 Coupé y Spider (1965–1970), sin desglose por cilindrada ni carrocería. CAR-098/CAR-100 pueden solaparse como 800 Coupé/770 Coupé; CAR-099 es 800 Spider; CAR-101 (770 Spider) no tiene evidencia suficiente. Todos los IDs se conservan; no modelar dos Coupés hasta resolver el solapamiento y mantener CAR-101 como pendiente.
+
+Fuentes y razonamiento ampliados en la sección 2.33 del dossier nacional. Esta revisión no cambia el catálogo ni elimina registros.
+
+
+## Citroën 3CV AK 400 — resolución parcial (26-12-2026)
+
+- UTL-009 identifica la AK 400 comercializada desde 1978: chasis y cabina argentinos, caja belga y ensamblaje de carrocería en Uruguay por Nordex.
+- Se diferencia de la AK anterior de 250 kg y del IES Carga de 1983 (caja más corta, sin bancos laterales, rueda de auxilio/tanque reubicados y chasis reforzado).
+- El catálogo e índice se actualizaron sobre UTL-009; no se creó un ID nuevo. Las cifras 186 (1978) y 974 (1979) proceden de una tabla secundaria de club y requieren cotejo ADEFA.
+- Véase sección 2.34 del dossier nacional.
+
+
+## Solapamientos de familias — cotejo adicional (26-12-2026)
+
+- **IKA Estanciera:** UTL-007 Rural, UTL-015 Furgón y UTL-014 Baqueano son carrocerías/funciones diferentes. UTL-013 es Jeep IKA largo, no Baqueano. Conservar IDs; pendiente cotejar cambios por año y frente 1966.
+- **Siambretta:** MOT-002 y MOT-009 son dos registros paraguas redundantes de la misma familia; MOT-032 Siambretta 48 es ciclomotor distinto. LI 150 fue importada terminada; 175 AV fue diseño argentino; Motofurgón tuvo varias carrocerías y nacionalización progresiva. Mantener ambos paraguas sin duplicar mallas ni fusionar.
+- **Zanella-Ceccato:** MOT-004 conserva la familia Ceccato; MOT-055/056/057 describen variantes específicas 100/125 Turismo y Super Sport. La relación histórica está documentada, pero la equivalencia geométrica y las piezas compartidas requieren cotejo visual. Mantener todos los IDs.
+- Véase sección 2.35 del dossier nacional y fuentes citadas allí. No se modificó el catálogo.
+
+
+## Ford Falcon argentino 1962–1979 — cotejo incorporado (26-12-2026)
+
+La cronología de versiones y ópticas ya está documentada en [FORD-FALCON-ARGENTINA-1962-1979.md](FORD-FALCON-ARGENTINA-1962-1979.md) y en la sección 2.36 del dossier nacional. No quedan pendientes de identificación básica de la gama Standard, Deluxe, Futura, Taxi, Sprint, Rural y Ranchero dentro de 1962–1979.
+
+Pendiente para etapas posteriores: cotejar vistas ortogonales y dimensiones por serie, interiores/tableros, combinaciones mecánicas por año y derechos de uso de referencias visuales. El patrullero PFA de 1970 sigue sin variante exacta confirmada para 1978. La geometría 3D histórica no está terminada; el proxy existente CAR-001 continúa siendo aproximado.
+
+Se ampliaron las notas de CAR-001, CAR-002, CAR-003, TAX-003, EMG-001 y UTL-038 sin crear ni eliminar filas y sin cambiar identificadores.
+
+
+## Auditoría del listado de fabricantes 1960–1980 — 26-12-2026
+
+Se cotejó el listado de 16 grupos de fabricantes contra el catálogo. El informe completo está en [AUDITORIA-LISTADO-FABRICANTES-1960-1980.md](AUDITORIA-LISTADO-FABRICANTES-1960-1980.md). El resultado identifica cobertura existente, variantes faltantes y denominaciones no corroboradas; no se importó el listado como si fuera una fuente primaria.
+
+Incorporaciones de esta tanda:
+- **UTL-040 — SIAM Argenta segunda serie:** pick-up de diseño local sobre plataforma Di Tella 1500, 1963–1966.
+- **BUS-046 — Mercedes-Benz O 170:** ómnibus autoportante fabricado desde 1977, sucesor del O 140.
+
+Corrección trazable:
+- **CAR-038** conserva su ID y se reclasifica como pick-up SIAM Argenta de primera serie, Austin A55/A50 derivada y ensamblada bajo licencia. La segunda serie local queda separada en UTL-040.
+
+Hallazgos pendientes prioritarios: Mercedes-Benz LO 914, Graciela W, Peugeot 404 Rural, Bedford J5/J6LZ1, Fiat 130 AU/150 NC/160 NC/314, Magirus-Deutz, Studebaker Lark/Transtar y las familias nacionales de camiones/pick-ups. No se crean registros para nombres no corroborados.
+
+
+## Tanda industrial — Ford, Chevrolet y Mercedes-Benz (26-12-2026)
+
+### Resuelto e incorporado
+- **Ford F-250 — TRK-041:** ADEFA lo registra como chasis de camión, con unidades acumuladas hasta 1978 y producción anual desde 1979. Una fuente secundaria local sitúa su fabricación argentina desde 1977. Separado de F-350/F-500/F-600. La cronología exacta de versiones y motores sigue en investigación.
+- **Mercedes-Benz L 914 — TRK-042:** camión mediano fabricado desde 1975 hasta 1981, según historia industrial de la marca.
+- **Mercedes-Benz LO 914 — BUS-047:** chasis de colectivo fabricado desde 1977. Se mantiene separado de L 914 y O 170.
+- **Ford B-600 — BUS-012:** se resuelve el registro heredado ambiguo “B-600/F-600” como chasis de colectivo. ADEFA registra producción 1966, 1968 y 1969; no es un F-600 camión.
+- **Ford F-700/F-7000 — TRK-006:** cronología ampliada; F-700 presentado en 1968, transición de denominación en 1973 y gama F-7000 desde 1974.
+- **Chevrolet 610/614/714/814 — TRK-035–038:** se precisan como gama argentina de camiones 1975–1978. Mantener C-60 como chasis de colectivo separado de camión 714.
+
+### Pendiente
+- Ford F-250: cotejar folleto local de fábrica, motorizaciones y variantes de cabina por año.
+- Ford B-600: documentación de carrocerías y supervivencia en el parque de los setenta.
+- Ford F-7000: confirmar motores y diferencias visuales entre el F-700 de 1968, variante artillera 1973 y línea posterior.
+- Chevrolet 610/614/714/814: conseguir folletos originales y planos; no asumir que toda la gama comparte bastidor o motor.
+- Mercedes-Benz L/LO 914: obtener ficha de fábrica, distancias entre ejes, motor, frenos, batalla y carrocerías compatibles.
+- Dodge D-100/D-200, D-500/DP-500/DP-600/DP-800: completar denominaciones, motores y cronología por fuente local.
+- Bedford J5/J6/J6LZ1: separar camión, chasis colectivo y marca comercial con catálogos técnicos.
+- Fiat 619/673/697: fichas N/T/B, motores, cabinas y batallas.
+- Rastrojero P68/P69/P70 y camiones frontales: cotejar variantes, carrocerías y evolución anual.
+
+**Control de conservación:** catálogo pasa de 348 a 351 filas; se agregan solo TRK-041, TRK-042 y BUS-047. Los 348 IDs anteriores se mantienen. BUS-012 y TRK-006 reciben precisión descriptiva sin cambio de ID; UTL-038 cambia solo su categoría a pickup, manteniendo ID y ficha. No se fusionan registros.
+
+
+## Chrysler-Fevre, Fiat Concord e IME — cotejo técnico añadido (26-12-2026)
+
+### Resuelto en catálogo
+- UTL-004: Dodge D-100/D-200 y variantes diesel DP-100/DP-200, cargas 750/1.000 kg, batallas 2,90/3,25 m; datos ADEFA y folleto.
+- TRK-023: D-400/DP-400 con producción acumulada hasta 1972; no confundir con D-500/DP-500.
+- TRK-028/032/008: se precisan motores y transmisiones de D-500, DP-500, DP-600 y DP-800 según folleto Chrysler-Fevre 1979.
+- TRK-010/011: se separan Fiat 619 N1/T1 y 697 N/T, con especificaciones de fuente técnica oficial MECON de 1971.
+- UTL-005/006/018/019/020: se precisan variantes Rastrojero P68/P69/P70/C76, furgón, R-63, Gauchita y X-78.
+- TRK-019/020/021: se aclara relación Frontalito F-71, O-68/F-81, SM-81 y M-91.
+
+### Pendiente
+- Dodge: obtener folletos por año para batallas, frenos, ejes, carrocerías, cabinas y cronología exacta de DP-500/600/800.
+- Fiat: resolver 697 B (aplicación y chasis), cabinas por año, distancias entre ejes y variantes de motor.
+- Rastrojero: cotejar cotas y diferencias del rediseño 1974; documentar rural R-63/Gauchita y variantes ambulancia/furgón con planos y fotografías autorizadas.
+- IME frontal: confirmar M-71 y relación técnica exacta con O-68/F-81; obtener fichas de F-71, SM-81 y M-91.
+- Modelado 3D: no iniciar mallas finales sin cotas, fotografías ortogonales y derechos de referencia.
+
+**Conservación:** esta tanda solo actualiza notas y evidencia de IDs existentes. No crea, elimina, fusiona ni renumera registros.
+
+
+## Mercedes-Benz y Bedford — cotejo industrial adicional (26-12-2026)
+
+### Documentado y sincronizado
+- TRK-001: L 1114 nacional desde 1967, OM 352 de inyección directa; separar L/LS/LK y LA 1114 por configuración.
+- TRK-026: LA 1114 como camión 4x4, distinto del L 1114 4x2.
+- TRK-030/031: L 1112 y LA 1112; ADEFA discrimina batallas del L 1112 y producción de LA 1112 desde 1967. La motorización del L 1112 queda con discrepancia OM 321/OM 322 pendiente de fuente primaria.
+- BUS-009/010: LO 1112 y LO 911 separados de camiones L 1112/L 911; ADEFA documenta variantes de batalla y producción de los años sesenta.
+- TRK-009 y BUS-011: producción local Bedford J6 en San Martín entre 1960 y 1968 con motor 300H; J6LZ1 documentado como chasis colectivo. Se mantienen registros separados para camión y colectivo.
+- Se sincronizaron índices de camiones y chasis de colectivos. Catálogo: 351 filas, 351 IDs únicos; no se crearon ni eliminaron registros y no se modificó ningún ID.
+- Informe técnico: [MERCEDES-BENZ-BEDFORD-ARGENTINA-1960-1980.md](MERCEDES-BENZ-BEDFORD-ARGENTINA-1960-1980.md).
+
+### Pendiente de documentación primaria
+- Mercedes L 1112: resolver OM 321/OM 322, potencias, normas y variantes por año.
+- Mercedes L/LA 1114 y L/LA 1112: cotas, batalla, trochas, ejes, diferenciales, transferencia, frenos, cabinas y cambios anuales.
+- L 1514, L 1517 y L 1521: fichas independientes por motor, batalla, ejes, cabina y cronología; no tratarlos como una sola malla sin cotejo.
+- LO 911/1112/914: catálogos de chasis, batallas, frenos y combinaciones con carroceros argentinos.
+- Bedford J6/J6LC1/J6LZ1: catálogos de fábrica y delimitación exacta de códigos, capacidades y aplicaciones.
+- Bedford colectivo: identificar carrocerías argentinas por carrocero y año, manteniendo chasis y carrocería como registros separados.
+- Fotografías ortogonales autorizadas, derechos de uso y dimensiones verificables para cualquier futura selección 3D.
+
+No se abre todavía una tanda de modelado. La investigación continúa orientada a completar la base histórica.
+
+
+## DECA / Magirus-Deutz — seguimiento técnico
+
+- Completar fichas primarias de 200 D19 FL/FS y 200 D24 FS/FK, con batallas, capacidades, ejes, frenos, cabina y motores por año.
+- Verificar con folleto DECA el motor, capacidad de pasajeros, variantes de largo y estructura autoportante del 150 L 12.
+- Cotejar 200 RS 12 A/AL/SL, motores, relaciones de transmisión, suspensión y cambios por año; no confundir chasis con carrocerías San Antonio, DIC u otras.
+- Resolver la relación de denominaciones 210 EV 120 y 150 L12 usando documentación de fábrica; ADEFA 1985 las agrupa, pero no prueba equivalencia exacta.
+- Investigar 245 RS 12A/13A y 280 RS 13A/14U/14U-2, distinguiendo producción de 1970s y 1980s.
+- El código Fiat 697 B aparece en ADEFA 1973 en la tabla de chasis para camiones; conseguir documentación Fiat para identificar su aplicación sin inferirla.
+- Fiat 130 AU es posterior (presentado en 1986); no incorporarlo al inventario principal 1960–1980.
+
+La tanda actual añadió TRK-043/044 y BUS-048/049/050. Los identificadores previos se conservan sin cambios.
+
+
+## DECA / Magirus-Deutz — actualización D19 y D24
+
+- TRK-045/046: D19 FL/FS documentados con ADEFA 1978 (237 y 196 unidades hasta 1976) y ficha técnica secundaria basada en documentación de época. Falta localizar folleto original DECA.
+- TRK-047/048: D24 FS/FK documentados con ADEFA 1978 (149 y 33 unidades hasta 1976) y ficha técnica de Mecánica Automotriz N.º 395, marzo de 1971.
+- D19 FK: aparece en bibliografía secundaria, pero no tiene fila independiente en ADEFA 1978; no crear registro adicional hasta identificar producción y cronología con fuente primaria.
+- Reconciliar diferencias entre totales secundarios de D24 y ADEFA sin sobrescribir las series de fuente: conservar ambas cifras y documentar el alcance de cada una.
+- Conseguir folletos de DECA para verificar motor, transmisión, diferenciales, batalla, frenos y carrocerías disponibles por año.
+
+
+## Fiat Concord — 697 B y 697 BN, actualización 26-12-2026
+
+**Identificación básica resuelta; especificación y cronología parcial pendientes.**
+
+- **697 B:** identificado por el manual técnico de Diego P. Roda como chasis para ómnibus 1972/1973. Incorporado como BUS-051. ADEFA 1973 registra 62 unidades (30 en 1971, 32 en 1972), pero las coloca bajo el subtotal de chasis para camiones; conservar la discrepancia documental. No se conoce el carrocero ni una unidad terminada verificable.
+- **697 BN:** separado como camión militar 6x6 TRK-049. ADEFA registra 34 unidades en 1973 y un catálogo de remate militar identifica chasis FIAT697BN en una unidad doble cabina, año aproximado 1974. MECON describe el derivado militar 6x6, sin nombrar la sigla.
+- **Pendiente 697 BN:** resolver la cronología secundaria 1976–1984 y la variante ortográfica 697 NB/697 BN; conseguir ficha Fiat, motor definitivo, batalla, dimensiones, ejes, transmisión, cabina y aplicaciones.
+- **Pendiente 697 B:** conseguir folleto Fiat, cotas, ubicación del motor, capacidad, aplicaciones de carrocería y nombre del carrocero; localizar ejemplar o fotografía inequívoca.
+- Mantener separados 697 N/T civiles 6x4 (TRK-011), 697 B ómnibus (BUS-051) y 697 BN militar 6x6 (TRK-049). No modelar geometría final hasta reunir cotas y referencias suficientes.
+
+Fuentes: ADEFA 1973 y 1978; MECON, Fiat Concord; Diego P. Roda, *Automotores: su identificación*; catálogo de remate militar 1974. Ver sección 2.43 del dossier nacional.
+
+
+## Camiones nacionales — pendientes tras auditoría ADEFA (26-12-2026)
+
+La auditoría de ADEFA 1978 y la incorporación de Unimog U 416/U 421 cierran identificación básica de varias familias, pero no equivalen a fichas técnicas completas ni a modelos 3D terminados.
+
+### Prioridad alta
+- **Mercedes-Benz L 1517:** cronología desde 1974 y motor OM 352 A turbo documentados; falta folleto primario por año, cotas, batallas, variantes L/LK, cabina anterior/nueva y conciliación de potencia (154/156 CV).
+- **Mercedes-Benz L 1521:** producción desde 1979; verificar folleto original, OM 355/5, caja ZF, multiplicadora, ejes, cotas y cambios de cabina.
+- **Fiat 673 N/T:** ADEFA proporciona acumulados por variante; obtener folleto Fiat para motor CP3, cilindrada, potencia, batallas, cabina y bastidores rígido/tractor.
+- **Unimog U 416/U 421:** localizar manuales locales, variantes de cabina simple/doble, batalla, ejes pórtico, relaciones de caja, equipamiento militar/civil y año exacto de inicio nacional. Resolver si U406, U426 y U431 fueron fabricados localmente en el período y qué diferencias tienen.
+- **Chevrolet/Bedford 610/614/714/814:** identificar cada código con folleto local, motores Bedford 300/350H, capacidades, batallas, cabina y transición de los C-50/C-60/C-70. ADEFA solo agrupa varias series comerciales de GM y no permite repartir los totales por nombre comercial.
+- **Fiat 619/697:** obtener manuales por versión N/T, batalla, cabina, caja, ejes, diferenciales y variantes militares. Mantener 697 B ómnibus y 697 BN 6x6 separados.
+
+### Prioridad media
+- **IME F-71/F-81, SM-81 y M-91:** ADEFA ofrece cifras para F-71 y F-81; falta ficha primaria de SM-81/M-91, confirmar motor, batalla, carga y cronología, y resolver M-71 sin asumir equivalencia.
+- **IKA Carguero:** la presentación de 1964 y motor Continental 4L-151 están documentados; localizar catálogo IKA, volumen de producción, cronología final y carrocerías reales.
+- **Ford F-600/F-6000 y F-700/F-7000:** se documentan generaciones y producción ADEFA; conseguir folletos locales para diferenciar cabinas, motores, ejes, batallas y detalles visuales por año.
+- **Mercedes-Benz L 911, L 1112/LA 1112 y L 1114/LA 1114:** ADEFA ofrece acumulados por modelo; completar motorizaciones, cotas, ejes y variantes de cabina. Resolver OM 321/OM 322 en L 1112 con manual de fábrica.
+- **Scania L 111/LT 111:** el primer L 111 argentino salió en diciembre de 1976; ADEFA informa 474 unidades de Saab-Scania en 1977 sin desglose por modelo. Obtener catálogo argentino que discrimine L 111 rígido/tractor y LT 111 6x2/6x4, motores DN11/DS11, batallas y cabinas.
+
+### Pendientes de clasificación/origen
+- **Deutz A-110/A-130 (TRK-014):** no se ha demostrado que sean camiones fabricados en Argentina; podrían ser designaciones de tractores/maquinaria. No asignarles una malla de camión ni cambiar el ID hasta hallar fuente industrial primaria.
+- **Scania L 110 (TRK-012):** no confundir con L 111, primer camión fabricado en Tucumán en 1976. Aclarar origen y variantes del L 110 en el mercado argentino.
+- **Mack, Leyland e International (TRK-015–017):** los registros son contenedores genéricos de vehículos importados antiguos. Identificar modelos concretos solo con documentación; prioridad inferior a la industria nacional.
+- **Bedford J6 (TRK-009):** confirmar códigos de chasis, motores naftero/diésel y variantes rígidas. Mantener separado del J6LZ1 colectivo.
+- **Dinborg Borgward B-611 (TRK-022):** conseguir catálogo, ficha y producción exacta; no inferir su carrocería a partir de fotos de otro Borgward.
+
+Fuentes principales: ADEFA 1978, MECON Fiat Concord y Mercedes-Benz, Autohistoria, Archivo de autos y documentación de fábrica pendiente. Ver sección 2.44 del dossier nacional.
+
+
+## General Motors / Chevrolet — códigos internos de camiones (26-12-2026)
+
+- **C-30 / CS 31003:** identificación básica resuelta, agregado como TRK-052. Falta folleto original para cotas, batalla, PBV, transmisión, cabina y variantes de carrocería.
+- **C-60 / D-6503 y D-6803:** bibliografía secundaria los identifica como largo y corto respectivamente; ADEFA registra 1.824 unidades agrupadas. Conseguir catálogo de GM para verificar código, año, motor y relación con las series CD.
+- **CD 51703, CD 52003, CD 61703, CD 62003, CD 71703 y CD 72003:** manual de identificación brinda rangos de años, pero falta correspondencia inequívoca con C-50/C-60/C-70, capacidades y motores. Mantener los códigos sin normalizarlos a un modelo comercial hasta obtener manuales/folletos GM.
+- **610/614/714/814:** obtener fichas de fábrica para motor, caja, frenos, ejes, batallas, chasis corto/largo y diferencia de capacidad entre 714 y 814. No atribuir cifras ADEFA de códigos CD a estos modelos sin trazabilidad.
+
+Ver sección 2.45 del dossier nacional y TRK-007/TRK-035–038/TRK-052.
