@@ -17,9 +17,9 @@ GTBA es el primer consumidor de esta investigación, no su límite. El archivo d
 ## Alcance
 
 - Cobertura de vehículos fabricados o carrozados en Argentina.
-- También incluye vehículos importados que efectivamente circularon en Buenos Aires; el origen nacional no es requisito para pertenecer al inventario.
+- También conserva vehículos importados correspondientes a la época y al mercado argentino como referencias secundarias; no se exige prueba individual de circulación porteña para incluirlos como candidatos.
 - Automóviles, coupés, rurales, taxis, camionetas, utilitarios, furgones, camiones, colectivos, minibuses, motocicletas, motonetas, ciclomotores, vehículos de emergencia, servicio público, transporte y maquinaria.
-- **Ventana histórica principal: década de 1970 (1-1-1970 a 31-12-1979).** Se inventarían los modelos de época correspondientes al mercado argentino; no se exige prueba individual de circulación en Buenos Aires para incluir cada modelo.
+- **Ventana histórica principal: década de 1970 (1-1-1970 a 31-12-1979).** Se incluyen en el inventario los modelos de época correspondientes al mercado argentino; no se exige prueba individual de circulación en Buenos Aires para incluir cada modelo.
 - **Incluye vehículos de décadas anteriores** cuando sean relevantes para reconstruir el parque de los setenta. Se puede documentar su supervivencia local, pero no es requisito de inclusión ni se presume su frecuencia.
 - Los vehículos presentados o fabricados en 1970–1979 pueden incorporarse como candidatos de época sin prueba individual de presencia local.
 - Los modelos posteriores a 1979 quedan fuera de la ventana principal; pueden anotarse en un apéndice de continuidad si resultan relevantes, sin mezclarlos con el inventario de la década.
@@ -30,13 +30,13 @@ GTBA es el primer consumidor de esta investigación, no su límite. El archivo d
 
 La prioridad principal es la industria nacional argentina. Se investigan primero los vehículos fabricados, ensamblados bajo licencia, carrozados o transformados en el país, incluyendo terminales grandes, fabricantes de menor escala, carroceros, talleres y productores de motocicletas.
 
-Los importados que efectivamente circularon en Buenos Aires durante 1970–1979 pueden conservarse como categoría secundaria de contexto histórico. También se pueden documentar importados de décadas anteriores si hay evidencia de que seguían circulando localmente en los años setenta. No se debe ampliar esa línea de investigación mientras queden familias, modelos o variantes nacionales relevantes sin documentar. La mera importación, publicidad, representación comercial o venta no demuestra circulación local ni justifica incluir un vehículo en el tráfico de GTBA.
+Los importados correspondientes a la época y al mercado argentino se conservan como categoría secundaria de contexto histórico, sin desplazar la prioridad de la industria nacional. La importación, publicidad, representación comercial o venta no demuestra la presencia documentada de una unidad concreta ni su frecuencia; esa cautela no bloquea la inclusión del modelo como candidato de época. No se debe ampliar la línea importada mientras queden familias, modelos o variantes nacionales relevantes sin documentar.
 
 Cada ficha debe indicar explícitamente su vínculo industrial con Argentina:
 - **Fabricación nacional:** producción local del vehículo o modelo.
 - **Ensamble/licencia:** fabricación o montaje local bajo licencia o con componentes importados.
 - **Carrozado/transformación nacional:** chasis o conjunto base sobre el que una firma argentina produjo una carrocería o adaptación identificable.
-- **Importado:** vehículo terminado de origen extranjero, conservado solo como referencia secundaria cuando haya evidencia porteña.
+- **Importado:** vehículo terminado de origen extranjero, conservado como referencia secundaria cuando corresponda a la época y al mercado argentino; la prueba porteña individual no es requisito de inclusión.
 
 ## Estado de alojamiento
 
@@ -107,7 +107,7 @@ Estados de producción 3D se gestionan por separado. Investigación DOCUMENTADA 
 
 ## Auditorías y ampliaciones recientes
 
-- [Investigación de circulación de vehículos nacionales en Buenos Aires durante los setenta](INVESTIGACION-CIRCULACION-VEHICULOS-NACIONALES-1970S.md): evidencia local localizada, familias nacionales anteriores a 1970 y prioridades de verificación; no altera el catálogo maestro.
+- [Investigación de circulación de vehículos nacionales en Buenos Aires durante los setenta](INVESTIGACION-CIRCULACION-VEHICULOS-NACIONALES-1970S.md): modelos nacionales, cronologías, especificaciones y variantes para el archivo de época; no altera por sí solo el catálogo maestro.
 
 - [Importados y circulación en Buenos Aires, 1978–1980](IMPORTADOS-CIRCULACION-BUENOS-AIRES-1978-1980.md): apertura legal de 1979, volúmenes y primer cruce entre importaciones por modelo y patentamientos por jurisdicción.
 - [Propuesta de resolución de duplicados y registros mezclados](PROPUESTA-RESOLUCION-DUPLICADOS.md): clasificación sin fusiones ni eliminaciones automáticas.
