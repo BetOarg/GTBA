@@ -7,7 +7,7 @@ No se exige una prueba individual de circulación en CABA/AMBA para incorporar u
 Distinguir siempre la existencia del modelo, su cronología, origen industrial, variante técnica y carrocería de la presencia documentada de una unidad específica. No inventar detalles de diseño, pero tampoco descartar un modelo por falta de fotografía o patentamiento porteño. Los estados `needs_1978_evidence`, `local_circulation_pending` y similares deben leerse como falta de documentación de una unidad concreta o de una afirmación local, no como prohibición de incluir el modelo de época.
 
 
-**Registros actuales:** 49. Fuente de verdad: [catálogo maestro](../../catalog.csv).
+**Registros actuales:** 51. Fuente de verdad: [catálogo maestro](../../catalog.csv).
 
 | ID | Modelo | Variante/configuración | Prioridad | Estado | Evidencia |
 |---|---|---|---|---|---|
@@ -240,9 +240,40 @@ Se amplió la investigación de las familias L/LO/LA 1112, 911, 1114, 914, 1514,
 | TRK-047 | Magirus-Deutz 200 D24 FS | tractor frontal 6x4, 1970–1976 | P3 | `research` | `ADEFA_1978_model_table_and_period_technical_specification` |
 | TRK-048 | Magirus-Deutz 200 D24 FK | camión frontal volcador 6x4, 1971–1976 | P3 | `research` | `ADEFA_1978_model_table_and_period_technical_specification` |
 | TRK-049 | Fiat 697 BN | camión militar especial 6x6, ADEFA registra 34 unidades en 1973; cronología exacta pendiente | P2 | `research` | `ADEFA_1978_1973_model_table_and_1974_military_vehicle_record` |
+| TRK-050 | Mercedes-Benz Unimog U 416 | todoterreno 4x4 nacional, motor OM 352; variantes de cabina pendientes | P1 | `research` | `MECON_1972_ADEFA_1978_and_local_production_history` |
+| TRK-051 | Mercedes-Benz Unimog U 421 | todoterreno 4x4 nacional, motor OM 615 | P2 | `research` | `MECON_1972_ADEFA_1978_and_local_production_history` |
 
 **D19:** ADEFA 1978 informa 237 unidades del FL y 196 del FS hasta 1976. La ficha técnica de época atribuye a la familia el motor Deutz F8L-413 V8 refrigerado por aire, 11.300 cm³, 210 CV DIN / 230 HP SAE. FL: batalla 4.800 mm, carga útil de chasis 13.030 kg. FS: batalla 3.500 mm, carga útil 13.165 kg. La variante FK volcadora aparece en bibliografía técnica secundaria, pero se deja pendiente como registro independiente hasta confirmar su desglose productivo y especificación primaria.
 
 **D24:** ADEFA 1978 informa 149 unidades del FS y 33 del FK hasta 1976. La fuente técnica de época describe dos ejes traseros motrices Eaton 30D3, diferenciales de tres velocidades y caja ZF de seis marchas. FS: batalla 2.850 mm y carga útil de chasis 16.500 kg. FK: batalla 3.500 mm y carga útil 16.880 kg. El FK se identifica como chasis volcador; el FS como tractor. No fusionar variantes ni inventar carrocerías.
 
 Fuentes: ADEFA, Anuario 1978, producción por modelo (https://www.adefa.org.ar/upload/anuarios/anuarios_old/1978.pdf#page=9); Camión Argentino, D19 FL/FS/FK y ficha técnica de época (https://camionargentino.blogspot.com/2014/06/); Camión Argentino, D24 FK/FS, fuente Mecánica Automotriz N.º 395, marzo de 1971 (https://camionargentino.blogspot.com/2013/02/magirus-deutz-200-d-24-fkfs.html); Autohistoria, historia DECA (https://autohistoria.com.ar/marcas-de-autos/deutz/).
+
+
+## Mercedes-Benz Unimog — U 416 y U 421 nacionales
+
+Se incorporan dos fichas de camiones todoterreno multiuso fabricados en Virrey del Pino:
+
+- **TRK-050 — U 416:** motor OM 352, tracción 4x4, ejes pórtico y aptitud para transporte y aplicaciones especiales. MECON documenta la producción argentina y el motor OM 352.
+- **TRK-051 — U 421:** motor OM 615, tracción 4x4 y arquitectura Unimog. MECON lo incluye en la producción nacional desde 1970.
+
+ADEFA registra **2.872 Unimog acumulados hasta 1977**, pero no desglosa U 416 y U 421; esa cifra se conserva como total de familia y no se reparte entre las dos fichas. Existe discrepancia entre la historia secundaria que fecha el comienzo local en 1968 y MECON, que describe la producción de U 416/U 421 en 1970. No cerrar el año de inicio hasta encontrar documentación fabril primaria. Las variantes U406, U426 y U431 quedan pendientes de identificar por año y origen local; no se agregan como modelos confirmados.
+
+Fuentes:
+- [MECON, *Industria Automotriz, del Tractor y Motores*, Mercedes-Benz, Unimog 421 y 416](https://cdi.mecon.gob.ar/greenstone/collect/informac/index/assoc/HASH01dd.dir/doc.pdf#page=31).
+- [ADEFA, Anuario 1978, producción Unimog 1959/77](https://www.adefa.org.ar/upload/anuarios/anuarios_old/1978.pdf#page=7).
+- [Autocosmos, Unimog producido en Argentina](https://noticias.autocosmos.com.ar/2023/09/15/mercedes-benz-unimog-un-icono-de-la-marca-que-se-produjo-en-argentina).
+
+## Auditoría estadística de camiones — ADEFA 1978
+
+Se agregaron al catálogo los acumulados oficiales por modelo que ADEFA publica hasta 1977. Son cifras de producción de fábrica, no unidades sobrevivientes ni parque circulante. Cuando ADEFA agrupa familias o denominaciones, no se reparten los totales por variante sin respaldo.
+
+- Fiat 619 N1: 6.921; 619 T1: 1.448; 697 N: 1.381; 697 T: 383; 673 N: 2.127; 673 T: 236.
+- Chrysler-Fevre: D-400 11.754; DP-400 3.742; D-500 4.551; DP-500 5.115; DP-600 10.636; DP-800 10.516.
+- Ford: F-600 nafta 18.862; F-6000 diésel 13.999; F-7000 diésel 16.187; F-250 nafta 548 y diésel 922; F-350 nafta 14.185 y diésel 8.167.
+- Mercedes-Benz: L 911 4.297; L 914 62; L 1112 8.080; LA 1112 457; L/LS 1114 25.279; LA/LAS 1114 1.745; L/LK 1514 2.369; Unimog 2.872.
+- IME: F-71 2.237; F-81 1.043.
+- DECA/Magirus-Deutz: total camiones 825 hasta 1976; variantes D16, D19 y D24 conservan sus series por modelo documentadas en ADEFA.
+- Scania: ADEFA muestra 474 unidades de la empresa en 1977, sin separar el reparto L 111/LT 111; no atribuir el total a una sola versión.
+
+Fuentes principales: [ADEFA 1978, tablas por modelo](https://www.adefa.org.ar/upload/anuarios/anuarios_old/1978.pdf#page=7); [MECON, Fiat Concord](https://cdi.mecon.gob.ar/greenstone/collect/informac/index/assoc/HASH01dc/8eed4f32.dir/doc.pdf#page=20); [MECON, Mercedes-Benz/Unimog](https://cdi.mecon.gob.ar/greenstone/collect/informac/index/assoc/HASH01dd.dir/doc.pdf#page=31).
