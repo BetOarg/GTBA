@@ -23,7 +23,7 @@ No se incorporan filas nuevas en esta tanda. Se preservan todos los IDs y fichas
 
 - La Ciudad de Buenos Aires presenta el monumento “Al Taxista” y su descripción relaciona expresamente el taxi clásico con el Siam Di Tella y con la telenovela *Rolando Rivas, taxista* (1972–1973). La ficha municipal lo describe como modelo utilizado comúnmente en la década de 1960; la referencia a la serie aporta contexto cultural porteño de comienzos de los setenta, pero no debe interpretarse como estadística de flota ni como prueba de que todos los taxis de la serie fueran unidades de calle documentalmente identificadas.
 - La serie se emitió entre marzo de 1972 y diciembre de 1973; la fuente periodística consultada identifica al vehículo preservado como Siam Di Tella 1500 modelo 1960, adquirido en Buenos Aires a un empresario de taxis. Esta adquisición posterior no prueba por sí sola la fecha de uso del ejemplar.
-- **Conclusión:** DOCUMENTADO como iconografía y contexto de taxi porteño de comienzos de los setenta; PENDIENTE obtener fotogramas de época, fotografías de flota o registros de licencias que confirmen unidades concretas en servicio durante 1970–1979.
+- **Conclusión:** DOCUMENTADO como referencia cultural porteña vinculada al taxi de comienzos de los setenta; la presencia efectiva de unidades concretas en servicio entre 1970 y 1979 permanece PENDIENTE hasta obtener fotogramas de época, fotografías de flota o registros de licencias.
 - **Registros existentes relacionados:** CAR-037 y TAX-004. No cambiar sus IDs ni fusionarlos; revisar los estados y añadir esta referencia con el límite señalado.
 - Fuentes:
   - https://weboeba.com/ptomadero/espacios-verdes/furondo/oe/taxista.html
@@ -57,7 +57,7 @@ Las siguientes familias cuentan con evidencia de fabricación o ensamble argenti
 |---|---|---|---|
 | Peugeot 403 | IAFA / producción argentina desde 1960; la cronología de Autohistoria distingue producción local y etapa posterior SAFRAR | CAR-027 | PENDIENTE: localizar fotos o registros CABA/AMBA 1970–79 |
 | Fiat 1100 D | Producción local por Fiat Concord en los primeros años de la industria automotriz nacional | CAR-021 | PENDIENTE: prueba local fechada |
-| SIAM Di Tella 1500 / Traveller | Producción local bajo licencia; gama de sedán, rural y pick-up Argenta | CAR-037, TAX-004, CAR-086 | DOCUMENTADO en contexto de taxi porteño de comienzos de los setenta; precisar unidad y continuidad |
+| SIAM Di Tella 1500 / Traveller | Producción local bajo licencia; gama de sedán, rural y pick-up Argenta | CAR-037, TAX-004, CAR-086 | DOCUMENTADO como referencia cultural; PENDIENTE prueba directa de unidades en servicio durante 1970–79 |
 | IKA Estanciera / Utilitario | Fabricación local por IKA, con carrocerías rurales y furgón diferenciadas | UTL-007, UTL-015 | PENDIENTE: supervivencia en servicio o parque particular porteño |
 | IKA Baqueano | Pick-up derivada de Estanciera, fabricación local | UTL-014 | PENDIENTE: evidencia local fechada |
 | Kaiser Bergantín | Producción local por IKA | CAR-042 | PENDIENTE: evidencia local fechada |
@@ -65,7 +65,7 @@ Las siguientes familias cuentan con evidencia de fabricación o ensamble argenti
 | IKA Torino primeras series | Producción nacional desde 1966; distintas carrocerías y variantes | CAR-040, CAR-048 a CAR-053, CAR-058 | PENDIENTE para las variantes previas a 1970; no confundir con Torino de producción contemporánea de los setenta |
 | Auto Union 1000 S / Universal / Fissore | Producción local por IASFSA durante los sesenta | CAR-071, CAR-072, CAR-073, CAR-094 | PENDIENTE: supervivencia local; separar sedán, rural y carrocería Fissore |
 | DINFIA / IME Rastrojero | Producción nacional desde 1952 y continuidad industrial hasta 1980; hubo variantes utilitarias y carrozadas | UTL-005, UTL-006, UTL-018, UTL-019, UTL-020 | PENDIENTE de presencia porteña específica por variante; la publicidad nacional no basta |
-| Ford F-100 / F-600 / B-600 | Producción local de pick-ups, camiones y chasis para colectivos desde fines de los cincuenta | UTL-001, UTL-002, TRK-005, BUS-012 | DOCUMENTADO para Falcon en CABA 1978; los vehículos comerciales requieren identificación local propia |
+| Ford F-100 / F-600 / B-600 | Producción local de pick-ups, camiones y chasis para colectivos desde fines de los cincuenta | UTL-001, UTL-002, TRK-005, BUS-012 | PENDIENTE: identificar unidades comerciales en fotos o filmaciones locales de 1970–79 |
 | IAME Justicialista / Puma y otros vehículos estatales | Desarrollo y producción estatal argentina en los cincuenta | Revisar fichas existentes antes de proponer IDs | PENDIENTE: posible supervivencia ocasional; no inferir presencia por historia industrial |
 
 ## 4. Fuentes de contexto industrial
