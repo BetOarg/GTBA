@@ -64,7 +64,7 @@ Esta carpeta separa motocicletas, motonetas/scooters y vehículos motorizados de
 | MOT-057 | Zanella 125 Turismo | 123_6cc_2T_1961 | `research` | `1961_argentina_advertisement_and_1963_local_content_documented` |
 | MOT-058 | Zanella 125 Super Sport | 123_6cc_2T_1961 | `research` | `1961_argentina_advertisement_and_1963_local_content_documented` |
 | MOT-059 | Zanella Ponderosa 175 | 175cc_2T_early_1970s | `research` | `1971_zero_km_price_listing_and_period_references_documented_local_frequency_pending` |
-| MOT-060 | Zanella RFZ 200 | 200cc_1979_1980_price_listing | `research` | `1980_argentina_price_list_and_local_model_documented_exact_specs_pending` |
+| MOT-060 | Zanella RFZ 200 | 200cc_1979_1980_price_listing | `research` | `1980_price_list_and_1983_CABA_used_sale_RZF_vs_RFZ_name_pending` |
 | MOT-061 | Zanella RZ 125 E | 125cc_1980_price_listing | `research` | `1980_argentina_price_list_and_local_model_documented_exact_specs_pending` |
 | MOT-062 | Zanella Rutera 125 | 125cc_early_1970s | `research` | `1971_zero_km_price_listing_documented_variant_specs_pending` |
 | MOT-063 | Gilera 180 TC | 180cc_touring_1971 | `research` | `1971_zero_km_price_listing_documented_exact_model_specs_pending` |

@@ -44,12 +44,33 @@ A partir de 1980 aparecen documentos de importadores, avisos y presentaciones lo
 | Marca / importador | Modelos y evidencia 1980 | Vínculo local | Decisión preliminar |
 |---|---|---|---|
 | Toyota / Grandío y López S.A. | Celica Coupé y Liftback; Corona Liftback; Carina; Corolla Liftback y sedán; Crown. También Hi-Lux nafta/diésel, Stout, Hi-Ace, Land Cruiser y camión Dyna. Cressida aparece desde 1981, por lo que queda fuera del corte 1980. | Red de 110 concesionarios en 1980; salón de exposición en Av. Figueroa Alcorta 7706–7746, Núñez, frente al Monumental; depósitos y predios en Godoy Cruz y Av. Coronel Roca. | Oferta comercial local confirmada. Priorizar Celica, Corolla, Corona y Hi-Lux para búsqueda de unidades fotografiadas; no asignar frecuencias. |
-| Daihatsu / Dumpex S.A. | Publicidad de seis modelos en *Clarín*, 20-02-1980; Daihatsu Charmant sedán de cuatro puertas anunciado en *Clarín* el 14-08-1980. La nota del anuncio de febrero no transcribe los seis nombres, así que no completar la gama por deducción. | El aviso de febrero incluye concesionarios oficiales en Ciudad de Buenos Aires y Gran Buenos Aires. | Charmant es candidato específico; resto de la gama pendiente de transcripción de la publicidad original. |
+| Daihatsu / Dumpex S.A. | Gama identificada 1979–1980: 550 Max Cuore L40, Charade G10, Charmant, 55 Wide Cab, 550 Cab Van y Taft Pick-up; la publicidad de febrero de 1980 anuncia seis modelos y la de agosto el Charmant. | Concesionarios en CABA/AMBA. El Taft Pick-up fue incorporado por el ACA en 1981, no confirmado como servicio 1978–1980. | UTL-037 queda como referencia post-período: diez unidades ACA documentadas en 1981; excluir del tráfico 1978–1980. Los demás modelos siguen como oferta comercial nacional/local, no tráfico CABA confirmado. |
 | Alfa Romeo / Juventus S.A.I.C.I.F. | Alfa Romeo Alfetta GT 1.6 y Alfasud Sprint Veloce aparecen en publicidad de *Auto '80* de *El Gráfico*, 04-12-1980. La revista *Su Auto* n.º 13 (diciembre de 1980) listaba diez modelos de las dos marcas. | Importador con domicilio en Santiago del Estero 141, Martínez, provincia de Buenos Aires. | Candidatos de baja frecuencia, con oferta local confirmada; buscar registros/fotos de unidades en CABA/AMBA. |
 | Volkswagen / red Dodge–Volkswagen | Volkswagen 1300 L y Passat LS / LSE, importados desde Brasil y presentados a la prensa en abril de 1980. | La presentación fue cubierta por *La Nación* el 21-04-1980 y se organizó a través de la red local de concesionarios Dodge–Volkswagen. | Modelos y fecha confirmados; comprobar distribución y presencia en calle antes de incorporarlos al tráfico. |
 | Mazda / Cirlafin S.A. | Mazda 323 hatchback de tres puertas presentado hacia fines de 1980. La fuente aclara que las fotografías de prensa muestran un cinco puertas, pero la versión comercializada en Argentina fue la de tres puertas. | Presentación en el salón Tudor del Hotel Claridge, Ciudad de Buenos Aires. | Oferta local y presentación porteña confirmadas; variante de carrocería y primeras entregas pendientes. |
 | Datsun / Marubeni Maquinarias S.A. | Datsun 180 SX, coupé de tres puertas, publicitado en Argentina en 1980. | Publicidad publicada en *Parabrisas-Corsa*; el importador local se identifica como Marubeni Maquinarias. | Candidato 1980; falta evidencia de patentamiento o foto porteña de una unidad. |
 | Mercedes-Benz / Automotores y Servicios S.A. | Camiones frontales pesados 2626 S y 2632 S importados; publicidad de *Clarín* del 26-03-1980. | Importador con domicilio legal en Av. Santa Fe 879, Ciudad de Buenos Aires; comercialización por concesionarios en Avellaneda y Lanús. Un boletín ACARA citado por la fuente registra 160 unidades en 1981 para el grupo 2626 S/2632 S/1926 S, sin desglose por modelo. | Incorporar como candidatos de camión importado 1980–1981; no usar el total 160 como cantidad exclusiva de 2626/2632. |
+
+### Daihatsu: gama 1979–1980 y evidencia de servicio en CABA
+
+La documentación de época y las fichas de archivo permiten identificar varios modelos que la primera versión de esta investigación había dejado agrupados como «seis modelos» sin transcribir. Se distinguen oferta/importación nacional y evidencia de uso porteño:
+
+| Modelo | Evidencia y configuración | Estado para GTBA |
+|---|---|---|
+| 550 Max Cuore L40 L DKD | Publicidad de *Clarín*, 02-10-1979; versión de dos puertas. La fuente lo sitúa entre los primeros Daihatsu importados por Dumpex en 1979. | Modelo importado y anunciado en Argentina; circulación CABA por unidad todavía pendiente. |
+| Charade G10-XTE | Hatchback de cinco puertas, 993 cm³, tres cilindros, 55 CV JIS; publicidad en revista *Gente*, 30-08-1979. La ficha técnica publicada por Archivo de autos indica llegada al mercado argentino en 1979. | Variante 5 puertas identificada; no dar por confirmada la versión Runabout de tres puertas en 1979 sin documento fechado. |
+| 55 Wide Cab / 550 Cab Van | La primera versión llegada fue 55 Wide; arribó en 1979. Publicidad de *Clarín*, 11-01-1980, identifica Cab Van y Wide Cab. La fuente retrospectiva indica que estos utilitarios se vieron rápidamente en calles argentinas, sin identificar una unidad de CABA. | Candidatos de utilitarios importados; no añadir como tráfico porteño confirmado. |
+| Taft Pick-up | Publicidad de *Clarín*, 17-07-1980, anuncia motores naftero de 1.587 cm³ y diésel de 2.530 cm³, además de versión corta. Una segunda fuente, basada en publicidad del ACA de 1981, precisa que se incorporaron **10 unidades importadas desde Japón** para asistencia mecánica ligera y acceso a garajes/playas subterráneas; numeración ACA 1400. | **Servicio porteño documentado en 1981**, fuera del corte 1978–1980. UTL-037 se conserva como referencia post-período; no incluir como tráfico del juego en 1978–1980. La variante, motor y batalla exactos de las diez unidades siguen sin identificarse. |
+| Charmant | Sedán de cuatro puertas anunciado en *Clarín*, 14-08-1980. La fuente informa 1.241 unidades sedán/rural enviadas a concesionarios en 1981, sin desglose entre carrocerías ni cantidad 1980. | Oferta comercial 1980 confirmada; no inferir volumen de circulación porteña. |
+
+**Fuentes y límites:**
+- [Archivo de autos — Daihatsu 550 Max Cuore, publicidad de 1979](https://archivodeautos.wordpress.com/2024/03/15/daihatsu-550-max-coure-importado-en-1979-al-mercado-argentino/).
+- [Archivo de autos — Daihatsu Charade Hatchback G10-XTE 1979](https://archivodeautos.wordpress.com/2024/10/09/daihatsu-charade-hatchback-g10-xte-1979/).
+- [Archivo de autos — Daihatsu y sus utilitarios, publicidad de 1980](https://archivodeautos.wordpress.com/2019/04/05/daihatsu-y-sus-utilitarios/).
+- [Archivo de autos — Daihatsu Taft Pick-up y servicio del ACA en CABA](https://archivodeautos.wordpress.com/2019/11/08/el-jeep-daihatsu-taft-de-1980/).
+- [Archivo de autos — Daihatsu Charmant 1980](https://archivodeautos.wordpress.com/2025/09/26/daihatsu-charmant-un-sedan-importado-en-el-ano-1980/).
+
+La publicidad del ACA de 1981 permite fijar el servicio en ese año y la cantidad en diez unidades, aunque la variante, motor y batalla siguen sin resolverse. El testimonio retrospectivo anterior sirve como contexto de uso, no para adelantar la fecha de incorporación. Las imágenes de anuncios siguen siendo referencias de investigación, no texturas reutilizables sin licencia.
 
 ### Camiones y semipesados importados: ampliación 1979–1980
 
@@ -66,6 +87,40 @@ Los documentos de época muestran que la apertura afectó también al transporte
 | Mercedes-Benz 2626 S / 2632 S | Publicidad en *Clarín*, 26-03-1980. 2626 S: V8 diésel, 260 CV DIN; 2632 S: V10 diésel, 320 CV DIN. | Importador Automotores y Servicios S.A., Av. Santa Fe 879, CABA; venta mediante concesionarios en Avellaneda y Lanús. ACARA informa 160 unidades en 1981 agrupando estos modelos con el 1926 S, sin desglose. | Oferta AMBA confirmada; no atribuir las 160 unidades a un modelo específico ni a 1980. |
 
 La misma fuente de White/Autocar menciona precios de Kenworth K100 y Mack MC 686 P, pero sin detallar en esa nota el importador, la cantidad o la distribución de unidades. Se conservan como **pistas de investigación**, no como modelos aprobados para el tráfico.
+
+### Motocicletas importadas: oferta local y límites de circulación
+
+El catálogo maestro ya contiene los candidatos identificados; esta sección consolida la evidencia comercial y evita confundir importación/oferta con circulación callejera:
+
+| Marca / modelos | Evidencia local 1979–1980 | Lectura para el proyecto |
+|---|---|---|
+| Honda CG-125 | Honda Motor Argentina fue constituida el 11-08-1978. La CG-125, presentada internacionalmente en 1976, aparece como importada a Argentina desde 1979; se publicó folleto de la versión llegada al país. | MOT-034 permanece como candidata de circulación privada; falta patentamiento por modelo o fotografía porteña fechada. |
+| Honda CBX y CX 500 | Publicidad argentina en *Clarín* del 16-07-1979; la marca ya tenía importaciones de motocicletas a mediados de los setenta, antes de la subsidiaria local. | MOT-035 y MOT-036 conservan su condición de oferta documentada; no asignar volumen urbano. |
+| Yamaha RX 125 | Presentada en 1979 e importada desde Japón por Zanella. Figura en el listado argentino de precios de marzo de 1980. La fuente secundaria señala ventas reducidas y la compara con la Zanella RZ 125 E. | MOT-033 es candidata de baja frecuencia; confirmar versión por folleto/número de serie y buscar unidad local. |
+| Kawasaki GTO 110, Z 440 y Z1300 | Alfatex S.A., distribuidor argentino, tenía domicilio en Av. Corrientes 5350, CABA. Publicidad de *Parabrisas-Corsa* del 22-10-1980; GTO 110 con precio publicado. El listado de *Su Auto* de marzo de 1980 registra además KH 125, KL 125, Suzuki TS 125C, GP 125N y RM 125N, entre otros modelos importados. | MOT-038 a MOT-047 permanecen como modelos ofertados/importados; el domicilio del distribuidor demuestra presencia comercial, no que cada variante se patentara o circulara en CABA. RM y Capra son deportivas/enduro, no tráfico urbano genérico. |
+| Jawa 350/634 y CZ | La historia del importador Škoda Platense sitúa el reingreso de Jawa y CZ en 1977; la documentación argentina de 1980 identifica modelos CZ pero requiere cerrar variante exacta. | MOT-075 a MOT-078 siguen con evidencia comercial/modelo parcial; confirmar unidades y configuración local antes de elevar frecuencia. |
+
+#### Evidencia de propiedad porteña posterior al período
+
+Un aviso de venta de *Parabrisas-Corsa* n.º 894 (19–25 de julio de 1983), sección «Motocicletas — Venta», ofrece una **«ZANELLA RZF 200» modelo 80**, de único dueño y con domicilio de la unidad en **Moreno 2191, Capital Federal**. Esto documenta que una unidad anunciada como modelo 1980 estaba en manos de un propietario porteño y se ofrecía usada en 1983. No fija la fecha de primera circulación y la transcripción «RZF» no coincide exactamente con «RFZ» del catálogo: por eso MOT-060 conserva el nombre RFZ como pendiente de cotejo, sin crear otra fila ni declarar equivalencia definitiva.
+
+El mismo aviso ofrece una «KAWA 650 cc» modelo 1979, original, con teléfono consignado como «Bs.As.», pero no identifica la variante ni da una dirección de la unidad. No permite asociarla con certeza a MOT-043 (Kawasaki KZ 650 B) ni probar que estuviera radicada en CABA.
+
+La revista *Corsa* n.º 675 (9–15 de mayo de 1979) publica un anuncio de Salatino, Baña & Cía. como distribuidor oficial Suzuki, con concesionarios en Juan B. Justo 7747, Belgrano 2310 y Av. La Plata 444, Capital Federal, además de puntos de Ramos Mejía, San Fernando, San Miguel, Merlo y Lomas de Zamora. Es evidencia contemporánea de red comercial Suzuki en CABA/AMBA; el anuncio no permite identificar con certeza el modelo ilustrado ni atribuir cada motocicleta del catálogo a esa red.
+
+**Fuentes adicionales:**
+- [*Parabrisas-Corsa* n.º 894, 19–25-07-1983, pp. 53–54: aviso Zanella RZF 200 y Kawasaki 650](https://www.docdroid.net/file/download/kOHjNnV/parabrisas-corsa-19830725-894-pdf.pdf#page=50).
+- [*Parabrisas-Corsa* n.º 675, 9–15-05-1979, p. 7: publicidad y red Suzuki](https://www.docdroid.net/file/download/Rjajpyn/parabrisas-corsa-19790515-675-pdf.pdf#page=7).
+
+**Fuentes:**
+- [Honda Argentina — cronología institucional](https://www.honda.com.ar/honda-argentina.php).
+- [Archivo de autos — Honda CG-125 importada](https://archivodeautos.wordpress.com/2020/09/08/honda-cg-125-motocicleta-importada-a-argentina/).
+- [Archivo de autos — Honda, autos y motos importados en 1979](https://archivodeautos.wordpress.com/2020/10/02/honda-autos-y-motos-importados-a-argentina-en-1979/).
+- [Archivo de autos — Yamaha RX 125, presentada en 1979](https://archivodeautos.wordpress.com/2025/02/25/yamaha-rx-125-presentada-en-el-ano-1979/).
+- [Archivo de autos — Kawasaki importadas en 1980](https://archivodeautos.wordpress.com/2024/09/27/modelos-de-motos-kawasaki-importadas-a-argentina-en-1980/).
+- [RVM — historia de Jawa y Škoda Platense](https://www.rvm.com.ar/historia/).
+
+No se agregan nuevas filas de motocicletas: los modelos ya tienen IDs MOT-033 a MOT-047 y MOT-075 a MOT-078. El siguiente salto probatorio debe ser una matrícula/patentamiento por modelo, fotografía fechada en CABA/AMBA o documentación del importador que identifique entregas locales. La publicidad, por sí sola, no determina frecuencia.
 
 ### Modelos anunciados al cierre de 1980 que no deben adelantarse de año
 
