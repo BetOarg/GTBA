@@ -727,3 +727,93 @@ La búsqueda del catálogo no encontró una ficha independiente con la denominac
 - F-71/Frontalito y SM-81: familia frontal diferenciada y cronología general documentadas; variantes y nomenclatura industrial fina PENDIENTES.
 - Evidencia de circulación CABA/AMBA de cada generación y carrocería: PENDIENTE de fotogramas o fotografías locales fechadas.
 - Catálogo: sin cambios; no se crean, eliminan, fusionan ni renumeran registros.
+
+### 2.17 Revisión cruzada final: cronología IME 1972–1979 y contraste con otros utilitarios nacionales
+
+Esta sección incorpora una segunda lectura de los documentos de IME y de las referencias de época. Su objetivo es corregir simplificaciones de la sección 2.16 y separar con mayor precisión las variantes que pueden confundirse en fotografías. No modifica el catálogo.
+
+#### A. Correcciones y precisiones del Rastrojero
+
+**1. Conosur: no hubo un único momento de aparición ni una sola configuración**
+
+- Archivo de autos, en su revisión de los anuarios ADEFA y folletos IME, señala unidades Conosur producidas entre 1968 y 1969, mayoritariamente destinadas a taxi, con frente y parte trasera de diseño Caburé.
+- La misma fuente diferencia esa primera configuración del prototipo de Rastrojero Diesel Taxi presentado en 1974, con rediseño de frente y cola.
+- La denominación **S-73 Taxi** aparece en los listados ADEFA desde 1975, asociada al Conosur con el rediseño de 1974.
+- Por tanto, no describir el Conosur simplemente como «un prototipo de 1974»: existió una primera serie anterior y luego una configuración rediseñada. Conservar las dos etapas y sus respectivas incertidumbres.
+- El prototipo presentado en oficinas de IME en San José 317, CABA, demuestra presentación institucional en la ciudad, no circulación comercial ni servicio regular. La referencia a unidades tempranas mayoritariamente utilizadas como taxis es una afirmación histórica secundaria basada en documentación ADEFA; falta localizar fotografías de calle, licencias o flotas de taxis porteñas.
+- Fuentes: Archivo de autos, versiones IME 1972 y S-73 Taxi desde 1975: https://archivodeautos.wordpress.com/2023/05/22/rastrojero-diesel-y-las-versiones-que-ofrecia-ime-desde-el-ano-1972/ ; prototipo taxi y recorte de *La Nación* de febrero de 1974: https://archivodeautos.wordpress.com/2025/07/14/rastrojero-diesel-taxi-o-conosur-del-ano-1974/
+
+**2. Denominaciones de fábrica y carrozado**
+
+La fuente que coteja folletos IME y anuarios ADEFA describe las siguientes configuraciones:
+
+- P-68: unidad con caja metálica.
+- P-69: cabina para montar caja o carrocería de carga; no equivale a una pickup completa.
+- P-70: unidad con caja de madera.
+- C-76: base destinada a doble cabina.
+- X-78: chasis destinado a carrozar; no es una carrocería rural única.
+- S-73: taxi/Conosur en los listados desde 1975.
+
+Estas claves deben conservarse literalmente como denominaciones documentales. No asumir que la numeración es una secuencia cronológica simple ni inferir que cada código corresponde a una generación diferente. Para el modelado 3D se debe representar el bastidor/cabina de origen y, por separado, el carrozado de terceros cuando haya evidencia.
+
+**3. Rastrojero Rural X-78 y taxi**
+
+- La documentación de IME 1978–1979 reproducida por Colección Educativa Eduardo Raffo muestra una rural X-78 y una doble cabina. La rural aparece pintada con esquema negro y techo amarillo, asociado a una propuesta de taxi.
+- La fuente especifica que las fotografías se tomaron en Villa Carlos Paz. Son referencias de fábrica y de configuración, pero **no prueban circulación en Buenos Aires** ni una flota de taxis X-78 en CABA.
+- Mantener la rural X-78 como variante carrozada documentada, con presencia porteña PENDIENTE. No clasificarla como Conosur: el Conosur es sedán; la Rural X-78 es otra carrocería.
+- Fuente: https://coleccioneducativaeduardoraffo.blogspot.com/2024/12/historias-de-fabrica-1978-y-1979.html
+
+**4. Camiones frontales y cronología corregida**
+
+- F-71 Frontalito: continuó en producción en 1978–1979; IME entregaba versiones con caja de madera y chasis/cabina para carroceros. La fuente refiere una modificación de neumáticos 7.35 x 15 hacia fines de 1979.
+- F-81: discontinuado a mediados de 1978.
+- SM-81: entró en producción en 1978 como reemplazo del F-81. La fuente describe el cambio de tren delantero de parrilla a eje rígido, bastidor reforzado y capacidad de carga aumentada a 2,5 toneladas; motor Indenor XD 4.88 de cuatro cilindros y 68 HP.
+- M-91: presentado en Córdoba el 7 de mayo de 1979; camión frontal de mayor porte, motor Indenor XDP de seis cilindros y 95 HP, capacidad declarada de 3,5 toneladas.
+- Estos datos son de cronología y especificación industrial. La presentación en Córdoba no demuestra presencia porteña. Para el tráfico de CABA/AMBA se necesita foto, registro de flota o evidencia de operación local.
+- Fuente: https://coleccioneducativaeduardoraffo.blogspot.com/2024/12/historias-de-fabrica-1978-y-1979.html
+
+#### B. Comparación con otros utilitarios nacionales del mismo segmento
+
+La documentación de IME 1978–1979 permite contextualizar el Rastrojero frente a competidores del mercado argentino de pick-ups y utilitarios de carga media. La fuente enumera Ford F-100, Ford Ranchero, Chevrolet, Fiat 125 Multicarga, IKA-Renault Jeep 1000, Peugeot 404 y Chrysler D-100; para el segmento diésel menciona Ford F-100, IKA-Renault Jeep, Peugeot 404 y Chrysler DP-100. Esta enumeración demuestra competencia de mercado, no presencia individual en CABA.
+
+**Fiat 1500 Multicarga / Multicarga 72 / Multicarga 125**
+
+- La Fiat 1500 Multicarga fue lanzada en 1965 y su producción se extendió hasta 1971.
+- Fue reemplazada por la Multicarga 72, con motor Fiat 1600 y diseño exterior relacionado con el Fiat 125; posteriormente llegó la Multicarga 125.
+- No agrupar las tres bajo una única geometría: la caja, el frente y la mecánica requieren variantes diferenciadas.
+- Fuente secundaria técnica e iconográfica: https://unocuarentaytresortuzar.blog/2021/01/30/fiat-1500-multicarga-1965/
+
+**Peugeot T4B / 404 Pick-Up**
+
+- La T4B combina frente derivado del Peugeot 403 con mecánica del 404 argentino; la fuente consultada sitúa su sustitución por la pick-up 404 en 1973.
+- La 404 Pick-Up incorporó variantes nafteras y diésel, además de configuraciones furgón Cargo, Furgo y Burgo.
+- En 1979 la caja de carga recibió un rediseño de líneas rectas; no trasladar esa caja a unidades anteriores sin prueba visual.
+- La fuente consultada describe la evolución y las diferencias de carrocería, pero no aporta por sí sola prueba de circulación local en CABA/AMBA.
+- Fuentes: https://unocuarentaytresortuzar.blog/2026/06/16/peugeot-t4b-1969/ ; https://unocuarentaytresortuzar.blog/2024/03/04/peugeot-404-pick-up-1979/
+
+#### C. Estado de evidencia tras el contraste
+
+| Familia / versión | Producción o configuración | Evidencia específica de Buenos Aires 1970–1979 |
+|---|---|---|
+| Rastrojero primera generación | Familia y actualización 1964 documentadas | PENDIENTE por variante; solo incluir como superviviente si aparece evidencia local fechada |
+| Caburé / P-68 / P-70 | Versiones y configuración industrial documentadas | PENDIENTE de foto/filmación porteña identificable |
+| P-69 / C-76 | Cabina/chasis y doble cabina documentados | PENDIENTE de unidad local identificada |
+| Rural X-78 | Referencia de fábrica 1978–79; imágenes tomadas en Villa Carlos Paz | No demuestra circulación porteña; PENDIENTE |
+| Conosur primera serie 1968–69 | Referencia histórica de producción y destino taxi | PENDIENTE de foto, licencia o flota porteña en los setenta |
+| Conosur rediseñado / S-73 Taxi | Prototipo 1974 y denominación en ADEFA desde 1975 | Presentación institucional en CABA documentada; servicio regular porteño PENDIENTE |
+| F-71 Frontalito | Continuidad 1978–79 y carrozados documentados | PENDIENTE de unidad identificada en CABA/AMBA |
+| F-81 / SM-81 | Transición industrial en 1978 documentada | PENDIENTE de presencia local |
+| M-91 | Presentación industrial en Córdoba en 1979 | PENDIENTE de presencia local |
+| Fiat 1500 Multicarga / 72 / 125 | Cronología de modelos documentada | PENDIENTE de prueba local por variante |
+| Peugeot T4B / 404 Pick-Up | Cronología y cambios de carrocería documentados | PENDIENTE de prueba local por variante |
+
+#### D. Consecuencias para el modelado 3D y el archivo
+
+1. Modelar como entidades visuales distintas la primera generación y el Caburé; dentro del Caburé, separar las configuraciones de caja, cabina y carrozados cuando existan referencias suficientes.
+2. No convertir el X-78 en una rural genérica ni usar la fotografía de Villa Carlos Paz como prueba porteña.
+3. El Conosur necesita al menos dos referencias de diseño: primera configuración 1968–69 y rediseño 1974/S-73. La disponibilidad del taxi desde 1975 debe quedar separada de la prueba de circulación local.
+4. F-71, F-81/SM-81 y M-91 son camiones frontales de familias y dimensiones diferentes; no compartir una malla base sin comparar planos, bastidores y cabinas.
+5. Mantener Fiat Multicarga 1500, 72 y 125, así como Peugeot T4B y 404 Pick-Up, separados por frente, caja y mecánica.
+6. No añadir ni modificar IDs en esta etapa. Los IDs UTL-005, UTL-006, UTL-018, UTL-019, UTL-020 y TRK-019 se conservan intactos. La eventual ficha Conosur/S-73 requiere una propuesta independiente y revisión de catálogo completa.
+7. La investigación industrial de esta sección queda DOCUMENTADA; la presencia local individualizada de las variantes listadas permanece PENDIENTE donde no existe una fuente porteña fechada.
+
