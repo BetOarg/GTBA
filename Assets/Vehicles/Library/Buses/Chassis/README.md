@@ -1,5 +1,12 @@
 # Chasis de colectivos — Biblioteca GTBA
 
+## Criterio vigente de inclusión
+
+No se exige una prueba individual de circulación en CABA/AMBA para incorporar un modelo de época al archivo. Los vehículos correspondientes a la época y al mercado argentino son candidatos válidos para reconstruir el parque de Buenos Aires. La prioridad es la industria nacional, incluyendo fabricación, ensamble/licencia, carrozado y transformación local. La evidencia de una unidad porteña concreta es complementaria y no bloquea la inclusión del modelo.
+
+Distinguir siempre la existencia del modelo, su cronología, origen industrial, variante técnica y carrocería de la presencia documentada de una unidad específica. No inventar detalles de diseño, pero tampoco descartar un modelo por falta de fotografía o patentamiento porteño. Los estados `needs_1978_evidence`, `local_circulation_pending` y similares deben leerse como falta de documentación de una unidad concreta o de una afirmación local, no como prohibición de incluir el modelo de época.
+
+
 **Registros actuales:** 15. Fuente de verdad: [catálogo maestro](../../../catalog.csv).
 
 | ID | Modelo | Variante/configuración | Prioridad | Estado | Evidencia |
