@@ -2034,3 +2034,21 @@ Se enriquecieron TRK-002, TRK-004, TRK-005, TRK-006, TRK-008, TRK-010, TRK-011, 
 - Archivo de autos, Ford F-700/B-600 1968: https://archivodeautos.wordpress.com/2021/05/31/ford-f-700-el-camion-y-el-ford-b-600-el-chasis-para-colectivo/
 
 **Conservación:** ningún ID existente fue eliminado, renombrado ni reasignado. Las dos fichas Unimog usan identificadores nuevos. Los datos no concluyentes permanecen en estado pendiente.
+
+
+## 2.45 — Chevrolet C-30 y códigos de camiones General Motors (26-12-2026)
+
+La auditoría de los cuadros ADEFA y de la bibliografía de identificación permite ampliar la gama de camiones Chevrolet nacionales:
+
+- **Chevrolet C-30 — TRK-052:** camión liviano situado entre la pick-up C-10 y la gama C-50/C-60/C-70. ADEFA lo identifica mediante el código **CS 31003** y registra 1.404 unidades entre 1969 y 1973: 449 (1969), 319 (1970), 310 (1971), 224 (1972) y 102 (1973). La fuente especializada identifica motor naftero Chevrolet 250 y aclara que no tuvo versión diésel.
+- **C-60 y familia anterior — TRK-007:** la bibliografía técnica identifica D-6803 como chasis corto y D-6503 como largo, asociados al Chevrolet C-60 ensamblado localmente desde 1966. ADEFA los agrupa en 1.824 unidades acumuladas. Se mantiene el registro paraguas para los modelos C-60/C-70 anteriores a la gama 1975.
+- **Códigos CD:** ADEFA y el manual de identificación registran CD 51703, 52003, 61703, 62003, 71703 y 72003, además de códigos 6502/6503, con diferentes años de producción. No se asigna equivalencia uno a uno con C-50/C-60/C-70 sin fuente concluyente. Se conservan los códigos originales dentro de TRK-007 como pistas de identificación.
+- **Gama 1975:** Chevrolet 610/614/714/814 permanece separada en TRK-035–038. No mezclar con la familia C anterior ni con el chasis colectivo C-60 (BUS-011).
+
+Fuentes:
+- ADEFA, *Industria Automotriz Argentina 1978*, tabla General Motors, CS 31003 y códigos de camiones: https://www.adefa.org.ar/upload/anuarios/anuarios_old/1978.pdf#page=7
+- Diego P. Roda, *Automotores: su identificación (1928–1997)*, códigos Chevrolet CD y motores: https://cidepasoc.wordpress.com/wp-content/uploads/2016/10/automotores-su-identificacion-1928-1997-1c2ba-parte1.pdf#page=16
+- Archivo de autos, Chevrolet C-30 y código CS 31003: https://archivodeautos.blogspot.com/2024/03/chevrolet-c30-el-camion-liviano-de.html
+- Camión Argentino, Chevrolet C-60 y códigos D-6803/D-6503: https://camionargentino.blogspot.com/2015/08/chevrolet-c-60-1966.html
+
+**Conservación:** se agrega TRK-052 sin modificar IDs anteriores. TRK-007 mantiene su ID y conserva códigos internos sin correspondencias no probadas.
