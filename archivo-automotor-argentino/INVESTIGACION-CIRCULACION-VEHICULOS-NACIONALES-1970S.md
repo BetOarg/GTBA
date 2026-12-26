@@ -1014,3 +1014,61 @@ La revisión de las notas históricas y de sus referencias periodísticas permit
 - Gilera Argentina, historia institucional: https://gilera.com.ar/conocenos/
 
 **Límite:** se aclara la cronología comercial de 200 y 200 S, pero no se resuelve todavía la equivalencia exacta entre las denominaciones 200 S, S 200 y G 200. No se modifica el catálogo ni se asignan IDs.
+
+## 2.22 Cambio de criterio general y ampliación del inventario de automóviles nacionales
+
+### 2.22.1 Criterio de inclusión actualizado
+
+A partir de esta sección, el Archivo Automotor Argentino adopta el siguiente criterio de alcance, establecido por el usuario:
+
+- No se exigirá una fotografía, patentamiento, aviso local ni prueba individual para demostrar que cada modelo circuló por Buenos Aires.
+- Los vehículos correspondientes a la época y al mercado automotor argentino se considerarán candidatos válidos para el inventario de vehículos que podían encontrarse en Buenos Aires.
+- La investigación se concentrará en identificar modelos, generaciones, variantes, carrocerías, fabricantes, períodos de producción, mecánicas y rasgos visuales útiles para documentación y modelado 3D.
+- Se mantienen como prioridades la industria nacional, la fabricación bajo licencia y las transformaciones/carrozados realizados en Argentina. Los importados terminados pueden conservarse como referencias secundarias cuando formen parte del parque de época.
+- La ventana principal del proyecto continúa siendo la década de 1970 (1970–1979), pero se incorporan modelos de décadas anteriores cuando su cronología, diseño o continuidad histórica los haga relevantes para reconstruir el parque automotor de época.
+- Las fechas de fabricación, lanzamiento o comercialización deben seguir distinguiéndose entre sí. Este criterio simplifica la inclusión en el inventario; no autoriza a inventar fechas, especificaciones o variantes.
+
+**Reclasificación de los estados anteriores:** las expresiones “PENDIENTE de evidencia CABA/AMBA”, “sin prueba de circulación porteña” o equivalentes dejan de ser bloqueos para incluir un modelo. Se conservan como notas históricas cuando aporten contexto, pero no deben generar nuevas búsquedas de fotos, patentamientos o pruebas locales como tarea prioritaria. Los estados pendientes se reservarán para incertidumbres reales sobre identidad, cronología, mecánica, carrocería, origen industrial o denominación.
+
+### 2.22.2 Automóviles, coupés, rurales y deportivos: matriz de modelos de la década
+
+La siguiente matriz amplía el mapa de familias de automóviles argentinos que deben quedar cubiertas por el catálogo. No reemplaza las fichas individuales existentes y no implica que todas las variantes se hayan producido durante todos los años de la década.
+
+| Fabricante / marca | Familias y modelos a cubrir | Variantes / observaciones de inventario |
+|---|---|---|
+| General Motors / Chevrolet | Chevrolet 400; Chevy; Chevy Coupé; Chevy SS; Chevrolet Pick-up | Mantener 400 y Chevy como generaciones/modelos diferentes; sedan, coupé y pick-up son carrocerías separadas. |
+| General Motors / Opel | Opel K-180 | Sedán mediano introducido en 1974; separar versiones y cambios de frente/interior por año cuando se documenten. |
+| Chrysler-Fevre / Dodge | Valiant y línea Dodge Polara, Coronado, GTX; Dodge 1500; D-100 y D-200 | No mezclar sedanes grandes con 1500 mediano ni con pick-ups. GTX coupé como carrocería propia; Polara/Coronado con diferencias de acabado. |
+| Ford Motor Argentina | Falcon, Futura, Sprint; Falcon Rural; Falcon Ranchero; Fairlane; Taunus; F-100 y gama F | Separar sedán, rural y Ranchero. Sprint es variante deportiva del Falcon; Taunus constituye una familia distinta incorporada a mediados de década. |
+| Fiat Concord | 600; 800; 125; 128; 1500; 1600; 1600 Sport; 125 Sport; 1500 Coupé; 1500 Familiar; Multicarga 1500 y 125 | Distinguir 125 de 125 Sport, 128 de sus variantes IAVA y 1600 sedán de Sport/coupé. Mantener las carrocerías familiares y Multicarga como variantes propias. |
+| IKA / IKA-Renault / Renault | Torino sedán y coupé; Rambler Classic/Ambassador en continuidad inicial; Jeep; Estanciera/Baqueano en continuidad hasta el comienzo de la década; Renault 4, 6 y 12; Gordini en continuidad inicial | No atribuir todos los modelos a una misma razón social durante toda la década. Mantener la transición IKA–IKA-Renault–Renault como dato industrial, sin duplicar un mismo vehículo por cambio de empresa. |
+| Citroën Argentina | 3CV; 2CV en continuidad; Ami 8; Mehari; 3CV furgón | Distinguir sedán, furgón y Mehari; registrar cambios de carrocería y mecánica por serie. |
+| SAFRAR / Peugeot | 404; 404 Diesel; 504; T4B pick-up; 403/T4B como antecedente y continuidad histórica | Diferenciar sedán, Diesel y pick-up. No confundir T4B derivada del 403 con la pick-up 404 posterior. |
+| IME | Rastrojero y sus generaciones/series; Conosur; Frontalito F-71; SM-81 y derivados | Ya tratados en secciones 2.15–2.17; esta matriz los incorpora al panorama general, no sustituye sus fichas técnicas. |
+
+La selección de 1971 publicada por Autoweb ofrece una fotografía de la oferta comercial de comienzos de la década: Chevrolet, Citroën, Dodge, Fiat, Ford, IKA, Peugeot, Renault y Rastrojero, con sedanes, coupés, rurales, pick-ups y furgones. La evolución de las terminales y sus períodos productivos se contrastan con la cronología industrial de Autoweb y con los hitos de Autohistoria. Las fuentes no deben interpretarse como una lista exhaustiva de todas las variantes de cada año.
+
+### 2.22.3 Variantes deportivas y transformaciones que merecen fichas propias
+
+Además de las versiones de fábrica, el inventario debe contemplar preparaciones y transformaciones nacionales con identidad reconocible:
+
+- **IAVA:** versiones deportivas y de altas prestaciones sobre base Fiat, incluyendo 128 y variantes derivadas. Mantener por separado la carrocería base y el paquete de transformación IAVA; no tratar cada cambio de equipamiento como un modelo nuevo sin sustento.
+- **Lutteral:** transformaciones sobre Torino, entre ellas Comahue. Registrar como conversión/carrozado especial y preservar la ficha del Torino original.
+- **Otros preparadores y carroceros:** incorporar solo cuando se identifique modelo base, empresa/taller, período y cambios verificables. No descartar referencias históricas existentes aunque la ficha permanezca incompleta.
+
+### 2.22.4 Prioridad de trabajo a partir de esta matriz
+
+1. Completar las fichas de los modelos ya presentes en el catálogo: denominación precisa, generaciones, carrocerías, años, mecánica y diferencias exteriores.
+2. Identificar variantes nacionales todavía ausentes, sin crear IDs hasta revisar el CSV completo y las familias existentes.
+3. Continuar con vehículos comerciales, camiones, colectivos, ómnibus, motos, motonetas, triciclos y maquinaria; mantener la misma regla de inclusión sin prueba local individual.
+4. Preparar referencias visuales por variante para modelado 3D, separando fotografías contemporáneas, restauraciones, réplicas y dibujos técnicos.
+5. Cuando dos registros parezcan duplicados, conservar ambos IDs y documentar la relación para revisión; nunca fusionar ni eliminar automáticamente.
+
+**Fuentes de referencia para esta matriz:**
+- Autoweb, “¿Qué se podía comprar hace 50 años en la Argentina?” (29-01-2021): https://www.autoweb.com.ar/2021/01/29/que-se-podia-comprar-hace-50-anos-en-la-argentina/
+- Autoweb, “Historia: todas las marcas que produjeron en la Argentina” (30-07-2018): https://www.autoweb.com.ar/2018/07/30/historia-todas-las-marcas-que-produjeron-en-la-argentina/
+- Autohistoria, “Hitos de la historia automotriz argentina”: https://autohistoria.com.ar/hitos-de-la-historia-automotriz-argentina/
+- ADEFA, Anuario 1971, estadísticas de producción de 1970 por categoría: https://adefa.org.ar/upload/anuarios/anuarios_old/1971.pdf
+- Universidad de San Andrés, cronología histórica de la industria automotriz argentina: https://dspaceapi.live.udesa.edu.ar/server/api/core/bitstreams/f855ce41-b6a2-4351-9540-b48cb9fe8000/content
+
+**Límite de esta entrega:** es una matriz de cobertura y criterio, no una afirmación de que todas las fichas estén completas. No se modificó el catálogo ni se asignaron IDs nuevos en esta actualización.
