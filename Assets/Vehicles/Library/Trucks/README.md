@@ -1,5 +1,12 @@
 # Camiones — Biblioteca GTBA
 
+## Criterio vigente de inclusión
+
+No se exige una prueba individual de circulación en CABA/AMBA para incorporar un modelo de época al archivo. Los vehículos correspondientes a la época y al mercado argentino son candidatos válidos para reconstruir el parque de Buenos Aires. La prioridad es la industria nacional, incluyendo fabricación, ensamble/licencia, carrozado y transformación local. La evidencia de una unidad porteña concreta es complementaria y no bloquea la inclusión del modelo.
+
+Distinguir siempre la existencia del modelo, su cronología, origen industrial, variante técnica y carrocería de la presencia documentada de una unidad específica. No inventar detalles de diseño, pero tampoco descartar un modelo por falta de fotografía o patentamiento porteño. Los estados `needs_1978_evidence`, `local_circulation_pending` y similares deben leerse como falta de documentación de una unidad concreta o de una afirmación local, no como prohibición de incluir el modelo de época.
+
+
 **Registros actuales:** 29. Fuente de verdad: [catálogo maestro](../../catalog.csv).
 
 | ID | Modelo | Variante/configuración | Prioridad | Estado | Evidencia |
@@ -61,7 +68,7 @@ El Boletín Oficial de la República Argentina publicó en 1998 un inventario de
 - [MECON: historia técnica de los camiones Mercedes-Benz L 1114 y LA 1114](https://cdi.mecon.gob.ar/greenstone/collect/informac/index/assoc/HASH01dd.dir/doc.pdf#page=31).
 - [ADEFA: producción nacional de camiones Scania, incluidos los L 111, hasta 1978](https://www.adefa.org.ar/upload/anuarios/anuarios_old/1983.pdf#page=10).
 
-**Regla de uso:** una entrada de inventario estatal, un dato de producción o la existencia comercial de un modelo no habilitan por sí solos su aparición como tráfico civil habitual. La decoración, carrocería y frecuencia deben quedar pendientes hasta contar con evidencia de unidad y lugar.
+**Regla de uso actualizada:** no se requiere evidencia individual de circulación porteña para incluir el modelo como vehículo de época. La identificación de una carrocería especial, operador, librea o unidad concreta sí requiere fuentes adecuadas; no atribuir una decoración u operador por intuición.
 
 
 ## Evidencia de flota de reparto: Mercedes-Benz L 608 D (1978)
@@ -90,10 +97,10 @@ La investigación barrial del Corralón Municipal de Floresta, elaborada por Mab
 
 El relato también indica que, durante un nuevo intento de reprivatización, camiones Dodge pertenecientes a la Municipalidad fueron abandonados bajo el argumento de que no funcionaban. Los trabajadores ocuparon el predio y lograron sostener la municipalización de su servicio. En agosto de 1977 se ratificó el convenio que creó CEAMSE y la ex Municipalidad delegó el servicio de limpieza; en 1979 se aprobaron nuevas normas que impulsaron la tercerización. La prestación exclusiva de MANLIBA corresponde a partir de los años ochenta, no a 1978.
 
-**Decisión histórica para GTBA:**
+**Decisión histórica actualizada para GTBA:**
 - La existencia de compactadores Dodge anaranjados en Buenos Aires durante los años sesenta está documentada por la fuente barrial.
-- La presencia de Dodge en servicio activo y en circulación habitual durante 1978 **no está demostrada**. La fuente sugiere que algunos vehículos municipales habían quedado abandonados; no identifica cuáles ni fecha el episodio con precisión.
-- En el corte estricto de 1978, no incluir un Dodge compactador como tráfico activo habitual sin una fotografía fechada, registro municipal o evidencia de unidad operativa. Puede conservarse como candidato para un patio/taller o escena estática, sujeto a evidencia visual.
+- La presencia de una unidad concreta en servicio activo durante 1978 no está identificada. Esto no impide conservar el modelo Dodge compactador como candidato histórico de época; sí impide atribuirle una unidad, carrocería, operador o librea exactos sin fuente.
+- Para el tráfico del juego puede utilizarse el modelo como candidato genérico de época, manteniendo la carrocería compactadora específica y su decoración en estado pendiente hasta conseguir referencias visuales.
 - No asignar automáticamente los Dodge a Maipú, CEAMSE ni a otro operador. Tampoco inferir que todos los recorridos municipales fueron tercerizados en 1977.
 - No convertir la mención genérica de Dodge en un DP-600, DP-800 o Dodge 800 importado: el chasis y la serie continúan sin identificar.
 
