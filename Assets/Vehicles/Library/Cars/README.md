@@ -1,6 +1,6 @@
 # Automóviles — Biblioteca GTBA
 
-**Registros actuales:** 114. Fuente de verdad: [catálogo maestro](../../catalog.csv).
+**Registros actuales:** 115. Fuente de verdad: [catálogo maestro](../../catalog.csv).
 
 ## Criterio vigente de inclusión
 
@@ -125,6 +125,7 @@ No se exige prueba individual de circulación en CABA/AMBA para incluir un model
 | CAR-112 | Torino Lutteral Safari | conversión rural | P3 | `research` | `period_model_family_documented` |
 | CAR-113 | IME Conosur / Rastrojero S-73 | sedán cuatro puertas, taxi y particular 1975–1977 | P2 | `research` | `production_716_units_1975_1977_documented` |
 | CAR-114 | Fiat 125 Familiar | rural/familiar 1973–1982 | P2 | `research` | `manufacturer_model_family_documented` |
+| CAR-115 | Renault 12 Break | rural nacional, lanzamiento 1973/1974 | P1 | `research` | `national_production_documented_launch_year_disagreement` |
 
 ## Inventario histórico nacional
 
