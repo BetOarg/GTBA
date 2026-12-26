@@ -1971,3 +1971,23 @@ Fuentes:
 - Autohistoria, DECA y Magirus-Deutz argentinos: https://autohistoria.com.ar/marcas-de-autos/deutz/
 
 **Conservación:** se incorporan TRK-045 a TRK-048 como variantes independientes. Los registros TRK-043 y TRK-044 (D16 FL/FS) permanecen intactos; no se fusiona ni elimina ningún ID.
+
+
+## 2.43 — Fiat Concord 697 B ómnibus y 697 BN militar 6x6 (26-12-2026)
+
+La revisión del código **697 B** permite resolver su aplicación básica y separarlo de la familia de camiones 697 N/T:
+
+- El manual técnico de identificación de vehículos de Diego P. Roda lista expresamente **FIAT 697 B OMNIBUS**, con años 1972 y 1973. Añade que salía de fábrica como «chasis para ómnibus» y que no se había identificado un ejemplar carrozado ni al carrocero. Se incorpora como **BUS-051**, sin atribuirle carrocería, motor, batalla o capacidad no documentados.
+- ADEFA 1973 registra 62 unidades 697 B: 30 en 1971 y 32 en 1972. Sin embargo, la tabla las incluye bajo el subtotal «Total chasis p/camiones», mientras el manual de identificación las clasifica como ómnibus. Se conserva la contradicción de clasificación tal como aparece en cada fuente; no se corrige ni se presume un error de imprenta.
+- **697 BN** es una denominación distinta, asociada a un camión militar 6x6. MECON describe en 1971 el desarrollo de camiones pesados militares derivados de la gama civil, con eje delantero motriz y tracción integral 6x6, aunque no los nombra 697 BN. ADEFA 1978 registra 34 unidades 697 BN en 1973. Un catálogo de remate militar identifica unidades Fiat 697 6x6 de doble cabina, con chasis estampado FIAT697BN y año aproximado 1974. Se incorpora como **TRK-049**.
+- Fuentes secundarias llaman al camión 697 NB y dan una cronología 1976–1984, incompatible con el registro ADEFA de 34 unidades en 1973 y con el ejemplar militar catalogado como año aproximado 1974. La cronología y el orden de las siglas BN/NB quedan **PENDIENTES** de folleto o registro de fábrica. La ficha técnica secundaria atribuye motor Fiat 221A de 13.798 cm³ y 260 HP, dato que no se eleva a especificación definitiva.
+
+### Fuentes
+- Diego P. Roda, *Automotores: su identificación (1928–1997)*, sección FIAT–ÓMNIBUS, donde se lista 697 B OMNIBUS 1972/1973 y se describe su salida de fábrica como chasis para ómnibus: https://cidepasoc.wordpress.com/wp-content/uploads/2016/10/automotores-su-identificacion-1928-1997-1c2ba-parte1.pdf#page=47
+- ADEFA, *Industria Automotriz Argentina 1973*, tabla Fiat Concord: 697 B (30 en 1971, 32 en 1972) y subtotal chasis para camiones; 341 A y 319 NA bajo ómnibus: https://www.adefa.org.ar/upload/anuarios/anuarios_old/1973.pdf#page=7
+- ADEFA, *Industria Automotriz Argentina 1978*, tabla 1959/77: 697 B acumulado 62 y 697 BN 34 en 1973: https://www.adefa.org.ar/upload/anuarios/anuarios_old/1978.pdf#page=7
+- MECON, descripción industrial y técnica de Fiat Concord: camiones pesados civiles y derivado militar 6x6: https://cdi.mecon.gob.ar/greenstone/collect/informac/index/assoc/HASH01dc/8eed4f32.dir/doc.pdf#page=20
+- Catálogo de subasta de automotores, órdenes 216–217: Fiat 697 6x6, doble cabina, chasis FIAT697BN, año aproximado 1974: https://es.scribd.com/document/433249688/catalogo-subasta-2163-pdf
+- Camión Argentino, Fiat 697 NB 6x6, especificaciones y cronología secundaria discrepante: https://camionargentino.blogspot.com/2013/02/fiat-697-6x6.html
+
+**Conservación:** se agregan BUS-051 y TRK-049 con identificadores nuevos. TRK-011 permanece como familia 697 N/T; no se renombra ni elimina. No se fusiona el chasis de ómnibus 697 B con el camión militar 697 BN.
