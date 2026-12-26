@@ -1397,3 +1397,67 @@ La familia Franbretta ya estaba documentada en la sección 2.20, pero faltaba un
 - Archivo de autos, Franbretta 175 F.I. de 1975: https://archivodeautos.blogspot.com/2023/11/franbretta-175-fi-motocarga-de-1975-del.html
 
 **Control:** se agregan MOT-089, MOT-090 y UTL-037. Los IDs de Siambretta, Zanella Z-Carga, DKW Moto-Furgón y demás utilitarios permanecen intactos.
+
+## 2.28 Scania nacional, Rastrojero Conosur, Fiat 125 Familiar y Ford Falcon Ranchero
+
+### 2.28.1 Scania L 111, LT 111 y chasis BR 116
+
+La planta de Colombres, Tucumán, comenzó su actividad industrial el 26 de marzo de 1976. El primer camión Scania fabricado en Argentina, un L 111, salió de la línea el 1 de diciembre de 1976. La empresa también produjo la variante tractora LT 111 y, desde 1978, el chasis para ómnibus de larga distancia BR 116.
+
+| ID | Modelo | Cronología | Configuración documentada |
+|---|---|---|---|
+| TRK-039 | Scania L 111 | 1976–1982 | Camión 4x2; motor DN11 de 11 litros, seis cilindros, 202 HP; caja GR 860 de diez marchas más reversas. |
+| TRK-040 | Scania LT 111 | desde 1976 | Variante tractora; fuentes especializadas describen configuraciones 6x2 y 6x4 y motor DS11 turbo. Especificación exacta según versión y batalla pendiente. |
+| BUS-045 | Scania BR 116 | desde 1978 | Chasis nacional para ómnibus de larga distancia. Registrar carrocerías de terceros por separado. |
+
+El motor DS11 turbo y sus cifras de potencia no deben asignarse a todos los L111: la gama incluía configuraciones diferentes. El Scania L110 se conserva como candidato de origen importado para investigación secundaria; no se incorpora como producción nacional en esta tanda por no haber acreditado fabricación local.
+
+**Fuentes:**
+- Scania Argentina, cronología de 50 años de producción local: https://www.scania.com/ar/es/home/campaigns/edicion-especial-50-aniversario.html
+- Scania Argentina, video histórico de la planta de Tucumán: https://www.youtube.com/watch?v=kc9DyQCJA0g
+- Autohistoria, Scania en Argentina: https://autohistoria.com.ar/marcas-de-autos/scania/
+- Planeta Camión, ficha técnica Scania L111: https://www.planetacamion.com.ar/scania-l-111-el-yacare-naranja/
+- Transporte Mundial, L111 y LT111: https://transportemundial.com.ar/novedades/scania-l111-hecho-en-argentina/
+
+### 2.28.2 IME Conosur / Rastrojero S-73
+
+El Conosur/S-73 debe figurar como automóvil nacional de cuatro puertas y no quedar oculto dentro de la ficha de la pick-up Rastrojero. Se construía sobre bastidor y compartía la mecánica Indenor XD-4.88 con la línea utilitaria.
+
+- **Denominación:** Conosur para uso particular; S-73 para la versión destinada al servicio de taxi.
+- **Carrocería:** sedán de cuatro puertas, baúl con tapa y habitáculo amplio. No es una rural ni una pick-up doble cabina.
+- **Cronología de producción informada:** inicio en 1975; 452 unidades en 1975, 33 en 1976 y 221 en 1977, total 716.
+- **Mecánica:** motor Indenor XD-4.88; bastidor y tren motriz derivados de la línea Rastrojero.
+- **Modelado:** separar carrocería sedán del conjunto pick-up. La relación con la base Rastrojero es mecánica/estructural, no una reutilización de la malla exterior.
+- **IDs:** CAR-113 es la ficha de automóvil; UTL-005/006/018/019/020 continúan describiendo otras carrocerías Rastrojero sin cambios.
+
+**Fuente principal:** Autos del Podio, “El Rastrojero taxi”: https://autosdelpodio.com/autos/el-rastrojero-taxi/
+
+### 2.28.3 Fiat 125 Familiar
+
+Fiat Concord lanzó el 125 nacional en septiembre de 1972. A la berlina se sumaron posteriormente la coupé Sport, la Familiar y la pick-up Multicarga. La Familiar es una carrocería rural distinta y merece ficha propia.
+
+- **ID:** CAR-114.
+- **Cronología:** incorporada poco después de la berlina; producción del Fiat 125 nacional hasta 1982.
+- **Mecánica de familia:** motor 1.6 de doble árbol de levas a la cabeza, con diferencias de potencia según versión/año.
+- **Separación obligatoria:** CAR-020 (berlina), CAR-097 (Sport/Coupé), UTL-027 (Multicarga) y CAR-114 (Familiar) son carrocerías/modelos relacionados, no duplicados que deban fusionarse.
+
+**Fuentes:**
+- Stellantis/Fiat, “Fiat celebra los 50 años del Fiat 125 en Argentina”: https://www.media.stellantis.com/ar-es/fiat/press/fiat-celebra-los-50-anos-del-fiat-125-en-argentina
+- Autoweb, historia del Fiat 125: https://www.autoweb.com.ar/2022/09/01/el-fiat-125-cumple-50-anos-en-la-argentina/
+
+### 2.28.4 Ford Falcon Ranchero
+
+La Ranchero fue una pick-up desarrollada en Argentina sobre la plataforma y carrocería del Falcon sedán de cuatro puertas. Se presentó el 24 de agosto de 1973 y se ofreció en niveles Standard y Deluxe, además de las configuraciones liviana y pesada.
+
+- **ID:** UTL-038.
+- **Motores:** seis cilindros 188 y 221; transmisión de tres velocidades al volante o cuatro al piso según versión/equipamiento.
+- **Capacidad de carga declarada:** 465 kg para la liviana y 565 kg para la pesada.
+- **Diferencias visuales:** la actualización 1978 introdujo parrilla de barras verticales, giros delanteros naranjas, manijas embutidas e insignias laterales de motor. No aplicar esas piezas a Ranchero 1973–1977.
+- **Diferencias de chasis:** la pesada tenía frenos delanteros a disco; la liviana, frenos de tambor. La caja de carga y portón deben reconstruirse con referencias propias, no a partir de F-100.
+- **Separación:** mantener Falcon sedán, Rural y Ranchero como carrocerías diferentes. UTL-038 no reemplaza CAR-001/002/003.
+
+**Fuentes:**
+- Todo Falcon, línea 1973 y Ranchero: https://www.todofalcon.com.ar/falcon73.htm
+- Autocosmos, historia y variantes Ford Ranchero: https://especiales.autocosmos.com.ar/autos-clasicos-argentina/noticias/2024/12/26/autos-clasicos-de-argentina-ford-ranchero
+
+**Control:** se agregan seis registros: CAR-113, CAR-114, TRK-039, TRK-040, BUS-045 y UTL-038. No se modifica ningún ID anterior.
