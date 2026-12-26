@@ -1,6 +1,6 @@
 # Biblioteca de vehículos — GTBA / Buenos Aires 1978
 
-Biblioteca central de modelos históricos del proyecto. El catálogo maestro sigue siendo `catalog.csv`; esta carpeta organiza la investigación, producción y entregas. **Total actual: 362 registros**, distribuidos por familia:
+Biblioteca central de modelos históricos del proyecto. El catálogo maestro sigue siendo `catalog.csv`; esta carpeta organiza la investigación, producción y entregas. **Total actual: 364 registros**, distribuidos por familia:
 
 ## Familias
 
@@ -8,7 +8,7 @@ Biblioteca central de modelos históricos del proyecto. El catálogo maestro sig
 - [Taxis y configuraciones de servicio](Library/Taxis/README.md) — 7 registros
 - [Chasis de colectivos](Library/Buses/Chassis/README.md) — 28 registros
 - [Carrocerías de colectivos](Library/Buses/Bodies/README.md) — 23 registros
-- [Camiones](Library/Trucks/README.md) — 49 registros
+- [Camiones](Library/Trucks/README.md) — 51 registros
 - [Pick-ups](Library/Utility/Pickups/README.md) — 17 registros
 - [Utilitarios especializados](Library/Utility/Specialized/README.md) — 24 registros
 - [Emergencias](Library/Emergency/README.md) — 6 registros
@@ -85,3 +85,10 @@ El Falcon Standard conceptual existente se conserva como antecedente de pipeline
 - Se separan ambas denominaciones del 697 N/T civil; no se fusionan registros.
 - El catálogo pasa a **362 registros**: 49 camiones y 28 chasis de colectivos. Los 360 IDs previos permanecen intactos.
 - La discrepancia entre la clasificación de ADEFA para 697 B y el manual técnico de identificación queda documentada en los índices y el dossier histórico.
+
+## Ampliación de camiones — Unimog y auditoría ADEFA
+
+- Se incorporan TRK-050 Mercedes-Benz Unimog U 416 y TRK-051 Unimog U 421.
+- Se actualizan 18 fichas existentes con cronologías, variantes y cifras ADEFA 1978 por modelo.
+- El catálogo maestro pasa de 362 a 364 registros; el índice de camiones pasa de 49 a 51.
+- Los acumulados ADEFA se documentan como producción histórica y no como parque circulante. Las cifras no desglosadas permanecen a nivel de familia.
