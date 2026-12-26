@@ -15,6 +15,18 @@ GTBA es el primer consumidor de esta investigación, no su límite. El archivo d
 - Foco inicial de GTBA: Buenos Aires de 1978, día y noche.
 - La presencia local, la frecuencia y la configuración de cada unidad se investigan por separado.
 
+## Prioridad de investigación
+
+La prioridad principal es la industria nacional argentina. Se investigan primero los vehículos fabricados, ensamblados bajo licencia, carrozados o transformados en el país, incluyendo terminales grandes, fabricantes de menor escala, carroceros, talleres y productores de motocicletas.
+
+Los importados que efectivamente circularon en Buenos Aires hasta 1980 pueden conservarse en el archivo como una categoría secundaria de contexto histórico. No se debe ampliar esa línea de investigación mientras queden familias, modelos o variantes nacionales relevantes sin documentar. La mera importación, publicidad, representación comercial o venta no demuestra circulación local ni justifica incluir un vehículo en el tráfico de GTBA.
+
+Cada ficha debe indicar explícitamente su vínculo industrial con Argentina:
+- **Fabricación nacional:** producción local del vehículo o modelo.
+- **Ensamble/licencia:** fabricación o montaje local bajo licencia o con componentes importados.
+- **Carrozado/transformación nacional:** chasis o conjunto base sobre el que una firma argentina produjo una carrocería o adaptación identificable.
+- **Importado:** vehículo terminado de origen extranjero, conservado solo como referencia secundaria cuando haya evidencia porteña.
+
 ## Estado de alojamiento
 
 Este directorio se incorpora inicialmente dentro del repositorio GTBA, en la rama feat/project-foundation. Es una estructura autocontenida y preparada para una futura extracción a un repositorio propio. No se ha creado todavía un repositorio separado ni se ha fusionado la PR #1.
