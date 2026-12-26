@@ -44,7 +44,7 @@ Cada entrega debe incluir:
 
 ## Prioridad de investigación vigente
 
-La prioridad del Archivo Automotor Argentino es la industria nacional. En las nuevas tandas, Claude y ChatGPT deben concentrarse primero en terminales argentinas, fabricantes de menor escala, productores de motos, carroceros y transformadores locales. Los importados ya documentados se conservan como referencias secundarias; no se abren nuevas líneas extensas de investigación importada mientras existan modelos nacionales pendientes.
+La prioridad del Archivo Automotor Argentino es la industria nacional y la ventana histórica principal es la década de 1970 (1970–1979). No limitar la investigación a modelos lanzados en esa década: también investigar vehículos de décadas anteriores que siguieran circulando en Buenos Aires durante los años setenta, con evidencia de presencia y clasificación como parque activo, transporte público, trabajo/servicio, unidad ocasional o superviviente. En las nuevas tandas, Claude y ChatGPT deben concentrarse primero en terminales argentinas, fabricantes de menor escala, productores de motos, carroceros y transformadores locales. Los importados ya documentados se conservan como referencias secundarias; no se abren nuevas líneas extensas de investigación importada mientras existan modelos nacionales pendientes. Los vehículos de 1980 en adelante quedan fuera del núcleo de la década y, si se mantienen, deben marcarse como apéndice de continuidad.
 
 La procedencia debe quedar clasificada como fabricación nacional, ensamble/licencia, carrozado/transformación local o importado terminado. La circulación porteña se valida por separado y nunca se deduce de la fabricación o venta.
 
