@@ -335,3 +335,11 @@ Se cotejaron parcialmente dos grupos sin fusionar registros:
 - **Fiat 770/800 — CAR-098 a CAR-101:** Fiat/Stellantis informa 7.807 unidades agregadas de 700/800 Coupé y Spider (1965–1970), sin desglose por cilindrada ni carrocería. CAR-098/CAR-100 pueden solaparse como 800 Coupé/770 Coupé; CAR-099 es 800 Spider; CAR-101 (770 Spider) no tiene evidencia suficiente. Todos los IDs se conservan; no modelar dos Coupés hasta resolver el solapamiento y mantener CAR-101 como pendiente.
 
 Fuentes y razonamiento ampliados en la sección 2.33 del dossier nacional. Esta revisión no cambia el catálogo ni elimina registros.
+
+
+## Citroën 3CV AK 400 — resolución parcial (26-12-2026)
+
+- UTL-009 identifica la AK 400 comercializada desde 1978: chasis y cabina argentinos, caja belga y ensamblaje de carrocería en Uruguay por Nordex.
+- Se diferencia de la AK anterior de 250 kg y del IES Carga de 1983 (caja más corta, sin bancos laterales, rueda de auxilio/tanque reubicados y chasis reforzado).
+- El catálogo e índice se actualizaron sobre UTL-009; no se creó un ID nuevo. Las cifras 186 (1978) y 974 (1979) proceden de una tabla secundaria de club y requieren cotejo ADEFA.
+- Véase sección 2.34 del dossier nacional.
