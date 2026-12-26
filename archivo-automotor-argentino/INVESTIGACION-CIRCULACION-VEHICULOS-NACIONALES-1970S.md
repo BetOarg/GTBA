@@ -1854,3 +1854,53 @@ Fuentes:
 - Archivo de autos, línea IME de 1979: https://archivodeautos.blogspot.com/2011/12/la-linea-de-ime-de-1979.html
 
 **Estado:** las familias y diferencias funcionales quedan documentadas. Faltan planos/cotas, fotos ortogonales autorizadas, datos de motor por año y verificación de las carrocerías rurales y especiales. No se ha generado ni validado geometría 3D.
+
+
+## 2.40 Mercedes-Benz y Bedford: familias industriales de camiones y transporte de pasajeros (26-12-2026)
+
+### Mercedes-Benz Argentina — evolución de camiones
+
+- **L 1112:** producción nacional desde 1965; ADEFA discrimina batallas /36, /42 y /48, con y sin cabina. La motorización aparece discrepante en fuentes secundarias: OM 321 frente a OM 322. Se mantiene abierta hasta localizar manual o folleto argentino de fábrica.
+- **LA 1112:** variante 4x4 registrada por ADEFA desde 1967; no compartir sin cambios bastidor, ejes ni transmisión con L 1112.
+- **L 911 / LO 911:** la gama 911 comienza en 1967; el LO 911 reemplaza al chasis colectivo LO 312 desde septiembre de 1967. Camión y chasis colectivo son aplicaciones separadas.
+- **L 1114:** fabricación desde 1967 con OM 352 de inyección directa. La documentación técnica de MECON describe la versión de 145 HP; confirmar potencia/norma y evolución anual antes de fijar ficha final.
+- **LA 1114:** variante 4x4 lanzada en enero de 1970 según cronología industrial; distinguirla del L 1114 4x2.
+- **L 608 D:** camión liviano fabricado desde 1969 con OM 314, 85 CV según historia industrial.
+- **L 1517:** desde 1974, semipesado con OM 352 A turboalimentado de 156 CV, diferencial de dos velocidades, dirección hidráulica y caja reforzada.
+- **L 914:** camión mediano desde 1975 hasta 1981 (TRK-042), distinto de LO 914.
+- **L 1514:** desde 1977 (familia TRK-004); no confundir con L 1517.
+- **L 1521:** desde 1979 con OM 355/5 de cinco cilindros y 192 CV (familia TRK-004).
+- **L 1518:** evolución de 1980, fuera del núcleo 1970–1979; mantener su registro independiente y no anticiparlo a escenas anteriores.
+
+### Mercedes-Benz — chasis colectivos y ómnibus
+
+- **LO 1112:** chasis colectivo de la familia 1112; ADEFA discrimina variantes /42 y /48 sin cabina. Mantener BUS-009 separado de L 1112 y LA 1112.
+- **LO 911:** chasis colectivo nacional desde 1967; ADEFA registra /48 sin cabina en 1967–1968. Mantener BUS-010 separado del camión L 911.
+- **LO 914:** chasis colectivo delantero desde 1977 (BUS-047); no confundir con L 914 camión ni O 170 autoportante.
+- **O 120:** plataforma autoportante anterior al O 140, documentada en la tabla ADEFA 1967–1968.
+- **O 140:** reemplaza al O 120 en 1968.
+- **O 170:** sucesor del O 140 desde 1977, con OM 352 A turbo de 156 CV y ejes/suspensión reforzados según cronología industrial.
+- **OC 1214:** chasis frontal de motor delantero iniciado en 1979; no incorporarlo como tráfico típico de 1978.
+
+### Bedford / General Motors Argentina
+
+- La UNC documenta que General Motors produjo la serie Bedford J6 en la planta de San Martín entre 1960 y 1968, equipada con motor diésel Bedford 300H.
+- Bedford se comercializó como camión y como chasis para carrozar colectivos. El J6LZ1 está identificado como chasis colectivo; J6LC1 aparece en registros visuales y técnicos, pero la equivalencia exacta entre códigos debe cotejarse con catálogos de fábrica.
+- **TRK-009** conserva la familia camión J6. **BUS-011** conserva la aplicación de chasis colectivo J6LZ1. No fusionar registros ni asumir que el cambio de denominación comercial a Chevrolet fue simultáneo para todos los años.
+- La carrocería de colectivo debe registrarse por separado, con carrocero y año cuando estén documentados.
+
+### Cambios realizados y conservación
+
+Se ampliaron las notas de los registros existentes TRK-001, TRK-009, TRK-026, TRK-030, TRK-031, BUS-009, BUS-010 y BUS-011. Los índices de camiones y chasis de colectivos se sincronizaron. No se añadieron, eliminaron, fusionaron ni renumeraron IDs. El catálogo conserva 351 filas y 351 identificadores únicos.
+
+### Fuentes
+
+- Mercedes-Benz Argentina, cronología industrial: https://www.daimlerchrysler.com.ar/argentina.html
+- MECON, descripción técnica Mercedes-Benz: https://cdi.mecon.gob.ar/greenstone/collect/informac/index/assoc/HASH01dd.dir/doc.pdf#page=31
+- ADEFA, producción por modelo, 1969: https://www.adefa.org.ar/upload/anuarios/anuarios_old/1969.pdf#page=9
+- UNC, motor Bedford 300H y serie J6 fabricada 1960–1968: https://fcefyn.unc.edu.ar/facultad/general/museos-fcefyn/museo-cientifico-tecnologico/colecciones/motores-automotrices/motor-bedford-300h/
+- Autohistoria, chasis colectivo Bedford J6LZ1: https://autohistoria.com.ar/prototipos-de-autos-fabricados-en-argentina/el-colectivo-de-general-motors/
+- Archivo de autos, Mercedes-Benz L 1112 1965–1968: https://archivodeautos.wordpress.com/2024/09/18/mercedes-benz-l-1112-1965-1968/
+- Colectibondi, Bedford J6LZ1: https://revistacolectibondi.com.ar/2020/12/03/bigdatabus-bedford-j6lz1/
+
+La ficha técnica ampliada y las discrepancias abiertas están en [MERCEDES-BENZ-BEDFORD-ARGENTINA-1960-1980.md](MERCEDES-BENZ-BEDFORD-ARGENTINA-1960-1980.md).
