@@ -374,3 +374,27 @@ Corrección trazable:
 - **CAR-038** conserva su ID y se reclasifica como pick-up SIAM Argenta de primera serie, Austin A55/A50 derivada y ensamblada bajo licencia. La segunda serie local queda separada en UTL-040.
 
 Hallazgos pendientes prioritarios: Mercedes-Benz LO 914, Graciela W, Peugeot 404 Rural, Bedford J5/J6LZ1, Fiat 130 AU/150 NC/160 NC/314, Magirus-Deutz, Studebaker Lark/Transtar y las familias nacionales de camiones/pick-ups. No se crean registros para nombres no corroborados.
+
+
+## Tanda industrial — Ford, Chevrolet y Mercedes-Benz (26-12-2026)
+
+### Resuelto e incorporado
+- **Ford F-250 — TRK-041:** ADEFA lo registra como chasis de camión, con unidades acumuladas hasta 1978 y producción anual desde 1979. Una fuente secundaria local sitúa su fabricación argentina desde 1977. Separado de F-350/F-500/F-600. La cronología exacta de versiones y motores sigue en investigación.
+- **Mercedes-Benz L 914 — TRK-042:** camión mediano fabricado desde 1975 hasta 1981, según historia industrial de la marca.
+- **Mercedes-Benz LO 914 — BUS-047:** chasis de colectivo fabricado desde 1977. Se mantiene separado de L 914 y O 170.
+- **Ford B-600 — BUS-012:** se resuelve el registro heredado ambiguo “B-600/F-600” como chasis de colectivo. ADEFA registra producción 1966, 1968 y 1969; no es un F-600 camión.
+- **Ford F-700/F-7000 — TRK-006:** cronología ampliada; F-700 presentado en 1968, transición de denominación en 1973 y gama F-7000 desde 1974.
+- **Chevrolet 610/614/714/814 — TRK-035–038:** se precisan como gama argentina de camiones 1975–1978. Mantener C-60 como chasis de colectivo separado de camión 714.
+
+### Pendiente
+- Ford F-250: cotejar folleto local de fábrica, motorizaciones y variantes de cabina por año.
+- Ford B-600: documentación de carrocerías y supervivencia en el parque de los setenta.
+- Ford F-7000: confirmar motores y diferencias visuales entre el F-700 de 1968, variante artillera 1973 y línea posterior.
+- Chevrolet 610/614/714/814: conseguir folletos originales y planos; no asumir que toda la gama comparte bastidor o motor.
+- Mercedes-Benz L/LO 914: obtener ficha de fábrica, distancias entre ejes, motor, frenos, batalla y carrocerías compatibles.
+- Dodge D-100/D-200, D-500/DP-500/DP-600/DP-800: completar denominaciones, motores y cronología por fuente local.
+- Bedford J5/J6/J6LZ1: separar camión, chasis colectivo y marca comercial con catálogos técnicos.
+- Fiat 619/673/697: fichas N/T/B, motores, cabinas y batallas.
+- Rastrojero P68/P69/P70 y camiones frontales: cotejar variantes, carrocerías y evolución anual.
+
+**Control de conservación:** catálogo pasa de 348 a 351 filas; se agregan solo TRK-041, TRK-042 y BUS-047. Los 348 IDs anteriores se mantienen. BUS-012 y TRK-006 reciben precisión descriptiva sin cambio de ID; UTL-038 cambia solo su categoría a pickup, manteniendo ID y ficha. No se fusionan registros.

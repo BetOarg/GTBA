@@ -34,13 +34,13 @@ El inventario se amplió de 346 a **348 filas y 348 IDs únicos**. Los 346 IDs a
 | Fairlane | CAR-035 | Existe; faltan versiones, motores y cronología de acabado. |
 | Taunus sedán y Coupé GT/SP | CAR-034 y CAR-102 | Ambos registrados; falta cotejo completo de versiones GT/GXL/Ghia y transición GT SP 1979. |
 | F-100 | UTL-001/002 | Dos generaciones/códigos visuales en revisión; ampliar años y motorizaciones. |
-| F-150 / F-250 | Sin registro independiente | No añadir por ahora: la producción argentina identificada en el catálogo y tablas consultadas usa otras designaciones; falta prueba de fabricación nacional local para F-150/F-250. |
-| F-350 / F-500 / F-600 | TRK-024 / TRK-029 / TRK-005 | Cubiertos; completar generaciones, motores y cabinas. |
-| F-700 / F-7000 | TRK-006 | Registro paraguas; separar designaciones solo con fuente ADEFA/folleto de fábrica. |
+| F-150 / F-250 | F-250 incorporada como TRK-041; F-150 fuera de ventana | ADEFA registra F-250 como chasis de camión, con producción acumulada hasta 1978 y anual desde 1979; fuente secundaria sitúa fabricación local hacia 1977. F-150 aparece en ADEFA desde 1981, fuera del corte. |
+| F-250 / F-350 / F-500 / F-600 | TRK-041 / TRK-024 / TRK-029 / TRK-005 | Cubiertos; completar generaciones, motores y cabinas. |
+| F-700 / F-7000 | TRK-006 | F-700 presentado en 1968; F-7000 aparece en transición 1973 y línea desde 1974. Variantes por cabina y batalla pendientes. |
 | Ranchero | UTL-038 | Cubierta, carrocería independiente. |
-| B-600 / B-700 / B-7000 | BUS-012 (B-600/F-600 ambiguo), BUS-033 (B-7000) | B-600 necesita confirmar designación exacta; B-700 no está corroborado como modelo separado; B-7000 sí está registrado. |
+| B-600 / B-700 / B-7000 | BUS-012 (B-600 resuelto), BUS-033 (B-7000) | B-600 confirmado como chasis de colectivo por ADEFA; B-700 no está corroborado como modelo separado; B-7000 sí está registrado. |
 
-**Pendientes principales:** resolver B-600 vs F-600 en colectivos, confirmar o descartar B-700 como denominación argentina independiente y verificar F-150/F-250 antes de incorporarlos.
+**Pendientes principales:** documentar carrocerías y supervivencia del B-600, confirmar o descartar B-700 como denominación argentina independiente y completar las variantes locales del F-250. F-150 queda fuera de la ventana principal por comenzar producción argentina en 1981.
 
 ## 2. General Motors Argentina
 
@@ -123,7 +123,7 @@ Los anuarios ADEFA de 1973 y 1978 identifican 619 N1/T1, 697 N/T/B/BN, 673 N/T y
 | OC 1214 | BUS-034 | Cubierto; inicio 1979. |
 | O 120 / O 140 | BUS-014/015 | Cubiertos. |
 | O 170 | BUS-046 | Incorporado en esta actualización; fabricación desde 1977, plataforma autoportante interurbana, motor trasero según ficha técnica secundaria. |
-| LO 914 | Sin registro | Hallazgo adicional fuera del listado aportado: Mercedes-Benz Argentina documenta su fabricación desde 1977. Incorporar en una siguiente tanda con ficha propia y cotejo de designación. |
+| L 914 / LO 914 | TRK-042 / BUS-047 | Incorporados por separado: L 914 camión mediano desde 1975; LO 914 chasis de colectivo desde 1977. |
 
 **Corrección de alcance:** el O 170 no debe describirse como un chasis urbano delantero equivalente al LO 1114. Es una plataforma autoportante para ómnibus interurbano/excursión. El OH 1419 posterior corresponde a otra familia. La historia institucional de Mercedes-Benz registra el O 170 en 1977 y el OC 1214 en 1979.
 
@@ -230,11 +230,14 @@ Andino GTA/GT, Crespi Tulia/Tulietta, Varela Berlinetta y Baufer/GPA no tienen r
 3. **Bedford J5/J6:** separar camión de chasis de colectivo. BUS-011 no debe conservar indefinidamente la etiqueta combinada Chevrolet C-60/Bedford sin precisión.
 4. **Fiat 314, 130 AU, 150 NC, 160 NC:** no aparecen en las tablas ADEFA consultadas para los años examinados; se requiere folleto o anuario que confirme su comercialización nacional.
 5. **Mercedes-Benz O 170:** plataforma autoportante de ómnibus interurbano con motor trasero, no equivalente al LO 1114. BUS-046 creado.
-6. **Mercedes-Benz LO 914:** hallazgo adicional de fabricación desde 1977 según historia institucional; falta ID específico y ficha.
-7. **Renault 18:** año de borde 1980, fuera del parque central de los setenta; reservar apéndice 1980+.
-8. **SIAM Argenta:** dos generaciones de carrocería distintas. CAR-038 se conserva y se corrige como primera serie pick-up; UTL-040 representa segunda serie nacional.
-9. **Studebaker:** la atribución a Heinkel/Los Cedros no está probada. Investigar como fabricante/línea separada, con ADEFA y producción de pick-ups.
-10. **Deutz/Magirus:** no extrapolar la producción de tractores Deutz a camiones u ómnibus Magirus-Deutz. Cada producto necesita su propia evidencia.
+6. **Mercedes-Benz L 914 / LO 914:** se incorporan separados como TRK-042 (camión desde 1975) y BUS-047 (chasis colectivo desde 1977).
+7. **Ford F-250:** ADEFA lo identifica como chasis de camión nacional; TRK-041 incorporado. F-150 comienza producción argentina en 1981 y queda fuera del núcleo.
+8. **Ford B-600:** BUS-012 se resuelve como chasis colectivo, distinto de F-600 camión TRK-005.
+9. **Chevrolet 610/614/714/814:** TRK-035–038 se precisan como gama nacional de camiones 1975–1978, distinta de chasis colectivos C-50/C-60.
+10. **Renault 18:** año de borde 1980, fuera del parque central de los setenta; reservar apéndice 1980+.
+11. **SIAM Argenta:** dos generaciones de carrocería distintas. CAR-038 se conserva y se corrige como primera serie pick-up; UTL-040 representa segunda serie nacional.
+12. **Studebaker:** la atribución a Heinkel/Los Cedros no está probada. Investigar como fabricante/línea separada, con ADEFA y producción de pick-ups.
+13. **Deutz/Magirus:** no extrapolar la producción de tractores Deutz a camiones u ómnibus Magirus-Deutz. Cada producto necesita su propia evidencia.
 
 ## 18. Fuentes documentales de referencia
 
@@ -285,3 +288,17 @@ Andino GTA/GT, Crespi Tulia/Tulietta, Varela Berlinetta y Baufer/GPA no tienen r
 - CAR-038 mantiene su ID y se reclasifica de sedán a pick-up de primera serie, con explicación en el índice.
 - Nuevos IDs: UTL-040 (Argenta segunda serie) y BUS-046 (Mercedes-Benz O 170).
 - No se fusionaron registros ni se modificó `main`.
+
+
+## 20. Ampliación industrial: Ford, Chevrolet y Mercedes-Benz (26-12-2026)
+
+La revisión de documentación ADEFA y de historia industrial permitió resolver faltantes y corregir clasificaciones:
+
+- **TRK-041 — Ford F-250:** se incorpora como chasis de camión nacional. ADEFA 1983 separa acumulado 1959–1978 y producción anual 1979–1983. La F-150 aparece en la misma tabla desde 1981, por lo que no se incorpora al corte 1960–1980. La fecha de lanzamiento local del F-250 (secundariamente ubicada hacia 1977) y sus variantes requieren cotejo de folletos.
+- **TRK-042 — Mercedes-Benz L 914:** camión mediano fabricado en Argentina desde 1975 hasta 1981.
+- **BUS-047 — Mercedes-Benz LO 914:** chasis de colectivo fabricado desde 1977; separado del camión L 914 y del ómnibus O 170.
+- **BUS-012 — Ford B-600:** se resuelve la ambigüedad heredada B-600/F-600. ADEFA registra 156 unidades en 1966, 113 en 1968 y 12 en 1969. Es un chasis para colectivo; F-600 es un camión distinto (TRK-005).
+- **TRK-006 — Ford F-700/F-7000:** cronología ampliada desde el lanzamiento del F-700 en 1968 y transición de denominación 1973–1974.
+- **TRK-035–038 — Chevrolet 610/614/714/814:** se documenta la gama argentina 1975–1978 y sus relaciones con C-50/C-60/C-70 y motores Bedford 300/350H. Los chasis C-50/C-60 de colectivo permanecen separados.
+
+**Control de conservación:** 348 filas antes de esta tanda; 351 después. Se agregan TRK-041, TRK-042 y BUS-047. No se elimina ningún ID anterior. BUS-012, TRK-006 y UTL-038 reciben precisión de clasificación/cronología sin cambio de identificador.

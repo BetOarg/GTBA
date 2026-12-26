@@ -1,18 +1,18 @@
 # Biblioteca de vehículos — GTBA / Buenos Aires 1978
 
-Biblioteca central de modelos históricos del proyecto. El catálogo maestro sigue siendo `catalog.csv`; esta carpeta organiza la investigación, producción y entregas. **Total actual: 311 registros**, distribuidos por familia:
+Biblioteca central de modelos históricos del proyecto. El catálogo maestro sigue siendo `catalog.csv`; esta carpeta organiza la investigación, producción y entregas. **Total actual: 351 registros**, distribuidos por familia:
 
 ## Familias
 
 - [Automóviles](Library/Cars/README.md) — 106 registros
 - [Taxis y configuraciones de servicio](Library/Taxis/README.md) — 7 registros
-- [Chasis de colectivos](Library/Buses/Chassis/README.md) — 15 registros
+- [Chasis de colectivos](Library/Buses/Chassis/README.md) — 24 registros
 - [Carrocerías de colectivos](Library/Buses/Bodies/README.md) — 23 registros
-- [Camiones](Library/Trucks/README.md) — 28 registros
-- [Pick-ups](Library/Utility/Pickups/README.md) — 14 registros
-- [Utilitarios especializados](Library/Utility/Specialized/README.md) — 22 registros
+- [Camiones](Library/Trucks/README.md) — 42 registros
+- [Pick-ups](Library/Utility/Pickups/README.md) — 17 registros
+- [Utilitarios especializados](Library/Utility/Specialized/README.md) — 24 registros
 - [Emergencias](Library/Emergency/README.md) — 6 registros
-- [Motocicletas, motonetas y ciclomotores](Library/Motorcycles/README.md) — 88 registros
+- [Motocicletas, motonetas y ciclomotores](Library/Motorcycles/README.md) — 90 registros
 - [Tractores y maquinaria agrícola](Library/Agricultural/README.md) — 2 registros
 
 Los conteos son los índices vigentes de la rama de trabajo y deben mantenerse sincronizados con `catalog.csv`. Chasis y carrocerías de colectivos son inventarios separados, no duplicados de una misma unidad.
@@ -69,3 +69,12 @@ El Falcon Standard conceptual existente se conserva como antecedente de pipeline
 - [Lote 01 — proxies y conceptos existentes](../../docs/unreal/produccion-3d-lote-01-vehiculos.md)
 
 **Estado:** organización documental e inventario creados; no implica que los vehículos estén modelados ni validados.
+
+
+## Actualización del inventario industrial — 26-12-2026
+
+- Catálogo actualizado a 351 registros.
+- Se incorporan TRK-041 (Ford F-250), TRK-042 (Mercedes-Benz L 914) y BUS-047 (Mercedes-Benz LO 914).
+- BUS-012 queda identificado como Ford B-600, chasis de colectivo, separado del camión F-600 TRK-005.
+- UTL-038 (Ford Falcon Ranchero) se clasifica correctamente como pick-up; conserva su ID.
+- El índice de vehículos mantiene separados camiones, chasis de colectivos y pick-ups. Los registros existentes no se eliminan ni se renumeran.

@@ -7,7 +7,7 @@ No se exige una prueba individual de circulación en CABA/AMBA para incorporar u
 Distinguir siempre la existencia del modelo, su cronología, origen industrial, variante técnica y carrocería de la presencia documentada de una unidad específica. No inventar detalles de diseño, pero tampoco descartar un modelo por falta de fotografía o patentamiento porteño. Los estados `needs_1978_evidence`, `local_circulation_pending` y similares deben leerse como falta de documentación de una unidad concreta o de una afirmación local, no como prohibición de incluir el modelo de época.
 
 
-**Registros actuales:** 23. Fuente de verdad: [catálogo maestro](../../../catalog.csv).
+**Registros actuales:** 24. Fuente de verdad: [catálogo maestro](../../../catalog.csv).
 
 | ID | Modelo | Variante/configuración | Prioridad | Estado | Evidencia |
 |---|---|---|---|---|---|
@@ -15,7 +15,7 @@ Distinguir siempre la existencia del modelo, su cronología, origen industrial, 
 | BUS-009 | Mercedes-Benz LO 1112 | period_body_variants | P2 | `backlog` | `needs_1978_survival_evidence` |
 | BUS-010 | Mercedes-Benz LO 911 | period_body_variants | P3 | `backlog` | `needs_1978_survival_evidence` |
 | BUS-011 | Chevrolet C-60 Bedford | local_body_variants | P2 | `backlog` | `needs_exact_chassis_and_body` |
-| BUS-012 | Ford B-600_or_F-600 | local_body_variants | P3 | `backlog` | `needs_exact_model_confirmation` |
+| BUS-012 | Ford B-600 | chasis colectivo convencional 1966–1969; posible superviviente posterior | P3 | `research` | `ADEFA_model_table_1966_1969` |
 
 | BUS-013 | Mercedes-Benz LO-311 / LO-312 | chasis colectivo 1959–1965 | P3 | `research` | `manufacturer_history_documented` |
 | BUS-014 | Mercedes-Benz O-120 | ómnibus integral años 60 | P3 | `research` | `manufacturer_history_documented` |
@@ -94,3 +94,18 @@ Una publicidad publicada en *Clarín* el 3 de junio de 1978 documenta la provisi
 Mercedes-Benz Argentina documenta el inicio de fabricación en 1977, como sucesor del O 140, con motor OM 352 A turboalimentado de 156 CV y ejes/suspensión reforzados. La ficha técnica secundaria consultada describe plataforma autoportante y motor trasero horizontal. Es un ómnibus interurbano/de excursión, también usado en transporte urbano y servicios del Mundial 1978; no confundir con LO 1114 ni con la posterior familia OH urbana. El O 170 queda registrado como BUS-046; geometría, cotas y carrocerías específicas permanecen pendientes.
 
 Fuentes: [Mercedes-Benz Argentina, cronología institucional](https://www.daimlerchrysler.com.ar/argentina.html); [Camión Argentino, ficha técnica O 170](https://camionargentino.blogspot.com/2012/01/mercedes-benz-o-170.html).
+
+| BUS-047 | Mercedes-Benz LO 914 | chasis de colectivo delantero fabricado desde 1977 | P2 | `research` | `manufacturer_history_1977_launch` |
+
+
+## Ford B-600 — chasis de colectivo, no camión F-600
+
+La identificación de BUS-012 queda resuelta: corresponde al **Ford B-600**, chasis para colectivo, y no al camión F-600. ADEFA registra 156 unidades en 1966, 113 en 1968 y 12 en 1969. La ausencia de producción posterior en la tabla indica que, si aparece en escenas de 1978, debe tratarse como superviviente de una serie anterior. El camión F-600 permanece separado en TRK-005; el chasis B-7000 de 1979 conserva BUS-033.
+
+Fuente: [ADEFA, Anuario 1971, producción por modelo](https://www.adefa.org.ar/upload/anuarios/anuarios_old/1971.pdf#page=8).
+
+## Mercedes-Benz LO 914 — chasis de colectivo desde 1977
+
+Mercedes-Benz Argentina documenta el comienzo de fabricación del LO 914 en 1977, en paralelo con el camión L 1514 y el ómnibus O 170. Se incorpora como BUS-047. No confundir LO 914 (colectivo urbano de motor delantero) con L 914 (camión mediano, TRK-042) ni con O 170 (ómnibus autoportante).
+
+Fuente: [Mercedes-Benz Argentina, historia industrial](https://www.daimlerchrysler.com.ar/argentina.html).

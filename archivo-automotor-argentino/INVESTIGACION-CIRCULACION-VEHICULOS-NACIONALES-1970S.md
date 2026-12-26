@@ -1770,3 +1770,42 @@ Se cotejó el listado de fabricantes 1960–1980 contra los 346 registros existe
 - Las designaciones Ford F-150/F-250, Chevrolet C-20/C-30, Fiat 314/130 AU/150 NC/160 NC y Chrysler DD-900/DD-1000 no se agregan sin corroboración de producción nacional.
 - Mercedes-Benz LO 914 aparece como hallazgo adicional de producción desde 1977; permanece pendiente de ID y ficha específica.
 - Renault 18 se reserva para apéndice 1980+, fuera del núcleo 1970–1979.
+
+
+## 2.38 Ford, Chevrolet y Mercedes-Benz: chasis y camiones industriales (26-12-2026)
+
+### Ford F-250, F-700/F-7000 y B-600
+
+- **F-250:** se incorpora como TRK-041. ADEFA lo clasifica como chasis de camión y registra unidades acumuladas hasta 1978, además de producción anual desde 1979. Una fuente secundaria uruguaya sobre una unidad argentina sitúa su fabricación local alrededor de 1977 y describe motor Perkins 6.205; la fecha de lanzamiento, variantes de cabina y motorización por año requieren cotejo con folletos Ford argentinos.
+- **F-700:** presentado a fines de 1968 con motor Perkins diésel de 135 HP, tres distancias entre ejes (3.960, 4.420 y 4.930 mm) y PBV de 11.800 kg. **F-7000:** la designación aparece en 1973; una variante artillera fue de duración muy breve y la línea se comercializó desde 1974 como F-7000. Mantener la evolución en TRK-006, sin crear IDs por insignias.
+- **B-600:** BUS-012 queda identificado como chasis de colectivo, distinto del camión F-600. ADEFA registra 156 unidades en 1966, 113 en 1968 y 12 en 1969. La presencia en 1978 sería de supervivientes, no de producción corriente.
+- **B-7000:** BUS-033 continúa como chasis colectivo separado, con referencia de carrozado en 1979.
+
+Fuentes:
+- ADEFA, *Industria Automotriz Argentina 1971*, producción Ford por modelo, B-600 y F-700: https://www.adefa.org.ar/upload/anuarios/anuarios_old/1971.pdf#page=8
+- ADEFA, *Industria Automotriz Argentina 1983*, producción de F-250 y F-150: https://www.adefa.org.ar/upload/anuarios/anuarios_old/1983.pdf#page=7
+- Archivo de autos, F-700 y B-600, presentación de 1968: https://archivodeautos.wordpress.com/2021/05/31/ford-f-700-el-camion-y-el-ford-b-600-el-chasis-para-colectivo/
+- Camión Argentino, F-700/F-7000: https://camionargentino.blogspot.com/2012/11/ford-f-7000-1973.html
+- Camión Argentino, F-7000 desde 1974: https://pcamion.s3.sa-east-1.amazonaws.com/pc117.pdf#page=72
+- El Telégrafo, F-250 fabricada en Argentina hacia 1977: https://www.eltelegrafo.com/2021/09/ford-f250-una-camioneta-doble-cabina-con-potencia-de-camion/
+
+### Chevrolet 610, 614, 714 y 814
+
+- La nueva línea Chevrolet 1975 reemplazó la gama previa de camiones y mantuvo motores Bedford. **610** reemplazó al C-50 y usó Bedford 300 Diesel (4.928 cm³, 97 HP); **614** combinó características de chasis C-50 con motor Bedford 350H; **714** sucedió al C-60; **814** sucedió al C-70 y recibió refuerzo de chasis. La producción local terminó en 1978.
+- Los códigos son denominaciones de camiones argentinos, no equivalentes a los chasis colectivos Chevrolet C-50/C-60. BUS-039 y BUS-011 deben mantenerse separados de TRK-035–038.
+- El registro TRK-007 conserva la familia anterior C-60/C-70 como referencia histórica, sin duplicar los modelos 714/814.
+
+Fuentes:
+- Archivo de autos, documento de lanzamiento de la gama 1975: https://archivodeautos.blogspot.com/2025/03/nueva-linea-de-camiones-chevrolet-para.html
+- Buses Rosarinos, evolución de chasis C/60 y gama 610/614/714/814: https://www.busesrosarinos.com.ar/historia/Chevrolet/Chevrolet.htm
+- Identificación de modelos Chevrolet 610/614/714/814: https://cidepasoc.wordpress.com/wp-content/uploads/2016/10/automotores-su-identificacion-1928-1997-1c2ba-parte1.pdf#page=16
+
+### Mercedes-Benz L 914 y LO 914
+
+- **L 914:** camión mediano; fabricación argentina documentada desde 1975 hasta 1981. Nuevo ID TRK-042.
+- **LO 914:** chasis de colectivo; producción iniciada en 1977. Nuevo ID BUS-047.
+- Son vehículos distintos por aplicación y configuración, aunque compartan la designación numérica. No confundir con el O 170, que es una plataforma autoportante de ómnibus.
+
+Fuente institucional: https://www.daimlerchrysler.com.ar/argentina.html
+
+**Estado técnico:** se verificó identidad y cronología industrial. Cotas, motor exacto por variante, batallas, ejes, frenos, cabinas y carrocerías siguen pendientes de documentación técnica primaria. No se declara ningún modelo 3D producido.

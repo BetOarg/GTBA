@@ -7,7 +7,7 @@ No se exige una prueba individual de circulación en CABA/AMBA para incorporar u
 Distinguir siempre la existencia del modelo, su cronología, origen industrial, variante técnica y carrocería de la presencia documentada de una unidad específica. No inventar detalles de diseño, pero tampoco descartar un modelo por falta de fotografía o patentamiento porteño. Los estados `needs_1978_evidence`, `local_circulation_pending` y similares deben leerse como falta de documentación de una unidad concreta o de una afirmación local, no como prohibición de incluir el modelo de época.
 
 
-**Registros actuales:** 40. Fuente de verdad: [catálogo maestro](../../catalog.csv).
+**Registros actuales:** 42. Fuente de verdad: [catálogo maestro](../../catalog.csv).
 
 | ID | Modelo | Variante/configuración | Prioridad | Estado | Evidencia |
 |---|---|---|---|---|---|
@@ -16,7 +16,7 @@ Distinguir siempre la existencia del modelo, su cronología, origen industrial, 
 | TRK-003 | Mercedes-Benz L 608 D | reparto; flota Terrabusi documentada en 1978; carrozado pendiente | P1 | `research` | `1978_Clarín_advertisement_Terrabusi_fleet` |
 | TRK-004 | Mercedes-Benz L 1514_L1517_L1521 | rigid_or_tractor | P3 | `backlog` | `needs_model_year_validation` |
 | TRK-005 | Ford F-600 | generaciones 1968–74 y 1973–83; motor/carrozado por variante | P2 | `research` | `Argentine_production_history_and_period_technical_sheet` |
-| TRK-006 | Ford F-700_F-7000 | cargo_body | P3 | `backlog` | `needs_model_year_validation` |
+| TRK-006 | Ford F-700 / F-7000 | F-700 1968; transición F-7000 1973 y gama desde 1974 | P2 | `research` | `period_model_and_variant_documented` |
 | TRK-007 | Chevrolet C-60_C-70 | cargo_body | P2 | `backlog` | `needs_variant_validation` |
 | TRK-008 | Dodge DP-600_DP-800 | cargo_body | P3 | `backlog` | `needs_model_year_validation` |
 | TRK-009 | Bedford J6 | rigid_truck | P3 | `backlog` | `needs_1978_evidence` |
@@ -166,3 +166,34 @@ Es un documento primario valioso para identificar dos combinaciones de camión c
 - [Boletín Oficial de la Ciudad de Buenos Aires, 05-11-1996, Ordenanza 50.877, pág. 543](https://documentosboletinoficial.buenosaires.gob.ar/publico/19961105.pdf#page=3).
 
 **Decisión:** no abrir una ficha de vehículo 1978 ni cambiar TRK-008 a DP-800 por esta evidencia. Mantener DP-800 y Mercedes-Benz 1112 como identificaciones municipales posteriores, útiles para buscar legajos de compra, fotografías de flota y números de motor/chasis.
+
+| TRK-041 | Ford F-250 | chasis de camión nacional, serie desde 1977; nafta/diésel | P2 | `research` | `ADEFA_model_table_and_local_assembly_reference` |
+| TRK-042 | Mercedes-Benz L 914 | camión mediano, fabricación 1975–1981 | P2 | `research` | `manufacturer_history_1975_launch` |
+
+
+## Ford F-700 / F-7000 — distinguir transición y chasis de colectivo
+
+Ford Argentina presentó el F-700 y el chasis de colectivo B-600 a fines de 1968. El F-700 utilizaba motor Perkins diésel de 135 HP, tres distancias entre ejes (3.960, 4.420 y 4.930 mm) y PBV de 11.800 kg. El B-600 compartía rasgos de cabina, pero era un chasis específico para carrozar colectivos, no un F-600 ni un F-700.
+
+La denominación F-7000 aparece en la transición de 1973; la versión artillera de ese año fue breve y la gama continuó comercializada como F-7000 desde 1974. Mantener el registro paraguas TRK-006 con cronología y variantes, sin generar un ID por cada insignia o año hasta confirmar cambios estructurales.
+
+Fuentes:
+- [Archivo de autos — Ford F-700 y chasis B-600, presentación 1968](https://archivodeautos.wordpress.com/2021/05/31/ford-f-700-el-camion-y-el-ford-b-600-el-chasis-para-colectivo/).
+- [Camión Argentino — F-700/F-7000 1973](https://camionargentino.blogspot.com/2012/11/ford-f-7000-1973.html).
+- [Camión Argentino — F-7000 desde 1974](https://pcamion.s3.sa-east-1.amazonaws.com/pc117.pdf#page=72).
+
+## Ford F-250 — chasis de camión nacional
+
+ADEFA registra el F-250 como chasis de camión en sus tablas de producción: el anuario 1983 informa producción acumulada hasta 1978 y unidades anuales desde 1979. Una fuente secundaria local ubica su fabricación en Argentina desde 1977 y describe una unidad doble cabina con motor Perkins 6.205. El modelo se incorpora como TRK-041, separado de F-350, F-500 y F-600.
+
+No extrapolar todas las configuraciones norteamericanas: años de inicio, carrocerías de fábrica, motor naftero/diésel y variantes de cabina deben confirmarse por documentación argentina de cada serie. El F-150 no se incorpora al núcleo 1960–1980 porque ADEFA registra su producción desde 1981.
+
+Fuentes:
+- [ADEFA, Anuario 1983, tabla de comerciales Ford](https://www.adefa.org.ar/upload/anuarios/anuarios_old/1983.pdf#page=7).
+- [El Telégrafo, F-250 fabricada en Argentina hacia 1977](https://www.eltelegrafo.com/2021/09/ford-f250-una-camioneta-doble-cabina-con-potencia-de-camion/).
+
+## Mercedes-Benz L 914 — camión mediano
+
+La historia industrial de Mercedes-Benz Argentina documenta el inicio de fabricación del camión mediano L 914 en 1975 y su continuidad hasta 1981. Es un modelo distinto del L 1514, L 1517 y del colectivo LO 914. Se incorpora como TRK-042; motores, batallas, ejes, cabina y variantes carrozadas siguen pendientes de folletos y fichas técnicas.
+
+Fuente: [Mercedes-Benz Argentina, cronología industrial](https://www.daimlerchrysler.com.ar/argentina.html).
