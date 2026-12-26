@@ -1,6 +1,6 @@
 # Automóviles — Biblioteca GTBA
 
-**Registros actuales:** 112. Fuente de verdad: [catálogo maestro](../../catalog.csv).
+**Registros actuales:** 114. Fuente de verdad: [catálogo maestro](../../catalog.csv).
 
 ## Criterio vigente de inclusión
 
