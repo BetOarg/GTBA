@@ -11,7 +11,7 @@ Distinguir siempre la existencia del modelo, su cronología, origen industrial, 
 
 | ID | Modelo | Variante/configuración | Prioridad | Estado | Evidencia |
 |---|---|---|---|---|---|
-| TRK-001 | Mercedes-Benz L 1114 | box_flatbed_or_tipper | P1 | `backlog` | `needs_variant_validation` |
+| TRK-001 | Mercedes-Benz L 1114 | box_flatbed_or_tipper | P1 | `research` | `manufacturer_and_period_model_documented` |
 | TRK-002 | Mercedes-Benz L 911 | rigid_truck | P2 | `backlog` | `needs_1978_evidence` |
 | TRK-003 | Mercedes-Benz L 608 D | reparto; flota Terrabusi documentada en 1978; carrozado pendiente | P1 | `research` | `1978_Clarín_advertisement_Terrabusi_fleet` |
 | TRK-004 | Mercedes-Benz L 1514_L1517_L1521 | rigid_or_tractor | P3 | `backlog` | `needs_model_year_validation` |
@@ -19,7 +19,7 @@ Distinguir siempre la existencia del modelo, su cronología, origen industrial, 
 | TRK-006 | Ford F-700 / F-7000 | F-700 1968; transición F-7000 1973 y gama desde 1974 | P2 | `research` | `period_model_and_variant_documented` |
 | TRK-007 | Chevrolet C-60 / C-70 | camiones de la gama anterior a 1975; no confundir con chasis colectivo ni 714/814 | P2 | `research` | `period_model_family_documented` |
 | TRK-008 | Dodge DP-600 / DP-800 | Perkins 6-354 diésel, 5.800 cm³, 140 HP; DP-800 con caja de 5 marchas | P2 | `research` | `ADEFA_1978_and_1979_factory_brochure` |
-| TRK-009 | Bedford J6 | rigid_truck | P3 | `backlog` | `needs_1978_evidence` |
+| TRK-009 | Bedford J6 | rigid_truck | P3 | `research` | `local_production_1960_1968_documented` |
 | TRK-010 | Fiat 619 | 619 N1 rígido / 619 T1 tractor, 2 ejes, 260 CV | P2 | `research` | `government_technical_description_1971_and_ADEFA_1973` |
 | TRK-011 | Fiat 697 | 697 N rígido / 697 T tractor, 3 ejes, doble diferencial, 260 CV | P2 | `research` | `government_technical_description_1971_and_ADEFA_1973` |
 | TRK-012 | Scania L 110 | tractor_or_rigid | P3 | `backlog` | `needs_model_year_validation` |
@@ -213,3 +213,8 @@ Fuentes:
 Fiat Concord inició en marzo de 1969 la producción nacional de chasis pesados. La fuente técnica oficial distingue 619 N1 rígido de dos ejes para caja y acoplado, 619 T1 tractor de dos ejes, 697 N rígido de tres ejes/doble diferencial y 697 T tractor de tres ejes/doble diferencial. Las cuatro versiones montaban motor diésel Fiat de 260 CV según la ficha institucional de 1971. ADEFA registra la producción de 619 N1/T1 y 697 N/T/B durante los primeros años setenta. La variante 697 B requiere identificación de aplicación antes de asociarla a una carrocería.
 
 Fuente: [MECON, descripción técnica oficial de Fiat Concord, camiones pesados](https://cdi.mecon.gob.ar/greenstone/collect/informac/index/assoc/HASH01dc/8eed4f32.dir/doc.pdf#page=20).
+
+
+## Mercedes-Benz y Bedford — ampliación de familias 1960–1980
+
+Se amplió la investigación de las familias L/LO/LA 1112, 911, 1114, 914, 1514, 1517 y 1521, y de los Bedford J6. Se actualizaron las notas de TRK-001, TRK-009, TRK-026, TRK-030 y TRK-031 sin cambiar IDs. La distinción entre camión, chasis colectivo y tracción 4x4 queda explicitada. La investigación completa y sus fuentes están en [Mercedes-Benz y Bedford en Argentina](../../../archivo-automotor-argentino/MERCEDES-BENZ-BEDFORD-ARGENTINA-1960-1980.md).
