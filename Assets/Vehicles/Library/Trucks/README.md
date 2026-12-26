@@ -17,7 +17,7 @@ Distinguir siempre la existencia del modelo, su cronología, origen industrial, 
 | TRK-004 | Mercedes-Benz L 1514_L1517_L1521 | rigid_or_tractor | P3 | `research` | `Mercedes_Benz_factory_history_ADEFA_1978_and_1979_technical_brochures` |
 | TRK-005 | Ford F-600 | generaciones 1968–74 y 1973–83; motor/carrozado por variante | P2 | `research` | `ADEFA_1978_model_table_and_period_factory_advertising` |
 | TRK-006 | Ford F-700 / F-7000 | F-700 1968; transición F-7000 1973 y gama desde 1974 | P2 | `research` | `ADEFA_1978_model_table_and_1968_period_technical_sheet` |
-| TRK-007 | Chevrolet C-60 / C-70 | camiones de la gama anterior a 1975; no confundir con chasis colectivo ni 714/814 | P2 | `research` | `period_model_family_documented` |
+| TRK-007 | Chevrolet C-60 / C-70 | camiones de la gama anterior a 1975; no confundir con chasis colectivo ni 714/814 | P2 | `research` | `GM_period_advertising_ADEFA_1978_and_vehicle_identification_manual` |
 | TRK-008 | Dodge DP-600 / DP-800 | Perkins 6-354 diésel, 5.800 cm³, 140 HP; DP-800 con caja de 5 marchas | P2 | `research` | `ADEFA_1978_model_table_and_1979_factory_brochure` |
 | TRK-009 | Bedford J6 | rigid_truck | P3 | `research` | `local_production_1960_1968_documented` |
 | TRK-010 | Fiat 619 | 619 N1 rígido / 619 T1 tractor, 2 ejes, 260 CV | P2 | `research` | `MECON_1971_technical_description_and_ADEFA_1978_model_table` |
