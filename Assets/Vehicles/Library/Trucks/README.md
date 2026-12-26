@@ -57,6 +57,15 @@ Distinguir siempre la existencia del modelo, su cronología, origen industrial, 
 | TRK-043 | Magirus-Deutz 200 D16 FL | camión frontal nacional DECA, 1969–1971 | P3 | `research` | `ADEFA_1976_model_table_and_DECA_history` |
 | TRK-044 | Magirus-Deutz 200 D16 FS | camión frontal nacional DECA, 1970–1971 | P3 | `research` | `ADEFA_1976_model_table_and_DECA_history` |
 
+
+## Fiat Concord — separación de 697 B y 697 BN
+
+La variante 697 B no se incorpora como camión: la documentación de identificación la clasifica como chasis de ómnibus (BUS-051). El 697 BN es una designación distinta, asociada al camión militar 6x6 (TRK-049).
+
+MECON describe en 1971 camiones militares derivados de la gama civil con eje delantero motriz y tracción 6x6, sin nombrar el código. ADEFA 1978 registra 34 unidades 697 BN en 1973; un catálogo de remate militar de 1974 identifica unidades 6x6 de doble cabina con chasis estampado FIAT697BN. Fuentes secundarias discrepan con la fecha de inicio (1976–1984) y alternan 697 BN/697 NB; conservar ambas referencias y no cerrar la cronología sin documentación de fábrica.
+
+Fuentes: [MECON, Fiat Concord, camiones pesados](https://cdi.mecon.gob.ar/greenstone/collect/informac/index/assoc/HASH01dc/8eed4f32.dir/doc.pdf#page=20); [ADEFA, Anuario 1978](https://www.adefa.org.ar/upload/anuarios/anuarios_old/1978.pdf#page=7); [catálogo de subasta de automotores, orden 216–217](https://es.scribd.com/document/433249688/catalogo-subasta-2163-pdf).
+
 ## Carpeta individual
 
 Al iniciar el modelado, crear `<ID>_<modelo>_<año>/` y su ficha `README.md`. Mantener dentro `Source/`, `Exports/GLB/`, `Exports/Unreal/` y `References/` cuando existan archivos reales.
@@ -230,6 +239,7 @@ Se amplió la investigación de las familias L/LO/LA 1112, 911, 1114, 914, 1514,
 | TRK-046 | Magirus-Deutz 200 D19 FS | tractor frontal chasis corto, 1972–1976 | P3 | `research` | `ADEFA_1978_model_table_and_period_technical_specification` |
 | TRK-047 | Magirus-Deutz 200 D24 FS | tractor frontal 6x4, 1970–1976 | P3 | `research` | `ADEFA_1978_model_table_and_period_technical_specification` |
 | TRK-048 | Magirus-Deutz 200 D24 FK | camión frontal volcador 6x4, 1971–1976 | P3 | `research` | `ADEFA_1978_model_table_and_period_technical_specification` |
+| TRK-049 | Fiat 697 BN | camión militar especial 6x6, ADEFA registra 34 unidades en 1973; cronología exacta pendiente | P2 | `research` | `ADEFA_1978_1973_model_table_and_1974_military_vehicle_record` |
 
 **D19:** ADEFA 1978 informa 237 unidades del FL y 196 del FS hasta 1976. La ficha técnica de época atribuye a la familia el motor Deutz F8L-413 V8 refrigerado por aire, 11.300 cm³, 210 CV DIN / 230 HP SAE. FL: batalla 4.800 mm, carga útil de chasis 13.030 kg. FS: batalla 3.500 mm, carga útil 13.165 kg. La variante FK volcadora aparece en bibliografía técnica secundaria, pero se deja pendiente como registro independiente hasta confirmar su desglose productivo y especificación primaria.
 
