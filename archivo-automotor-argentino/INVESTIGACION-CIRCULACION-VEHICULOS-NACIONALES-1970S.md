@@ -49,6 +49,34 @@ No se incorporan filas nuevas en esta tanda. Se preservan todos los IDs y fichas
 - **Conclusión:** DOCUMENTADO como escena local de carga y descarga de camiones en Buenos Aires en 1970. La ficha de archivo no identifica marca ni modelo; requiere inspección de la imagen y búsqueda de la publicación original. No utilizarla todavía para confirmar Rastrojero, Ford, Chevrolet, Mercedes-Benz ni otro modelo.
 - Fuente: https://commons.wikimedia.org/wiki/File:Camiones_en_mercado_abasto_bsas_1970.jpg
 
+### 2.5 Colectivo Mercedes-Benz LO 1114/483 + La Favorita 1973 — línea 67, CABA, fecha probable 1978–1979
+
+- La ficha de archivo Bus América identifica una unidad de Transportes del Tejar S.A., línea 67 de Capital Federal, interno 19, con chasis Mercedes-Benz LO 1114/483 y carrocería La Favorita de 1973, 21 asientos.
+- La fecha de la fotografía aparece como **¿1978–1979?** en el propio archivo. Es una datación tentativa, no una fecha cerrada. La identificación de línea, interno, chasis y carrocera está consignada por el archivo; debe cotejarse visualmente con la fotografía y, si se puede, con el fondo C.E.A.P./ColeClub.
+- **Conclusión:** DOCUMENTADO como configuración histórica atribuida a una línea de Capital Federal; fecha exacta de circulación PENDIENTE de confirmación. Es un candidato muy relevante para la segunda mitad de la década, pero no debe usarse como referencia definitiva de geometría ni de año de unidad hasta validar la imagen original.
+- **Registro existente relacionado:** BUS-003. Mantener su ID y ampliar el dossier; no crear otra fila ni cambiar la configuración ya asentada.
+- Fuente: https://bus-america.com/galeria/displayimage.php?album=831&pid=48262
+
+### 2.6 Mercedes-Benz LO 911 de 1970, línea 620 — referencia de superviviente, no prueba de circulación setentista
+
+- Wikimedia Commons identifica un colectivo Mercedes-Benz LO 911, interno 300, patente XAP 209, línea 620 de Nuevo Ideal S.A., en Buenos Aires. La ficha describe el vehículo como año/modelo 1970 y atribuye la fotografía a Roberto Fiadone.
+- La fotografía fue tomada el 14 de noviembre de 2009 y se publica bajo licencia CC BY-SA 2.5. Por lo tanto, demuestra la existencia de un ejemplar histórico fotografiado en Buenos Aires en 2009, no que esa unidad estuviera prestando servicio en la década de 1970. La descripción original contiene además una discrepancia entre LO 911 y LO 1112; se debe conservar esa nota y verificar la identificación técnica antes de fijar el modelo.
+- **Conclusión:** DOCUMENTADO como ejemplar histórico fotografiado en Buenos Aires en 2009; circulación de esa unidad en 1970–1979 PENDIENTE. La imagen puede servir como referencia visual bajo los términos de licencia, con atribución y ShareAlike, pero no como evidencia temporal de circulación.
+- **Registro existente relacionado:** BUS-010. Conservarlo y añadir esta fuente solo con la limitación temporal y la discrepancia de nomenclatura.
+- Fuente y licencia: https://commons.wikimedia.org/wiki/File:Colectivo_Mercedes_Benz_1970_LO-911_delantera.jpg
+
+### 2.7 Colectivos y camiones en el Mercado de Abasto — 1976
+
+- Archivo DiFilm conserva un registro audiovisual fechado en 1976 con vistas del Mercado de Abasto de Buenos Aires, camiones y camionetas estacionados en sus inmediaciones, y trabajadores cargando y descargando mercadería.
+- **Conclusión:** DOCUMENTADO como presencia de vehículos comerciales de carga en el entorno del Abasto en 1976. La descripción textual no identifica marca, modelo, carrocería ni matrícula. No atribuir esos vehículos a Rastrojero, Ford, Chevrolet, Mercedes-Benz u otra familia hasta inspeccionar los fotogramas y contrastarlos con otras fuentes.
+- Fuente: https://www.youtube.com/watch?v=l7TLWd-MP7k (Archivo DiFilm, código B-12818).
+
+### 2.8 Colectivos porteños en circulación — 1979
+
+- Archivo DiFilm describe filmaciones de colectivos en calles de Capital Federal durante 1979, con tomas de las líneas 23, 6, 132, 115, 100, 59, 45, 56, 28, 150, 33, 152, 60, 134, 133, 49, 86, 96, 25, 89, 168, 151 y 184, entre otras.
+- **Conclusión:** DOCUMENTADO que esas líneas y unidades de transporte colectivo aparecen en material audiovisual porteño fechado en 1979. La descripción disponible no determina por sí sola chasis, carrocería ni año de cada coche; la identificación de modelos requiere inspección de fotogramas.
+- Fuente: https://www.youtube.com/watch?v=wzLKm18gBcI (DiFilm, código D-02895).
+
 ## 3. Base industrial confirmada y candidatos que requieren prueba local
 
 Las siguientes familias cuentan con evidencia de fabricación o ensamble argentino. Se mantienen como **candidatos de investigación** para el parque porteño de los setenta; salvo los casos específicos de la sección 2, las fuentes citadas no prueban por sí mismas circulación en CABA/AMBA en 1970–1979.
