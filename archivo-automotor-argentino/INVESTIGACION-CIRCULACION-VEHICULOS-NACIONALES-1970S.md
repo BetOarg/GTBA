@@ -1585,3 +1585,41 @@ Esta tanda resuelve cuatro pendientes de identificación y variantes. Se reutili
 - Todo Falcon, «Falcon 1978»: https://todofalcon.com.ar/falcon78.htm
 
 **Control de conservación:** se añadieron únicamente CAR-117 y notas en CAR-012, CAR-032 y UTL-038. No se renumeró, eliminó ni fusionó ningún ID.
+
+## 2.32 Cotejo de Fiat 128/IAVA, Peugeot 404/504 y Renault 6 GTL
+
+### Fiat 128 y 128 IAVA
+- Fiat 128 nacional producido desde 1971 en Fiat Concord. Inicialmente sedán de cuatro puertas con motor 1.116 cm³ y 63 CV; en 1973 se agregó el 1.300 cm³. La rural nacional de cinco puertas se presentó en 1973 y es una carrocería distinta; no está incorporada como fila separada en esta tanda.
+- El restyling 128 Europa llegó en 1978: frente más rectilíneo, parrilla horizontal, faros delanteros rectangulares, luces traseras mayores, paragolpes y tablero revisados. No mezclar paneles de primera serie con Europa.
+- IAVA TV 1100: la cronología tiene discrepancia 1971/1972 como inicio; motor 1.116 cm³ llevado a 71 CV, carburador de doble boca, admisión/escape y árbol de levas adaptados, suspensión revisada, butacas y tablero específicos. La fuente de aficionados documenta franjas en capot/zócalos y volante diferente por año.
+- IAVA TV 1300: evolución presentada entre 1973/74; motor 1.290 cm³ con 82 CV iniciales. Desde 1977 se documentan evoluciones Doble Línea y Triple Línea, con potencias publicadas de 90/100 CV según configuración. No asumir que las gráficas por sí solas identifican toda la preparación mecánica.
+- IAVA Europa: presentada en 1978 sobre carrocería Europa; spoiler delantero con faros auxiliares, franja degradé, detalles de interior y motor 1.300 cm³ con cifras publicadas de 88/102 CV según versión. No confundir con el Fiat 128 Europa estándar ni con Super Europa 1983.
+- **Decisión:** enriquecer CAR-015/016/017 y conservar CAR-107/108/109 como registros específicos. No fusionar. Las tres franjas y dobles líneas son subseries de acabado/preparación, no nuevas carrocerías.
+
+### Peugeot 404 nacional
+- La berlina 404 argentina continuó en la década de 1970 y cesó definitivamente en 1980, con pausa de producción en 1978 según fuentes secundarias. No usar la interrupción como prueba de ausencia de unidades en parque.
+- Variantes relevantes: sedán Standard/De Luxe; 404 S con doble carburador Weber y potencia publicada de 115 CV; 404 D diésel 1.9 desde 1972; Grand Prix con caja al piso, consola central, faros auxiliares y llantas específicas.
+- La pick-up y los furgones aparecieron en 1972. La pick-up tuvo interrupción en 1978 y reanudación breve en 1980; no trasladar esa cronología al sedán.
+- La rural 404 se fabricó desde 1963 y terminó con DAPASA; es carrocería de los sesenta y no debe confundirse con el sedán ni la pick-up.
+- **Decisión:** CAR-025 se amplía para las variantes del sedán; UTL-010/UTL-032 mantienen sus propias carrocerías utilitarias.
+
+### Peugeot 504 nacional
+- Lanzado localmente con motor 1.657 cm³ en Standard y De Luxe; primeras unidades con faros redondos sobre base trapezoidal, reemplazados en 1972 por la evolución frontal local.
+- Línea X: documentada en 1973/74 según fuente; motor 1.813 cm³, palanca al piso y versiones XE/XL/XSE. La XSE se distingue por llantas bitono, cuentavueltas y pasacassette de serie.
+- Motor 2.0 desde 1976, con versiones publicadas de 96 y 110 CV. La variante TN se lanzó en 1977; las referencias visuales describen colores celeste/naranja con franjas blancas, volante deportivo, tacómetro y butacas reclinables.
+- Primer 504 diésel argentino desde 1979. La rural se ofreció localmente 1979–1982, por lo que solo su tramo inicial pertenece al cierre de los setenta. La pick-up nacional comenzó en 1983 y queda fuera del núcleo de 1970–79.
+- **Decisión:** CAR-026 representa la berlina y sus variantes; CAR-039 conserva la TN como configuración deportiva específica. No crear una fila para la pick-up dentro de la ventana de los setenta.
+
+### Renault 6 GTL
+- Producción en Santa Isabel desde mediados de 1969 y llegada al mercado en marzo de 1970. La variante argentina usó inicialmente motor 1.118 cm³, con potencia de 51 CV; desde 1971 se cita 59 CV.
+- En 1978 se lanzó la GTL con motor M1400 de 1.397 cm³ y 60 CV, compartido con el Renault 12 desde 1976.
+- **Decisión:** ampliar CAR-024; la GTL 1978 es una versión de motorización/acabado sobre la carrocería R6, no una carrocería nueva.
+
+### Fuentes
+- Fiat 128 Argentina, cronología y versiones: https://especiales.autocosmos.com.ar/autos-clasicos-argentina/noticias/2025/09/12/autos-clasicos-de-argentina-fiat-128
+- Fiat IAVA, historia y variantes: https://noticias.autocosmos.com.ar/2024/09/19/autos-clasicos-de-argentina-fiat-iava ; https://www.fiat128delsur.com.ar/iava/ ; https://www.clarin.com/autos/fiat-128-50-anos-aparicion-auto-amado-argentinos_0_BgVfAkb5E.html
+- Peugeot 504, cronología oficial: https://www.media.stellantis.com/ar-es/peugeot/press/peugeot-504-una-leyenda-que-cumple-50-anos ; https://especiales.autocosmos.com.ar/autos-clasicos-argentina/noticias/2025/01/02/autos-clasicos-de-argentina-peugeot-504
+- Peugeot 404, variantes argentinas: https://especiales.autocosmos.com.ar/autos-clasicos-argentina/noticias/2025/02/20/autos-clasicos-de-argentina-peugeot-404 ; https://www.ellitoral.com.ar/corrientes/2013-7-6-6-52-0-el-peugeot-404-un-verdadero-leon
+- Renault 6 GTL: https://especiales.autocosmos.com.ar/autos-clasicos-argentina/noticias/2025/08/14/autos-clasicos-de-argentina-renault-6
+
+**Control de conservación:** se actualizaron notas de siete IDs existentes sin cambiar sus identificadores ni eliminar filas. No se fusionaron registros.
