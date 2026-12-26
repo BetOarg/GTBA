@@ -7,7 +7,7 @@ No se exige una prueba individual de circulación en CABA/AMBA para incorporar u
 Distinguir siempre la existencia del modelo, su cronología, origen industrial, variante técnica y carrocería de la presencia documentada de una unidad específica. No inventar detalles de diseño, pero tampoco descartar un modelo por falta de fotografía o patentamiento porteño. Los estados `needs_1978_evidence`, `local_circulation_pending` y similares deben leerse como falta de documentación de una unidad concreta o de una afirmación local, no como prohibición de incluir el modelo de época.
 
 
-**Registros actuales:** 15. Fuente de verdad: [catálogo maestro](../../../catalog.csv).
+**Registros actuales:** 21. Fuente de verdad: [catálogo maestro](../../../catalog.csv).
 
 | ID | Modelo | Variante/configuración | Prioridad | Estado | Evidencia |
 |---|---|---|---|---|---|
@@ -28,6 +28,12 @@ Distinguir siempre la existencia del modelo, su cronología, origen industrial, 
 
 | BUS-033 | Ford B-7000 | chasis colectivo 1979 | P2 | `research` | `period_transport_history_1979_example` |
 | BUS-034 | Mercedes-Benz OC 1214 | chasis frontal 1979–1980 | P2 | `research` | `period_transport_history_1979_launch` |
+| BUS-039 | Chevrolet C-50 | chasis convencional de colectivo, anterior al C-60 | P3 | `research` | `period_model_family_documented` |
+| BUS-040 | Fiat 341 A | chasis de ómnibus de larga distancia, 1970–1971 | P3 | `research` | `adefa_model_table` |
+| BUS-041 | Fiat 319 NA | chasis de ómnibus, producción 1972–1976 | P3 | `research` | `adefa_model_table` |
+| BUS-042 | Fiat 319 NB | chasis de ómnibus, 18 unidades en 1973 | P3 | `research` | `adefa_model_table` |
+| BUS-043 | Fiat 391 | chasis de ómnibus, producción 1975–1976 | P3 | `research` | `adefa_model_table` |
+| BUS-044 | Mercedes-Benz O-6600 T | trolebús importado, servicio CABA 1952–1966 | P2 | `research` | `CABA_trolleybus_service_documented` |
 
 ## Carpeta individual
 
