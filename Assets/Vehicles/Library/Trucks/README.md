@@ -7,7 +7,7 @@ No se exige una prueba individual de circulación en CABA/AMBA para incorporar u
 Distinguir siempre la existencia del modelo, su cronología, origen industrial, variante técnica y carrocería de la presencia documentada de una unidad específica. No inventar detalles de diseño, pero tampoco descartar un modelo por falta de fotografía o patentamiento porteño. Los estados `needs_1978_evidence`, `local_circulation_pending` y similares deben leerse como falta de documentación de una unidad concreta o de una afirmación local, no como prohibición de incluir el modelo de época.
 
 
-**Registros actuales:** 51. Fuente de verdad: [catálogo maestro](../../catalog.csv).
+**Registros actuales:** 52. Fuente de verdad: [catálogo maestro](../../catalog.csv).
 
 | ID | Modelo | Variante/configuración | Prioridad | Estado | Evidencia |
 |---|---|---|---|---|---|
@@ -242,6 +242,7 @@ Se amplió la investigación de las familias L/LO/LA 1112, 911, 1114, 914, 1514,
 | TRK-049 | Fiat 697 BN | camión militar especial 6x6, ADEFA registra 34 unidades en 1973; cronología exacta pendiente | P2 | `research` | `ADEFA_1978_1973_model_table_and_1974_military_vehicle_record` |
 | TRK-050 | Mercedes-Benz Unimog U 416 | todoterreno 4x4 nacional, motor OM 352; variantes de cabina pendientes | P1 | `research` | `MECON_1972_ADEFA_1978_and_local_production_history` |
 | TRK-051 | Mercedes-Benz Unimog U 421 | todoterreno 4x4 nacional, motor OM 615 | P2 | `research` | `MECON_1972_ADEFA_1978_and_local_production_history` |
+| TRK-052 | Chevrolet C-30 | camión liviano naftero CS 31003, 1969–1973; 1.404 unidades | P2 | `research` | `ADEFA_model_statistics_and_period_advertising` |
 
 **D19:** ADEFA 1978 informa 237 unidades del FL y 196 del FS hasta 1976. La ficha técnica de época atribuye a la familia el motor Deutz F8L-413 V8 refrigerado por aire, 11.300 cm³, 210 CV DIN / 230 HP SAE. FL: batalla 4.800 mm, carga útil de chasis 13.030 kg. FS: batalla 3.500 mm, carga útil 13.165 kg. La variante FK volcadora aparece en bibliografía técnica secundaria, pero se deja pendiente como registro independiente hasta confirmar su desglose productivo y especificación primaria.
 
@@ -277,3 +278,12 @@ Se agregaron al catálogo los acumulados oficiales por modelo que ADEFA publica 
 - Scania: ADEFA muestra 474 unidades de la empresa en 1977, sin separar el reparto L 111/LT 111; no atribuir el total a una sola versión.
 
 Fuentes principales: [ADEFA 1978, tablas por modelo](https://www.adefa.org.ar/upload/anuarios/anuarios_old/1978.pdf#page=7); [MECON, Fiat Concord](https://cdi.mecon.gob.ar/greenstone/collect/informac/index/assoc/HASH01dc/8eed4f32.dir/doc.pdf#page=20); [MECON, Mercedes-Benz/Unimog](https://cdi.mecon.gob.ar/greenstone/collect/informac/index/assoc/HASH01dd.dir/doc.pdf#page=31).
+
+
+## Chevrolet C-30 — camión liviano nacional (1969–1973)
+
+El C-30 era el camión liviano de General Motors Argentina situado entre la pick-up C-10 y los camiones medianos/pesados. ADEFA lo registra con el código **CS 31003**, con 1.404 unidades acumuladas entre 1969 y 1973. La configuración documentada era naftera, con motor Chevrolet 250; no se encontró evidencia de versión diésel. Se conserva separado de C-50/C-60/C-70 y de los Chevrolet 610/614/714/814 presentados para 1975.
+
+Fuentes: [ADEFA 1978, tabla General Motors, código CS 31003](https://www.adefa.org.ar/upload/anuarios/anuarios_old/1978.pdf#page=7); [Archivo de autos, Chevrolet C-30](https://archivodeautos.blogspot.com/2024/03/chevrolet-c30-el-camion-liviano-de.html).
+
+**Códigos GM pendientes de correspondencia comercial:** ADEFA registra D-6503/D-6803 y las series CD 51703, CD 52003, CD 61703, CD 62003, CD 71703 y CD 72003. El manual de identificación informa años por código; se conservan en TRK-007 como referencias internas sin adjudicarles un nombre comercial que no esté probado.
