@@ -1498,3 +1498,43 @@ La revisión de la gama Renault identificó dos carrocerías de trabajo/familia 
 El CSV conserva dos filas con la misma denominación general: TRK-013 (variante genérica tractor o rígido, estado backlog y detalle pendiente) y TRK-039 (camión 4x2 nacional con datos técnicos y cronología documentados). No se fusionan ni se elimina ninguna. La primera se mantiene como registro histórico amplio; la segunda contiene la identificación técnica desarrollada en la investigación. Queda pendiente cotejar su relación y decidir si TRK-013 debe funcionar como ficha paraguas o si describe otra configuración. Hasta entonces, no asignarles mallas 3D distintas ni considerar duplicado resuelto.
 
 **Control:** se agregan CAR-115 y UTL-039. Los registros CAR-022 y CAR-023, y todos los IDs previos, permanecen intactos.
+
+## 2.30 Renault 12 Alpine: variante deportiva VEFRA documentada por homologación y certificado oficial
+
+El Renault 12 Alpine se incorpora como variante deportiva nacional separada del Renault 12 sedán estándar (CAR-022) y de la Break (CAR-115). No es una carrocería de plataforma distinta: es una transformación de alto contenido mecánico y visual desarrollada por VEFRA sobre la base del R12 TS, con piezas específicas que justifican un activo/variante propio.
+
+### Identificación y cronología
+- **ID:** CAR-116.
+- **Origen:** Renault Argentina / VEFRA, industria nacional; componentes específicos de motor importados de Francia.
+- **Presentación:** 1978. La prueba de *Corsa* n.º 624 de mayo de 1978 ya ensaya el vehículo y describe la versión comercial.
+- **Producción oficial certificada:** la Dirección Nacional de Contralor Industrial certificó que Renault Argentina fabricó **404 unidades entre el 29-12-1977 y el 05-05-1979**, código interno 975. El certificado está incorporado al expediente de homologación FIA n.º 664.
+- **Total final publicado por fuentes secundarias:** 493 unidades, con continuidad de la segunda serie hasta 1980. La diferencia con las 404 unidades certificadas al 05-05-1979 no se resuelve con la documentación consultada; conservar ambos datos y no sustituir uno por otro.
+- **Series visuales:** primera serie desde 1978, documentada en negro/dorado y azul/plateado; segunda serie 1979–1980, descrita en rojo con doble franja blanca. La gama de colores pudo incluir pedidos especiales; no tratar las combinaciones como regla absoluta sin documentación de unidad.
+
+### Mecánica documentada
+- Motor M1400 de 1.397 cm³, cuatro cilindros en línea, 110 HP SAE a 6.200 rpm y 13,7 kgm a 5.000 rpm en la prueba contemporánea de *Corsa*.
+- Tapa de cilindros Alpine con cámaras hemisféricas, pistones importados, carburador Solex 34 EIES de doble boca, árbol de levas con cruce/alzada modificados y múltiples de admisión y escape específicos.
+- Tracción delantera y caja manual de cuatro marchas sincronizadas.
+- No trasladar las cifras de la prueba a todos los R12 ni confundir el Alpine con TL/TS estándar. Las cifras publicadas en otras fuentes pueden variar por norma de medición; conservar 110 HP SAE como dato de la prueba contemporánea.
+
+### Rasgos exteriores e interiores para modelado
+- Capó específico de material plástico/fibra con abultamiento central; la ficha FIA identifica el material del capó como plástico.
+- Faldón delantero inferior y dos faros auxiliares rectangulares Cibié.
+- Franjas longitudinales y emblemas Alpine en los laterales; decoración negra/dorada o azul/plateada en la primera serie según la prueba contemporánea.
+- Volante deportivo de dos rayos y tablero con seis instrumentos/indicadores; asientos similares a los del TS en la unidad ensayada.
+- La ficha FIA confirma carrocería monocasco de acero, cuatro puertas, capó plástico, distancia entre ejes de 2.441 mm y largo total de 4.375 mm con paragolpes (4.215 mm sin ellos).
+
+### Regla de representación
+- Mantener CAR-022 como Renault 12 sedán de serie y CAR-115 como Break. CAR-116 es una variante VEFRA específica, con geometría base compartida solo donde las referencias lo confirmen.
+- No convertir todos los R12 en Alpine por compartir base. Separar capó, faldón, faros auxiliares, decoración, llantas y tablero como piezas/configuraciones propias.
+- La homologación deportiva no demuestra que cada Alpine tuviera preparación de competición; las opciones de Grupo 4 deben documentarse aparte y no incorporarse al vehículo de calle por defecto.
+- No se afirma frecuencia ni presencia de una unidad concreta en CABA por falta de evidencia local individual; esto no afecta su inclusión como modelo nacional de época.
+
+### Fuentes
+- FIA Historic Database, ficha de homologación n.º 664 y certificado de la Dirección Nacional de Contralor Industrial: https://historicdb.fia.com/sites/default/files/car_attachment/1601036101/homologation_form_number_664_group_4.pdf
+- Test del Ayer, reproducción de la prueba contemporánea de *Corsa* n.º 624, mayo de 1978: https://www.testdelayer.com.ar/pruebas/renault-12-alpine.htm
+- Autocosmos, historia del Renault 12 y Alpine: https://noticias.autocosmos.com.ar/2025/02/27/autos-clasicos-de-argentina-renault-12
+- Auto X Arg, primera y segunda serie y referencias visuales: https://autoxarg.com.ar/2022/04/25/un-impecable-renault-12-alpine-fue-exhibido-en-expo-auto-argentino/
+- Archivo de autos, folleto Renault Argentina y datos técnicos: https://archivodeautos.wordpress.com/2018/08/01/renault-12-alpine-1978/
+
+**Control de conservación:** se añade CAR-116 como nueva fila; CAR-022, CAR-115 y todos los IDs anteriores se mantienen sin cambios. La discrepancia 404/493 queda documentada, no resuelta.
