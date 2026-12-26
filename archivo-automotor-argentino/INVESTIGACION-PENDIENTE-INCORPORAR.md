@@ -325,3 +325,13 @@ Estos cierres no equivalen a fichas 3D terminadas. Siguen pendientes las referen
 - **Peugeot 404:** documentadas variantes 404 S, 404 D y Grand Prix; sedán, rural, pick-up y furgón mantienen carrocerías/IDs separados (CAR-025; UTL-010/032); ver sección 2.32.
 - **Peugeot 504:** documentadas línea X, motor 2.0, TN 1977 y diésel 1979; la pick-up local comienza en 1983, fuera de la ventana (CAR-026/039); ver sección 2.32.
 - **Renault 6 GTL:** documentada la versión 1978 con motor M1400 1.397 cm³ y 60 CV (CAR-024); ver sección 2.32.
+
+
+## Revisión de posibles duplicados — actualización 26-12-2026
+
+Se cotejaron parcialmente dos grupos sin fusionar registros:
+
+- **Scania L111 — TRK-013 / TRK-039:** TRK-013 queda como descripción genérica tractor/rígido; TRK-039 identifica una configuración L111 4×2. ADEFA diferencia L111/42, L111/54 y L111/35 con motores D11/DS11. Se conserva la relación familia/configuración y queda pendiente identificar batalla, cabina y motorización de TRK-013 antes de modelar.
+- **Fiat 770/800 — CAR-098 a CAR-101:** Fiat/Stellantis informa 7.807 unidades agregadas de 700/800 Coupé y Spider (1965–1970), sin desglose por cilindrada ni carrocería. CAR-098/CAR-100 pueden solaparse como 800 Coupé/770 Coupé; CAR-099 es 800 Spider; CAR-101 (770 Spider) no tiene evidencia suficiente. Todos los IDs se conservan; no modelar dos Coupés hasta resolver el solapamiento y mantener CAR-101 como pendiente.
+
+Fuentes y razonamiento ampliados en la sección 2.33 del dossier nacional. Esta revisión no cambia el catálogo ni elimina registros.
