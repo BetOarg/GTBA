@@ -8,9 +8,9 @@ No se exige prueba individual de circulación en CABA/AMBA para incluir un model
 
 | ID | Modelo | Variante/configuración | Prioridad | Estado | Evidencia |
 |---|---|---|---|---|---|
-| CAR-001 | Ford Falcon | sedan | P0 | `blockout` | `APPROXIMATED` |
-| CAR-002 | Ford Falcon | Rural | P2 | `backlog` | `needs_variant_validation` |
-| CAR-003 | Ford Falcon | Sprint 1973–1977 (pre-restyling 1978) | P2 | `research` | `launch_1973_confirmed` |
+| CAR-001 | Ford Falcon | sedán 1962–1979, Standard/Deluxe/Futura/Taxi por serie | P0 | `blockout` | `APPROXIMATED` |
+| CAR-002 | Ford Falcon | Rural 1968–1979, Deluxe/Futura y luego Standard/Deluxe | P2 | `research` | `local_body_family_and_period_trims_documented` |
+| CAR-003 | Ford Falcon | Sprint 1973–1979, series 1973 y restyling 1978 | P2 | `research` | `launch_1973_and_1978_series_documented` |
 | CAR-004 | Chevrolet 400 | sedan | P2 | `backlog` | `needs_1978_evidence` |
 | CAR-005 | Chevrolet Chevy | sedan | P1 | `backlog` | `needs_variant_validation` |
 | CAR-006 | Chevrolet Chevy | Coupé Serie 2 Opus 78 | P1 | `research` | `1978_variant_documented_local_frequency_pending` |
@@ -161,7 +161,7 @@ La variante confirmada para este registro es Sprint 1973, primera etapa previa a
 
 CAR-007 queda reservado específicamente para Torino TSX 1978. CAR-040 es un modelo de producción anterior y solo podrá aparecer en 1978 como ejemplar superviviente, sujeto a evidencia local.
 
-## Carpeta individual
+## Ford Falcon argentino — matriz de versiones 1962–1979\n\nLa familia se documenta completa por series, carrocerías y ópticas en [Ford Falcon Argentina 1962–1979](../../../archivo-automotor-argentino/FORD-FALCON-ARGENTINA-1962-1979.md). Resumen visual: 1962–1969 faros redondos simples; 1970–1972 Taxi/Standard con faros redondos simples y Deluxe/Futura con cuatro faros redondos; 1973–1977 Taxi/Standard con faros redondos y Deluxe/Futura/Sprint con cuatro faros cuadrados; 1978–1979 Taxi/Standard y Ranchero (ambas terminaciones), más Rural Standard, conservan faros redondos bajo marcos cuadrados plásticos, mientras sedán Deluxe/Futura/Sprint y Rural Deluxe usan ópticas rectangulares. La Ranchero y la Rural tienen carrocerías propias.\n\n**Alcance del registro:** no se crean IDs por cada acabado/año. CAR-001, CAR-002 y CAR-003 conservan su identidad estable y se amplían sus variantes documentadas. El proxy GLB de CAR-001 no equivale a un Falcon histórico validado.\n\n## Carpeta individual
 
 Al iniciar el modelado, crear `<ID>_<modelo>_<año>/` y su ficha `README.md`. Mantener dentro `Source/`, `Exports/GLB/`, `Exports/Unreal/` y `References/` cuando existan archivos reales.
 

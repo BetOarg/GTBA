@@ -1685,3 +1685,64 @@ Esta tanda resuelve cuatro pendientes de identificación y variantes. Se reutili
 - Fuentes: documental institucional Zanella 60 años Ceccato https://www.youtube.com/watch?v=4kAu7HCuYho ; historia técnica de Ceccato y Zanella https://www.icenicam.org.uk/articles9/art0146.html ; publicidad/cronología ya documentada en el dossier de motocicletas.
 
 **Control de conservación:** esta revisión no crea ni modifica IDs. Se mantienen UTL-007/013/014/015, MOT-002/004/009/032/055/056/057. No se fusionan registros ni se asignan mallas 3D nuevas por mera similitud nominal.
+
+
+## 2.36 Ford Falcon argentino: versiones, carrocerías y ópticas (1962–1979)
+
+Se completa la cronología de la familia Falcon sin crear IDs por cada acabado o año. Se conservan los registros existentes CAR-001 (sedán), CAR-002 (Rural), CAR-003 (Sprint), TAX-003 (taxi), EMG-001 (patrullero) y UTL-038 (Ranchero). La ficha ampliada y la matriz por serie están en `archivo-automotor-argentino/FORD-FALCON-ARGENTINA-1962-1979.md`.
+
+### Cronología de versiones
+
+- **1962:** sedán cuatro puertas Standard y Deluxe; unidades iniciales ensambladas en La Boca con componentes importados. Se distinguen por la luneta panorámica y el parante trasero angosto.
+- **1963–1965:** sedán Standard y Deluxe; Taxi incorporado en 1964; Futura lanzado en enero de 1965. Futura añade butacas individuales, consola, techo vinílico y motor 187 de cuatro bancadas. La fabricación nacional en Pacheco comienza en julio de 1963.
+- **1966–1969:** sedán Taxi, Standard, Deluxe y Futura. Rural Deluxe y Futura desde 1968. Futura tuvo alternativas de butacas/consola o asiento enterizo. Mecánicas 170/187, alta compresión, 187 XP desde 1968 y motores 188/221 desde mediados de 1969.
+- **1970–1972:** sedán Taxi, Standard, Deluxe y Futura; Rural Standard y Deluxe, discontinuándose Rural Futura. Motores 188 y 221 de siete bancadas; el 221 XP reaparece. En 1972 se incorpora alternador.
+- **1973–1977:** sedán Taxi, Standard, Deluxe, Futura y Sprint; Rural Standard/Deluxe; Ranchero Standard/Deluxe. Se introduce el motor 221 SP como opción en Deluxe/Futura y de serie en Sprint. Sprint se presenta en mayo de 1973; no confundirlo con un Futura 221 SP.
+- **1978–1979:** sedán Taxi, Standard, Deluxe, Futura y Sprint; Rural Standard/Deluxe; Ranchero Standard/Deluxe. Restyling con parrilla plástica vertical, manijas embutidas, luces traseras mayores y detalles de ventilación. El Sprint conserva su identidad deportiva y recibe una nueva combinación bicolor.
+
+### Matriz de ópticas delanteras
+
+| Serie | Versiones y carrocerías | Ópticas |
+|---|---|---|
+| 1962–1969 | Sedán Standard/Deluxe, Taxi desde 1964, Futura desde 1965; Rural Deluxe/Futura desde 1968 | Dos faros redondos simples, uno por lado. No hay evidencia en estas fuentes de cuatro faros delanteros en estas series. |
+| 1970–1972 | Sedán Taxi/Standard | Un faro redondo por lado. |
+| 1970–1972 | Sedán Deluxe/Futura | Cuatro faros redondos de menor diámetro, dos por lado. |
+| 1973–1977 | Sedán Taxi/Standard y Ranchero Standard/Deluxe | Un faro redondo por lado, con aro/cubreóptica cuadrado. |
+| 1973–1977 | Sedán Deluxe/Futura/Sprint | Cuatro ópticas cuadradas, dos por lado, con cubreópticas rectangular. |
+| 1973–1977 | Rural Standard/Deluxe | La fuente de serie describe la Rural con el aspecto de la línea sedán; validar el frente por año y acabado con fotos antes de producir mallas. |
+| 1978–1979 | Sedán Taxi/Standard | Un faro redondo tradicional por lado, rodeado por cubreóptica cuadrado plástico. |
+| 1978–1979 | Ranchero Standard/Deluxe | Faros redondos tradicionales por lado, con cubreópticas cuadrados plásticos. |
+| 1978–1979 | Rural Standard | Faros redondos tradicionales por lado, con cubreópticas cuadrados plásticos. |
+| 1978–1979 | Sedán Deluxe/Futura/Sprint y Rural Deluxe | Ópticas rectangulares. |
+
+**Aclaración clave:** «faros redondos» no describe una única trompa. Hay faros redondos simples en 1962–1969, cuatro faros redondos en Deluxe/Futura 1970–1972, ópticas redondas con marcos cuadrados en 1973–1977 y faros redondos bajo cubreópticas plásticos cuadrados en determinadas carrocerías/versiones 1978–1979. No deben intercambiarse parrillas, aros, guardabarros ni paneles entre series.
+
+### Variantes de mecánica y acabado que no deben confundirse
+
+- **Futura 1965:** terminación superior inicial, butacas individuales, consola, techo vinílico y motor 187.
+- **Futura 1966–1969:** mantiene variantes interiores; 187, alta compresión, XP y, desde mediados de 1969, 188/221 según año.
+- **XP:** 187 XP de cuatro bancadas desde 1968; 221 XP en la serie 1970–1972. No es sinónimo de Sprint.
+- **221 SP:** motor de altas prestaciones introducido en la serie 1973; opción Deluxe/Futura. El Sprint presentado en 1973 lo incorpora de serie.
+- **Sprint 1978–1979:** variante deportiva propia, con parrilla negra y combinación de colores específica; su carrocería base corresponde a la familia de sedán de alta gama, no a una nueva carrocería.
+- **Rural:** carrocería familiar de cinco puertas introducida en 1968. Futura Rural cesa para 1970; Standard/Deluxe siguen en la serie 1970–1979.
+- **Ranchero:** pick-up nacional introducida en agosto de 1973, con caja, portón, panel posterior y detalles propios. Versiones Standard/Deluxe y capacidades liviana/pesada; en 1978–1979 mantiene faros redondos tanto en Standard como Deluxe.
+- **Taxi:** versión comercial basada en la especificación Standard; la evidencia administrativa de CABA consultada identifica Falcon TAXI para años modelo 1977–1980. No atribuir automáticamente librea, taxímetro o equipamiento a cualquier sedán Standard.
+- **Patrullero PFA:** filmación porteña de 1970 identifica un Falcon policial, pero no permite resolver acabado, motorización o decoración exacta. EMG-001 sigue sin variante 1978 confirmada.
+
+### Referencias documentales
+
+- Todo Falcon, Falcon 1962: https://www.todofalcon.com.ar/falcon62.htm
+- Todo Falcon, anatomía 1962 (conjunto óptico 1962–1969): https://todofalcon.com.ar/Anatomia1962.html
+- Todo Falcon, Falcon 1963–1965: https://www.todofalcon.com.ar/falcon63.htm
+- Todo Falcon, Falcon 1966–1969 y Rural: https://www.todofalcon.com.ar/falcon66.htm
+- Todo Falcon, Falcon 1970–1972: https://www.todofalcon.com.ar/falcon70.htm
+- Todo Falcon, Falcon 1973–1977: https://www.todofalcon.com.ar/falcon73.htm
+- Todo Falcon, Falcon 1978–1981: https://todofalcon.com.ar/falcon78.htm
+- Todo Falcon, galería Standard: https://todofalcon.com.ar/galstand.htm
+- Todo Falcon, galería Futura: https://www.todofalcon.com.ar/galfut.htm
+- Todo Falcon, efemérides de lanzamientos y producción: https://todofalcon.com.ar/Efemerides.htm
+- Clarín, fabricación nacional, Futura y evolución de la gama: https://www.clarin.com/autos/ford-falcon-auto-hizo-historia-conquisto-argentinos-cumple-60-anos_0_FN3dYmJkJh.html
+- Infobae, historia del Falcon argentino: https://www.infobae.com/autos/2022/03/06/a-60-anos-del-primer-ford-falcon-el-auto-que-marco-la-historia-argentina/
+- Automundo N.º 1, abril de 1965, prueba y ficha técnica del Futura: https://ahira.com.ar/wp-content/uploads/2020/09/Automundo-No-1-1-Abril-1965.pdf#page=30
+
+**Criterio de certeza:** las páginas de Todo Falcon aportan detalle por serie y se contrastan con prensa histórica y documentación de época. La matriz sirve para inventario y planificación de variantes; antes de modelar una unidad exacta deben cotejarse fotos/fichas de ese año y carrocería. No se inventan diferencias anuales menores ni se extrapolan equipamientos no documentados.

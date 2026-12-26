@@ -12,7 +12,7 @@
 | TAX-006 | Dodge 1500 | black_body_yellow_roof_taxi | P3 | `backlog` | `needs_local_photo_or_record` |
 | TAX-007 | Fiat 1500_or_125 | black_body_yellow_roof_taxi | P3 | `backlog` | `needs_local_photo_or_record` |
 
-## Carpeta individual
+## Ford Falcon Taxi — relación con la familia histórica\n\nTAX-003 utiliza la base Standard del Falcon, con cambios de frente por serie. Desde 1973 hasta 1977 conserva una óptica redonda por lado con aro cuadrado; en 1978–1979 mantiene faros redondos tradicionales rodeados por cubreópticas cuadrados de plástico. La valuación oficial de CABA consultada identifica Falcon TAXI para años modelo 1977–1980; esto no acredita por sí solo la configuración exacta de cada unidad ni la frecuencia de flota. Véase [dossier Ford Falcon 1962–1979](../../../archivo-automotor-argentino/FORD-FALCON-ARGENTINA-1962-1979.md).\n\n## Carpeta individual
 
 Al iniciar el modelado, crear `<ID>_<modelo>_<año>/` y su ficha `README.md`. Mantener dentro `Source/`, `Exports/GLB/`, `Exports/Unreal/` y `References/` cuando existan archivos reales.
 

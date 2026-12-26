@@ -23,7 +23,7 @@ La fuente histórica consultada documenta el uso de Cross Country como ambulanci
 
 No fusionar la MAN-Metz de 1957 de Bomberos Voluntarios de Mercedes con la MAN 16.168 fotografiada en Retiro. La carrocería de esta última no está identificada; ninguna fuente consultada confirma por sí sola una unidad concreta en servicio en 1978.
 
-## Carpeta individual
+## Ford Falcon patrullero — límite de identificación\n\nEMG-001 se vincula con la familia Falcon, pero la filmación DiFilm fechada en 1970 no determina con certeza serie, acabado, motorización ni detalles de librea. No asumir que la unidad de 1970 corresponde a un Falcon 1978. Para diferencias de carrocería y ópticas por año, consultar [dossier Ford Falcon 1962–1979](../../../archivo-automotor-argentino/FORD-FALCON-ARGENTINA-1962-1979.md).\n\n## Carpeta individual
 
 Al iniciar el modelado, crear `<ID>_<modelo>_<año>/` y su ficha `README.md`. Mantener dentro `Source/`, `Exports/GLB/`, `Exports/Unreal/` y `References/` cuando existan archivos reales.
 
