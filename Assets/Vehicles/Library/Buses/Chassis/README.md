@@ -113,4 +113,4 @@ Fuente: [Mercedes-Benz Argentina, historia industrial](https://www.daimlerchrysl
 
 ## Bedford J6LZ1 y chasis Mercedes-Benz anteriores — ampliación documental
 
-Se precisó la producción nacional de la serie Bedford J6 (1960–1968) y la aplicación J6LZ1 como chasis de colectivo. BUS-011 permanece separado del camión J6 (TRK-009), del camión Chevrolet C-60 y de las carrocerías de terceros. También se ampliaron las relaciones entre LO 1112, LO 911, L 1112 y LA 1112. Fichas, cronología y fuentes: [investigación Mercedes-Benz y Bedford 1960–1980](../../../archivo-automotor-argentino/MERCEDES-BENZ-BEDFORD-ARGENTINA-1960-1980.md).
+Se precisó la producción nacional de la serie Bedford J6 (1960–1968) y la aplicación J6LZ1 como chasis de colectivo. BUS-011 permanece separado del camión J6 (TRK-009), del camión Chevrolet C-60 y de las carrocerías de terceros. También se ampliaron las relaciones entre LO 1112, LO 911, L 1112 y LA 1112. Fichas, cronología y fuentes: [investigación Mercedes-Benz y Bedford 1960–1980](../../../../../archivo-automotor-argentino/MERCEDES-BENZ-BEDFORD-ARGENTINA-1960-1980.md).
