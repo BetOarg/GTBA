@@ -8,7 +8,9 @@ import bpy
 ROOT_NAME = "VEH_CAR006_Chevy_Serie2_Opus78_REFERENCE"
 COLLECTION_NAME = "CAR006_REFERENCE_DATUMS"
 
-# Published reference dimensions in metres.
+# Provisional Serie 2 family dimensions in metres.
+# Source: Test del Ayer road test, Corsa 398 (Dec 1973), not a 1978 Opus-specific drawing.
+# These values establish a measurement datum only; do not infer body panel positions.
 WHEELBASE_M = 2.819
 FRONT_TRACK_M = 1.5116
 REAR_TRACK_M = 1.509
@@ -44,7 +46,10 @@ root = get_or_create_empty(ROOT_NAME, "CUBE", 0.12)
 root.location = (0.0, 0.0, 0.0)
 root["vehicle_id"] = "CAR-006"
 root["vehicle"] = "Chevrolet Chevy Coupe Serie 2 — Opus 78"
-root["source_status"] = "published secondary technical reference; factory drawing not yet verified"
+root["source_status"] = "provisional family dimensions from 1973 Serie 2 road test; not Opus 78-specific; factory drawing not verified"
+root["dimension_reference_variant"] = "Chevy 250 Coupe Serie 2 road test, 1973"
+root["dimension_reference_url"] = "https://www.testdelayer.com.ar/chevyserie2.htm"
+root["dimension_precision_warning"] = "Published precision does not establish Opus 78-specific dimensions"
 root["overall_length_m"] = OVERALL_LENGTH_M
 root["overall_width_m"] = OVERALL_WIDTH_M
 root["overall_height_unloaded_m"] = OVERALL_HEIGHT_M
@@ -112,6 +117,8 @@ get_or_create_curve(
 
 scene["CAR006_reference_setup"] = "measurement scaffold only; no 3D vehicle geometry"
 scene["CAR006_plan_view_only"] = True
+scene["CAR006_dimension_scope"] = "1973 Serie 2 family reference; provisional for 1978 Opus"
+scene["CAR006_body_geometry_approved"] = False
 
 print("CAR-006 reference scaffold created/updated.")
 print("Wheelbase and track markers are plan-view coordinates only.")
