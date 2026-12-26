@@ -9,7 +9,7 @@ Biblioteca central de modelos históricos del proyecto. El catálogo maestro sig
 - [Chasis de colectivos](Library/Buses/Chassis/README.md) — 28 registros
 - [Carrocerías de colectivos](Library/Buses/Bodies/README.md) — 23 registros
 - [Camiones](Library/Trucks/README.md) — 49 registros
-- [Pick-ups](Library/Utility/Pickups/README.md) — 17 registros
+- [Pick-ups](Library/Utility/Pickups/README.md) — 16 registros
 - [Utilitarios especializados](Library/Utility/Specialized/README.md) — 24 registros
 - [Emergencias](Library/Emergency/README.md) — 6 registros
 - [Motocicletas, motonetas y ciclomotores](Library/Motorcycles/README.md) — 90 registros
