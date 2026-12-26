@@ -454,3 +454,12 @@ No se abre todavía una tanda de modelado. La investigación continúa orientada
 - Fiat 130 AU es posterior (presentado en 1986); no incorporarlo al inventario principal 1960–1980.
 
 La tanda actual añadió TRK-043/044 y BUS-048/049/050. Los identificadores previos se conservan sin cambios.
+
+
+## DECA / Magirus-Deutz — actualización D19 y D24
+
+- TRK-045/046: D19 FL/FS documentados con ADEFA 1978 (237 y 196 unidades hasta 1976) y ficha técnica secundaria basada en documentación de época. Falta localizar folleto original DECA.
+- TRK-047/048: D24 FS/FK documentados con ADEFA 1978 (149 y 33 unidades hasta 1976) y ficha técnica de Mecánica Automotriz N.º 395, marzo de 1971.
+- D19 FK: aparece en bibliografía secundaria, pero no tiene fila independiente en ADEFA 1978; no crear registro adicional hasta identificar producción y cronología con fuente primaria.
+- Reconciliar diferencias entre totales secundarios de D24 y ADEFA sin sobrescribir las series de fuente: conservar ambas cifras y documentar el alcance de cada una.
+- Conseguir folletos de DECA para verificar motor, transmisión, diferenciales, batalla, frenos y carrocerías disponibles por año.
