@@ -504,3 +504,88 @@ Las referencias audiovisuales y fotográficas son pistas de investigación. No s
 - Los IDs citados son los existentes y se mantienen inalterados.
 - Las dudas de identidad, continuidad o frecuencia quedan expresamente pendientes.
 - Los próximos cambios deben realizarse en dossiers existentes como ampliaciones trazables, sin fusionar fichas aparentemente duplicadas.
+
+
+### 2.14 Utilitarios livianos y pick-ups nacionales: familias y cronología industrial
+
+Esta sección organiza las familias de vehículos comerciales livianos que deben investigarse para la década de 1970. **No equivale a una confirmación de circulación frecuente en CABA/AMBA**: las fuentes industriales y comerciales permiten establecer existencia, origen y período de oferta; la presencia porteña de cada variante requiere fotografías, filmaciones, avisos de flota o documentación local fechada. Se conserva esa diferencia en cada ficha.
+
+#### Fiat 1500 Multicarga
+
+- Desarrollo local de Fiat Concord sobre la base del Fiat 1500; la versión utilitaria apareció en 1966. La documentación de Stellantis confirma que el Fiat 1500 se produjo en Argentina desde septiembre de 1963, con carrocerías sedán, coupé, familiar y pick-up, y que la gama se comercializó hasta 1972.
+- La Multicarga fue una pick-up de cabina simple con caja metálica y portón trasero. La documentación técnica consultada indica carga total de hasta 600 kg, incluyendo ocupantes.
+- **Ventana del archivo:** vehículo contemporáneo de 1970–1972; después de 1972 solo debe aparecer como superviviente usado, no como unidad nueva.
+- **Estado:** DOCUMENTADO para producción nacional y oferta comercial hasta 1972. Circulación porteña por año y frecuencia PENDIENTE de fotografía o documento local fechado.
+- Fuentes: Stellantis Media, historia oficial del Fiat 1500: https://www.media.stellantis.com/ar-es/fiat/press/60-anos-del-fiat-1500 ; MotorDigital, historia y especificaciones de la Multicarga: https://motordigital.com.ar/revista/011.pdf (páginas 32–35); AutoTest, desarrollo local: https://autotest.com.ar/noticias/venta-primeras-pick-ups-fabricadas-argentina/
+
+#### Fiat 125 Multicarga
+
+- La pick-up derivada del Fiat 125 se incorporó a la gama argentina en 1973, como sucesora comercial de la 1500 Multicarga. La fuente consultada describe fabricación en Caseros, tracción trasera, motor de doble árbol de levas y capacidad de carga aproximada de 600 kg.
+- La fuente secundaria consultada sitúa su producción entre 1973 y 1980. El extremo final coincide con la reorganización de la gama Fiat, por lo que las unidades posteriores a 1979 deberán tratarse en el apéndice 1980+.
+- **Ventana del archivo:** 1973–1979 dentro del núcleo; 1980 en apéndice.
+- **Estado:** DOCUMENTADO como modelo nacional de la década por bibliografía automotriz secundaria. Circulación efectiva en CABA/AMBA y variantes de año PENDIENTES de evidencia local primaria.
+- Fuente: Carburando, «Multicarga 125, una pick-up con estilo» (24-03-2020): https://www.carburando.com/notas/multicarga-125-una-pick-con-estilo
+
+#### Peugeot T4B
+
+- Pick-up desarrollada y producida en Argentina por SAFRAR, con carrocería de diseño local. La bibliografía consultada la sitúa en producción entre 1968 y 1973; combinaba el frontal y tren delantero derivados del Peugeot 403 con mecánica del Peugeot 404 argentino, y se le atribuye una carga útil de 850 kg.
+- En 1973 fue reemplazada por la pick-up basada en el Peugeot 404. No confundir T4B con la pick-up 404 ni con la posterior 504.
+- **Ventana del archivo:** 1970–1973 como vehículo contemporáneo; supervivencia posterior a 1973 pendiente.
+- **Estado:** DOCUMENTADO como pick-up de fabricación nacional y modelo ofrecido al inicio de los setenta. Falta evidencia primaria fechada de circulación en CABA/AMBA durante 1970–1973 y de supervivientes posteriores.
+- Fuentes: 16 Válvulas, muestra histórica de Peugeot en Argentina y cronología T4B: https://www.16valvulas.com.ar/los-clasicos-de-peugeot-estuvieron-en-autoclasica-2017/ ; Uno Cuarenta y Tres Ortúzar, descripción técnica y sucesión por la pick-up 404: https://unocuarentaytresortuzar.blog/2026/06/16/peugeot-t4b-1969/
+
+#### Peugeot 404 pick-up
+
+- La pick-up basada en el 404 reemplazó a la T4B en 1973. La fuente consultada indica que se ofreció con motor diésel Indenor como opción.
+- Debe tratarse como una familia distinta de la T4B: cabina, frente, caja, mecánica y detalles de año deben cotejarse con folletos locales.
+- **Ventana del archivo:** candidata prioritaria para 1973–1979.
+- **Estado:** cronología de sucesión y oferta argentina DOCUMENTADA por fuente secundaria; denominaciones comerciales exactas por año, variantes y presencia porteña PENDIENTES de folleto SAFRAR y evidencia local fechada.
+- Fuente: Uno Cuarenta y Tres Ortúzar, historia de T4B y sucesora 404: https://unocuarentaytresortuzar.blog/2026/06/16/peugeot-t4b-1969/
+
+#### Rastrojero Diesel y variantes utilitarias
+
+- El Rastrojero tuvo una gama más amplia que la pick-up: caja de madera o metálica, chasis con cabina, furgón, ambulancia, rural, doble cabina y derivados de pasajeros como el Conosur. La fuente consultada sitúa la introducción del motor diésel Indenor en 1971 y una actualización de carrocería en 1974; la producción terminó en 1980.
+- Registrar por separado la carrocería y el tipo de bastidor. Una ficha genérica «Rastrojero» no basta para modelar pickup, furgón, rural, doble cabina o chasis carrozado.
+- El Rastrojero frontal F-71 / SM 81 se conserva como subfamilia candidata de 1971–1979, pero sus variantes y cronología deben cotejarse con documentación industrial primaria antes de fijar una especificación definitiva.
+- **Ventana del archivo:** Rastrojero Diesel contemporáneo durante 1970–1979; 1980 en apéndice. Para cada carrocería, documentar por separado la continuidad.
+- **Estado:** DOCUMENTADO para continuidad industrial, variantes generales y cambios de 1971/1974. Circulación en CABA/AMBA por carrocería, año y frecuencia PENDIENTE.
+- Fuentes: Clarín, historia del Rastrojero y variantes: https://www.clarin.com/de-autos/querido-rastrojero-cumple-66-anos_0_BJrZaJC3f.html ; Revista Chacra, variantes y cronología industrial: https://www.revistachacra.com.ar/actualidad/19130/ ; para F-71, referencia secundaria inicial a verificar: https://es.wikipedia.org/wiki/Rastrojero_Frontalito_F_71
+
+#### Ford F-100 y serie F nacional
+
+- La F-100 aparece entre las pick-ups disponibles en el mercado argentino al comienzo de 1971. Debe investigarse como modelo central de trabajo y uso particular, pero separar versiones de motor, cabina, caja, parrilla y año.
+- La serie F incluye además F-350, F-500, F-600 y F-700 en aplicaciones de carga. No usar la denominación «F-100» como sustituto genérico de toda la gama.
+- Las fotografías actuales de unidades restauradas o preservadas no demuestran por sí mismas su configuración original ni circulación porteña en los setenta.
+- **Estado:** oferta nacional y continuidad de la F-100 al inicio de la década DOCUMENTADAS por fuente secundaria de mercado. Versiones exactas, fabricación por año, y evidencia local CABA/AMBA PENDIENTES.
+- Fuentes: Autoweb, panorama del mercado argentino a comienzos de 1971: https://www.autoweb.com.ar/2021/01/29/que-se-podia-comprar-hace-50-anos-en-la-argentina/ ; Ford F-100 1970 preservada en San Pedro, Buenos Aires (fotografía contemporánea, no evidencia de circulación histórica): https://commons.wikimedia.org/wiki/File:1970_Ford_F-100_V8,_front_view_(2-3).jpg
+
+#### IKA Jeep, Jeep Pick-up, Estanciera y Baqueano
+
+- Mantener estas carrocerías como modelos diferenciados: Jeep corto, Jeep largo, pick-up, Estanciera rural/furgón y Baqueano pick-up. No agruparlos bajo una sola ficha «IKA».
+- La Estanciera llegó al final de su producción alrededor de 1970; su inclusión en escenas de la década debe justificarse como continuidad de parque usado, no como modelo nuevo de toda la década. La situación del Baqueano y de las distintas versiones de Jeep requiere precisar fechas de fabricación y evidencia de supervivencia.
+- **Estado:** origen industrial argentino y familias conocidas; ventana de producción y circulación porteña de cada variante PENDIENTES de corroboración con cronologías primarias y material local fechado.
+- Fuente de contexto de mercado al inicio de 1971: https://www.autoweb.com.ar/2021/01/29/que-se-podia-comprar-hace-50-anos-en-la-argentina/
+
+#### Furgones Citroën 3CV y Renault 4
+
+- El panorama comercial argentino de comienzos de 1971 incluye el Citroën 3CV en versión furgón y el Renault 4 en versión furgón, además de sus variantes de pasajeros. Son candidatos importantes para el reparto urbano y servicios livianos.
+- Las fichas futuras deben separar furgón de pasajeros, furgón de carga, transformaciones locales y carrocerías especiales. No asumir que todos los ejemplares vendidos eran idénticos ni que la denominación comercial se mantuvo constante durante toda la década.
+- **Estado:** oferta comercial en el mercado argentino al inicio de los setenta DOCUMENTADA por fuente secundaria; origen y porcentaje de integración de cada variante, fechas de producción y evidencia de circulación en CABA/AMBA PENDIENTES de documentación industrial y fotografías locales.
+- Fuente: Autoweb, panorama del mercado argentino a comienzos de 1971: https://www.autoweb.com.ar/2021/01/29/que-se-podia-comprar-hace-50-anos-en-la-argentina/
+
+#### SIAM Argenta y Traveller: supervivientes, no producción setentista
+
+- La pick-up SIAM Argenta y la rural Traveller son importantes para reconstruir el parque heredado de los sesenta. La documentación del Centro Argentino de Ingenieros consultada informa que la Argenta se produjo hasta 1966 y la Traveller hasta 1966.
+- No clasificarlas como vehículos fabricados durante los setenta. Solo incorporarlas a escenas de 1970–1979 cuando aparezca evidencia de supervivencia, uso particular, comercial o de taxi en Buenos Aires.
+- **Estado:** producción histórica DOCUMENTADA; continuidad porteña durante los setenta PENDIENTE.
+- Fuente: Centro Argentino de Ingenieros, reseña de productos SIAM: https://www.cai.org.ar/wp-content/uploads/actividades/2018/201801_SIDERURG.pdf (página 93 del PDF)
+
+#### Orden de trabajo para la siguiente tanda
+
+1. Buscar material audiovisual de CABA/AMBA fechado entre 1970 y 1979 para Rastrojero, F-100, Fiat 1500/125 Multicarga y Peugeot T4B/404 pick-up.
+2. Inspeccionar fotogramas de DiFilm y otros archivos antes de atribuir marca, variante, carrocería o matrícula. La descripción del video sin fotogramas identificables no es suficiente.
+3. Investigar avisos de época y flotas de reparto, mercados, talleres y servicios para identificar usos locales, pero distinguir publicidad/oferta de circulación demostrada.
+4. Relevar catálogos y folletos de terminales para fijar diferencias anuales, sin convertir datos de restauraciones actuales en especificaciones originales.
+5. Mantener como candidatos separados Jeep, Estanciera, Baqueano, Argenta y Traveller hasta resolver supervivencia local.
+6. No modificar el catálogo maestro en esta tanda: la ampliación es documental y no asigna IDs nuevos.
+
