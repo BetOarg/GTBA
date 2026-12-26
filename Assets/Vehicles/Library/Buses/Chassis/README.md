@@ -7,7 +7,7 @@ No se exige una prueba individual de circulación en CABA/AMBA para incorporar u
 Distinguir siempre la existencia del modelo, su cronología, origen industrial, variante técnica y carrocería de la presencia documentada de una unidad específica. No inventar detalles de diseño, pero tampoco descartar un modelo por falta de fotografía o patentamiento porteño. Los estados `needs_1978_evidence`, `local_circulation_pending` y similares deben leerse como falta de documentación de una unidad concreta o de una afirmación local, no como prohibición de incluir el modelo de época.
 
 
-**Registros actuales:** 24. Fuente de verdad: [catálogo maestro](../../../catalog.csv).
+**Registros actuales:** 27. Fuente de verdad: [catálogo maestro](../../../catalog.csv).
 
 | ID | Modelo | Variante/configuración | Prioridad | Estado | Evidencia |
 |---|---|---|---|---|---|
@@ -36,6 +36,10 @@ Distinguir siempre la existencia del modelo, su cronología, origen industrial, 
 | BUS-044 | Mercedes-Benz O-6600 T | trolebús importado, servicio CABA 1952–1966 | P2 | `research` | `CABA_trolleybus_service_documented` |
 | BUS-045 | Scania BR 116 | chasis nacional para ómnibus de larga distancia desde 1978 | P2 | `research` | `manufacturer_first_local_bus_chassis_1978` |
 | BUS-046 | Mercedes-Benz O 170 | plataforma autoportante interurbana, motor trasero, desde 1977 | P2 | `research` | `manufacturer_history_1977_launch` |
+
+| BUS-048 | Magirus-Deutz 150 L 12 | ómnibus autoportante, 1969–1974 | P3 | `research` | `ADEFA_1976_model_table_and_DECA_history` |
+| BUS-049 | Magirus-Deutz 200 RS 12 | ómnibus autoportante V8, 1969–1978 | P2 | `research` | `ADEFA_1976_model_table_and_period_chassis_dimensions` |
+| BUS-050 | Magirus-Deutz 210 EV 120 | chasis de ómnibus, producción 1973–1975 | P3 | `research` | `ADEFA_1976_and_1985_model_tables` |
 
 ## Carpeta individual
 
