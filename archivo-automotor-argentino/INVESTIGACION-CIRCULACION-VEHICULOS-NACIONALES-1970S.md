@@ -817,3 +817,74 @@ La documentación de IME 1978–1979 permite contextualizar el Rastrojero frente
 6. No añadir ni modificar IDs en esta etapa. Los IDs UTL-005, UTL-006, UTL-018, UTL-019, UTL-020 y TRK-019 se conservan intactos. La eventual ficha Conosur/S-73 requiere una propuesta independiente y revisión de catálogo completa.
 7. La investigación industrial de esta sección queda DOCUMENTADA; la presencia local individualizada de las variantes listadas permanece PENDIENTE donde no existe una fuente porteña fechada.
 
+## 2.18 Motocicletas y motonetas de industria nacional — primera matriz de modelos y evidencia
+
+**Objetivo de esta tanda:** abrir la línea de motos nacionales con separación entre historia industrial, modelos identificados y prueba de circulación en CABA/AMBA durante 1970–1979. La fabricación argentina o la existencia de concesionarios no se toma como prueba suficiente de presencia porteña en la década.
+
+### 2.18.1 Zanella — fabricante bonaerense y gama de los años setenta
+
+- La historia institucional de CAFAM sitúa la primera motocicleta de Zanella en 1957. Una investigación histórica sobre la Zanella 125 Turismo y Super Sport precisa que la empresa pasó del armado de Ceccato a la fabricación local, instaló su planta en Caseros en 1960 y desarrolló la 125 sobre la base técnica del motor Ceccato de 100 cc; la publicidad de época identifica versiones Turismo y Super Sport con motor de 123,6 cc. La fuente reproduce datos de *Parabrisas* de 1961 y 1963.
+- Para la década de 1970, un proyecto presentado en la Cámara de Diputados de la Nación menciona la gama Zanella de 125, 175 y 180 cc, y nombra Sapucai, Surumpio y Andina. Es una pista institucional útil para establecer la existencia de esa familia comercial, pero no reemplaza catálogos de fábrica ni fichas técnicas de cada versión.
+- **Clasificación industrial:** fabricación/ensamble local de larga trayectoria; la proporción de componentes argentinos debe asignarse por modelo y año, no generalizarse.
+- **Estado:** DOCUMENTADA la trayectoria industrial y la existencia de la gama mencionada; años exactos, variantes, motores, cambios de diseño y presencia individualizada en CABA/AMBA durante 1970–1979: PENDIENTE de folletos, avisos fechados, registros de patentamiento o fotografías locales.
+- **Candidatos a separar en la investigación:** Zanella 125 Turismo/Super Sport (referencia de década anterior); Sapucai 125; Surumpio; Andina; y las variantes de 175/180 cc que las fuentes primarias permitan identificar. No crear todavía fichas duplicadas ni IDs nuevos.
+- Fuentes:
+  - CAFAM, historia de la industria motovehicular: https://cafam.org.ar/institucional/historia
+  - Archivo de autos, Zanella 125 Turismo y Super Sport (26-08-2022): https://archivodeautos.wordpress.com/2022/08/26/zanella-125-turismo-y-super-sport-del-ano-1961-de-zanella-hnos/
+  - Cámara de Diputados de la Nación, proyecto 3885-D-2019 (antecedente histórico sobre modelos Zanella de los setenta): https://www2.hcdn.gob.ar/proyectos/proyectoTP.jsp?exp=3885-D-2019
+
+### 2.18.2 Gilera Argentina — producción local y familia Giubileo
+
+- La historia institucional de Gilera Argentina indica que la empresa inició producción local en 1954 con la serie 150 (Turismo, Sport y Super Sport), avanzó hacia una producción mayoritariamente local de componentes y presentó en 1962 la familia Giubileo: 150, 175, 200 Extra y 200 Gran Turismo. La misma cronología señala que en 1968 Gilera alcanzaba una participación relevante en el mercado argentino y que en 1970 la empresa pasó a administración estatal bajo un régimen de rehabilitación industrial.
+- Estos datos confirman una base industrial argentina y una familia de modelos que pudo permanecer en el parque durante los setenta. No permiten, por sí solos, afirmar que todas las Giubileo siguieran en servicio ni fijar qué modelos exactos integraron la gama de producción de 1970–1979.
+- **Clasificación industrial:** producción nacional con componentes localizados progresivamente; verificar por modelo/año.
+- **Estado:** DOCUMENTADA la trayectoria industrial y la familia Giubileo anterior a 1970; modelos fabricados o comercializados específicamente en 1970–1979 y presencia porteña por variante: PENDIENTE.
+- **Siguiente comprobación:** catálogos y avisos Gilera 1969–1979, registros de planta de Tristán Suárez, revistas de época y fotografías urbanas fechadas. Mantener separados Turismo/Sport/Super Sport 150 y Giubileo 150/175/200 Extra/200 GT hasta resolver equivalencias y cambios.
+- Fuente institucional: https://gilera.com.ar/conocenos/
+
+### 2.18.3 Moto Puma — continuidad del parque, no producción setentista
+
+- La Universidad Nacional de Córdoba y el Museo de la Industria de Córdoba documentan la motocicleta Puma desarrollada en IAME desde 1952. Se distinguen primera, segunda, cuarta y quinta series; la tercera quedó como prototipo. La cuarta serie tuvo versiones de 98 y 125 cc; la quinta, de 200 cc. La producción terminó en 1966.
+- La cronología institucional de la Municipalidad de Córdoba confirma el cese de producción en 1966 y la existencia de ejemplares conservados. La información industrial no prueba que una Puma concreta circulara en CABA/AMBA entre 1970 y 1979.
+- **Clasificación industrial:** fabricación nacional estatal (IAME/DINFIA, Córdoba).
+- **Estado:** DOCUMENTADA como familia histórica nacional anterior a la ventana; posible supervivencia en los setenta: PLAUSIBLE, pero presencia local y uso activo en CABA/AMBA: PENDIENTE.
+- **Candidatos visuales:** primera y segunda serie 98 cc; cuarta serie 98/125 cc; quinta serie 200 cc. No tratar la tercera serie como modelo producido: conservarla solo como proyecto/prototipo documentado.
+- Fuentes:
+  - Universidad Nacional de Córdoba, colección del Museo Científico Tecnológico: https://fcefyn.unc.edu.ar/facultad/general/museos-fcefyn/colecciones/motores-automotrices/motor-puma/
+  - Municipalidad de Córdoba, historia y cierre de producción (27-05-2024): https://cordoba.gob.ar/un-orgullo-de-los-cordobeses-llamada-moto-puma-a-71-anos-de-su-fabricacion/
+
+### 2.18.4 Siambretta — motonetas nacionales bajo licencia
+
+- CAFAM sitúa la fabricación argentina de Siambretta por SIAM bajo licencia Lambretta entre 1954 y 1967. La documentación especializada sobre la 175 TV describe su producción nacional desde 1963 en la planta de Valentín Alsina y la progresiva sustitución de piezas importadas por componentes fabricados localmente. También diferencia las unidades armadas/importadas de las de producción nacional y advierte que la LI 150 comercializada con insignias Siambretta fue totalmente importada.
+- La familia requiere separar motonetas fabricadas/ensambladas en Argentina de unidades terminadas importadas con emblemas locales. No asignar automáticamente origen nacional a toda Siambretta visible.
+- **Clasificación industrial:** ensamble/licencia y fabricación local progresiva, según versión; LI 150 totalmente importada según la fuente especializada citada.
+- **Estado:** DOCUMENTADA la producción nacional hasta 1967; supervivencia y circulación de ejemplares en Buenos Aires durante 1970–1979: PLAUSIBLE, pero evidencia de unidades en uso durante esa década: PENDIENTE.
+- **Candidatos:** Siambretta 125 (versiones nacionales y fases de ensamblaje por verificar), 150 LD, 175 TV Serie II/AV, FLD motofurgón 125 y ciclomotor Siambretta 48. Cada uno requiere ficha de procedencia propia y no debe confundirse con importaciones Lambretta.
+- Fuentes:
+  - CAFAM: https://cafam.org.ar/institucional/historia
+  - El Siambrettista, historia y producción de la 175 TV: https://www.elsiambrettista.com.ar/nota/historia-de-la-siambretta
+
+### 2.18.5 Tehuelche — diseño nacional, fabricación anterior a 1970
+
+- La Tehuelche fue una motocicleta de diseño argentino presentada en 1957 y fabricada hasta 1964. La prensa de Bahía Blanca reproduce un aviso comercial de junio de 1959 de una casa de motociclismo de esa ciudad; el resumen histórico especializado señala que ya se ofrecía en concesionarios de Buenos Aires desde 1957. Estas referencias documentan comercialización temprana, no circulación porteña durante los setenta.
+- **Clasificación industrial:** diseño y fabricación nacional; no confundir con motos bajo licencia.
+- **Estado:** DOCUMENTADA como modelo nacional de 1957–1964; continuidad de uso y presencia en CABA/AMBA durante 1970–1979: PENDIENTE. La condición de superviviente restaurada o de colección actual no prueba uso en la década investigada.
+- **Variantes identificadas por la fuente periodística:** Sport y Super Sport. Las características técnicas deben cotejarse con documentación de fábrica y no copiarse de fichas secundarias sin contraste.
+- Fuentes:
+  - La Nueva, “Moto Tehuelche” (29-06-2014): https://www.lanueva.com/nota/2014-6-29-0-13-0-moto-tehuelche
+  - Archivo de autos, “Tehuelche y Legnano, dos motocicletas de baja cilindrada” (10-08-2020): https://archivodeautos.wordpress.com/2020/08/10/tehuelche-y-legnano-dos-motocicletas-de-baja-cilindrada/
+  - Resumen histórico Tehuelche, sección sobre venta en concesionarios de Buenos Aires: https://tehuelchelamotocicleta.com.ar/wp-content/uploads/2025/07/Resumen-Libro-Tehuelche-ESP.pdf
+
+### 2.18.6 Resultado y tareas pendientes
+
+| Familia | Vínculo industrial argentino | Cronología comprobada | Presencia CABA/AMBA en 1970–1979 |
+|---|---|---|---|
+| Zanella | Fabricación/ensamble local | Producción desde 1957; gama 125/175/180 mencionada para los setenta | PENDIENTE por modelo |
+| Gilera | Producción nacional | Serie 150 desde 1954; Giubileo desde 1962; empresa estatal desde 1970 | PENDIENTE por modelo |
+| Puma | Fabricación estatal nacional | 1952–1966; series 1, 2, 4 y 5 | PENDIENTE; supervivencia PLAUSIBLE |
+| Siambretta | Licencia y fabricación local progresiva | 1954–1967 | PENDIENTE; supervivencia PLAUSIBLE |
+| Tehuelche | Diseño y fabricación nacional | 1957–1964 | PENDIENTE; supervivencia PLAUSIBLE |
+
+**Orden de continuación:** (1) conseguir folletos y publicidad originales de Zanella 1970–1979; (2) precisar la gama Gilera fabricada en Tristán Suárez en esos años; (3) localizar fotografías de calle o registros de patentamiento CABA/AMBA de motos nacionales; (4) documentar ciclomotores y motonetas nacionales adicionales sin abrir una línea de importados; (5) recién entonces revisar el catálogo maestro y proponer fichas/IDs si hay modelos ausentes.
+
+**Límite de esta entrega:** esta sección amplía la investigación industrial y define una matriz de verificación. No demuestra todavía presencia local en los setenta para cada modelo, no modifica el CSV y no autoriza la creación de IDs nuevos.
