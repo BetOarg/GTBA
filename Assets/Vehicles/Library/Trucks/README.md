@@ -7,7 +7,7 @@ No se exige una prueba individual de circulación en CABA/AMBA para incorporar u
 Distinguir siempre la existencia del modelo, su cronología, origen industrial, variante técnica y carrocería de la presencia documentada de una unidad específica. No inventar detalles de diseño, pero tampoco descartar un modelo por falta de fotografía o patentamiento porteño. Los estados `needs_1978_evidence`, `local_circulation_pending` y similares deben leerse como falta de documentación de una unidad concreta o de una afirmación local, no como prohibición de incluir el modelo de época.
 
 
-**Registros actuales:** 42. Fuente de verdad: [catálogo maestro](../../catalog.csv).
+**Registros actuales:** 44. Fuente de verdad: [catálogo maestro](../../catalog.csv).
 
 | ID | Modelo | Variante/configuración | Prioridad | Estado | Evidencia |
 |---|---|---|---|---|---|
@@ -53,6 +53,9 @@ Distinguir siempre la existencia del modelo, su cronología, origen industrial, 
 | TRK-026 | Mercedes-Benz LA 1114 | camión todo terreno 4x4 1972–1980 | P2 | `research` | `manufacturer_and_period_model_documented` |
 | TRK-027 | Mercedes-Benz L 1518 | camión pesado 1980 | P2 | `research` | `manufacturer_history_1980` |
 | TRK-028 | Dodge DP-500 | Perkins 6-305, 5.000 cm³, 105 HP; cisterna candidata 1978 | P2 | `research` | `1979_factory_brochure_and_1998_Official_Bulletin_Argentine_Navy_vehicle_auction` |
+
+| TRK-043 | Magirus-Deutz 200 D16 FL | camión frontal nacional DECA, 1969–1971 | P3 | `research` | `ADEFA_1976_model_table_and_DECA_history` |
+| TRK-044 | Magirus-Deutz 200 D16 FS | camión frontal nacional DECA, 1970–1971 | P3 | `research` | `ADEFA_1976_model_table_and_DECA_history` |
 
 ## Carpeta individual
 
