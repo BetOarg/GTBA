@@ -1,14 +1,14 @@
 # Biblioteca de vehículos — GTBA / Buenos Aires 1978
 
-Biblioteca central de modelos históricos del proyecto. El catálogo maestro sigue siendo `catalog.csv`; esta carpeta organiza la investigación, producción y entregas. **Total actual: 351 registros**, distribuidos por familia:
+Biblioteca central de modelos históricos del proyecto. El catálogo maestro sigue siendo `catalog.csv`; esta carpeta organiza la investigación, producción y entregas. **Total actual: 356 registros**, distribuidos por familia:
 
 ## Familias
 
 - [Automóviles](Library/Cars/README.md) — 116 registros
 - [Taxis y configuraciones de servicio](Library/Taxis/README.md) — 7 registros
-- [Chasis de colectivos](Library/Buses/Chassis/README.md) — 24 registros
+- [Chasis de colectivos](Library/Buses/Chassis/README.md) — 27 registros
 - [Carrocerías de colectivos](Library/Buses/Bodies/README.md) — 23 registros
-- [Camiones](Library/Trucks/README.md) — 42 registros
+- [Camiones](Library/Trucks/README.md) — 44 registros
 - [Pick-ups](Library/Utility/Pickups/README.md) — 17 registros
 - [Utilitarios especializados](Library/Utility/Specialized/README.md) — 24 registros
 - [Emergencias](Library/Emergency/README.md) — 6 registros
