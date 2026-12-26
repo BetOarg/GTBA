@@ -1252,3 +1252,67 @@ No deben convertirse automáticamente en vehículos de tráfico urbano: su inclu
 - Archivo de autos, Franbretta 1978: https://archivodeautos.wordpress.com/2021/10/29/franbretta-y-sus-triciclos-motocarga-y-motofurgon-del-ano-1978/
 
 **Alcance de la evidencia:** los anuarios ADEFA confirman producción industrial por modelo y año, no todos los detalles de carrocería ni la configuración de cada unidad. Los folletos y fuentes secundarias ayudan a completar variantes, pero deben conservar su nivel de certeza. No se afirma que una fotografía o un dato de otra provincia sea prueba de circulación en Buenos Aires.
+
+## 2.24 Modelos faltantes identificados en la auditoría del catálogo
+
+Esta tanda incorpora denominaciones que estaban mencionadas en la investigación, pero no tenían una fila individual. La asignación de IDs es aditiva: se revisó el catálogo completo, se mantuvieron todas las filas e identificadores anteriores y se reservaron los siguientes números disponibles de cada familia.
+
+### 2.24.1 Camiones
+
+**Mercedes-Benz L 1112 y LA 1112**
+- L 1112: camión rígido de la familia 1112; mantenerlo separado del LO 1112, que es el chasis para colectivo. ADEFA 1971 informa producción de L 1112 y LA 1112 por separado.
+- LA 1112: variante de doble tracción 4x4. La historia de Mercedes-Benz Argentina la identifica como variante fabricada localmente desde 1967.
+- No compartir la geometría completa con L 1114 ni LO 1112 sin verificar cabina, bastidor, ejes y motor.
+
+**Dodge D-500**
+- ADEFA 1978 registra producción del D-500 por separado del DP-500 diésel. La tabla informa 1.395 unidades en 1973, 735 en 1974, 84 en 1975, 76 en 1976 y 105 en 1977.
+- El catálogo ya tenía DP-500, DP-600 y DP-800, pero no una fila específica para D-500. Se crea TRK-032 sin tocar TRK-028.
+- La gama de 1979 debe cotejarse por folleto; no trasladar al D-500 el motor, parrilla o capacidad del DP-500.
+
+**Fiat 673 N y 673 T**
+- Fiat Concord fabricó el 673 en Sauce Viejo. La versión N era rígida/normal y la T era tractora para semirremolque.
+- ADEFA 1978 registra 673 N en 1974–1977 y 673 T en 1975–1977. El anuario es fuente primaria para la producción anual; la documentación secundaria de Camión Argentino y Archivo de autos aporta las denominaciones y diferencias de aplicación.
+- Se asignan TRK-033 y TRK-034 para evitar mezclar rígido y tractor.
+
+**Chevrolet 610, 614, 714 y 814**
+- La gama Chevrolet 1975 reemplazó los C-50, C-60 y C-70 por 610, 714 y 814. El 614 fue una combinación comercial específica: características de chasis del C-50 con motor Bedford 350H.
+- El 610 usaba motor Bedford 300 Diesel de 4.928 cm³ y 97 HP; 614/714/814 aparecen asociados al Bedford 350H de 5.755 cm³ y 140 HP en la documentación secundaria que reproduce el folleto de época.
+- Se crean TRK-035 a TRK-038 como modelos separados. No modificar TRK-007 (C-60/C-70), que conserva la generación anterior.
+
+### 2.24.2 Chasis de colectivos y ómnibus
+
+**Chevrolet C-50**
+- La bibliografía técnica del transporte argentino distingue el chasis C-50 y ubica el C-60 desde 1973. Ambos fueron chasis convencionales para colectivos; no confundir el C-50 con el camión de carga ni con el Chevrolet 610 posterior.
+- Se crea BUS-039 como chasis de colectivo. BUS-011 mantiene el registro previo de Chevrolet C-60/Bedford.
+
+**Fiat Concord: 341 A, 319 NA, 319 NB y 391**
+- Los anuarios ADEFA 1973 y 1978 registran por separado estos chasis para ómnibus.
+- 341 A: 116 unidades acumuladas en 1970–1971.
+- 319 NA: producción registrada entre 1972 y 1976.
+- 319 NB: 18 unidades registradas en 1973.
+- 391: 18 unidades registradas en 1975–1976.
+- Se crean BUS-040 a BUS-043 para conservar las denominaciones y no agrupar variantes con cronologías diferentes. La aplicación concreta, las carrocerías compatibles y las especificaciones de motor requieren folletería adicional.
+
+**Mercedes-Benz O-6600 T**
+- O-6600 T es la variante trolebús del O-6600, no un ómnibus diésel O-6600 H.
+- La documentación histórica consultada informa el envío de 350 unidades a Buenos Aires entre 1952 y 1953 y la continuidad del servicio porteño hasta 1966. Un grupo de 15 unidades fue trasladado a Rosario en 1970.
+- Se crea BUS-044 para mantener separada la variante eléctrica. Se clasifica como vehículo histórico discontinuado antes de 1978; no debe representarse como transporte activo porteño en el año del juego.
+- El registro genérico BUS-020 se conserva sin renumerar ni eliminar; la relación O-6600 / O-6600 T debe mantenerse explícita.
+
+### 2.24.3 Fuentes de la ampliación
+
+- ADEFA, Anuario 1971, producción de Mercedes-Benz L 1112/LA 1112 y Ford comerciales: https://adefa.org.ar/upload/anuarios/anuarios_old/1971.pdf
+- ADEFA, Anuario 1973, Fiat Concord camiones y chasis de ómnibus: https://adefa.org.ar/upload/anuarios/anuarios_old/1973.pdf
+- ADEFA, Anuario 1978, Chrysler-Fevre y Fiat Concord: https://adefa.org.ar/upload/anuarios/anuarios_old/1978.pdf
+- Mercedes-Benz Argentina, cronología industrial: https://www.daimlerchrysler.com.ar/argentina.html
+- Archivo de autos, Chevrolet 610/614/714/814: https://archivodeautos.blogspot.com/2025/03/nueva-linea-de-camiones-chevrolet-para.html
+- Camión Argentino, Chevrolet 614 y gama 1975: https://camionargentino.blogspot.com/2012/06/chevrolet-614.html
+- Archivo de autos, Fiat 673 N/T: https://archivodeautos.wordpress.com/2023/12/01/fiat-673-n-un-camion-semi-pesado-fabricado-por-fiat-concord/
+- Camión Argentino, Fiat 673: https://camionargentino.blogspot.com/2014/02/
+- IVECO Argentina, historia de Fiat Concord: https://www.iveco.com/argentina/sala-de-prensa/Documents/Magazines/El_Camion/2020/el%20Camion5.pdf
+- Fisonomía del transporte urbano argentino, Roberto Tomassiello (chasis Ford B-600/B-700/B-7000 y Chevrolet C-50/C-60): https://studylib.es/doc/2794602/fisonomia-del-transporte-urbano-argentino-roberto-tomassi...
+- Buses Rosarinos, evolución del colectivo Chevrolet C-60: https://www.busesrosarinos.com.ar/historia/Chevrolet/Chevrolet.htm
+- Revista Colectibondi, Mercedes-Benz O-6600 T para Buenos Aires: https://revistacolectibondi.com.ar/2020/11/14/los-trolebuses-mercedes-benz-que-partieron-en-la-decada-del-50-desde-alemania-a-argentina-con-los-carteles-peron-cumple/
+- Mercedes-Benz O 6600 T, datos del archivo histórico de Daimler citados por MB Passion: https://mbpassion.de/2020/12/die-mercedes-benz-o-6600-omnibusse-von-1951/
+
+**Control:** esta ampliación incorpora 15 filas nuevas al catálogo, sin modificar los 312 registros anteriores ni sus IDs. Las variantes de carrocería y detalles de diseño no respaldados permanecen pendientes.
