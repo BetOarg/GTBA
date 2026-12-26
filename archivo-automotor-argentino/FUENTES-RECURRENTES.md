@@ -15,6 +15,12 @@ Este índice identifica puntos de partida útiles. No implica que todo el conten
 | Boletín Oficial GCBA — https://boletinoficialpdf.buenosaires.gob.ar/ | Disposiciones, compras y datos oficiales | Leer el documento completo y no inferir datos que no identifica |
 | Archivo General de la Nación — https://www.argentina.gob.ar/interior/archivo-general-de-la-nacion | Fotografías y documentos históricos | La consulta pública no equivale a permiso de reproducción |
 
+| Camión Argentino — https://camionargentino.blogspot.com/ | Folletos, fichas y cronologías de camiones argentinos | Fuente especializada secundaria; cotejar especificaciones con ADEFA y documentos de fábrica. |
+| Colección Educativa Eduardo Raffo — https://coleccioneducativaeduardoraffo.blogspot.com/ | Historia industrial IME, Rastrojero y camiones frontales | Material documental y reconstrucciones; distinguir memoria institucional de documentos originales. |
+| IVECO Argentina — https://www.iveco.com/argentina/ | Historia de Fiat Concord y camiones pesados | Fuente institucional retrospectiva; contrastar nomenclaturas con anuarios ADEFA. |
+| CAFAM — https://cafam.org.ar/institucional/historia | Historia de fabricantes y producción de motocicletas | Fuente sectorial; verificar variantes técnicas en folletos/manuales. |
+| Universidad Nacional de Córdoba — https://fcefyn.unc.edu.ar/ | Colecciones y documentación técnica de motores/motocicletas Puma | Fuente universitaria/museística; identificar qué series y ejemplares cubre cada ficha. |
+
 ## Registro mínimo por referencia
 
 - ID de fuente estable.
