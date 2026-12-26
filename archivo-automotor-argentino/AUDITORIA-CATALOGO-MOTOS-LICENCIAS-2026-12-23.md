@@ -1,5 +1,8 @@
 # Auditoría de catálogo, motos y licencias — 23-12-2026 (segunda)
 
+> **Actualización de criterio (25-12-2026):** este documento conserva el estado y las conclusiones de su fecha de corte. La prueba individual de circulación en CABA/AMBA dejó de ser requisito para incluir un modelo de época. Las menciones a “presencia pendiente”, “sin evidencia local” o “no probado en CABA” se conservan como límites de afirmaciones sobre unidades concretas, no como bloqueos del inventario. Aplicar el criterio vigente del README y de AGENTS.md.
+
+
 **HEAD auditado:** `ca0bc45`, con 22 commits posteriores a la [primera auditoría](AUDITORIA-2026-12-23.md). **Autor:** Claude. **Revisión cruzada:** pendiente.
 
 ## 1. Catálogo
