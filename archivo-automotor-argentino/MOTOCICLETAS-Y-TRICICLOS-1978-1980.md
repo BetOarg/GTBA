@@ -21,6 +21,31 @@ Las fotografías y folletos se registran como referencias históricas. No se reu
 
 Fuente: https://archivodeautos.blogspot.com/2020/10/zanella-andina-15-5-del-ano-1978.html
 
+### Gilera 200 (1978)
+
+- Modelo presentado por Gilera Argentina bajo la gestión de Libertador Motors en 1978.
+- Motor monocilíndrico 4T de 200 cm³, 14 HP SAE a 7.000 rpm; diámetro/carrera 65 × 61 mm y compresión 7:1.
+- Caja de cuatro marchas, embrague multidisco en baño de aceite, encendido transistorizado electrónico y arranque Kickstarter.
+- Chasis tubular abierto de doble cuña; tanque de fibra/plástico; frenos de tambor y llantas de rayos.
+- Medidas de neumáticos publicadas: 3.00 × 18 delante y 3.25 × 18 detrás. Velocidad máxima indicada como superior a 100 km/h.
+- La ficha secundaria se basa en un artículo técnico de *La Prensa* del 13-11-1978.
+
+**Decisión GTBA:** nuevo registro MOT-092. Es un modelo nacional del período con documentación técnica útil para futura reconstrucción; falta corroborar supervivencia y frecuencia en CABA/AMBA.
+
+Fuente: https://archivodeautos.wordpress.com/2021/02/08/gilera-200-del-ano-1978/
+
+### Gilera 200 S (1979)
+
+- Evolución mejorada de la Gilera 200 de 1978, lanzada en Argentina en 1979.
+- Motor monocilíndrico 4T de 200 cm³, 16 HP; velocidad máxima publicada 110 km/h y consumo 2,7 l/100 km.
+- Carburador Dell'Orto PHBL; aumento de la superficie de disipación de las aletas del cilindro.
+- Tanque de 14 litros, laterales y asiento rediseñados, manubrio 7 cm más ancho y mayor recorrido de horquilla delantera.
+- Llantas de aleación liviana disponibles como opción; se publicaron seis colores metalizados.
+
+**Decisión GTBA:** nuevo registro MOT-093, separado de la 200 base y de la 215 GT. Falta folleto de fábrica para cotejar diferencias de serie y fotografías porteñas fechadas.
+
+Fuente: https://archivodeautos.wordpress.com/2021/03/29/gilera-200-s-del-ano-1979/
+
 ### Gilera 215 GT (1980)
 
 - La fabricación comenzó en 1980.
@@ -90,6 +115,8 @@ Fuente: https://archivodeautos.blogspot.com/2019/07/piaggio-apecar-p2-del-ano-19
 | MOT-089 | Gilera 215 GT | Modelo nacional anunciado en 1980; Standard y Lujo. |
 | MOT-090 | Gilera GT/80 | Modelo nacional anunciado en 1980; especificaciones pendientes. |
 | MOT-091 | Fantic Motor | Importado; tres versiones anunciadas, detalles pendientes. |
+| MOT-092 | Gilera 200 | Modelo nacional de 1978 con ficha técnica basada en artículo de época. |
+| MOT-093 | Gilera 200 S | Evolución de 1979 con diferencias técnicas y de carrocería documentadas. |
 | UTL-038 | Franbretta Motocarga | Triciclo nacional, furgón y pick-up, publicidad 1978–1979 y concesionario CABA. |
 | UTL-039 | Piaggio Apecar P.2 | Triciclo importado, anuncio y puntos de venta CABA en 1980. |
 
