@@ -1,6 +1,6 @@
 # Utilitarios — Biblioteca GTBA
 
-**Registros actuales:** 22. Fuente de verdad: [catálogo maestro](../../../catalog.csv).
+**Registros actuales:** 23. Fuente de verdad: [catálogo maestro](../../../catalog.csv).
 
 | ID | Modelo | Variante/configuración | Prioridad | Estado | Evidencia |
 |---|---|---|---|---|---|
@@ -29,6 +29,7 @@
 | UTL-034 | DKW Moto-Furgón | 125cc_cargo_three_wheeler_or_motofurgon | P2 | `research` | `argentina_license_product_line_documented_body_variants_pending` |
 | UTL-035 | DKW Moto-Furgón | 150cc_cargo_motofurgon_1962 | P2 | `research` | `1962_period_advertisement_350kg_payload_documented` |
 | UTL-036 | Zanella Z-Carga | 175cc_motocarga_early_1970s | P2 | `research` | `1971_zero_km_price_listing_documented_exact_body_pending` |
+| UTL-037 | Franbretta Motocarga | triciclo nacional 175 cc / 500 kg; pick-up, furgón y carrocerías especiales | P2 | `research` | `period_model_family_documented` |
 
 ## Carpeta individual
 
