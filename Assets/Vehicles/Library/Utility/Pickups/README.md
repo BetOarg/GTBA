@@ -25,7 +25,7 @@ No se exige prueba individual de circulación en CABA/AMBA para incluir un model
 | UTL-032 | Peugeot T4B | pick-up derivada del 403, 1967–1973 | P3 | `research` | `production_15878_units_1967_1973_documented_CABA_presence_pending` |
 | UTL-038 | Ford Falcon Ranchero | pick-up 1973–1979, Standard/Deluxe, liviana/pesada; restyling 1978 | P2 | `research` | `1973_launch_and_1978_restyle_documented` |
 
-## Ford Falcon Ranchero — ópticas y carrocería\n\nLa Ranchero comparte el frente de Taxi/Standard del Falcon en 1973–1977. En 1978–1979 ambas terminaciones Standard y Deluxe mantienen las ópticas redondas tradicionales bajo cubreópticas cuadrados de plástico; no llevan el frente rectangular del sedán Deluxe/Futura. La caja y el panel trasero son específicos de Ranchero. Véase [dossier Ford Falcon 1962–1979](../../../../archivo-automotor-argentino/FORD-FALCON-ARGENTINA-1962-1979.md).\n\n## Carpeta individual
+## Ford Falcon Ranchero — ópticas y carrocería\n\nLa Ranchero comparte el frente de Taxi/Standard del Falcon en 1973–1977. En 1978–1979 ambas terminaciones Standard y Deluxe mantienen las ópticas redondas tradicionales bajo cubreópticas cuadrados de plástico; no llevan el frente rectangular del sedán Deluxe/Futura. La caja y el panel trasero son específicos de Ranchero. Véase [dossier Ford Falcon 1962–1979](../../../../../archivo-automotor-argentino/FORD-FALCON-ARGENTINA-1962-1979.md).\n\n## Carpeta individual
 
 Al iniciar el modelado, crear `<ID>_<modelo>_<año>/` y su ficha `README.md`. Mantener dentro `Source/`, `Exports/GLB/`, `Exports/Unreal/` y `References/` cuando existan archivos reales.
 

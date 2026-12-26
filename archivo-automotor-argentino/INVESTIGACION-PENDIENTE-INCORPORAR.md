@@ -351,3 +351,12 @@ Fuentes y razonamiento ampliados en la sección 2.33 del dossier nacional. Esta 
 - **Siambretta:** MOT-002 y MOT-009 son dos registros paraguas redundantes de la misma familia; MOT-032 Siambretta 48 es ciclomotor distinto. LI 150 fue importada terminada; 175 AV fue diseño argentino; Motofurgón tuvo varias carrocerías y nacionalización progresiva. Mantener ambos paraguas sin duplicar mallas ni fusionar.
 - **Zanella-Ceccato:** MOT-004 conserva la familia Ceccato; MOT-055/056/057 describen variantes específicas 100/125 Turismo y Super Sport. La relación histórica está documentada, pero la equivalencia geométrica y las piezas compartidas requieren cotejo visual. Mantener todos los IDs.
 - Véase sección 2.35 del dossier nacional y fuentes citadas allí. No se modificó el catálogo.
+
+
+## Ford Falcon argentino 1962–1979 — cotejo incorporado (26-12-2026)
+
+La cronología de versiones y ópticas ya está documentada en [FORD-FALCON-ARGENTINA-1962-1979.md](FORD-FALCON-ARGENTINA-1962-1979.md) y en la sección 2.36 del dossier nacional. No quedan pendientes de identificación básica de la gama Standard, Deluxe, Futura, Taxi, Sprint, Rural y Ranchero dentro de 1962–1979.
+
+Pendiente para etapas posteriores: cotejar vistas ortogonales y dimensiones por serie, interiores/tableros, combinaciones mecánicas por año y derechos de uso de referencias visuales. El patrullero PFA de 1970 sigue sin variante exacta confirmada para 1978. La geometría 3D histórica no está terminada; el proxy existente CAR-001 continúa siendo aproximado.
+
+Se ampliaron las notas de CAR-001, CAR-002, CAR-003, TAX-003, EMG-001 y UTL-038 sin crear ni eliminar filas y sin cambiar identificadores.
