@@ -3,6 +3,20 @@
 ## Objetivo
 Registrar los vehículos terrestres motorizados que circularon en la Ciudad de Buenos Aires y el área metropolitana entre los primeros años documentables y el 31 de diciembre de 1980. El catálogo sirve para la biblioteca histórica y para seleccionar el parque móvil del escenario de GTBA.
 
+## Prioridad y criterio de procedencia industrial
+
+**Prioridad de trabajo: industria nacional argentina.** El inventario debe dedicar primero el esfuerzo de investigación a vehículos fabricados, ensamblados bajo licencia, carrozados o transformados en Argentina. Esto incluye automóviles, motos, utilitarios, pick-ups, camiones, chasis y carrocerías de colectivos, vehículos especiales y maquinaria de fabricantes locales.
+
+Los vehículos terminados importados no son el foco de ampliación. Se conservan como referencias secundarias únicamente cuando exista evidencia de circulación en CABA/AMBA antes del corte temporal. No deben competir con modelos nacionales por prioridad de investigación o producción 3D.
+
+Clasificar el origen industrial de cada registro como:
+1. Fabricación nacional.
+2. Ensamble o producción bajo licencia en Argentina.
+3. Carrocería, adaptación o transformación realizada por fabricante/taller argentino.
+4. Importado terminado (secundario; requiere evidencia porteña independiente).
+
+No considerar “nacional” un vehículo solo porque fue vendido por un representante local, ni atribuir fabricación argentina a una marca extranjera sin documentación de planta, licencia, ensamble o carrozado.
+
 ## Categorías obligatorias
 - Automóviles, rurales, cupés y deportivos.
 - Taxis, remises históricos si se documentan, coches oficiales y de alquiler.
