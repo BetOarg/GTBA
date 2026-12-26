@@ -2,6 +2,10 @@
 
 **Registros actuales:** 23. Fuente de verdad: [catálogo maestro](../../../catalog.csv).
 
+## Criterio vigente de inclusión
+
+No se exige prueba individual de circulación en CABA/AMBA para incluir un modelo de época correspondiente al mercado argentino. La prioridad es la industria nacional; los importados se conservan como referencias secundarias. Las notas de presencia local pendiente no bloquean la inclusión del modelo, pero tampoco autorizan a afirmar que una unidad, variante, operador o decoración concreta está documentada. Para el modelado, seguir exigiendo referencias suficientes de identidad y geometría.
+
 | ID | Modelo | Variante/configuración | Prioridad | Estado | Evidencia |
 |---|---|---|---|---|---|
 | UTL-005 | IME Rastrojero Diesel | pickup | P2 | `backlog` | `needs_variant_validation` |
@@ -29,7 +33,7 @@
 | UTL-034 | DKW Moto-Furgón | 125cc_cargo_three_wheeler_or_motofurgon | P2 | `research` | `argentina_license_product_line_documented_body_variants_pending` |
 | UTL-035 | DKW Moto-Furgón | 150cc_cargo_motofurgon_1962 | P2 | `research` | `1962_period_advertisement_350kg_payload_documented` |
 | UTL-036 | Zanella Z-Carga | 175cc_motocarga_early_1970s | P2 | `research` | `1971_zero_km_price_listing_documented_exact_body_pending` |
-| UTL-037 | Franbretta Motocarga | triciclo nacional 175 cc / 500 kg; pick-up, furgón y carrocerías especiales | P2 | `research` | `period_model_family_documented` |
+| UTL-037 | Franbretta Motocarga | triciclo nacional con capacidad declarada de 500 kg; pick-up, furgón y carrocerías especiales | P2 | `research` | `period_model_family_documented` |
 
 ## Carpeta individual
 
