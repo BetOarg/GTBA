@@ -7,7 +7,7 @@ No se exige una prueba individual de circulación en CABA/AMBA para incorporar u
 Distinguir siempre la existencia del modelo, su cronología, origen industrial, variante técnica y carrocería de la presencia documentada de una unidad específica. No inventar detalles de diseño, pero tampoco descartar un modelo por falta de fotografía o patentamiento porteño. Los estados `needs_1978_evidence`, `local_circulation_pending` y similares deben leerse como falta de documentación de una unidad concreta o de una afirmación local, no como prohibición de incluir el modelo de época.
 
 
-**Registros actuales:** 29. Fuente de verdad: [catálogo maestro](../../catalog.csv).
+**Registros actuales:** 38. Fuente de verdad: [catálogo maestro](../../catalog.csv).
 
 | ID | Modelo | Variante/configuración | Prioridad | Estado | Evidencia |
 |---|---|---|---|---|---|
@@ -37,6 +37,15 @@ Distinguir siempre la existencia del modelo, su cronología, origen industrial, 
 | TRK-023 | Chrysler Dodge D-400 / DP-400 | camión 1959–1972 | P2 | `research` | `adefa_historical_model_table` |
 | TRK-024 | Ford F-350 | generaciones 1968–82; cabina y tren motriz por serie | P2 | `research` | `period_local_production_reference` |
 | TRK-029 | Ford F-500 | camión superviviente de producción anterior a 1973 | P3 | `research` | `ADEFA_1959_1972_816_units_no_1973_1977_production` |
+| TRK-030 | Mercedes-Benz L 1112 | camión rígido 1965–1973 | P2 | `research` | `adefa_model_table` |
+| TRK-031 | Mercedes-Benz LA 1112 | camión 4x4 1967–1970 | P3 | `research` | `manufacturer_history_documented` |
+| TRK-032 | Dodge D-500 | camión naftero 1973–1977 | P2 | `research` | `adefa_model_table` |
+| TRK-033 | Fiat 673 N | camión rígido 1974–1977 | P2 | `research` | `adefa_model_table` |
+| TRK-034 | Fiat 673 T | tractor 1975–1977 | P2 | `research` | `adefa_model_table` |
+| TRK-035 | Chevrolet 610 | camión 1975–1978, Bedford 300 Diesel | P2 | `research` | `period_model_family_documented` |
+| TRK-036 | Chevrolet 614 | camión 1975–1978, chasis C-50 y motor Bedford 350H | P3 | `research` | `period_model_family_documented` |
+| TRK-037 | Chevrolet 714 | camión 1975–1978, sucesor del C-60 | P2 | `research` | `period_model_family_documented` |
+| TRK-038 | Chevrolet 814 | camión 1975–1978, sucesor del C-70 | P3 | `research` | `period_model_family_documented` |
 | TRK-025 | Mercedes-Benz L-311 / L-312 | camión 1959–1965 | P3 | `research` | `manufacturer_history_documented` |
 
 | TRK-026 | Mercedes-Benz LA 1114 | camión todo terreno 4x4 1972–1980 | P2 | `research` | `manufacturer_and_period_model_documented` |
