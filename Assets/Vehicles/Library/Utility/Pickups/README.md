@@ -1,6 +1,6 @@
 # Pick-ups — Biblioteca GTBA
 
-**Registros actuales:** 17. Fuente de verdad: [catálogo maestro](../../../catalog.csv).
+**Registros actuales:** 16. Fuente de verdad: [catálogo maestro](../../../catalog.csv).
 
 ## Criterio vigente de inclusión
 
