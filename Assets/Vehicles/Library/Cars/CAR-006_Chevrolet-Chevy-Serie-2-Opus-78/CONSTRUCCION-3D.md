@@ -18,15 +18,48 @@ Construir un activo fiel a la Chevrolet Chevy Coupé Serie 2, gama Opus 78. La p
 
 | Parámetro | Metros | Milímetros | Fuente/estado |
 |---|---:|---:|---|
-| Largo máximo | 4,860 | 4.860 | Test del Ayer |
-| Ancho máximo | 1,843 | 1.843 | Test del Ayer |
-| Alto descargado | 1,398 | 1.398 | Test del Ayer |
-| Batalla | 2,819 | 2.819 | Test del Ayer |
-| Trocha delantera | 1,5116 | 1.511,6 | Test del Ayer |
-| Trocha trasera | 1,509 | 1.509 | Test del Ayer |
-| Despeje | 0,172 | 172 | Test del Ayer |
+| Largo máximo | 4,860 | 4.860 | Test del Ayer, road test Serie 2 1973; referencia de familia, no cota Opus 78 específica |
+| Ancho máximo | 1,843 | 1.843 | Test del Ayer, Serie 2 1973; referencia de familia |
+| Alto descargado | 1,398 | 1.398 | Test del Ayer, Serie 2 1973; referencia de familia |
+| Alto cargado | 1,388 | 1.388 | Test del Ayer, Serie 2 1973; referencia de familia |
+| Batalla | 2,819 | 2.819 | Test del Ayer, Serie 2 1973; referencia de familia |
+| Trocha delantera | 1,5116 | 1.511,6 | Test del Ayer, Serie 2 1973; referencia de familia |
+| Trocha trasera | 1,509 | 1.509 | Test del Ayer, Serie 2 1973; referencia de familia |
+| Despeje | 0,172 | 172 | Test del Ayer, Serie 2 1973; referencia de familia |
+| Peso en seco | — | 1.495 kg | Test del Ayer, Serie 2 1973; no usar como masa en orden de marcha |
+| Capacidad de tanque | — | 68 l | Test del Ayer, Serie 2 1973 |
+| Llantas | — | 10 × 6 pulgadas | Test del Ayer, Serie 2 1973; disco perforado |
+| Neumáticos | — | 7.34 × 14 (designación publicada) | Test del Ayer, Serie 2 1973; no convertir a medida moderna ni inferir diámetro exterior |
 
-Estas dimensiones definen la envolvente general, no la posición de cada panel. No inventar voladizos, centros de ruedas, diámetro de neumáticos ni coordenadas de parabrisas. Obtenerlos de planos o vistas calibradas y registrar incertidumbre.
+**Control de discrepancias:** Test del Ayer publica 1.398 mm de altura descargada y 2.819 mm de batalla. Monkey Motor redondea a 1.400 y 2.820 mm, respectivamente. Para el datum preliminar se conserva la cifra más precisa del road test, sin presentar esa precisión como garantía de que la carrocería Opus 78 tenga exactamente las mismas cotas. Una ficha de Auto Archivo transcribe la altura como 13.980 mm; se considera un error tipográfico evidente y no se utiliza.
+
+**Límite de transferencia:** el road test que contiene estas cifras corresponde a una Coupé Serie 2 1973 (revista *Corsa* n.º 398, diciembre de 1973), no a una Opus 78. Monkey Motor agrupa la Serie 2 entre 1973 y 1978, pero tampoco aporta un plano dimensional específico del último año. Por tanto, estas cifras son una envolvente inicial de familia para orientar la escena de referencia, no una certificación dimensional de la variante 1978.
+
+Estas dimensiones no definen la posición de cada panel. No inventar voladizos, centros de ruedas, diámetro exterior de neumáticos, altura de cubos ni coordenadas de parabrisas. Obtenerlos de planos o vistas calibradas y registrar incertidumbre.
+
+## Identificación de la variante y equipamiento de 1978
+
+La denominación del catálogo debe leerse como **Chevrolet Chevy Coupé Serie 2, gama modelo 1978**. “Opus ’78” identifica la campaña/publicidad con la que GM Argentina presentó la gama 1978; no se ha encontrado evidencia de que fuera una denominación de modelo estampada como emblema independiente. Mantener el nombre histórico de catálogo CAR-006 por continuidad, pero en rótulos y documentación usar “Serie 2 — gama Opus ’78”.
+
+La presentación de la gama fue en octubre de 1977 para el año-modelo 1978. La línea incluía Chevy Super y Malibú (sedanes) y Coupé Serie Dos. La nota contemporánea reproducida de *Corsa* n.º 595, noviembre de 1977, identifica a la Coupé Serie Dos como el tope de gama y permite fijar este equipamiento:
+
+- Faros suplementarios de iodo: equipo estándar en la Coupé Serie Dos y Malibú; el Chevy Super era la excepción.
+- Asientos traseros rediseñados, apoyabrazos laterales redimensionados, nuevo diseño de tablero y consola, preparados para incorporar pasacasete o pasa-magazines.
+- Nuevos tapizados y colores de carrocería.
+- Caja automática con palanca al piso: opcional para la Coupé Serie Dos.
+- Dirección de potencia: opcional para toda la línea.
+- Antena eléctrica: ofrecida como novedad/opción.
+- Aire acondicionado: opcional para Coupé Serie Dos y Malibú.
+
+**Regla de modelado:** no convertir los opcionales en equipamiento obligatorio. La unidad de referencia debe definir si lleva dirección hidráulica, aire acondicionado, antena eléctrica y caja automática. Hasta identificar una unidad patrón concreta, estos componentes se documentan como variantes configurables y no se fijan en la malla base.
+
+La misma fuente de época confirma que las características básicas de la gama anterior se conservaron. No utilizar la descripción de una unidad restaurada para asumir que todas las Opus 78 llevaban la misma combinación de accesorios.
+
+Fuentes:
+- *Corsa* n.º 595, noviembre de 1977, transcripción y contexto: https://testdelayer.blogspot.com/2025/04/noticias-de-ayer-presentacion-de-la.html
+- *Clarín*, recorte del 12-10-1977 y presentación en el Club Hípico Argentino: https://archivodeautos.blogspot.com/2025/09/presentacion-de-la-gama-chevy-1978-en.html
+- *Archivo de autos*, publicidad de *Gente* del 27-10-1977: https://archivodeautos.blogspot.com/2014/08/el-opus-78-de-chevrolet.html
+- Historia y variantes de la Chevy argentina: https://especiales.autocosmos.com.ar/autos-clasicos-argentina/noticias/2025/07/17/autos-clasicos-de-argentina-chevrolet-chevy
 
 ## Referencias visuales y calibración
 
@@ -35,6 +68,29 @@ Estas dimensiones definen la envolvente general, no la posición de cada panel. 
 3. Registrar cada captura en References/manifest.csv con autor, URL, fecha de consulta, variante observada, vista, perspectiva/distorsión y estado de derechos.
 4. No usar capturas de video como ortofotos sin corregir perspectiva; son referencias visuales para identificar formas y piezas.
 5. Si las referencias difieren, no promediar: registrar discrepancia y elegir unidad patrón con justificación.
+
+## Auditoría de referencias visuales adicionales
+
+Se incorporan estas referencias al expediente, con alcances distintos:
+
+| Referencia | Qué aporta | Qué no permite afirmar |
+|---|---|---|
+| *Corsa* n.º 595, noviembre de 1977 | Identificación contemporánea de la gama 1978 y equipamiento estándar/opcional | No es un plano ortogonal ni aporta cotas de carrocería |
+| *Clarín*, 12-10-1977 | Presentación contemporánea y material gráfico de la línea | La reproducción digital no está calibrada y sus derechos no habilitan redistribución |
+| Test del Ayer, unidad de Gastón Amato, publicada 23-05-2016 | Fotos de una unidad anunciada como 1978 Opus SS 250 Plus; útil para comparar exterior, llantas, franjas y piezas | Está radicada en Mar del Plata; el texto del aviso es del vendedor, no una certificación independiente. El interior no estaba montado en esa publicación. No elegirla todavía como patrón definitivo |
+| Oldtimer Car Garage, informe de una Opus 78 turquesa boreal/negra | Recorrido visual de frente y lateral, trasera/baúl, vano motor, ruedas, suspensión e interior | Unidad restaurada y filmada en perspectiva; no proporciona ortofotos ni prueba que todos los opcionales sean universales |
+| AutoCosmos, historia de la Chevy argentina (17-07-2025) | Secuencia histórica y fotografías complementarias para contraste | No sustituye documentación GM ni distingue todas las piezas exclusivas de 1978 |
+
+La referencia de Test del Ayer describe la unidad de Gastón Amato como “Modelo 1978 Opus SS 250 PLUS” y menciona manual original y calcomanías para colocar; también declara que el instrumental Orlan Rover estaba nuevo para colocar y que el interior no estaba montado. Por esa razón se conserva como **candidato de referencia exterior**, no como unidad patrón certificada.
+
+El video de Oldtimer divide su inspección en segmentos: frente/lateral, trasera/baúl, motor, ruedas/suspensión e interior/asiento trasero. Es útil para identificar conjuntos y proporciones relativas, pero cada fotograma conserva perspectiva y distorsión de lente. No escalar capturas como si fueran planos.
+
+Fuentes:
+- Test del Ayer, unidad Gastón Amato: https://testdelayer.blogspot.com/2016/05/chevy-serie-2-opus-78-de-gaston-amato.html
+- Oldtimer Car Garage, informe completo: https://www.youtube.com/watch?v=8HAZixnIvTI
+- AutoCosmos, historia y galería: https://especiales.autocosmos.com.ar/autos-clasicos-argentina/noticias/2025/07/17/autos-clasicos-de-argentina-chevrolet-chevy
+
+**Resultado de la auditoría:** hay más referencias visuales para cotejo, pero ninguna fuente consultada aporta seis vistas ortogonales calibradas de la misma unidad Opus 78. Sigue faltando una unidad patrón documentada y las cotas de voladizos, centros de ruedas, radio de neumáticos, altura de cubos y geometría de cristales. No iniciar aún superficies de carrocería a escala final.
 
 ## Contraste institucional de la mecánica
 
