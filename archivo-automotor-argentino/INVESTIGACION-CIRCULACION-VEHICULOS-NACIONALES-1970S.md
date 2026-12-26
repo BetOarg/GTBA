@@ -1362,3 +1362,38 @@ Lutteral Automóviles Especiales realizó transformaciones sobre la base del Tor
 - Autocosmos, evolución de la línea Dodge para cotejar diferencias entre Polara Coupé, RT y GTX: https://especiales.autocosmos.com.ar/autos-clasicos-argentina/noticias/2024/11/07/autos-clasicos-de-argentina-linea-dodge
 
 **Control:** se agregan seis registros de variantes especiales; CAR-017 y las fichas Torino existentes permanecen intactas. Los detalles de cada conversión se conservan como configuraciones, no como afirmaciones universales para todos los vehículos modificados por Lutteral o IAVA.
+
+## 2.26 Gilera 200 (1978) y Gilera 200 S (1979): registros específicos
+
+La auditoría detectó que las dos denominaciones estaban documentadas en la investigación, pero faltaban como filas propias en el catálogo. Se agregan MOT-089 y MOT-090, conservando las fichas de Gilera 200 S/L anteriores (MOT-028 y MOT-029), que pertenecen a otra familia comercial y no deben confundirse por compartir la cifra 200.
+
+| ID | Modelo | Año de presentación/lanzamiento | Datos técnicos documentados | Diferencias |
+|---|---|---:|---|---|
+| MOT-089 | Gilera 200 | 1978 | Monocilíndrico 4T de 200 cm³, 14 HP a 7.000 rpm; diseño atribuido al ingeniero Guillermo Yur. | Modelo base presentado por Libertador Motors/Gilera Argentina. |
+| MOT-090 | Gilera 200 S | 1979 | 200 cm³, 16 HP, velocidad máxima publicada de 110 km/h y consumo declarado de 2,7 l/100 km. | Aletas de cilindro con mayor superficie de disipación, laterales y tanque rediseñados, tanque de 14 litros, asiento y manubrio más ancho. |
+
+La nota de Archivo de autos sobre la 200 S remite a un artículo de *La Prensa* de febrero de 1979. La denominación S 200/G 200 de otras tablas secundarias permanece sin equivalencia confirmada; no fusionar esos nombres con MOT-090 hasta cotejar manuales, códigos de motor y cuadros.
+
+**Fuentes:**
+- Archivo de autos, “Gilera 200 del año 1978”: https://archivodeautos.wordpress.com/2021/02/08/gilera-200-del-ano-1978/
+- Archivo de autos, “Gilera 200 S del año 1979”: https://archivodeautos.wordpress.com/2021/03/29/gilera-200-s-del-ano-1979/
+- Archivo de autos, tabla de modelos Gilera y rangos secundarios: https://archivodeautos.wordpress.com/2020/12/28/gilera-215-gt-del-ano-1980/
+
+## 2.27 Franbretta: familia de triciclos motocarga incorporada al catálogo
+
+La familia Franbretta ya estaba documentada en la sección 2.20, pero faltaba una fila en el CSV. Se agrega UTL-037 como familia comercial, sin multiplicar IDs por cada carrocería hasta tener evidencia de diferencias constructivas.
+
+- **Fabricante:** Franco Hermanos S.A.C.I.F., fabricante argentino que adquirió activos y herramental de Siambretta.
+- **Producción:** desde 1971.
+- **Configuraciones:** motocarga con caja abierta/pick-up, motofurgón cerrado y versiones especializadas garrafero y volquete.
+- **Capacidad:** 500 kg declarados en la presentación de la versión con cabina publicada en 1977. La caja anunciada medía 1,60 m × 1,30 m y la cabina de PRFV alojaba conductor y dos acompañantes.
+- **Motor y transmisión:** existen referencias a una versión 175 F.I. de 1975 con caja de cuatro marchas hacia adelante y reversa; no generalizar esos datos a todas las versiones sin folleto específico.
+- **Diseño 3D:** separar caja abierta, furgón, garrafero y volquete si las referencias confirman las diferencias. Conservar cabina/chasis común solo si la documentación visual lo demuestra.
+
+**Fuentes:**
+- Test del Ayer, presentación Franbretta Motocarga en *Corsa* n.º 600, noviembre de 1977: https://testdelayer.blogspot.com/2025/09/presentacion-del-franbretta-motocarga.html
+- Archivo de autos, Franbretta y triciclos de 1978: https://archivodeautos.blogspot.com/2021/10/blog-post_29.html
+- Archivo de autos, Franbretta Motocarga Furgón 1979: https://archivodeautos.blogspot.com/2024/06/franbretta-motocarga-furgon-publicitado.html
+- Archivo de autos, Franbretta 175 F.I. de 1975: https://archivodeautos.blogspot.com/2023/11/franbretta-175-fi-motocarga-de-1975-del.html
+
+**Control:** se agregan MOT-089, MOT-090 y UTL-037. Los IDs de Siambretta, Zanella Z-Carga, DKW Moto-Furgón y demás utilitarios permanecen intactos.
