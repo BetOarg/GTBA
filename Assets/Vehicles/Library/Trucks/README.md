@@ -7,7 +7,7 @@ No se exige una prueba individual de circulación en CABA/AMBA para incorporar u
 Distinguir siempre la existencia del modelo, su cronología, origen industrial, variante técnica y carrocería de la presencia documentada de una unidad específica. No inventar detalles de diseño, pero tampoco descartar un modelo por falta de fotografía o patentamiento porteño. Los estados `needs_1978_evidence`, `local_circulation_pending` y similares deben leerse como falta de documentación de una unidad concreta o de una afirmación local, no como prohibición de incluir el modelo de época.
 
 
-**Registros actuales:** 38. Fuente de verdad: [catálogo maestro](../../catalog.csv).
+**Registros actuales:** 40. Fuente de verdad: [catálogo maestro](../../catalog.csv).
 
 | ID | Modelo | Variante/configuración | Prioridad | Estado | Evidencia |
 |---|---|---|---|---|---|
@@ -46,6 +46,8 @@ Distinguir siempre la existencia del modelo, su cronología, origen industrial, 
 | TRK-036 | Chevrolet 614 | camión 1975–1978, chasis C-50 y motor Bedford 350H | P3 | `research` | `period_model_family_documented` |
 | TRK-037 | Chevrolet 714 | camión 1975–1978, sucesor del C-60 | P2 | `research` | `period_model_family_documented` |
 | TRK-038 | Chevrolet 814 | camión 1975–1978, sucesor del C-70 | P3 | `research` | `period_model_family_documented` |
+| TRK-039 | Scania L 111 | camión 4x2 nacional, 1976–1982 | P2 | `research` | `manufacturer_first_local_truck_documented` |
+| TRK-040 | Scania LT 111 | tractor 6x2/6x4, desde 1976 | P2 | `research` | `manufacturer_model_family_documented` |
 | TRK-025 | Mercedes-Benz L-311 / L-312 | camión 1959–1965 | P3 | `research` | `manufacturer_history_documented` |
 
 | TRK-026 | Mercedes-Benz LA 1114 | camión todo terreno 4x4 1972–1980 | P2 | `research` | `manufacturer_and_period_model_documented` |
