@@ -117,6 +117,15 @@ No se exige prueba individual de circulación en CABA/AMBA para incluir un model
 
 | CAR-106 | Heinkel Kabine 154 | Los_Cedros_Argentina_1958_1962 | P3 | `research` | `local_assembly_2962_units_50_percent_integration_secondary` |
 
+| CAR-107 | Fiat 128 IAVA TV 1100 | conversión deportiva 1.1, 1971–1973 | P2 | `research` | `period_model_family_documented` |
+| CAR-108 | Fiat 128 IAVA TV 1300 | franja ancha / doble línea / triple línea | P2 | `research` | `period_model_family_documented` |
+| CAR-109 | Fiat 128 IAVA Europa | TV 1300 Europa, 1978–1982 | P1 | `research` | `period_model_family_documented` |
+| CAR-110 | Torino Lutteral Comahue | 175 KB / 175 TT / GTA 175 KB | P2 | `research` | `period_model_family_documented` |
+| CAR-111 | Torino Lutteral Comahue SST | 1977–1979 | P2 | `research` | `period_model_family_documented` |
+| CAR-112 | Torino Lutteral Safari | conversión rural | P3 | `research` | `period_model_family_documented` |
+| CAR-113 | IME Conosur / Rastrojero S-73 | sedán cuatro puertas, taxi y particular 1975–1977 | P2 | `research` | `production_716_units_1975_1977_documented` |
+| CAR-114 | Fiat 125 Familiar | rural/familiar 1973–1982 | P2 | `research` | `manufacturer_model_family_documented` |
+
 ## Inventario histórico nacional
 
 Ver [inventario histórico de vehículos fabricados o ensamblados en Argentina hasta 1979](../../../../docs/inventario-historico-vehiculos-argentinos-hasta-1979.md). Se agregaron CAR-061 a CAR-094 para fabricantes y modelos históricos de baja escala y terminales locales; los casos dudosos permanecen en `research`.
