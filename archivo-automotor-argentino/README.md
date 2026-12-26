@@ -11,15 +11,18 @@ GTBA es el primer consumidor de esta investigación, no su límite. El archivo d
 - Cobertura de vehículos fabricados o carrozados en Argentina.
 - También incluye vehículos importados que efectivamente circularon en Buenos Aires; el origen nacional no es requisito para pertenecer al inventario.
 - Automóviles, coupés, rurales, taxis, camionetas, utilitarios, furgones, camiones, colectivos, minibuses, motocicletas, motonetas, ciclomotores, vehículos de emergencia, servicio público, transporte y maquinaria.
-- Ventana histórica ampliada: vehículos que circularon en Buenos Aires hasta 1980, incluyendo modelos fabricados antes de ese período que todavía podían encontrarse en la calle.
-- Foco inicial de GTBA: Buenos Aires de 1978, día y noche.
+- **Ventana histórica principal: década de 1970 (1-1-1970 a 31-12-1979).** El criterio es la circulación efectiva en Buenos Aires durante esos años, no la fecha de fabricación del vehículo.
+- **Incluye vehículos de décadas anteriores** —por ejemplo, modelos de los años veinte, treinta, cuarenta, cincuenta o sesenta— siempre que exista evidencia de que seguían circulando en CABA/AMBA durante los años setenta. Deben clasificarse como supervivientes de parque, unidades de servicio, transporte público, trabajo, colección u otra condición documentada; no se presume su frecuencia.
+- Los vehículos presentados o fabricados en 1970–1979 también requieren evidencia de presencia local cuando se los quiera incorporar al parque porteño.
+- Los modelos posteriores a 1979 quedan fuera de la ventana principal; pueden anotarse en un apéndice de continuidad si resultan relevantes, sin mezclarlos con el inventario de la década.
+- GTBA es uno de los proyectos consumidores y conserva su escenario jugable particular en Buenos Aires de 1978. Ese año no limita el alcance temporal del Archivo Automotor Argentino.
 - La presencia local, la frecuencia y la configuración de cada unidad se investigan por separado.
 
 ## Prioridad de investigación
 
 La prioridad principal es la industria nacional argentina. Se investigan primero los vehículos fabricados, ensamblados bajo licencia, carrozados o transformados en el país, incluyendo terminales grandes, fabricantes de menor escala, carroceros, talleres y productores de motocicletas.
 
-Los importados que efectivamente circularon en Buenos Aires hasta 1980 pueden conservarse en el archivo como una categoría secundaria de contexto histórico. No se debe ampliar esa línea de investigación mientras queden familias, modelos o variantes nacionales relevantes sin documentar. La mera importación, publicidad, representación comercial o venta no demuestra circulación local ni justifica incluir un vehículo en el tráfico de GTBA.
+Los importados que efectivamente circularon en Buenos Aires durante 1970–1979 pueden conservarse como categoría secundaria de contexto histórico. También se pueden documentar importados de décadas anteriores si hay evidencia de que seguían circulando localmente en los años setenta. No se debe ampliar esa línea de investigación mientras queden familias, modelos o variantes nacionales relevantes sin documentar. La mera importación, publicidad, representación comercial o venta no demuestra circulación local ni justifica incluir un vehículo en el tráfico de GTBA.
 
 Cada ficha debe indicar explícitamente su vínculo industrial con Argentina:
 - **Fabricación nacional:** producción local del vehículo o modelo.
