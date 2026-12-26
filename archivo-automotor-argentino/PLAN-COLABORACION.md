@@ -6,6 +6,10 @@ Permitir que Bet0, Claude y ChatGPT trabajen sobre la misma base documental sin 
 
 ## Flujo de trabajo
 
+## Conservación de registros e identificadores
+
+La política obligatoria está documentada en [POLITICA-CONSERVACION-REGISTROS.md](POLITICA-CONSERVACION-REGISTROS.md). No eliminar registros ni modificar, reciclar, reasignar o renumerar IDs existentes. No fusionar posibles duplicados: conservar todos los registros y sus IDs, documentar sus relaciones y dejar la resolución pendiente. Las correcciones se realizan de forma aditiva y trazable. Antes y después de cada cambio del catálogo, verificar cantidad de filas y conjunto completo de IDs. Los registros sin evidencia suficiente permanecen con su estado de incertidumbre; no se descartan.
+
 ### 1. Inicio de sesión
 - Consultar la rama activa, HEAD, PR y estado de CI.
 - Leer AGENTS.md y este directorio.
