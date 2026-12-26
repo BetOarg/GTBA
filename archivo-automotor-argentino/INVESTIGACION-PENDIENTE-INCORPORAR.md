@@ -441,3 +441,16 @@ Hallazgos pendientes prioritarios: Mercedes-Benz LO 914, Graciela W, Peugeot 404
 - Fotografías ortogonales autorizadas, derechos de uso y dimensiones verificables para cualquier futura selección 3D.
 
 No se abre todavía una tanda de modelado. La investigación continúa orientada a completar la base histórica.
+
+
+## DECA / Magirus-Deutz — seguimiento técnico
+
+- Completar fichas primarias de 200 D19 FL/FS y 200 D24 FS/FK, con batallas, capacidades, ejes, frenos, cabina y motores por año.
+- Verificar con folleto DECA el motor, capacidad de pasajeros, variantes de largo y estructura autoportante del 150 L 12.
+- Cotejar 200 RS 12 A/AL/SL, motores, relaciones de transmisión, suspensión y cambios por año; no confundir chasis con carrocerías San Antonio, DIC u otras.
+- Resolver la relación de denominaciones 210 EV 120 y 150 L12 usando documentación de fábrica; ADEFA 1985 las agrupa, pero no prueba equivalencia exacta.
+- Investigar 245 RS 12A/13A y 280 RS 13A/14U/14U-2, distinguiendo producción de 1970s y 1980s.
+- El código Fiat 697 B aparece en ADEFA 1973 en la tabla de chasis para camiones; conseguir documentación Fiat para identificar su aplicación sin inferirla.
+- Fiat 130 AU es posterior (presentado en 1986); no incorporarlo al inventario principal 1960–1980.
+
+La tanda actual añadió TRK-043/044 y BUS-048/049/050. Los identificadores previos se conservan sin cambios.
