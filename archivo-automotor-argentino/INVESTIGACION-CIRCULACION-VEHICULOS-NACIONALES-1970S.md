@@ -1622,7 +1622,7 @@ Esta tanda resuelve cuatro pendientes de identificación y variantes. Se reutili
 - Peugeot 404, variantes argentinas: https://especiales.autocosmos.com.ar/autos-clasicos-argentina/noticias/2025/02/20/autos-clasicos-de-argentina-peugeot-404 ; https://www.ellitoral.com.ar/corrientes/2013-7-6-6-52-0-el-peugeot-404-un-verdadero-leon
 - Renault 6 GTL: https://especiales.autocosmos.com.ar/autos-clasicos-argentina/noticias/2025/08/14/autos-clasicos-de-argentina-renault-6
 
-**Control de conservación:** se actualizaron notas de siete IDs existentes sin cambiar sus identificadores ni eliminar filas. No se fusionaron registros.
+**Control de conservación:** en esta tanda se actualizaron notas técnicas de diez IDs existentes sin cambiar sus identificadores ni eliminar filas. No se fusionaron registros.
 
 
 ## 2.33 Revisión de identidad: Scania L111 y familia Fiat 770/800 (26-12-2026)
