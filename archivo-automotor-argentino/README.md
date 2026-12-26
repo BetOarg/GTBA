@@ -99,5 +99,7 @@ Estados de producción 3D se gestionan por separado. Investigación DOCUMENTADA 
 
 ## Auditorías y ampliaciones recientes
 
+- [Investigación de circulación de vehículos nacionales en Buenos Aires durante los setenta](INVESTIGACION-CIRCULACION-VEHICULOS-NACIONALES-1970S.md): evidencia local localizada, familias nacionales anteriores a 1970 y prioridades de verificación; no altera el catálogo maestro.
+
 - [Importados y circulación en Buenos Aires, 1978–1980](IMPORTADOS-CIRCULACION-BUENOS-AIRES-1978-1980.md): apertura legal de 1979, volúmenes y primer cruce entre importaciones por modelo y patentamientos por jurisdicción.
 - [Propuesta de resolución de duplicados y registros mezclados](PROPUESTA-RESOLUCION-DUPLICADOS.md): clasificación sin fusiones ni eliminaciones automáticas.
