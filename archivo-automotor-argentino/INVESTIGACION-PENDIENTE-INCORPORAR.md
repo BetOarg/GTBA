@@ -343,3 +343,11 @@ Fuentes y razonamiento ampliados en la sección 2.33 del dossier nacional. Esta 
 - Se diferencia de la AK anterior de 250 kg y del IES Carga de 1983 (caja más corta, sin bancos laterales, rueda de auxilio/tanque reubicados y chasis reforzado).
 - El catálogo e índice se actualizaron sobre UTL-009; no se creó un ID nuevo. Las cifras 186 (1978) y 974 (1979) proceden de una tabla secundaria de club y requieren cotejo ADEFA.
 - Véase sección 2.34 del dossier nacional.
+
+
+## Solapamientos de familias — cotejo adicional (26-12-2026)
+
+- **IKA Estanciera:** UTL-007 Rural, UTL-015 Furgón y UTL-014 Baqueano son carrocerías/funciones diferentes. UTL-013 es Jeep IKA largo, no Baqueano. Conservar IDs; pendiente cotejar cambios por año y frente 1966.
+- **Siambretta:** MOT-002 y MOT-009 son dos registros paraguas redundantes de la misma familia; MOT-032 Siambretta 48 es ciclomotor distinto. LI 150 fue importada terminada; 175 AV fue diseño argentino; Motofurgón tuvo varias carrocerías y nacionalización progresiva. Mantener ambos paraguas sin duplicar mallas ni fusionar.
+- **Zanella-Ceccato:** MOT-004 conserva la familia Ceccato; MOT-055/056/057 describen variantes específicas 100/125 Turismo y Super Sport. La relación histórica está documentada, pero la equivalencia geométrica y las piezas compartidas requieren cotejo visual. Mantener todos los IDs.
+- Véase sección 2.35 del dossier nacional y fuentes citadas allí. No se modificó el catálogo.
