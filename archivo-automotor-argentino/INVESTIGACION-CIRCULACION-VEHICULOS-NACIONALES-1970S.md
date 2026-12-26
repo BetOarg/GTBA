@@ -650,3 +650,80 @@ Las fuentes no usan siempre el mismo año para el cierre de la primera generaci�
 - No utilizar una fotografía de un Rastrojero restaurado actual como prueba de circulación en Buenos Aires en los setenta.
 - La evidencia local debe incluir fecha, lugar, identificación visible y fuente. Si no se puede identificar generación o variante con seguridad, registrar la imagen como Rastrojero de generación indeterminada y dejar la identificación PENDIENTE.
 - No modificar el catálogo maestro en esta ampliación documental.
+
+### 2.16 Cierre de auditoría del Rastrojero: submodelos, cronología y prueba porteña
+
+Esta sección completa la revisión documental de la familia sin alterar el catálogo. Se separan la evolución del Rastrojero convencional, sus carrocerías derivadas y los camiones frontales. Las cifras industriales sirven para demostrar producción y escala nacional, no circulación en CABA/AMBA.
+
+#### Cronología y generaciones
+
+| Etapa | Identificación | Rasgos y evolución | Tratamiento para el archivo |
+|---|---|---|---|
+| 1952–1963 | Primera serie | Diseño original; primeras unidades nafteras Willys y posterior Borgward diésel. | Solo como superviviente de parque en los setenta, si aparece evidencia local fechada. |
+| 1964–1967 | Primera generación actualizada | Parabrisas enterizo, cambios de cabina y guardabarros, motor Borgward D301 E1 y variantes de cabina doble. | Sigue siendo primera generación; no confundir parabrisas entero con Caburé. |
+| Presentación 1968 / producción desde 1969 | Segunda generación, Caburé | Carrocería nueva, más angular, parrilla y frente distintos. | Modelo contemporáneo del período 1970–1979. Se conserva la discrepancia de fecha de inicio entre fuentes. |
+| Desde 1971 | Caburé con Indenor | Incorporación del motor diésel Indenor XD 4.88 bajo licencia. | Diferenciar mecánica Borgward inicial y configuración Indenor posterior. |
+| 1974 | Actualización del Caburé | Cambios de frente, parrilla, faros y otros detalles exteriores. | Restyling de la segunda generación, no una generación nueva. |
+| 1979–1980 | Últimos ejemplares | Continuidad de producción hasta el cierre de IME en 1980. | 1979 pertenece al núcleo; 1980 va al apéndice de continuidad. |
+
+Clarín sitúa la primera serie entre 1952 y 1964, describe la actualización de 1964 y ubica el lanzamiento del Caburé en 1968. La publicación de Salvat describe los cambios de 1964, el motor Indenor desde 1971 y el rediseño de 1974. No se fuerza una fecha única para la transición 1968/1969.
+
+#### Variantes de la segunda generación y denominaciones a conservar
+
+- **P 68:** Rastrojero con caja metálica. La publicación de Salvat recoge cifras de producción anual y lo presenta como uno de los modelos centrales de IME.
+- **P 69:** camión liviano sin caja / cabina y chasis, según las denominaciones reproducidas en la publicación. No tratarlo como una pickup terminada con caja.
+- **P 70:** versión con caja de madera.
+- **C 76:** doble cabina. Mantener separada de la cabina simple.
+- **X 78:** chasis para carrozar. No es el nombre de una carrocería única ni debe modelarse como pickup estándar. El fascículo Salvat detalla producción anual desde 1969 y una ficha técnica que lo ubica entre 1974 y 1980; ambas referencias se conservan porque describen aspectos distintos y requieren cotejo con documentación de fábrica.
+- **Rural R-63 / Rastrojero Diesel Rural:** variante rural. No equipararla automáticamente con la Gauchita; las denominaciones y relación entre carrocerías requieren verificación documental.
+- **Gauchita:** conservar como denominación de catálogo existente, pero la identidad exacta, fabricante de carrocería, período y relación con las rurales R-63 quedan PENDIENTES.
+- **Ambulancia y furgón:** carrocerías funcionales diferenciadas; no son simples cambios de pintura. Para cada una se requiere plano, fotografía y fabricante de la transformación.
+- **Conosur / S 73:** sedán de cuatro puertas derivado de la base Rastrojero, carrozado por Bernametal. Una nota basada en un recorte de *La Nación* del 12-02-1974 identifica un prototipo de Rastrojero Diesel Taxi y explica el rediseño; el fascículo Salvat señala que el S 73 Conosur se incorporó en 1975 y fue utilizado como taxi. La ficha de Wikimedia Commons describe una imagen oficial del Conosur como taxi y la fecha en 1979, pero no identifica de forma inequívoca el lugar de toma. Por tanto, es evidencia temporal y funcional relevante, pero todavía no prueba por sí sola circulación en CABA/AMBA.
+
+#### Camiones frontales: familia independiente
+
+- **F-71 / Frontalito:** camión frontal liviano que aparece en la cronología industrial desde 1969. No es una pickup Caburé ni debe confundirse con un minibús carrozado sobre una plataforma similar.
+- **SM-81:** evolución o denominación posterior dentro de la línea frontal. Salvat indica que desde 1974 aparece la denominación SM 81 y que en 1978 salieron a la venta camiones SM 81 y M 91. La fecha exacta de transición entre nomenclaturas y la relación de cada variante deben contrastarse con catálogos de IME.
+- **O-68 / M-71 / M-91 y otras variantes frontales:** mantenerlas como subfamilias de camiones frontales medianos o pesados, no como variantes de carrocería de la pickup. No incorporarlas a la geometría del F-71 sin documentación de bastidor y cabina.
+- **Microómnibus/minibús F-71:** si se documenta, registrar como vehículo de pasajeros derivado del frontal, separado del camión de carga. No asumir que toda unidad F-71 fotografiada es un camión.
+
+#### Evidencia porteña localizada y límites
+
+1. **Conosur taxi, imagen fechada en 1979:** Wikimedia Commons atribuye la imagen a IME y la identifica como “vehículo empleado como taxi”. La ficha indica 1979, pero no informa ubicación precisa. Estado: DOCUMENTO ICONOGRÁFICO DE ÉPOCA / USO TAXI; PRESENCIA EN CABA/AMBA PENDIENTE.
+2. **Prototipo Rastrojero Diesel Taxi, 1974:** el recorte de *La Nación* del 12 de febrero de 1974 fue presentado en las oficinas de IME de la calle San José 317, CABA. Acredita presentación/prototipo y actividad institucional en Buenos Aires; no acredita una flota de taxis en servicio. Estado: DOCUMENTADO COMO PROTOTIPO/PRESENTACIÓN, NO COMO CIRCULACIÓN REGULAR.
+3. **Rastrojero convencional y frontal en escenas urbanas:** no se ha encontrado en esta tanda un fotograma de CABA/AMBA, fechado entre 1970 y 1979, que permita identificar con certeza una generación, variante y configuración concreta. Las fotografías de restauraciones actuales y las escenas de carga del Mercado de Abasto que no identifican el vehículo no satisfacen el criterio de prueba local.
+4. **Producción nacional:** el fascículo de Salvat reproduce series de producción de P 68, P 70, X 78 y camiones frontales. Esto acredita fabricación y disponibilidad nacional, no la frecuencia ni la localización de cada unidad en Buenos Aires.
+
+#### Matriz de fichas existentes — no crear ni fusionar
+
+| ID existente | Registro actual | Acción documental |
+|---|---|---|
+| UTL-005 | IME Rastrojero Diesel, pickup | Conservar. Precisar generación y caja solo cuando haya referencia identificable. |
+| UTL-006 | IME Rastrojero Diesel, van | Conservar. Mantener carrocería separada de pickup. |
+| UTL-018 | DINFIA Rastrojero Rural R-63 | Conservar. Verificar denominación y relación con Rastrojero Diesel Rural R-63. |
+| UTL-019 | IME Rastrojero Gauchita | Conservar. Identidad y carrocería exactas pendientes. |
+| UTL-020 | IME Rastrojero X-78, chasis para carrozar | Conservar. No convertirlo en pickup estándar; registrar carrozados como configuraciones diferenciadas. |
+| TRK-019 | IME Frontalito F-71 | Conservar. Separar camión frontal de minibús y de las variantes SM/M/O. |
+
+La búsqueda del catálogo no encontró una ficha independiente con la denominación Conosur/S 73. No se crea un ID en esta etapa: primero debe revisarse la política de IDs, la familia de sedanes y la necesidad de representarlo como entidad de vehículo independiente frente a las fichas existentes. El hallazgo queda registrado para una futura propuesta aditiva.
+
+#### Fuentes incorporadas y consultadas
+
+- **Editorial Salvat, *Vehículos inolvidables de reparto y servicio*, fascículo IME Rastrojero X 78.** Incluye cronología de variantes, cifras anuales de producción, X 78, P 68/P 69/P 70, C 76, F 71, SM 81 y Conosur S 73. PDF: https://stmendoza.com/wp-content/uploads/2019/09/Fasiculo-N%C2%B0-35-Rastrojero-STM-Editorial-Salvat.pdf
+- **Clarín, “Cumple 66 años el querido Rastrojero”.** Cronología de primera serie, actualización de 1964, Caburé 1968, Indenor 1971, restyling 1974 y cierre en 1980: https://www.clarin.com/de-autos/querido-rastrojero-cumple-66-anos_0_BJrZaJC3f.html
+- **Archivo de autos, “Rastrojero Diesel Taxi o Conosur del año 1974”.** Reproduce y analiza el recorte de *La Nación* del 12-02-1974; identifica el prototipo y la intervención de Bernametal: https://archivodeautos.wordpress.com/2025/07/14/rastrojero-diesel-taxi-o-conosur-del-ano-1974/
+- **Wikimedia Commons, “File:Rastrojero Conosur.jpg”.** Imagen atribuida a IME, identificada como taxi y fechada en 1979; la ficha no consigna ubicación precisa: https://commons.wikimedia.org/wiki/File:Rastrojero_Conosur.jpg
+- **Autocosmos, “Rastrojero: pick-up”.** Síntesis de la segunda generación y cambios de diseño/mecánica: https://noticias.autocosmos.com.ar/2024/07/25/autos-clasicos-de-argentina-rastrojero-pick-up
+- **Editorial de miniaturas 1:43 Ortúzar, archivo Rastrojero.** Referencia visual secundaria para variantes, útil como índice de búsqueda pero no como prueba primaria de circulación: https://unocuarentaytresortuzar.blog/marcas/rastrojero/
+
+#### Resultado de la auditoría
+
+- Primera y segunda generación: DOCUMENTADAS como familias distintas.
+- Actualización de primera generación en 1964: DOCUMENTADA; no equivale al Caburé.
+- Caburé y actualización de 1974: DOCUMENTADOS.
+- Indenor desde 1971: DOCUMENTADO.
+- P 68/P 69/P 70/C 76/X 78: denominaciones y funciones documentadas por fuente secundaria editorial; cotejo con documentación primaria PENDIENTE.
+- Conosur/S 73: prototipo taxi documentado en 1974 y versión S 73 referida desde 1975; imagen fechada en 1979 sin ubicación precisa. Circulación porteña concreta PENDIENTE.
+- F-71/Frontalito y SM-81: familia frontal diferenciada y cronología general documentadas; variantes y nomenclatura industrial fina PENDIENTES.
+- Evidencia de circulación CABA/AMBA de cada generación y carrocería: PENDIENTE de fotogramas o fotografías locales fechadas.
+- Catálogo: sin cambios; no se crean, eliminan, fusionan ni renumeran registros.
