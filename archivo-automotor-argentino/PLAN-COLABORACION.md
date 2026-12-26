@@ -42,6 +42,12 @@ Cada entrega debe incluir:
 - Commit y rama.
 - Estado VERDE / ROJO / PENDIENTE / BLOQUEADO.
 
+## Prioridad de investigación vigente
+
+La prioridad del Archivo Automotor Argentino es la industria nacional. En las nuevas tandas, Claude y ChatGPT deben concentrarse primero en terminales argentinas, fabricantes de menor escala, productores de motos, carroceros y transformadores locales. Los importados ya documentados se conservan como referencias secundarias; no se abren nuevas líneas extensas de investigación importada mientras existan modelos nacionales pendientes.
+
+La procedencia debe quedar clasificada como fabricación nacional, ensamble/licencia, carrozado/transformación local o importado terminado. La circulación porteña se valida por separado y nunca se deduce de la fabricación o venta.
+
 ## División sugerida de tareas
 
 Claude:
