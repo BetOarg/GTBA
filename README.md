@@ -13,6 +13,10 @@ El proyecto busca reconstruir una ciudad históricamente documentada y jugable, 
 - **Herramientas de creación:** Blender y herramientas GIS.
 - **Plataforma inicial prevista:** Windows PC.
 
+## Prioridad industrial y parque vehicular
+
+La investigación y producción de vehículos prioriza la industria nacional argentina: modelos fabricados, ensamblados bajo licencia, carrozados o transformados localmente. El inventario histórico puede conservar importados con evidencia de circulación porteña, pero quedan como referencias secundarias y no desplazan la investigación de fabricantes, terminales, carroceros y motociclistas argentinos.
+
 ## Principios
 
 1. Priorizar la fidelidad geográfica e histórica verificable.
