@@ -1809,3 +1809,48 @@ Fuentes:
 Fuente institucional: https://www.daimlerchrysler.com.ar/argentina.html
 
 **Estado técnico:** se verificó identidad y cronología industrial. Cotas, motor exacto por variante, batallas, ejes, frenos, cabinas y carrocerías siguen pendientes de documentación técnica primaria. No se declara ningún modelo 3D producido.
+
+
+## 2.39 Chrysler-Fevre, Fiat Concord e IME: camiones y utilitarios nacionales (26-12-2026)
+
+### Chrysler-Fevre — Dodge D-100/D-200 y camiones D/DP
+
+- D-100 y D-200 se fabricaron localmente desde 1960 en San Justo. Las variantes diesel DP-100/DP-200 se registran separadas en ADEFA. La D-100 tenía capacidad nominal de 750 kg y la D-200 de 1.000 kg; batallas 2,90 y 3,25 m respectivamente. La gama incluyó versiones Standard/De Lujo, motores nafteros Slant Work y V8 S18, y diésel Perkins 4-203.
+- Los primeros años se comercializaron con emblemas De Soto, Dodge y Fargo; luego se unificó como Dodge. No deben crearse tres mallas solo por emblema si la carrocería y configuración son equivalentes.
+- D-400/DP-400 se lanzaron en 1960; ADEFA informa acumulados 1959–1972 de 11.754 y 3.742 unidades respectivamente, sin producción 1973–1977.
+- La gama de 1979 diferencia D-500 naftero (Slant Work RG 225, 3.668 cm³, 137 HP), DP-500 diésel (Perkins 6-305, 5.000 cm³, 105 HP) y DP-600/DP-800 (Perkins 6-354, 5.800 cm³, 140 HP). DP-600 podía montar caja de cinco velocidades opcional; DP-800 la llevaba de serie.
+- TRK-028 mantiene la referencia de DP-500 cisterna año 1978 del inventario naval publicado en 1998; la carrocería del tanque y su librea siguen sin identificar.
+
+Fuentes:
+- ADEFA 1978, producción Chrysler-Fevre: https://adefa.org.ar/upload/anuarios/anuarios_old/1978.pdf#page=7
+- UNLa, historia industrial de Chrysler Argentina: https://economicas.unlam.edu.ar/descargas/5_B139.pdf#page=43
+- UNLa, folleto D-100/D-200 seis versiones: https://institutodehistoria.unlam.edu.ar/upload/adjuntos/articulo/105_Banners.pdf#page=2
+- Archivo de autos, gama de camiones Dodge de 1979: https://archivodeautos.blogspot.com/2023/07/dodge-d500-dp-500-dp-600-y-dp-800.html
+
+### Fiat Concord — 619 y 697
+
+- La producción nacional de camiones pesados comenzó en marzo de 1969.
+- 619 N1: rígido de dos ejes para caja y acoplado; 619 T1: tractor de dos ejes para semirremolque.
+- 697 N: rígido de tres ejes y doble diferencial; 697 T: tractor de tres ejes y doble diferencial.
+- La ficha técnica oficial de 1971 indica motores Fiat diésel de 260 CV para estas versiones y cargas máximas reglamentarias de hasta 45.000 kg para combinaciones articuladas.
+- ADEFA 1973 registra producción de 619 N1/T1 y 697 N/T/B. La aplicación exacta del sufijo 697 B permanece pendiente; no asignarle carrocería o uso sin fuente específica.
+
+Fuente: MECON, descripción técnica Fiat Concord: https://cdi.mecon.gob.ar/greenstone/collect/informac/index/assoc/HASH01dc/8eed4f32.dir/doc.pdf#page=20
+
+### IME — Rastrojero y camiones frontales
+
+- Rastrojero Diesel: P-68 caja metálica, P-70 caja de madera, P-69 chasis sin caja, C-76 doble cabina. P-68 también sirvió de base para furgón integral, rural y ambulancia; son carrocerías distintas.
+- X-78: chasis-cabina para carrozar, no una pickup terminada. Mantener UTL-020 separado de P-68/P-70 y P-69.
+- R-63 y Gauchita: rurales distintas de pickup/furgón; fabricante, serie y cronología de carrocería aún requieren fuentes primarias.
+- Frontalito F-71: camión frontal liviano, menor que O-68/F-81.
+- O-68 evolucionó a F-81; M-71 permanece como denominación pendiente de resolución.
+- SM-81 y M-91 son camiones frontales de otra clase; M-91 usa motor Indenor XDP 6.90 de seis cilindros, 3.168 cm³ y 95 HP SAE según la documentación histórica consultada.
+
+Fuentes:
+- Test del Ayer, Rastrojero Diesel Indenor: https://www.testdelayer.com.ar/pruebas/rastrojero/rastrojero-diesel.htm
+- Archivo de autos, variantes Rastrojero desde 1972: https://archivodeautos.wordpress.com/2023/05/22/rastrojero-diesel-y-las-versiones-que-ofrecia-ime-desde-el-ano-1972/
+- FAdeA, ficha técnica Rastrojero P-68: https://www.fadeasa.com.ar/documentos/30/Libro_versi%C3%B3n_web_COMPRIMIDO.pdf#page=96
+- Archivo de autos, Frontalito y Frontal: https://archivodeautos.blogspot.com/2021/11/frontalito-y-frontal-dos-camiones.html
+- Archivo de autos, línea IME de 1979: https://archivodeautos.blogspot.com/2011/12/la-linea-de-ime-de-1979.html
+
+**Estado:** las familias y diferencias funcionales quedan documentadas. Faltan planos/cotas, fotos ortogonales autorizadas, datos de motor por año y verificación de las carrocerías rurales y especiales. No se ha generado ni validado geometría 3D.

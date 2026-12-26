@@ -398,3 +398,23 @@ Hallazgos pendientes prioritarios: Mercedes-Benz LO 914, Graciela W, Peugeot 404
 - Rastrojero P68/P69/P70 y camiones frontales: cotejar variantes, carrocerías y evolución anual.
 
 **Control de conservación:** catálogo pasa de 348 a 351 filas; se agregan solo TRK-041, TRK-042 y BUS-047. Los 348 IDs anteriores se mantienen. BUS-012 y TRK-006 reciben precisión descriptiva sin cambio de ID; UTL-038 cambia solo su categoría a pickup, manteniendo ID y ficha. No se fusionan registros.
+
+
+## Chrysler-Fevre, Fiat Concord e IME — cotejo técnico añadido (26-12-2026)
+
+### Resuelto en catálogo
+- UTL-004: Dodge D-100/D-200 y variantes diesel DP-100/DP-200, cargas 750/1.000 kg, batallas 2,90/3,25 m; datos ADEFA y folleto.
+- TRK-023: D-400/DP-400 con producción acumulada hasta 1972; no confundir con D-500/DP-500.
+- TRK-028/032/008: se precisan motores y transmisiones de D-500, DP-500, DP-600 y DP-800 según folleto Chrysler-Fevre 1979.
+- TRK-010/011: se separan Fiat 619 N1/T1 y 697 N/T, con especificaciones de fuente técnica oficial MECON de 1971.
+- UTL-005/006/018/019/020: se precisan variantes Rastrojero P68/P69/P70/C76, furgón, R-63, Gauchita y X-78.
+- TRK-019/020/021: se aclara relación Frontalito F-71, O-68/F-81, SM-81 y M-91.
+
+### Pendiente
+- Dodge: obtener folletos por año para batallas, frenos, ejes, carrocerías, cabinas y cronología exacta de DP-500/600/800.
+- Fiat: resolver 697 B (aplicación y chasis), cabinas por año, distancias entre ejes y variantes de motor.
+- Rastrojero: cotejar cotas y diferencias del rediseño 1974; documentar rural R-63/Gauchita y variantes ambulancia/furgón con planos y fotografías autorizadas.
+- IME frontal: confirmar M-71 y relación técnica exacta con O-68/F-81; obtener fichas de F-71, SM-81 y M-91.
+- Modelado 3D: no iniciar mallas finales sin cotas, fotografías ortogonales y derechos de referencia.
+
+**Conservación:** esta tanda solo actualiza notas y evidencia de IDs existentes. No crea, elimina, fusiona ni renumera registros.

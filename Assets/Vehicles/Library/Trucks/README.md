@@ -18,10 +18,10 @@ Distinguir siempre la existencia del modelo, su cronología, origen industrial, 
 | TRK-005 | Ford F-600 | generaciones 1968–74 y 1973–83; motor/carrozado por variante | P2 | `research` | `Argentine_production_history_and_period_technical_sheet` |
 | TRK-006 | Ford F-700 / F-7000 | F-700 1968; transición F-7000 1973 y gama desde 1974 | P2 | `research` | `period_model_and_variant_documented` |
 | TRK-007 | Chevrolet C-60 / C-70 | camiones de la gama anterior a 1975; no confundir con chasis colectivo ni 714/814 | P2 | `research` | `period_model_family_documented` |
-| TRK-008 | Dodge DP-600_DP-800 | cargo_body | P3 | `backlog` | `needs_model_year_validation` |
+| TRK-008 | Dodge DP-600 / DP-800 | Perkins 6-354 diésel, 5.800 cm³, 140 HP; DP-800 con caja de 5 marchas | P2 | `research` | `ADEFA_1978_and_1979_factory_brochure` |
 | TRK-009 | Bedford J6 | rigid_truck | P3 | `backlog` | `needs_1978_evidence` |
-| TRK-010 | Fiat 619 | N1_T1_rigid_or_tractor | P2 | `backlog` | `needs_exact_variant_validation` |
-| TRK-011 | Fiat 697 | heavy_rigid_or_tractor | P3 | `backlog` | `needs_model_year_validation` |
+| TRK-010 | Fiat 619 | 619 N1 rígido / 619 T1 tractor, 2 ejes, 260 CV | P2 | `research` | `government_technical_description_1971_and_ADEFA_1973` |
+| TRK-011 | Fiat 697 | 697 N rígido / 697 T tractor, 3 ejes, doble diferencial, 260 CV | P2 | `research` | `government_technical_description_1971_and_ADEFA_1973` |
 | TRK-012 | Scania L 110 | tractor_or_rigid | P3 | `backlog` | `needs_model_year_validation` |
 | TRK-013 | Scania L 111 | tractor_or_rigid | P2 | `backlog` | `needs_variant_validation` |
 | TRK-014 | Deutz A-110_A-130 | truck_variant | P3 | `backlog` | `needs_model_year_validation` |
@@ -34,12 +34,12 @@ Distinguir siempre la existencia del modelo, su cronología, origen industrial, 
 | TRK-020 | IME O-68 / M-71 | camión frontal mediano 1971–1979 | P2 | `research` | `period_model_family_documented` |
 | TRK-021 | IME SM-81 / M-91 | camión frontal 1974–1979 | P3 | `research` | `period_model_family_documented` |
 | TRK-022 | Dinborg Borgward B-611 | camión frontal 1960–1963 | P3 | `research` | `local_production_plan_and_history` |
-| TRK-023 | Chrysler Dodge D-400 / DP-400 | camión 1959–1972 | P2 | `research` | `adefa_historical_model_table` |
+| TRK-023 | Chrysler Dodge D-400 / DP-400 | camiones naftero/diésel, 1960–1972; 11.754/3.742 unidades ADEFA acumuladas | P2 | `research` | `manufacturer_history_and_ADEFA_1978_model_table` |
 | TRK-024 | Ford F-350 | generaciones 1968–82; cabina y tren motriz por serie | P2 | `research` | `period_local_production_reference` |
 | TRK-029 | Ford F-500 | camión superviviente de producción anterior a 1973 | P3 | `research` | `ADEFA_1959_1972_816_units_no_1973_1977_production` |
 | TRK-030 | Mercedes-Benz L 1112 | camión rígido 1965–1973 | P2 | `research` | `adefa_model_table` |
 | TRK-031 | Mercedes-Benz LA 1112 | camión 4x4 1967–1970 | P3 | `research` | `manufacturer_history_documented` |
-| TRK-032 | Dodge D-500 | camión naftero 1973–1977 | P2 | `research` | `adefa_model_table` |
+| TRK-032 | Dodge D-500 | Slant Work RG 225 naftero, 3.668 cm³, 137 HP | P2 | `research` | `ADEFA_1978_and_1979_factory_brochure` |
 | TRK-033 | Fiat 673 N | camión rígido 1974–1977 | P2 | `research` | `adefa_model_table` |
 | TRK-034 | Fiat 673 T | tractor 1975–1977 | P2 | `research` | `adefa_model_table` |
 | TRK-035 | Chevrolet 610 | camión 1975–1978, Bedford 300 Diesel | P2 | `research` | `period_model_family_documented` |
@@ -52,7 +52,7 @@ Distinguir siempre la existencia del modelo, su cronología, origen industrial, 
 
 | TRK-026 | Mercedes-Benz LA 1114 | camión todo terreno 4x4 1972–1980 | P2 | `research` | `manufacturer_and_period_model_documented` |
 | TRK-027 | Mercedes-Benz L 1518 | camión pesado 1980 | P2 | `research` | `manufacturer_history_1980` |
-| TRK-028 | Dodge DP-500 | cisterna, unidad de inventario naval año 1978 | P2 | `research` | `1998_Official_Bulletin_Argentine_Navy_vehicle_auction` |
+| TRK-028 | Dodge DP-500 | Perkins 6-305, 5.000 cm³, 105 HP; cisterna candidata 1978 | P2 | `research` | `1979_factory_brochure_and_1998_Official_Bulletin_Argentine_Navy_vehicle_auction` |
 
 ## Carpeta individual
 
@@ -197,3 +197,19 @@ Fuentes:
 La historia industrial de Mercedes-Benz Argentina documenta el inicio de fabricación del camión mediano L 914 en 1975 y su continuidad hasta 1981. Es un modelo distinto del L 1514, L 1517 y del colectivo LO 914. Se incorpora como TRK-042; motores, batallas, ejes, cabina y variantes carrozadas siguen pendientes de folletos y fichas técnicas.
 
 Fuente: [Mercedes-Benz Argentina, cronología industrial](https://www.daimlerchrysler.com.ar/argentina.html).
+
+
+## Dodge D-100 / D-200 y camiones D/DP — nomenclatura y motores
+
+ADEFA distingue D-100, DP-100, D-200 y DP-200 como pick-ups diferentes; el catálogo los mantiene bajo UTL-004 como familia de carrocería con distintas batallas, cargas y trenes motrices. Para camiones, mantener separados D-400/DP-400 (1960–1972), D-500 (naftero), DP-500 (diésel Perkins 6-305) y DP-600/DP-800 (diésel Perkins 6-354). La gama ilustrada por Chrysler-Fevre en 1979 permite distinguir motores y transmisiones; no extrapolar sus especificaciones a los modelos de los sesenta.
+
+Fuentes:
+- [ADEFA, Anuario 1978, producción Chrysler-Fevre](https://adefa.org.ar/upload/anuarios/anuarios_old/1978.pdf#page=7).
+- [Archivo de autos, D-500/DP-500/DP-600/DP-800, folleto de 1979](https://archivodeautos.blogspot.com/2023/07/dodge-d500-dp-500-dp-600-y-dp-800.html).
+- [UNLa, historia industrial Chrysler-Fevre](https://economicas.unlam.edu.ar/descargas/5_B139.pdf#page=43).
+
+## Fiat 619 y 697 — camiones pesados nacionales
+
+Fiat Concord inició en marzo de 1969 la producción nacional de chasis pesados. La fuente técnica oficial distingue 619 N1 rígido de dos ejes para caja y acoplado, 619 T1 tractor de dos ejes, 697 N rígido de tres ejes/doble diferencial y 697 T tractor de tres ejes/doble diferencial. Las cuatro versiones montaban motor diésel Fiat de 260 CV según la ficha institucional de 1971. ADEFA registra la producción de 619 N1/T1 y 697 N/T/B durante los primeros años setenta. La variante 697 B requiere identificación de aplicación antes de asociarla a una carrocería.
+
+Fuente: [MECON, descripción técnica oficial de Fiat Concord, camiones pesados](https://cdi.mecon.gob.ar/greenstone/collect/informac/index/assoc/HASH01dc/8eed4f32.dir/doc.pdf#page=20).

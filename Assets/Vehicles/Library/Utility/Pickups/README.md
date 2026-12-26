@@ -11,7 +11,7 @@ No se exige prueba individual de circulación en CABA/AMBA para incluir un model
 | UTL-001 | Ford F-100 | Punta_de_Diamante | P2 | `backlog` | `needs_year_confirmation` |
 | UTL-002 | Ford F-100 | La Loba | P2 | `backlog` | `needs_year_confirmation` |
 | UTL-003 | Chevrolet C-10 Brava | local_pickup | P2 | `backlog` | `needs_variant_validation` |
-| UTL-004 | Dodge D-100_D-200 | local_pickup | P3 | `backlog` | `needs_model_year_validation` |
+| UTL-004 | Dodge D-100 / D-200 | D-100/DP-100 750 kg; D-200/DP-200 1.000 kg; versiones nafta/diésel | P2 | `research` | `ADEFA_1978_model_table_and_factory_brochure_1968_1969` |
 | UTL-008 | Jeep IKA Gladiator | T80 / T-1000, nafta y diésel | P2 | `research` | `needs_1978_exact_variant_and_visual_confirmation` |
 | UTL-010 | Peugeot 404 Pick-up | pick-up 1973–1981 | P3 | `research` | `production_1973_1981_documented_CABA_presence_pending` |
 | UTL-012 | Jeep IKA corto | JA-3UA 4x4 / JA-3UB 4x2; Petitero JA-3CB | P2 | `research` | `needs_1978_exact_variant_evidence` |
@@ -49,3 +49,13 @@ No asumir detalles ausentes: dejarlos como pendientes. No marcar como modelado n
 La primera serie (ID permanente `CAR-038`, antes clasificada erróneamente como sedán) deriva de Austin A55/A50 y fue ensamblada localmente bajo licencia BMC. La segunda serie (UTL-040) fue un desarrollo local sobre plataforma SIAM Di Tella 1500, presentado en 1963. No comparten la misma carrocería ni deben usar una malla única. El cambio de categoría de CAR-038 no altera su identificador ni elimina el registro.
 
 Fuentes: [Parabrisas 1963, prueba contemporánea](https://www.testdelayer.com.ar/pruebas/siam-di-tella-argenta-1963.htm); [Archivo de autos, primera serie 1961](https://archivodeautos.wordpress.com/2014/06/16/argenta-la-camioneta-de-siam/); [Archivo de autos, segunda serie nacional](https://archivodeautos.wordpress.com/2018/12/21/siam-argenta-argentina-de-1963/); [Centro Argentino de Ingenieros, historia y datos técnicos](https://www.cai.org.ar/wp-content/uploads/actividades/2018/201801_SIDERURG.pdf#page=93).
+
+
+## Dodge D-100 / D-200 — versiones nafteras y diésel
+
+Chrysler-Fevre produjo las D-100 y D-200 en San Justo desde 1960. La D-100 se ofrecía para 750 kg y la D-200 para 1.000 kg, con batallas de 2,90 y 3,25 m. Las versiones diésel se identificaban DP-100 y DP-200; ADEFA las desglosa por separado. En los primeros años aparecen insignias De Soto, Dodge y Fargo; desde 1967 se unificó la comercialización bajo Dodge. La gama incluyó motores nafteros Slant Work de seis cilindros y V8 S18, y diésel Perkins 4-203 según versión.
+
+Fuentes:
+- [UNLa, folleto histórico Chrysler-Fevre, seis versiones D-100/D-200](https://institutodehistoria.unlam.edu.ar/upload/adjuntos/articulo/105_Banners.pdf#page=2).
+- [ADEFA, Anuario 1978, producción por modelo de D-100/DP-100/D-200/DP-200](https://adefa.org.ar/upload/anuarios/anuarios_old/1978.pdf#page=7).
+- [Autocosmos, historia argentina de Dodge D-100 y D-200](https://especiales.autocosmos.com.ar/autos-clasicos-argentina/noticias/2025/01/30/autos-clasicos-de-argentina-dodge-d-100).

@@ -8,17 +8,17 @@ No se exige prueba individual de circulación en CABA/AMBA para incluir un model
 
 | ID | Modelo | Variante/configuración | Prioridad | Estado | Evidencia |
 |---|---|---|---|---|---|
-| UTL-005 | IME Rastrojero Diesel | pickup | P2 | `backlog` | `needs_variant_validation` |
-| UTL-006 | IME Rastrojero Diesel | van | P2 | `backlog` | `needs_variant_validation` |
+| UTL-005 | IME Rastrojero Diesel | P-68 caja metálica / P-70 caja de madera / P-69 chasis / C-76 doble cabina | P2 | `research` | `period_manual_and_factory_variant_documentation` |
+| UTL-006 | IME Rastrojero Diesel | furgón integral derivado de P-68; carrocería cerrada distinta de pickup | P2 | `research` | `period_manual_and_factory_variant_documentation` |
 | UTL-007 | IKA Estanciera | Rural pasajeros / Utilitario panel van | P2 | `research` | `needs_1978_survival_and_body_evidence` |
 | UTL-009 | Citroën 3CV AK 400 | furgón 1978–1979, chasis/cabina argentinos y caja ensamblada en Uruguay | P2 | `research` | `argentina_chassis_cab_uruguay_body_1978` |
 | UTL-011 | IES Carga | post_1983_model | PX | `excluded` | `confirmed_later_than_period` |
 | UTL-015 | IKA Estanciera | Utilitario panel van | P3 | `backlog` | `needs_1978_survival_and_body_evidence` |
 | UTL-016 | IAME Justicialista Chatita | pick-up 1953–1955 | P3 | `research` | `official_iame_family_documented` |
 | UTL-017 | IAME Justicialista Multicarga | furgón/panel 1953–1955 | P3 | `research` | `official_iame_family_documented` |
-| UTL-018 | DINFIA Rastrojero Rural R-63 | rural 1963 | P3 | `research` | `period_reference_secondary` |
-| UTL-019 | IME Rastrojero Gauchita | rural, años 70 | P3 | `research` | `secondary_model_reference` |
-| UTL-020 | IME Rastrojero X-78 | chasis con cabina 1974–1979 | P2 | `research` | `production_years_documented` |
+| UTL-018 | DINFIA Rastrojero Rural R-63 | rural 1963; carrocería distinta de pickup/van | P3 | `research` | `period_reference_secondary` |
+| UTL-019 | IME Rastrojero Gauchita | rural de los años 70; serie y carrocero pendientes | P3 | `research` | `secondary_model_reference` |
+| UTL-020 | IME Rastrojero X-78 | chasis-cabina para carrozar, 1969–1980 | P2 | `research` | `production_years_documented` |
 | UTL-021 | Autoar Micropanoramico | minibús 1958–1962 | P3 | `research` | `secondary_history_only` |
 | UTL-022 | Autoar Pickup and Rural | pick-up y rural, años 50 | P3 | `research` | `secondary_history_only` |
 | UTL-023 | Auto Union F-1000 | furgón, pick-up y minibús | P2 | `research` | `IASFSA_market_exit_1969_documented_1979_end_date_contradicted` |
@@ -51,3 +51,22 @@ Al iniciar el modelado, crear `<ID>_<modelo>_<año>/` y su ficha `README.md`. Ma
 - Estado de importación Unreal, QA histórico y rendimiento.
 
 No asumir detalles ausentes: dejarlos como pendientes. No marcar como modelado ni validado sin comprobación.
+
+
+## IME Rastrojero Diesel — separar variantes de carrocería
+
+La familia Rastrojero Diesel no debe tratarse como una única pickup genérica. La documentación técnica distingue P-68 con caja metálica, P-70 con caja de madera, P-69 sin caja para carrozar y C-76 doble cabina. Sobre la base P-68 también se construyeron furgón integral, rural y ambulancia; son carrocerías específicas. El X-78 (UTL-020) es chasis-cabina para carrozar, distinto de las versiones P-69 y de la pickup terminada.
+
+Fuentes:
+- [Test del Ayer, prueba técnica Rastrojero Diesel Indenor](https://www.testdelayer.com.ar/pruebas/rastrojero/rastrojero-diesel.htm).
+- [Archivo de autos, variantes de Rastrojero Diesel desde 1972](https://archivodeautos.wordpress.com/2023/05/22/rastrojero-diesel-y-las-versiones-que-ofrecia-ime-desde-el-ano-1972/).
+- [FAdeA, ficha técnica Rastrojero P-68](https://www.fadeasa.com.ar/documentos/30/Libro_versi%C3%B3n_web_COMPRIMIDO.pdf#page=96).
+
+## IME Frontalito y camiones frontales medianos
+
+El Frontalito F-71 es el camión frontal más pequeño de la gama y no debe confundirse con el O-68/F-81, de mayor porte. La familia mediana evolucionó de O-68 a F-81; SM-81 y M-91 corresponden a camiones frontales posteriores, con el M-91 de 3,5 toneladas y motor Indenor de seis cilindros. No reutilizar la cabina o el bastidor de F-71 para todas las familias sin cotejar planos.
+
+Fuentes:
+- [Archivo de autos, Frontalito F-71 y Frontal O-68/F-81](https://archivodeautos.blogspot.com/2021/11/frontalito-y-frontal-dos-camiones.html).
+- [Archivo de autos, línea IME de 1979](https://archivodeautos.blogspot.com/2011/12/la-linea-de-ime-de-1979.html).
+- [Archivo de autos, ficha de variantes Rastrojero y camiones IME 1979](https://archivodeautos.blogspot.com/2011/12/la-linea-de-ime-de-1979.html).
