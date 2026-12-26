@@ -960,3 +960,32 @@ La cronología institucional de Gilera confirma la continuidad de la planta y la
 6. No crear IDs ni modificar el CSV hasta cruzar las variantes con los registros actuales y definir cuáles representan modelos independientes, generaciones o simples configuraciones.
 
 **Límite:** esta ampliación mejora la identificación industrial y la cronología; no demuestra frecuencia ni parque activo porteño para los modelos listados. El catálogo maestro permanece intacto.
+
+## 2.20 Franbretta: triciclos motocarga y motofurgones de producción nacional
+
+La familia Franbretta debe incorporarse a la investigación de vehículos comerciales livianos y no quedar mezclada con las motocicletas convencionales. La evidencia localizada permite documentar producción nacional desde 1971 y publicidad dirigida al mercado porteño durante la ventana principal.
+
+- **Origen industrial:** Franco Hermanos S.A.C.I.F. adquirió activos y pasivos de Siambretta S.A.I.C. tras el cese de su producción. La documentación histórica consultada sitúa el traslado de componentes a Córdoba en 1969. La marca Franbretta surge de la combinación del apellido Franco y la referencia Lambretta; la producción se realizó bajo licencia y con marca propia.
+- **Inicio de producción:** 1971, según la reconstrucción histórica publicada por Archivo de autos.
+- **Familia de producto:** triciclos de carga derivados de la arquitectura del motofurgón Siambretta, con cabina modernizada. Se identifican configuraciones tipo pick-up y furgón, además de versiones especializadas garrafero o volquete. No asumir que todas compartían exactamente la misma carrocería o equipamiento.
+- **Capacidad declarada:** 500 kg de carga útil. La descripción técnica de época menciona caja de cuatro marchas hacia adelante y marcha atrás; consumo publicitado de 4,7 l/100 km. Estos datos deben atribuirse a la publicidad/fuente secundaria y no generalizarse a cada variante sin folleto técnico.
+- **Evidencia local:** Archivo de autos reproduce un aviso publicado en *Clarín* el 12 de octubre de 1978 y señala que correspondía a un concesionario oficial de la ciudad de Buenos Aires. Esto acredita oferta comercial y presencia publicitaria porteña en 1978. **No demuestra por sí solo unidades efectivamente circulando, cantidad de ejemplares ni frecuencia de uso en CABA/AMBA.**
+- **Estado:** DOCUMENTADA como familia de producción nacional desde 1971 y con comercialización anunciada en CABA en 1978. Circulación efectiva en calle, variantes concretas entregadas y parque activo porteño: PENDIENTE de fotografías fechadas, registros de patentamiento, avisos de usuarios/servicios o documentación de concesionarios.
+- **Clasificación:** fabricación nacional bajo licencia / transformación industrial local. No clasificar como importado terminado.
+- **Relación con Siambretta:** conservar separadas las fichas históricas de Siambretta Motofurgón 125/150 FD y la familia Franbretta posterior. La continuidad técnica o empresarial no convierte ambos nombres en un mismo modelo. Tampoco confundir el triciclo Franbretta con el Piaggio Apecar P.2 importado que aparece en publicidad desde 1979/1980.
+
+| Configuración Franbretta | Evidencia disponible | Estado |
+|---|---|---|
+| Motocarga tipo pick-up | Descripción de la gama y publicidad de 1978 | DOCUMENTADA como configuración comercial |
+| Motofurgón | Descripción de la gama y publicidad de 1978 | DOCUMENTADA como configuración comercial |
+| Garrafero | Variante especializada mencionada por la fuente | DOCUMENTADA como denominación; carrocería exacta PENDIENTE |
+| Volquete | Variante especializada mencionada por la fuente | DOCUMENTADA como denominación; carrocería exacta PENDIENTE |
+
+**Implicación para el modelado 3D:** tratar el triciclo como una familia con cabina/chasis común solo si las referencias visuales lo confirman; separar caja abierta, furgón cerrado, garrafero y volquete como carrocerías/variantes. No inventar detalles de cabina, ejes, motor, dimensiones ni tablero a partir de la descripción textual. La capacidad de carga y la marcha atrás son datos funcionales, no suficientes para reconstruir geometría.
+
+**Fuentes:**
+- Archivo de autos, “Franbretta y sus triciclos motocarga y motofurgón del año 1978” (29-10-2021; reproduce publicidad de *Clarín* del 12-10-1978): https://archivodeautos.wordpress.com/2021/10/29/franbretta-y-sus-triciclos-motocarga-y-motofurgon-del-ano-1978/
+- El Siambrettista, “La Historia de la Siambretta” (antecedentes del motofurgón Siambretta 125/150 FD y su producción local): https://www.elsiambrettista.com.ar/nota/historia-de-la-siambretta
+- Centro Documental de la Cuenca Matanza Riachuelo / Archivo General de la Nación, registro de Siambretta fabricada en Avellaneda entre 1954 y 1967: https://centrodocumental.acumar.gob.ar/items/show/8259
+
+**Límite:** esta incorporación documenta una familia comercial nacional y un anuncio porteño de 1978, pero no permite afirmar todavía que una unidad específica fue fotografiada en circulación en CABA/AMBA. No se crea ni modifica ningún ID del catálogo en esta etapa.
