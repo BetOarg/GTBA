@@ -2,7 +2,7 @@
 
 **Registros actuales:** 88. Fuente de verdad: [catálogo maestro](../../catalog.csv).
 
-Esta carpeta separa motocicletas, motonetas/scooters y vehículos motorizados de carga liviana. La presencia comercial en Argentina no demuestra por sí sola circulación en Buenos Aires: cada registro conserva esa verificación como pendiente cuando no hay evidencia local fechada.
+Esta carpeta separa motocicletas, motonetas/scooters y vehículos motorizados de carga liviana. No se exige evidencia individual de circulación en Buenos Aires para incluir un modelo de época. Las notas de presencia local pendiente se conservan como información adicional, no como bloqueo de inventario.
 
 | ID | Modelo | Variante/configuración | Estado | Evidencia |
 |---|---|---|---|---|
@@ -95,6 +95,12 @@ Esta carpeta separa motocicletas, motonetas/scooters y vehículos motorizados de
 | MOT-086 | Moto Guzzi 850 Le Mans | 850cc_V_twin_late_1970s_import | `research` | `late_1970s_argentina_import_very_few_units_documented` |
 | MOT-087 | Honda C110 | 49cc_1961_import_racing_presence | `research` | `1961_Buenos_Aires_autodrome_racing_presence_documented` |
 | MOT-088 | Honda CB92 Benly Super Sport 125 | 125cc_1961_import_racing_presence | `research` | `1961_Buenos_Aires_autodrome_racing_presence_documented` |
+
+## Criterio vigente de inclusión
+
+No se exige una prueba individual de circulación en CABA/AMBA para incorporar un modelo de época al archivo. Los vehículos correspondientes a la época y al mercado argentino son candidatos válidos para reconstruir el parque de Buenos Aires. La prioridad es la industria nacional, incluyendo fabricación, ensamble/licencia, carrozado y transformación local. La evidencia de una unidad porteña concreta es complementaria y no bloquea la inclusión del modelo.
+
+Distinguir siempre la existencia del modelo, su cronología, origen industrial, variante técnica y carrocería de la presencia documentada de una unidad específica. No inventar detalles de diseño, pero tampoco descartar un modelo por falta de fotografía o patentamiento porteño. Los estados `needs_1978_evidence`, `local_circulation_pending` y similares deben leerse como falta de documentación de una unidad concreta o de una afirmación local, no como prohibición de incluir el modelo de época.
 
 ## Reglas de modelado
 - No fusionar motocicletas y scooters en una sola geometría.
