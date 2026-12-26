@@ -418,3 +418,26 @@ Hallazgos pendientes prioritarios: Mercedes-Benz LO 914, Graciela W, Peugeot 404
 - Modelado 3D: no iniciar mallas finales sin cotas, fotografías ortogonales y derechos de referencia.
 
 **Conservación:** esta tanda solo actualiza notas y evidencia de IDs existentes. No crea, elimina, fusiona ni renumera registros.
+
+
+## Mercedes-Benz y Bedford — cotejo industrial adicional (26-12-2026)
+
+### Documentado y sincronizado
+- TRK-001: L 1114 nacional desde 1967, OM 352 de inyección directa; separar L/LS/LK y LA 1114 por configuración.
+- TRK-026: LA 1114 como camión 4x4, distinto del L 1114 4x2.
+- TRK-030/031: L 1112 y LA 1112; ADEFA discrimina batallas del L 1112 y producción de LA 1112 desde 1967. La motorización del L 1112 queda con discrepancia OM 321/OM 322 pendiente de fuente primaria.
+- BUS-009/010: LO 1112 y LO 911 separados de camiones L 1112/L 911; ADEFA documenta variantes de batalla y producción de los años sesenta.
+- TRK-009 y BUS-011: producción local Bedford J6 en San Martín entre 1960 y 1968 con motor 300H; J6LZ1 documentado como chasis colectivo. Se mantienen registros separados para camión y colectivo.
+- Se sincronizaron índices de camiones y chasis de colectivos. Catálogo: 351 filas, 351 IDs únicos; no se crearon ni eliminaron registros y no se modificó ningún ID.
+- Informe técnico: [MERCEDES-BENZ-BEDFORD-ARGENTINA-1960-1980.md](MERCEDES-BENZ-BEDFORD-ARGENTINA-1960-1980.md).
+
+### Pendiente de documentación primaria
+- Mercedes L 1112: resolver OM 321/OM 322, potencias, normas y variantes por año.
+- Mercedes L/LA 1114 y L/LA 1112: cotas, batalla, trochas, ejes, diferenciales, transferencia, frenos, cabinas y cambios anuales.
+- L 1514, L 1517 y L 1521: fichas independientes por motor, batalla, ejes, cabina y cronología; no tratarlos como una sola malla sin cotejo.
+- LO 911/1112/914: catálogos de chasis, batallas, frenos y combinaciones con carroceros argentinos.
+- Bedford J6/J6LC1/J6LZ1: catálogos de fábrica y delimitación exacta de códigos, capacidades y aplicaciones.
+- Bedford colectivo: identificar carrocerías argentinas por carrocero y año, manteniendo chasis y carrocería como registros separados.
+- Fotografías ortogonales autorizadas, derechos de uso y dimensiones verificables para cualquier futura selección 3D.
+
+No se abre todavía una tanda de modelado. La investigación continúa orientada a completar la base histórica.
