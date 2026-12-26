@@ -2,6 +2,10 @@
 
 **Registros actuales:** 112. Fuente de verdad: [catálogo maestro](../../catalog.csv).
 
+## Criterio vigente de inclusión
+
+No se exige prueba individual de circulación en CABA/AMBA para incluir un modelo de época correspondiente al mercado argentino. La prioridad es la industria nacional; los importados se conservan como referencias secundarias. Las notas de presencia local pendiente no bloquean la inclusión del modelo, pero tampoco autorizan a afirmar que una unidad, variante, operador o decoración concreta está documentada. Para el modelado, seguir exigiendo referencias suficientes de identidad y geometría.
+
 | ID | Modelo | Variante/configuración | Prioridad | Estado | Evidencia |
 |---|---|---|---|---|---|
 | CAR-001 | Ford Falcon | sedan | P0 | `blockout` | `APPROXIMATED` |
