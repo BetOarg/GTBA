@@ -1,5 +1,12 @@
 # Investigación de motocicletas argentinas y motonetas (1950–1980)
 
+## Criterio vigente de inclusión
+
+No se exige una prueba individual de circulación en CABA/AMBA para incorporar un modelo de época al archivo. Los vehículos correspondientes a la época y al mercado argentino son candidatos válidos para reconstruir el parque de Buenos Aires. La prioridad es la industria nacional, incluyendo fabricación, ensamble/licencia, carrozado y transformación local. La evidencia de una unidad porteña concreta es complementaria y no bloquea la inclusión del modelo.
+
+Distinguir siempre la existencia del modelo, su cronología, origen industrial, variante técnica y carrocería de la presencia documentada de una unidad específica. No inventar detalles de diseño, pero tampoco descartar un modelo por falta de fotografía o patentamiento porteño. Los estados `needs_1978_evidence`, `local_circulation_pending` y similares deben leerse como falta de documentación de una unidad concreta o de una afirmación local, no como prohibición de incluir el modelo de época.
+
+
 **Corte:** 23-12-2026  
 **Alcance:** fabricantes, modelos y variantes de motocicletas, scooters y ciclomotores. Se excluyen por ahora carroceros de pequeña escala.  
 **Uso principal:** biblioteca histórica de GTBA, con prioridad en el parque que pudo circular en Buenos Aires durante 1978.  
@@ -7,8 +14,8 @@
 
 ## Criterio de evidencia
 
-- Producción argentina, licencia, importación, venta y circulación en Buenos Aires son hechos diferentes.
-- La fecha de producción de un modelo no prueba que se haya vendido o usado en CABA en 1978.
+- Producción argentina, licencia, importación, venta y presencia documentada de una unidad concreta en Buenos Aires son hechos diferentes; solo los primeros datos determinan la identificación y clasificación industrial del modelo.
+- La fecha de producción no debe confundirse con fecha de venta ni con presencia documentada de una unidad específica; no es requisito acreditar esas dos últimas para incluir el modelo de época.
 - Los modelos discontinuados antes de 1978 se conservan como candidatos de parque superviviente, no como tráfico frecuente.
 - Los datos técnicos de una variante no deben trasladarse a otra serie sin documento.
 - Las fotografías y folletos se registran como referencias de investigación; su disponibilidad en línea no autoriza su redistribución.
@@ -45,7 +52,7 @@ Tehuelche fue un diseño argentino asociado a Juan Rafaldi y Roberto Fattorini. 
 
 Fuente periodística: https://www.lanueva.com/nota/2014-6-29-0-13-0-moto-tehuelche. El resumen histórico de investigación del proyecto Tehuelche aporta contexto sobre proveedores y fabricación, pero debe cotejarse con documentación primaria: https://tehuelchelamotocicleta.com.ar/wp-content/uploads/2025/07/Resumen-Libro-Tehuelche-ESP.pdf.
 
-**Implicación para GTBA:** en 1978 solo corresponde como superviviente antiguo; su presencia y frecuencia en Buenos Aires siguen pendientes de fotografías fechadas o registros de flota.
+**Implicación para GTBA:** se conserva como modelo anterior relevante para el parque de época. No se afirma frecuencia ni presencia documentada de una unidad concreta; esa evidencia es complementaria y no bloquea su inclusión.
 
 ### Gilera Argentina
 
@@ -91,7 +98,7 @@ La fuente especializada señala que SIAM dejó de fabricar 125 D/LD en 1962 y co
 3. Confirmar las series de Puma mediante material de IAME/DINFIA y ejemplares conservados; no inventar detalles de la tercera serie.
 4. Encontrar catálogos y pruebas de época para Gilera 175/200/185/215/Macho/B-300, cotejando la tabla secundaria.
 5. Desglosar la Siambretta por tipo de carrocería, motor, rueda, transmisión y año; identificar la Motofurgón por cada configuración.
-6. Documentar presencia CABA/AMBA 1978 con fotografías fechadas, avisos de venta, registros de flota, patentes o prensa. No elevar candidatos a tráfico frecuente sin esa evidencia.
+6. Priorizar la identificación técnica y visual de las variantes nacionales. Las fotos porteñas, avisos, registros de flota o patentes pueden enriquecer las fichas, pero no son requisito de inclusión. No atribuir una unidad, operador o librea concretos sin evidencia.
 7. Para cada activo 3D, reunir lateral, frente, trasera, tres cuartos, motor, tablero, tanque, asiento, llantas, faros, escape y emblemas. Registrar procedencia y derechos de cada imagen.
 
 **Estado de producción 3D:** no se declara ningún modelo finalizado en esta actualización. Los registros agregados son documentación e investigación.
@@ -213,7 +220,7 @@ Fuente: https://archivodeautos.blogspot.com/p/suscripcion.html.
 
 ### Yamaha RD 400
 
-Informoto sitúa la llegada de la Yamaha RD 400 a Argentina a fines de 1976. La familia tuvo variantes C (1976), D (1977), E (1978) y F (1979). La RD400F se identifica como Daytona Special y la importación argentina se atribuye a Zanella desde 1979. No fusionar las variantes; sus cambios de asiento, carburadores y encendido afectan la silueta y los componentes. La presencia local de la RD400D está documentada por el relato de importación; las unidades de cada serie siguen pendientes de cuantificación.
+Informoto sitúa la llegada de la Yamaha RD 400 a Argentina a fines de 1976. La familia tuvo variantes C (1976), D (1977), E (1978) y F (1979). La RD400F se identifica como Daytona Special y la importación argentina se atribuye a Zanella desde 1979. No fusionar las variantes; sus cambios de asiento, carburadores y encendido afectan la silueta y los componentes. La disponibilidad local de la RD400D está documentada por el relato de importación; las cantidades de cada serie siguen sin determinarse.
 
 Fuentes: https://www.informoto.com/notic_m/fbtw.html?not=29062 ; https://archivodeautos.wordpress.com/2023/11/14/yamaha-rd-400f-de-dos-tiempos-del-ano-1979/.
 
@@ -223,7 +230,7 @@ La fuente histórica de Informoto distingue dos momentos:
 - En los años sesenta, Esusen S.A. importó Moto Guzzi V7 para la Policía de Río Negro y algunas ventas particulares.
 - A fines de los setenta, Río Cuarto Automotores, con oficinas en Barracas, importó V35, V50 (350 y 500 cm³ en la descripción), algunas California 750 y muy pocas Le Mans.
 
-Son importaciones documentadas para Argentina y el importador de fines de los setenta tenía presencia en Buenos Aires, pero no hay datos de cantidad ni prueba de circulación cotidiana en CABA. Se clasifican como candidatos raros.
+Son importaciones documentadas para Argentina y el importador de fines de los setenta tenía presencia en Buenos Aires. No hay datos de cantidad ni de frecuencia de uso; se conservan como candidatos de época sin asignarles una frecuencia histórica no documentada.
 
 Fuente: https://www.informoto.com/_includes/viewer.php?c=25099&s=notic.
 
