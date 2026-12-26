@@ -888,3 +888,75 @@ La documentación de IME 1978–1979 permite contextualizar el Rastrojero frente
 **Orden de continuación:** (1) conseguir folletos y publicidad originales de Zanella 1970–1979; (2) precisar la gama Gilera fabricada en Tristán Suárez en esos años; (3) localizar fotografías de calle o registros de patentamiento CABA/AMBA de motos nacionales; (4) documentar ciclomotores y motonetas nacionales adicionales sin abrir una línea de importados; (5) recién entonces revisar el catálogo maestro y proponer fichas/IDs si hay modelos ausentes.
 
 **Límite de esta entrega:** esta sección amplía la investigación industrial y define una matriz de verificación. No demuestra todavía presencia local en los setenta para cada modelo, no modifica el CSV y no autoriza la creación de IDs nuevos.
+
+## 2.19 Profundización de motocicletas y ciclomotores nacionales — cronologías y variantes identificables
+
+Esta sección refina la matriz 2.18 con fuentes que permiten fechar modelos y distinguir configuraciones. La documentación disponible acredita producción, presentación o publicidad en Argentina; salvo que se indique expresamente, **no acredita por sí sola circulación en CABA/AMBA**. No se modifica el catálogo ni se proponen IDs en esta fase.
+
+### 2.19.1 Zanella: línea 15-5, 18-5 y ciclomotores 50
+
+La documentación técnica y publicitaria localizada permite ordenar la familia de la siguiente manera:
+
+| Modelo | Fecha documentada | Tipo / rasgo diferenciador | Estado |
+|---|---|---|---|
+| Sapucai 15-5 | Presentación en 1975; publicidad de 1976 | Motocicleta de calle; motor Minarelli bajo licencia, 5 velocidades | DOCUMENTADO |
+| Chacarera 15-5 | Presentada en 1975 | Variante orientada a motocross/enduro; no confundir con Sapucai de calle | DOCUMENTADO |
+| Surumpio 18-5 | Presentada en 1976 | Variante de mayor potencia, orientación cross | DOCUMENTADO |
+| Andina 15-5 Electrónica | Presentada a la prensa en enero de 1978 | Calle; encendido electrónico; motor Minarelli bajo licencia | DOCUMENTADO |
+| Zanella 50 T | Folleto sin fecha exacta, atribuido por el investigador a mediados de los setenta | Ciclomotor 50 cc, 2 tiempos, caja de 3 marchas; acuerdo tecnológico con Piaggio señalado en 1970 | PLAUSIBLE para cronología exacta |
+| Zanella 50 V1 | Presentada a la prensa a fines de 1979, según nota de *La Prensa* de diciembre | Ciclomotor 49 cc, 2 HP, pedales | DOCUMENTADO como presentación de 1979 |
+
+- La nomenclatura numérica de las motos de la serie 15-5/18-5 expresa potencia y cantidad de velocidades según la fuente técnica consultada. No trasladar esa nomenclatura a otros modelos sin documentación.
+- La Chacarera aparece descrita como motocross/enduro en distintas fuentes; las denominaciones de uso pueden variar según preparación y época. Para el archivo se conserva como variante separada, no como simple decoración de una Sapucai.
+- La 50 T no debe fecharse como lanzamiento de un año específico hasta localizar un folleto fechado, aviso o documento de fábrica. La presentación de la 50 V1 a fines de 1979 no demuestra que ya hubiera parque circulante significativo antes del cierre de la década.
+- **Presencia CABA/AMBA 1970–1979:** PENDIENTE de fotografías urbanas fechadas, avisos de concesionarios porteños con datos de circulación, registros de patentamiento o documentación de flotas/servicios.
+- Fuentes:
+  - Archivo de autos, Sapucai 15-5 y Surumpio 18-5 (publicidad de 1976): https://archivodeautos.wordpress.com/2024/08/02/zanella-sapucai-15-5-y-zanella-surumpio-18-5-del-ano-1976/
+  - Archivo de autos, Andina 15-5 (presentación enero de 1978): https://archivodeautos.wordpress.com/2025/02/17/zanella-andina-15-5-presentada-en-el-ano-1978/
+  - Archivo de autos, Andina 15-5 Electrónica y ficha técnica de folleto 1978: https://archivodeautos.wordpress.com/2020/11/25/zanella-andina-15-5-electronica-1978/
+  - Archivo de autos, Zanella 50 T: https://archivodeautos.wordpress.com/2021/06/07/zanella-50-t-el-ciclomotor-de-los-anos-setenta/
+  - Archivo de autos, Zanella 50 V1 y recorte de *La Prensa* de diciembre de 1979: https://archivodeautos.wordpress.com/2021/02/22/zanella-50-v1-del-ano-1979/
+  - Bonetto Motos, retrospectiva sobre Sapucai y motor Minarelli: https://www.bonettomotos.com.ar/assets/img/magazine/RevistaN%C2%BA6JUN-JUL2019-BonettoMotos.pdf
+
+### 2.19.2 Gilera Argentina: modelos que sí alcanzan la década de 1970
+
+La cronología institucional de Gilera confirma la continuidad de la planta y la estatización en 1970, seguida por la adjudicación a Libertador Motors en 1978. Para identificar modelos concretos se localizó un inventario histórico secundario y una revisión de Archivo de autos. La tabla siguiente debe considerarse una base de trabajo: las fechas de producción requieren cotejo con catálogos de fábrica, números de motor/chasis y documentación registral.
+
+| Modelo | Años atribuidos de fabricación | Observación |
+|---|---:|---|
+| Gilera 200 Gran Turismo (200 GT) | 1965–1972 | Modelo previo que alcanza los primeros años de la década |
+| Gilera 185 Spring Country | 1967–1974 | Configuración de estilo scrambler; confirmar denominación y variantes por año |
+| Gilera 215 SP | 1970–1972 | Modelo de 215 cc; candidato inequívoco para el inventario 1970–1979 |
+| Gilera Macho 200 S | 1974–1976 | Versión Standard |
+| Gilera Macho 200 L | 1974–1978 | Versión de Lujo; conservar diferenciación S/L |
+| Gilera Patrullera 200 | 1979–1980 | Solo el tramo 1979 pertenece al núcleo; confirmar unidades y destino |
+| Gilera S 200 / G 200 | 1979–1980 atribuidos | Cronología de inicio en 1979 pendiente de fuente primaria; no asignar a escenas sin validación |
+
+- Las Gilera B-300 nacionales (1966–1974 según compilación secundaria) y los modelos 200 GT / Spring Country deben conservarse como candidatos de continuidad: su fabricación en años previos no prueba que siguieran circulando en Buenos Aires durante toda la década.
+- La Gilera 215 GT corresponde a 1980 y queda fuera del inventario principal, aunque se mantenga en un apéndice de continuidad si fuera útil.
+- La historia institucional de Gilera sirve para verificar la continuidad de la empresa, no la producción exacta de cada modelo. El inventario de modelos proviene de una recopilación de datos atribuidos a publicaciones de *Informoto* y de una nota histórica secundaria; se marca por ello como base provisional, no como registro fabril definitivo.
+- **Presencia CABA/AMBA 1970–1979:** PENDIENTE por modelo y variante. No se encontró en esta tanda una fotografía urbana fechada que identifique con certeza estas Gilera.
+- Fuentes:
+  - Gilera Argentina, historia institucional: https://gileramotors.com.ar/conocenos/
+  - Archivo de autos, Gilera 215 GT y cronología de modelos anteriores: https://archivodeautos.wordpress.com/2020/12/28/gilera-215-gt-del-ano-1980/
+  - Compilación histórica de modelos y años atribuidos, basada en referencias de *Informoto*: https://motosantiguas-javier.blogspot.com/p/gilera.html
+  - INFORMOTO, contexto de motocross argentino y modelos Zanella/Gilera: https://www.informoto.com/notic_m/fbtw.html?not=23147
+
+### 2.19.3 Marcas y modelos que no deben incorporarse todavía
+
+- **Fanti, Piaggio Ciao y Bravo:** las fuentes localizadas los mencionan en el mercado argentino de cierre de los setenta o en años posteriores, pero no se acreditó fabricación nacional ni presencia porteña suficientemente documentada para incorporarlos como modelos nacionales del núcleo. Mantenerlos fuera de esta ampliación.
+- **Gilera 215 GT:** lanzamiento/fabricación desde 1980; fuera de la ventana 1970–1979.
+- **Zanella 200:** presentación en 1981; fuera de la ventana principal.
+- **Puma, Siambretta y Tehuelche:** se mantienen como familias nacionales anteriores a 1970 cuya supervivencia porteña durante los setenta necesita evidencia local específica.
+- No confundir marcas representantes/importadoras con fabricantes argentinos. Una empresa nacional puede haber comercializado modelos importados en paralelo con los de fabricación local.
+
+### 2.19.4 Conclusión de la tanda y prioridades de verificación
+
+1. La línea Zanella Sapucai / Chacarera / Surumpio / Andina queda mucho mejor fechada entre 1975 y 1978; la 50 V1 tiene presentación documentada a fines de 1979.
+2. La 50 T permanece con fecha aproximada, no exacta.
+3. La gama Gilera de 1970–1978 incorpora candidatos concretos (215 SP, Macho 200 S/L, 200 GT y Spring Country), pero la cronología se basa parcialmente en compilaciones secundarias.
+4. No hay evidencia porteña suficiente en esta tanda para elevar la presencia de cada modelo a DOCUMENTADA en CABA/AMBA. La fabricación local, las publicidades nacionales y la existencia de una planta en el conurbano no reemplazan esa prueba.
+5. Próxima investigación: buscar avisos de concesionarios y talleres de Capital Federal y Gran Buenos Aires, fotos de tránsito, estacionamientos y competencias locales fechadas, registros de patentamiento por jurisdicción y catálogos originales. Distinguir motos de calle, enduro/cross, ciclomotores y vehículos de servicio.
+6. No crear IDs ni modificar el CSV hasta cruzar las variantes con los registros actuales y definir cuáles representan modelos independientes, generaciones o simples configuraciones.
+
+**Límite:** esta ampliación mejora la identificación industrial y la cronología; no demuestra frecuencia ni parque activo porteño para los modelos listados. El catálogo maestro permanece intacto.
