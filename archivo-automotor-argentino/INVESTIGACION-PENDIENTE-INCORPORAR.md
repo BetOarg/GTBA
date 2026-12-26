@@ -463,3 +463,16 @@ La tanda actual añadió TRK-043/044 y BUS-048/049/050. Los identificadores prev
 - D19 FK: aparece en bibliografía secundaria, pero no tiene fila independiente en ADEFA 1978; no crear registro adicional hasta identificar producción y cronología con fuente primaria.
 - Reconciliar diferencias entre totales secundarios de D24 y ADEFA sin sobrescribir las series de fuente: conservar ambas cifras y documentar el alcance de cada una.
 - Conseguir folletos de DECA para verificar motor, transmisión, diferenciales, batalla, frenos y carrocerías disponibles por año.
+
+
+## Fiat Concord — 697 B y 697 BN, actualización 26-12-2026
+
+**Identificación básica resuelta; especificación y cronología parcial pendientes.**
+
+- **697 B:** identificado por el manual técnico de Diego P. Roda como chasis para ómnibus 1972/1973. Incorporado como BUS-051. ADEFA 1973 registra 62 unidades (30 en 1971, 32 en 1972), pero las coloca bajo el subtotal de chasis para camiones; conservar la discrepancia documental. No se conoce el carrocero ni una unidad terminada verificable.
+- **697 BN:** separado como camión militar 6x6 TRK-049. ADEFA registra 34 unidades en 1973 y un catálogo de remate militar identifica chasis FIAT697BN en una unidad doble cabina, año aproximado 1974. MECON describe el derivado militar 6x6, sin nombrar la sigla.
+- **Pendiente 697 BN:** resolver la cronología secundaria 1976–1984 y la variante ortográfica 697 NB/697 BN; conseguir ficha Fiat, motor definitivo, batalla, dimensiones, ejes, transmisión, cabina y aplicaciones.
+- **Pendiente 697 B:** conseguir folleto Fiat, cotas, ubicación del motor, capacidad, aplicaciones de carrocería y nombre del carrocero; localizar ejemplar o fotografía inequívoca.
+- Mantener separados 697 N/T civiles 6x4 (TRK-011), 697 B ómnibus (BUS-051) y 697 BN militar 6x6 (TRK-049). No modelar geometría final hasta reunir cotas y referencias suficientes.
+
+Fuentes: ADEFA 1973 y 1978; MECON, Fiat Concord; Diego P. Roda, *Automotores: su identificación*; catálogo de remate militar 1974. Ver sección 2.43 del dossier nacional.
