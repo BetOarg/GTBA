@@ -1645,3 +1645,15 @@ Esta tanda resuelve cuatro pendientes de identificación y variantes. Se reutili
 - Fuentes: Fiat/Stellantis, tabla histórica de producción nacional https://www.media.stellantis.com/ar-es/fiat/press/fiat-celebra-sus-100-anos-de-historia-en-el-pais ; AUTOWEB, tabla de modelos producidos https://www.autoweb.com.ar/2019/05/22/100-anos-todos-los-modelos-que-fiat-produjo-en-la-argentina/.
 
 **Control de conservación:** esta revisión no crea ni modifica IDs de catálogo. Se mantienen TRK-013, TRK-039 y CAR-098 a CAR-101. No se fusionan registros; las relaciones quedan documentadas para revisión futura.
+
+
+## 2.34 Citroën 3CV AK 400: origen industrial y separación del IES Carga (26-12-2026)
+
+- Citroën Argentina ya producía la furgoneta 3CV AK desde 1969/1970, con mecánica M28 de 602 cm³ y capacidad de carga publicada de 250 kg. La AK 400 es una evolución distinta, con caja de carga más alta y capacidad nominal de 400 kg.
+- En 1978 Citroën Argentina incorporó la AK 400 a su gama. Según el historial del Citroën Club Buenos Aires, la carrocería se ensamblaba en Uruguay por Nordex con cabina argentina y caja de carga belga, montada sobre chasis enviados desde Argentina. Por lo tanto, clasificarla como **ensamble regional con componentes argentinos**, no como fabricación integral argentina.
+- La tabla histórica publicada por el club informa 186 AK 400 en 1978 y 974 en 1979 (1.400 acumuladas hasta 1980). Son cifras de una fuente secundaria/club; cotejar con anuarios ADEFA originales antes de tratarlas como definitivas.
+- **UTL-009** es el registro existente correcto para la AK 400; se actualizó su denominación descriptiva, cronología y procedencia industrial. No se crea un ID nuevo.
+- No confundirla con la AK anterior de 250 kg ni con el **IES Carga**, presentado el 7-10-1983. El IES Carga acortó la caja, eliminó los bancos laterales, reubicó rueda de auxilio y tanque, y reforzó el chasis para 510 kg; esas modificaciones no deben trasladarse al modelo 1978.
+- Fuentes: Citroën Club Buenos Aires, historia y tabla de producción https://www.citroclub.com.ar/historia.htm ; Uno Cuarenta y Tres Ortúzar, cronología AK/AK 400 https://unocuarentaytresortuzar.blog/2026/08/09/citroen-3cv-ak-1970/ ; Archivo de autos, diferencias del IES Carga de 1983 https://archivodeautos.wordpress.com/2019/11/06/ies-carga-1983/ ; AUTOWEB, evolución posterior IES https://www.autoweb.com.ar/2023/04/10/a-40-anos-del-debut-del-ies-3cv/.
+
+**Control de conservación:** se modificó únicamente la descripción técnica/evidencia del ID UTL-009 ya existente. No se eliminaron filas ni se alteraron identificadores.
