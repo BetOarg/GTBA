@@ -1944,3 +1944,30 @@ La familia de motores citada para los primeros D16 es el Deutz F8L 413 V8 diése
 - Archivo de autos, Magirus-Deutz 150 L 12: https://archivodeautos.blogspot.com/2026/07/magirus-deutz-150-l-12-fabricando-en-el.html
 
 **Conservación:** se agregan cinco IDs nuevos al catálogo (TRK-043/044 y BUS-048/049/050). No se modifica, fusiona ni elimina ningún registro anterior. Las carrocerías siguen siendo inventario independiente.
+
+
+## 2.42 — DECA / Magirus-Deutz: cierre de variantes de camiones D19 y D24
+
+La tabla de producción por modelo de ADEFA 1978 permite completar cuatro variantes nacionales de camiones Magirus-Deutz, fabricadas por DECA en Haedo:
+
+- **200 D19 FL — TRK-045:** 237 unidades acumuladas hasta 1976. Variante frontal de batalla larga (4.800 mm), carga útil de chasis publicada de 13.030 kg.
+- **200 D19 FS — TRK-046:** 196 unidades acumuladas hasta 1976. Variante frontal corta para tractor, batalla de 3.500 mm y carga útil publicada de 13.165 kg.
+- **200 D24 FS — TRK-047:** 149 unidades acumuladas hasta 1976 según ADEFA 1978. Configuración 6x4, chasis corto tractor, batalla publicada de 2.850 mm y carga útil de chasis de 16.500 kg.
+- **200 D24 FK — TRK-048:** 33 unidades acumuladas hasta 1976. Configuración 6x4, chasis corto volcador, batalla publicada de 3.500 mm y carga útil de chasis de 16.880 kg.
+
+La familia D19 utilizó el motor Deutz F8L-413 V8 diésel refrigerado por aire, 11.300 cm³; una ficha técnica de época publica 210 CV DIN / 230 HP SAE. Para el D24, la documentación técnica secundaria cita dos ejes traseros motrices Eaton 30D3 con diferenciales de tres velocidades, caja ZF de seis marchas y freno neumático de doble circuito. No se trasladan estas especificaciones a variantes D16 ni a otros modelos sin fuente específica.
+
+### Discrepancias y límites
+
+- La ficha técnica secundaria describe tres variantes D19: FK, FL y FS; ADEFA 1978 desglosa FL y FS, sin una fila independiente D19 FK. Por eso no se crea un ID FK hasta localizar una fuente primaria de producción que permita cuantificarlo y fecharlo.
+- Las cifras ADEFA se toman del anuario 1978, que informa producción hasta 1976. Algunas publicaciones secundarias dan totales distintos para D24; se conserva el dato ADEFA como serie industrial comparable y se deja registrada la discrepancia.
+- Las cargas útiles publicadas corresponden al chasis con cabina, no deben confundirse con peso bruto total ni capacidad de remolque.
+- La producción de camiones Magirus-Deutz cesó en 1976; no presentarlos como vehículos nuevos de fábrica en 1978, aunque pudieron permanecer en servicio.
+
+Fuentes:
+- ADEFA, Anuario 1978, producción por modelo: https://www.adefa.org.ar/upload/anuarios/anuarios_old/1978.pdf#page=9
+- Camión Argentino, Magirus-Deutz D19 FL/FS/FK, ficha técnica de época: https://camionargentino.blogspot.com/2014/06/
+- Camión Argentino, Magirus-Deutz D24 FK/FS, Mecánica Automotriz N.º 395 (marzo de 1971): https://camionargentino.blogspot.com/2013/02/magirus-deutz-200-d-24-fkfs.html
+- Autohistoria, DECA y Magirus-Deutz argentinos: https://autohistoria.com.ar/marcas-de-autos/deutz/
+
+**Conservación:** se incorporan TRK-045 a TRK-048 como variantes independientes. Los registros TRK-043 y TRK-044 (D16 FL/FS) permanecen intactos; no se fusiona ni elimina ningún ID.
