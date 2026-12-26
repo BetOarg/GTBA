@@ -1538,3 +1538,50 @@ El Renault 12 Alpine se incorpora como variante deportiva nacional separada del 
 - Archivo de autos, folleto Renault Argentina y datos técnicos: https://archivodeautos.wordpress.com/2018/08/01/renault-12-alpine-1978/
 
 **Control de conservación:** se añade CAR-116 como nueva fila; CAR-022, CAR-115 y todos los IDs anteriores se mantienen sin cambios. La discrepancia 404/493 queda documentada, no resuelta.
+
+## 2.31 Cotejo de variantes nacionales: Fiat 1500 Familiar, Opel K-180 Rally/LX, Dodge 1500 GT-100 y Ford Falcon Ranchero 1978
+
+Esta tanda resuelve cuatro pendientes de identificación y variantes. Se reutilizan los registros existentes cuando la diferencia es una versión de equipamiento sobre la misma carrocería; solo se crea un ID nuevo para una carrocería familiar completa que no estaba representada.
+
+### Fiat 1500 Familiar — nuevo CAR-117
+- **Origen:** Fiat Concord, planta de El Palomar; fabricación nacional.
+- **Cronología:** presentada a fines de 1964; producción hasta 1972, cuando fue reemplazada por Fiat 125 Familiar.
+- **Volumen:** 24.661 unidades de la rural Fiat 1500, según fuentes que reproducen la cronología de Fiat.
+- **Carrocería:** rural de cinco puertas, distinta del sedán y de la pick-up Multicarga. Autocosmos indica carrocería aproximadamente 10 mm más larga que el sedán y refuerzos en la suspensión trasera; la capacidad de carga se cita como 1.000 litros con asiento trasero rebatido.
+- **Decisión:** CAR-117 se añade como carrocería propia; CAR-018 sigue siendo sedán y UTL-025 sigue siendo Multicarga. No reutilizar la malla del sedán ni de la pick-up.
+- **Límite:** no se afirma que una unidad concreta estuviera en CABA en 1978; se conserva como modelo nacional discontinuado y posible superviviente.
+
+### Opel K-180 Rally y LX — variantes del CAR-032
+- El K-180 se presentó en diciembre de 1974; la variante Rally se documenta desde 1976 y aparece descrita en la revista *Corsa* n.º 593 de octubre de 1977. El LX se presentó en el segundo semestre de 1977.
+- El Rally agrega parrilla, paragolpes, emblema Opel y limpiaparabrisas en negro mate; faros auxiliares de iodo, llantas plateadas con neumáticos radiales, franjas laterales con emblema Rally y tacómetro. La prueba contemporánea señala que el motor es el mismo del K-180 normal.
+- El LX es una variante de lujo, con interior y tapizados coordinados; no confundir su equipo con el Rally.
+- Motor local Chevrolet 110 / 1.797 cm³, cuatro cilindros, derivado de la familia Chevrolet 194; tracción trasera y caja manual de cuatro marchas. Las fuentes consultadas difieren en potencia publicada (85/86 HP SAE); conservar 86 HP SAE como dato de la prueba de K-180 estándar, sin extrapolar una precisión inexistente al Rally.
+- General Motors Argentina anunció el cierre de plantas en agosto de 1978, concretado en diciembre de 1978. Las variantes Rally y LX pertenecen al final de la producción nacional.
+- **Decisión:** no crear otro ID: CAR-032 representa la carrocería K-180 y sus configuraciones Rally/LX se describen como variantes de acabado y equipamiento. Las modificaciones de frente, faros, franjas y tablero deben representarse como piezas intercambiables.
+
+### Dodge 1500 GT-100 — variante del CAR-012
+- La prueba de época de Test del Ayer registra motor de 1.798 cm³, dos carburadores horizontales Stromberg 175 CD 3 VS, 120 HP SAE a 5.300 rpm y 16,5 kgm a 4.200 rpm.
+- Caja manual de cuatro marchas con palanca al piso, frenos delanteros a disco y traseros a tambor, suspensión delantera McPherson y eje trasero rígido con resortes helicoidales.
+- Dimensiones publicadas en la prueba: 4.140 mm de largo, 1.580 mm de ancho, 1.350 mm de alto y 2.489 mm de distancia entre ejes; peso informado 960 kg.
+- **Decisión:** se documenta como preparación/versión deportiva del Dodge 1500, no como carrocería distinta. Diferenciarla del GT-90 y del 1500 común por motor, carburación, llantas, insignias e interior. La cifra de producción y el cierre exacto de la serie quedan pendientes de fuente primaria.
+
+### Ford Falcon Ranchero — actualización de 1978 (UTL-038)
+- Lanzamiento argentino: 24 de agosto de 1973, después de dos años y 160.000 km de pruebas.
+- Versiones Standard y Deluxe; configuración de carga liviana (465 kg) y pesada (565 kg). Motores seis cilindros 188 (3,0 l) y 221 (3,6 l), con caja de tres marchas al volante o cuatro al piso opcional.
+- La actualización de 1978 incorpora parrilla de barras verticales, luces de giro delanteras ámbar, manijas de puerta embutidas e identificación del motor en laterales. Se mantienen las mecánicas 188/221, con denominación comercial 3.0/3.6.
+- La Deluxe agrega molduras e inscripciones; el interior cambia tapizados y ubicación del tambor de arranque a la columna con sistema antirrobo.
+- **Decisión:** enriquecer UTL-038, sin ID adicional. No usar la parte posterior de la berlina Falcon: la Ranchero tiene caja de carga y paneles traseros propios.
+
+### Fuentes
+- Stellantis Media / Fiat, «60 años del Fiat 1500»: https://www.media.stellantis.com/ar-es/fiat/press/60-anos-del-fiat-1500
+- Autocosmos, «FIAT 1500: A 60 años de su llegada a Argentina»: https://noticias.autocosmos.com.ar/2023/09/07/fiat-1500-a-60-anos-de-su-llegada-a-argentina
+- AUTOWEB, «Fiat festeja los 60 años del 1500 en la Argentina»: https://www.autoweb.com.ar/2023/09/01/fiat-festeja-los-60-anos-del-1500-en-la-argentina/
+- Test del Ayer, «Presentación del Opel K-180 Rally», *Corsa* n.º 593, octubre de 1977: https://www.testdelayer.com.ar/industria/opel-k-180-rally.htm
+- Archivo de autos, «Opel K 180 deportivo»: https://archivodeautos.blogspot.com/2016/06/opel-k-180-deportivo.html
+- Archivo de autos, «Opel K 180 LX presentado en el año 1977»: https://archivodeautos.wordpress.com/2022/07/15/opel-k-180-lx-presentado-en-el-ano-1977-por-general-motor-argentina/
+- Test del Ayer, «Opel K-180» (prueba técnica): https://testdelayer.com.ar/opelk180.htm
+- Test del Ayer, «Dodge 1500 GT-100»: https://www.testdelayer.com.ar/dodge1500gt100.htm
+- Autocosmos, «Autos Clásicos de Argentina: Ford Ranchero»: https://noticias.autocosmos.com.ar/2024/12/26/autos-clasicos-de-argentina-ford-ranchero
+- Todo Falcon, «Falcon 1978»: https://todofalcon.com.ar/falcon78.htm
+
+**Control de conservación:** se añadieron únicamente CAR-117 y notas en CAR-012, CAR-032 y UTL-038. No se renumeró, eliminó ni fusionó ningún ID.
