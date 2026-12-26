@@ -82,3 +82,8 @@ Motocicletas (IAME Puma, SIAM Siambretta y otras) y tractores (IAME Pampa, Fiat/
 ## Auditorías pendientes
 
 ADEFA 1959–1979 por terminal/modelo; archivos DINFIA/IME y carroceros; transporte público y vehículos especiales; tractores y maquinaria vial; motocicletas/ciclomotores; fabricantes menores y series cortas. No declarar el inventario exhaustivo hasta cerrar estas auditorías.
+
+
+## Auditoría de fabricantes 1960–1980
+
+El cotejo detallado del listado de 16 grupos de fabricantes está en [AUDITORIA-LISTADO-FABRICANTES-1960-1980.md](../archivo-automotor-argentino/AUDITORIA-LISTADO-FABRICANTES-1960-1980.md). Incluye cobertura por marca, variantes faltantes, nombres no corroborados y próximos grupos de investigación. No se considera una lista oficial exhaustiva.

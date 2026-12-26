@@ -7,7 +7,7 @@ No se exige una prueba individual de circulación en CABA/AMBA para incorporar u
 Distinguir siempre la existencia del modelo, su cronología, origen industrial, variante técnica y carrocería de la presencia documentada de una unidad específica. No inventar detalles de diseño, pero tampoco descartar un modelo por falta de fotografía o patentamiento porteño. Los estados `needs_1978_evidence`, `local_circulation_pending` y similares deben leerse como falta de documentación de una unidad concreta o de una afirmación local, no como prohibición de incluir el modelo de época.
 
 
-**Registros actuales:** 22. Fuente de verdad: [catálogo maestro](../../../catalog.csv).
+**Registros actuales:** 23. Fuente de verdad: [catálogo maestro](../../../catalog.csv).
 
 | ID | Modelo | Variante/configuración | Prioridad | Estado | Evidencia |
 |---|---|---|---|---|---|
@@ -35,6 +35,7 @@ Distinguir siempre la existencia del modelo, su cronología, origen industrial, 
 | BUS-043 | Fiat 391 | chasis de ómnibus, producción 1975–1976 | P3 | `research` | `adefa_model_table` |
 | BUS-044 | Mercedes-Benz O-6600 T | trolebús importado, servicio CABA 1952–1966 | P2 | `research` | `CABA_trolleybus_service_documented` |
 | BUS-045 | Scania BR 116 | chasis nacional para ómnibus de larga distancia desde 1978 | P2 | `research` | `manufacturer_first_local_bus_chassis_1978` |
+| BUS-046 | Mercedes-Benz O 170 | plataforma autoportante interurbana, motor trasero, desde 1977 | P2 | `research` | `manufacturer_history_1977_launch` |
 
 ## Carpeta individual
 
@@ -86,3 +87,10 @@ Una publicidad publicada en *Clarín* el 3 de junio de 1978 documenta la provisi
 - [Archivo de autos — Terrabusi y sus Mercedes-Benz L 608 D de flota de 1978](https://archivodeautos.blogspot.com/2024/12/terrabusi-y-sus-mercedes-benz-l-608-d.html). Aviso de *Clarín*, 29-06-1978, útil como contraste de flota privada de reparto.
 
 **Estado:** flota EAM documentada en términos generales; modelos exactos y decoración individual pendientes de fuente visual primaria verificable.
+
+
+## Mercedes-Benz O 170 — separación respecto de O 140 y OH urbanos
+
+Mercedes-Benz Argentina documenta el inicio de fabricación en 1977, como sucesor del O 140, con motor OM 352 A turboalimentado de 156 CV y ejes/suspensión reforzados. La ficha técnica secundaria consultada describe plataforma autoportante y motor trasero horizontal. Es un ómnibus interurbano/de excursión, también usado en transporte urbano y servicios del Mundial 1978; no confundir con LO 1114 ni con la posterior familia OH urbana. El O 170 queda registrado como BUS-046; geometría, cotas y carrocerías específicas permanecen pendientes.
+
+Fuentes: [Mercedes-Benz Argentina, cronología institucional](https://www.daimlerchrysler.com.ar/argentina.html); [Camión Argentino, ficha técnica O 170](https://camionargentino.blogspot.com/2012/01/mercedes-benz-o-170.html).

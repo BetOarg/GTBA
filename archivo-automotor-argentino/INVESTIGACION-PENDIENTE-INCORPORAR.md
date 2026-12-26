@@ -360,3 +360,17 @@ La cronología de versiones y ópticas ya está documentada en [FORD-FALCON-ARGE
 Pendiente para etapas posteriores: cotejar vistas ortogonales y dimensiones por serie, interiores/tableros, combinaciones mecánicas por año y derechos de uso de referencias visuales. El patrullero PFA de 1970 sigue sin variante exacta confirmada para 1978. La geometría 3D histórica no está terminada; el proxy existente CAR-001 continúa siendo aproximado.
 
 Se ampliaron las notas de CAR-001, CAR-002, CAR-003, TAX-003, EMG-001 y UTL-038 sin crear ni eliminar filas y sin cambiar identificadores.
+
+
+## Auditoría del listado de fabricantes 1960–1980 — 26-12-2026
+
+Se cotejó el listado de 16 grupos de fabricantes contra el catálogo. El informe completo está en [AUDITORIA-LISTADO-FABRICANTES-1960-1980.md](AUDITORIA-LISTADO-FABRICANTES-1960-1980.md). El resultado identifica cobertura existente, variantes faltantes y denominaciones no corroboradas; no se importó el listado como si fuera una fuente primaria.
+
+Incorporaciones de esta tanda:
+- **UTL-040 — SIAM Argenta segunda serie:** pick-up de diseño local sobre plataforma Di Tella 1500, 1963–1966.
+- **BUS-046 — Mercedes-Benz O 170:** ómnibus autoportante fabricado desde 1977, sucesor del O 140.
+
+Corrección trazable:
+- **CAR-038** conserva su ID y se reclasifica como pick-up SIAM Argenta de primera serie, Austin A55/A50 derivada y ensamblada bajo licencia. La segunda serie local queda separada en UTL-040.
+
+Hallazgos pendientes prioritarios: Mercedes-Benz LO 914, Graciela W, Peugeot 404 Rural, Bedford J5/J6LZ1, Fiat 130 AU/150 NC/160 NC/314, Magirus-Deutz, Studebaker Lark/Transtar y las familias nacionales de camiones/pick-ups. No se crean registros para nombres no corroborados.

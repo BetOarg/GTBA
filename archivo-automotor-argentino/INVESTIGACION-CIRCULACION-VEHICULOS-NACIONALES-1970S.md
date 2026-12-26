@@ -1746,3 +1746,27 @@ Se completa la cronología de la familia Falcon sin crear IDs por cada acabado o
 - Automundo N.º 1, abril de 1965, prueba y ficha técnica del Futura: https://ahira.com.ar/wp-content/uploads/2020/09/Automundo-No-1-1-Abril-1965.pdf#page=30
 
 **Criterio de certeza:** las páginas de Todo Falcon aportan detalle por serie y se contrastan con prensa histórica y documentación de época. La matriz sirve para inventario y planificación de variantes; antes de modelar una unidad exacta deben cotejarse fotos/fichas de ese año y carrocería. No se inventan diferencias anuales menores ni se extrapolan equipamientos no documentados.
+
+
+## 2.37 Auditoría de 16 grupos de fabricantes y correcciones de catálogo (26-12-2026)
+
+Se cotejó el listado de fabricantes 1960–1980 contra los 346 registros existentes. La matriz completa, con cobertura, faltantes y denominaciones dudosas, está en [AUDITORIA-LISTADO-FABRICANTES-1960-1980.md](AUDITORIA-LISTADO-FABRICANTES-1960-1980.md).
+
+### SIAM Argenta — dos series
+- La primera serie, derivada de Austin A55/A50 y ensamblada bajo licencia BMC, se conserva en el ID permanente **CAR-038**, corregido de clasificación sedán a pick-up.
+- La segunda serie, presentada en 1963 y desarrollada localmente sobre plataforma Di Tella 1500, se incorpora como **UTL-040**. Capacidad de carga publicada: 500 kg; se documentan caja abierta y cerrada.
+- No compartir una única malla entre ambas generaciones.
+- Fuentes contemporáneas y técnicas: Parabrisas N.º 36, noviembre de 1963; Centro Argentino de Ingenieros; Archivo de autos.
+
+### Mercedes-Benz O 170
+- Se incorpora **BUS-046**. Mercedes-Benz Argentina documenta su fabricación desde 1977 como sucesor del O 140, con OM 352 A turboalimentado y ejes/suspensión reforzados.
+- Una ficha técnica secundaria lo describe como plataforma autoportante, motor trasero horizontal y uso interurbano/excursión; también se documenta su utilización en servicios del Mundial 1978.
+- Diferenciarlo del LO 1114 urbano y de la familia OH posterior. Mantener pendientes las cotas, carrocerías y detalles de acabado.
+- Fuentes: historia institucional Mercedes-Benz Argentina; ficha técnica de Camión Argentino.
+
+### Correcciones metodológicas
+- Los chasis Fiat 619 N1/T1, 697 N/T/B y 673 N/T ya figuran en catálogo; no duplicar por nombre genérico.
+- ADEFA identifica también chasis de ómnibus 341 A, 319 NA/NB y 391; BUS-040–043 los conservan.
+- Las designaciones Ford F-150/F-250, Chevrolet C-20/C-30, Fiat 314/130 AU/150 NC/160 NC y Chrysler DD-900/DD-1000 no se agregan sin corroboración de producción nacional.
+- Mercedes-Benz LO 914 aparece como hallazgo adicional de producción desde 1977; permanece pendiente de ID y ficha específica.
+- Renault 18 se reserva para apéndice 1980+, fuera del núcleo 1970–1979.

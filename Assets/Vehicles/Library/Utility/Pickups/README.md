@@ -1,6 +1,6 @@
 # Pick-ups — Biblioteca GTBA
 
-**Registros actuales:** 15. Fuente de verdad: [catálogo maestro](../../../catalog.csv).
+**Registros actuales:** 17. Fuente de verdad: [catálogo maestro](../../../catalog.csv).
 
 ## Criterio vigente de inclusión
 
@@ -22,6 +22,8 @@ No se exige prueba individual de circulación en CABA/AMBA para incluir un model
 | UTL-025 | Fiat 1500 Multicarga | pick-up 1964–1972 | P2 | `research` | `adefa_model_table` |
 | UTL-026 | Fiat 1600 Multicarga | pick-up 1969–1973 | P3 | `research` | `adefa_model_table` |
 | UTL-027 | Fiat 125 Multicarga | pick-up 1972–1979 | P2 | `research` | `adefa_model_table` |
+| CAR-038 | SIAM Argenta | primera serie Austin A55 derivada, ensamblada 1961–1963 | P3 | `research` | `period_model_and_assembly_documented` |
+| UTL-040 | SIAM Argenta | segunda serie de diseño local sobre plataforma Di Tella 1500, 1963–1966 | P2 | `research` | `period_test_and_local_design_documented` |
 | UTL-032 | Peugeot T4B | pick-up derivada del 403, 1967–1973 | P3 | `research` | `production_15878_units_1967_1973_documented_CABA_presence_pending` |
 | UTL-038 | Ford Falcon Ranchero | pick-up 1973–1979, Standard/Deluxe, liviana/pesada; restyling 1978 | P2 | `research` | `1973_launch_and_1978_restyle_documented` |
 
@@ -40,3 +42,10 @@ Al iniciar el modelado, crear `<ID>_<modelo>_<año>/` y su ficha `README.md`. Ma
 - Estado de importación Unreal, QA histórico y rendimiento.
 
 No asumir detalles ausentes: dejarlos como pendientes. No marcar como modelado ni validado sin comprobación.
+
+
+## SIAM Argenta — dos generaciones, dos carrocerías
+
+La primera serie (ID permanente `CAR-038`, antes clasificada erróneamente como sedán) deriva de Austin A55/A50 y fue ensamblada localmente bajo licencia BMC. La segunda serie (UTL-040) fue un desarrollo local sobre plataforma SIAM Di Tella 1500, presentado en 1963. No comparten la misma carrocería ni deben usar una malla única. El cambio de categoría de CAR-038 no altera su identificador ni elimina el registro.
+
+Fuentes: [Parabrisas 1963, prueba contemporánea](https://www.testdelayer.com.ar/pruebas/siam-di-tella-argenta-1963.htm); [Archivo de autos, primera serie 1961](https://archivodeautos.wordpress.com/2014/06/16/argenta-la-camioneta-de-siam/); [Archivo de autos, segunda serie nacional](https://archivodeautos.wordpress.com/2018/12/21/siam-argenta-argentina-de-1963/); [Centro Argentino de Ingenieros, historia y datos técnicos](https://www.cai.org.ar/wp-content/uploads/actividades/2018/201801_SIDERURG.pdf#page=93).

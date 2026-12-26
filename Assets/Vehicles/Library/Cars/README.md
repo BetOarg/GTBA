@@ -1,6 +1,6 @@
 # Automóviles — Biblioteca GTBA
 
-**Registros actuales:** 117. Fuente de verdad: [catálogo maestro](../../catalog.csv).
+**Registros actuales:** 116. Fuente de verdad: [catálogo maestro](../../catalog.csv).
 
 ## Criterio vigente de inclusión
 
@@ -45,7 +45,7 @@ No se exige prueba individual de circulación en CABA/AMBA para incluir un model
 | CAR-035 | Ford Fairlane | sedan | P3 | `backlog` | `needs_1978_evidence` |
 | CAR-036 | Fiat 133 | sedan | P2 | `backlog` | `needs_variant_validation` |
 | CAR-037 | SIAM Di Tella 1500 | sedan | P3 | `backlog` | `needs_1978_evidence` |
-| CAR-038 | SIAM Argenta | sedan | P3 | `backlog` | `needs_1978_evidence` |
+
 | CAR-039 | Peugeot 504 | TN 1977–1978 | P1 | `research` | `1977_TN_launch_and_1978_period_test_documented` |
 | CAR-040 | IKA Torino | 380 W Coupé 1966–1970 | P1 | `research` | `model_documented_1978_survival_pending` |
 | CAR-041 | Kaiser Carabela | sedan_1958_1961 | P3 | `backlog` | `needs_1978_survival_evidence` |
@@ -212,3 +212,6 @@ La matriz separa generaciones, carrocerías y variantes mecánicas; no implica q
 | CAR-116 | Renault 12 Alpine | sedán deportivo VEFRA 1978–1980 | P1 | `research` | `official_manufacturing_certificate_404_units_1977_1979` |
 
 | CAR-117 | Fiat 1500 Familiar | rural nacional 1964–1972 | P2 | `research` | `manufacturer_model_family_and_production_total_documented` |
+
+
+**Corrección de clasificación:** el ID histórico `CAR-038` se conserva, pero la SIAM Argenta es una pick-up, no un sedán. Su primera serie (Austin A55 derivada, ensamblada) se encuentra ahora en el índice de pick-ups; la segunda serie de diseño local se registra como `UTL-040`. No se elimina ni renumera CAR-038.
