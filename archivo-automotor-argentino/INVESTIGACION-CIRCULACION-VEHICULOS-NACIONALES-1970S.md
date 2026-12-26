@@ -1991,3 +1991,46 @@ La revisión del código **697 B** permite resolver su aplicación básica y sep
 - Camión Argentino, Fiat 697 NB 6x6, especificaciones y cronología secundaria discrepante: https://camionargentino.blogspot.com/2013/02/fiat-697-6x6.html
 
 **Conservación:** se agregan BUS-051 y TRK-049 con identificadores nuevos. TRK-011 permanece como familia 697 N/T; no se renombra ni elimina. No se fusiona el chasis de ómnibus 697 B con el camión militar 697 BN.
+
+
+## 2.44 — Mercedes-Benz Unimog y auditoría general de camiones nacionales (26-12-2026)
+
+### Unimog argentino: U 416 y U 421
+
+Se identifican dos modelos de la familia Unimog fabricados en Argentina y se incorporan al catálogo como camiones todoterreno multiuso, separados de los camiones convencionales:
+
+- **TRK-050 — Mercedes-Benz Unimog U 416:** MECON documenta su producción nacional y motor OM 352. La arquitectura Unimog incluye tracción integral 4x4 y ejes pórtico. Se utilizó en aplicaciones militares, viales, agrícolas, transporte y servicios especiales.
+- **TRK-051 — Mercedes-Benz Unimog U 421:** MECON también lo identifica como modelo fabricado localmente y señala motor OM 615. Mantenerlo separado del U 416 por planta motriz y dimensiones/configuración.
+- ADEFA 1978 registra **2.872 Unimog acumulados hasta 1977**, pero no desglosa U 416 y U 421. La cifra se conserva a nivel de familia y no se asigna a cada modelo.
+- Hay una discrepancia de cronología: Autocosmos ubica el inicio de producción nacional en 1968 y MECON, en una publicación de 1972, describe la producción de U 416/U 421 desde 1970. Se conservan ambas referencias sin forzar una fecha única.
+- U406, U426 y U431 aparecen en fuentes secundarias como versiones fabricadas en Argentina, pero su delimitación por año, planta y grado de nacionalización requiere evidencia primaria. No se crean fichas adicionales hasta resolverlo.
+
+### Auditoría de producción ADEFA 1978 — camiones y familias
+
+Se cotejaron las tablas de ADEFA con las fichas existentes. Los valores siguientes son unidades fabricadas acumuladas hasta 1977, no cantidad de vehículos en circulación:
+
+| Fabricante / familia | Producción acumulada por variante |
+|---|---|
+| Fiat Concord | 619 N1: 6.921; 619 T1: 1.448; 697 N: 1.381; 697 T: 383; 673 N: 2.127; 673 T: 236 |
+| Chrysler-Fevre | D-400: 11.754; DP-400: 3.742; D-500: 4.551; DP-500: 5.115; DP-600: 10.636; DP-800: 10.516 |
+| Ford | F-250: 548 nafta / 922 diésel; F-350: 14.185 nafta / 8.167 diésel; F-500: 816; F-600: 18.862 nafta / F-6000: 13.999 diésel; F-7000: 16.187 |
+| Mercedes-Benz | L 911: 4.297; L 914: 62; L 1112: 8.080; LA 1112: 457; L/LS 1114: 25.279; LA/LAS 1114: 1.745; L/LK 1514: 2.369; Unimog: 2.872 |
+| IME | F-71: 2.237; F-81: 1.043 |
+| Scania | 474 unidades de la empresa registradas en 1977; ADEFA no desglosa L 111 y LT 111 en esa fila |
+| DECA / Magirus-Deutz | 825 camiones acumulados hasta 1976; conservar desglose por D16/D19/D24 en sus registros específicos |
+
+Las cifras no deben utilizarse como proxy del parque de 1978: los modelos discontinuados pudieron seguir en servicio, y los totales de producción no describen bajas, exportaciones ni importaciones. No extrapolar datos de una variante a otra.
+
+### Actualizaciones del catálogo
+
+Se enriquecieron TRK-002, TRK-004, TRK-005, TRK-006, TRK-008, TRK-010, TRK-011, TRK-018, TRK-019, TRK-020, TRK-023, TRK-024, TRK-028, TRK-030, TRK-031, TRK-032, TRK-033 y TRK-034, sin cambiar sus identificadores. Se agregaron TRK-050 y TRK-051. Se conserva como pendiente la identificación de las variantes importadas genéricas, los modelos Deutz A-110/A-130 y las versiones Unimog no resueltas.
+
+### Fuentes
+- ADEFA, *Industria Automotriz Argentina 1978*, tablas de producción por modelo, págs. 10–11: https://www.adefa.org.ar/upload/anuarios/anuarios_old/1978.pdf#page=7
+- MECON, *Industria Automotriz, del Tractor y Motores*, sección Mercedes-Benz y Unimog 421/416: https://cdi.mecon.gob.ar/greenstone/collect/informac/index/assoc/HASH01dd.dir/doc.pdf#page=31
+- Autocosmos, «Mercedes-Benz Unimog, un ícono de la marca que se produjo en Argentina»: https://noticias.autocosmos.com.ar/2023/09/15/mercedes-benz-unimog-un-icono-de-la-marca-que-se-produjo-en-argentina
+- Autohistoria, Mercedes-Benz Argentina: https://autohistoria.com.ar/marcas-de-autos/mercedes-benz/
+- Archivo de autos, «El Carguero de IKA»: https://archivodeautos.blogspot.com/2017/05/el-carguero-de-ika.html
+- Archivo de autos, Ford F-700/B-600 1968: https://archivodeautos.wordpress.com/2021/05/31/ford-f-700-el-camion-y-el-ford-b-600-el-chasis-para-colectivo/
+
+**Conservación:** ningún ID existente fue eliminado, renombrado ni reasignado. Las dos fichas Unimog usan identificadores nuevos. Los datos no concluyentes permanecen en estado pendiente.
