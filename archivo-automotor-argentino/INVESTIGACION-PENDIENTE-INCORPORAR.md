@@ -1,5 +1,16 @@
 # Investigación reciente pendiente de cotejo e incorporación
 
+## Criterio vigente de inclusión del Archivo Automotor Argentino
+
+Desde el 25-12-2026, la inclusión de un vehículo de época **no requiere una prueba individual de circulación en CABA/AMBA**. Los modelos correspondientes a la época y al mercado argentino se consideran candidatos válidos para el inventario de vehículos que pudieron formar parte del parque de Buenos Aires.
+
+La prioridad es la industria nacional: fabricación, ensamble/licencia, carrozado y transformación local. Se conserva la cobertura secundaria de importados ya registrados, sin abrir nuevas líneas extensas mientras haya familias nacionales relevantes pendientes. La ventana principal es 1970–1979; también se incluyen modelos anteriores cuando sean relevantes para reconstruir el parque de la década. GTBA conserva su ambientación jugable específica en 1978, pero ese año no limita el archivo.
+
+Registrar por separado cronología, origen industrial, mecánica, variantes, carrocerías, disponibilidad comercial y referencias visuales. La evidencia porteña concreta puede enriquecer una ficha, pero su ausencia **no bloquea la inclusión**. No afirmar como hecho documentado la presencia de una unidad específica si no existe evidencia que lo respalde. Este criterio reemplaza cualquier instrucción anterior que exigiera fotos, patentamientos o pruebas locales para incorporar cada modelo.
+
+**Nota de conservación:** las frases antiguas de este documento que condicionan la inclusión a evidencia CABA/AMBA se mantienen como antecedente de la metodología anterior. No deben interpretarse como tareas obligatorias ni como bloqueos del inventario.
+
+
 **Corte documental:** 23-12-2026  
 **Estado:** pistas recopiladas en conversaciones de investigación; no todas fueron cotejadas directamente contra sus documentos originales ni incorporadas al catálogo.  
 **Regla:** no convertir esta lista en nuevas filas CSV sin revisar el catálogo y validar las fuentes.
