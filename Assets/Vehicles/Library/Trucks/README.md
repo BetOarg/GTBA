@@ -217,4 +217,4 @@ Fuente: [MECON, descripción técnica oficial de Fiat Concord, camiones pesados]
 
 ## Mercedes-Benz y Bedford — ampliación de familias 1960–1980
 
-Se amplió la investigación de las familias L/LO/LA 1112, 911, 1114, 914, 1514, 1517 y 1521, y de los Bedford J6. Se actualizaron las notas de TRK-001, TRK-009, TRK-026, TRK-030 y TRK-031 sin cambiar IDs. La distinción entre camión, chasis colectivo y tracción 4x4 queda explicitada. La investigación completa y sus fuentes están en [Mercedes-Benz y Bedford en Argentina](../../../archivo-automotor-argentino/MERCEDES-BENZ-BEDFORD-ARGENTINA-1960-1980.md).
+Se amplió la investigación de las familias L/LO/LA 1112, 911, 1114, 914, 1514, 1517 y 1521, y de los Bedford J6. Se actualizaron las notas de TRK-001, TRK-009, TRK-026, TRK-030 y TRK-031 sin cambiar IDs. La distinción entre camión, chasis colectivo y tracción 4x4 queda explicitada. La investigación completa y sus fuentes están en [Mercedes-Benz y Bedford en Argentina](../../../../archivo-automotor-argentino/MERCEDES-BENZ-BEDFORD-ARGENTINA-1960-1980.md).
