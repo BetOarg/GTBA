@@ -1,6 +1,6 @@
 # Motocicletas y motonetas — Biblioteca GTBA
 
-**Registros actuales:** 91. Fuente de verdad: [catálogo maestro](../../catalog.csv).
+**Registros actuales:** 93. Fuente de verdad: [catálogo maestro](../../catalog.csv).
 
 Esta carpeta separa motocicletas, motonetas/scooters y vehículos motorizados de carga liviana. La presencia comercial en Argentina no demuestra por sí sola circulación en Buenos Aires: cada registro conserva esa verificación como pendiente cuando no hay evidencia local fechada.
 
@@ -98,6 +98,8 @@ Esta carpeta separa motocicletas, motonetas/scooters y vehículos motorizados de
 | MOT-089 | Gilera 215 GT | 215cc_4T_1980_standard_and_luxury | `research` | `1980_Clarín_ad_and_model_specs_documented_local_frequency_pending` |
 | MOT-090 | Gilera GT/80 | GT80_1980_national_model_displacement_pending | `research` | `1980_Clarín_advertisement_model_documented_specs_pending` |
 | MOT-091 | Fantic Motor | Super_Confort_Issimo_Pedali_Motoneta_Lei_1980_import | `research` | `1980_Clarín_advertisement_import_and_three_versions_documented_specs_pending` |
+| MOT-092 | Gilera 200 | 200cc_4T_1978_14HP | `research` | `1978_La_Prensa_technical_article_and_local_factory_model_documented_CABA_frequency_pending` |
+| MOT-093 | Gilera 200 S | 200cc_4T_1979_16HP | `research` | `1979_argentina_model_and_technical_evolution_documented_CABA_frequency_pending` |
 
 ## Reglas de modelado
 - No fusionar motocicletas y scooters en una sola geometría.
