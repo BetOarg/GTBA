@@ -1,6 +1,6 @@
 # Utilitarios — Biblioteca GTBA
 
-**Registros actuales:** 23. Fuente de verdad: [catálogo maestro](../../../catalog.csv).
+**Registros actuales:** 24. Fuente de verdad: [catálogo maestro](../../../catalog.csv).
 
 ## Criterio vigente de inclusión
 
@@ -34,6 +34,7 @@ No se exige prueba individual de circulación en CABA/AMBA para incluir un model
 | UTL-035 | DKW Moto-Furgón | 150cc_cargo_motofurgon_1962 | P2 | `research` | `1962_period_advertisement_350kg_payload_documented` |
 | UTL-036 | Zanella Z-Carga | 175cc_motocarga_early_1970s | P2 | `research` | `1971_zero_km_price_listing_documented_exact_body_pending` |
 | UTL-037 | Franbretta Motocarga | triciclo nacional con capacidad declarada de 500 kg; pick-up, furgón y carrocerías especiales | P2 | `research` | `period_model_family_documented` |
+| UTL-039 | Renault 4F / 4F6 | furgón nacional, 1970–1985; 4F6 desde 1975 | P1 | `research` | `renault_official_history_local_furgon_production_documented` |
 
 ## Carpeta individual
 
