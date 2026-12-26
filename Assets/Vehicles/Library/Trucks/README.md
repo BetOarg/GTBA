@@ -30,9 +30,9 @@ Distinguir siempre la existencia del modelo, su cronología, origen industrial, 
 | TRK-017 | International | imported_older_models | P3 | `backlog` | `needs_specific_unit_evidence` |
 | TRK-018 | IKA Carguero | one_ton_truck_1960s | P3 | `backlog` | `needs_1978_unit_evidence` |
 
-| TRK-019 | IME Frontalito F-71 | camión frontal liviano 1969–1979 | P2 | `research` | `period_model_family_documented` |
-| TRK-020 | IME O-68 / M-71 | camión frontal mediano 1971–1979 | P2 | `research` | `period_model_family_documented` |
-| TRK-021 | IME SM-81 / M-91 | camión frontal 1974–1979 | P3 | `research` | `period_model_family_documented` |
+| TRK-019 | IME Frontalito F-71 | camión frontal liviano 1971–1979; distinto del O-68/F-81 | P2 | `research` | `period_model_and_factory_history_documented` |
+| TRK-020 | IME O-68 / F-81 / M-71 | camión frontal mediano; O-68 evoluciona a F-81; M-71 pendiente | P2 | `research` | `period_model_family_and_name_transition_documented` |
+| TRK-021 | IME SM-81 / M-91 | camiones frontales 1978–79; M-91 3,5 t, Indenor 6 cil. | P3 | `research` | `period_model_family_and_factory_history_documented` |
 | TRK-022 | Dinborg Borgward B-611 | camión frontal 1960–1963 | P3 | `research` | `local_production_plan_and_history` |
 | TRK-023 | Chrysler Dodge D-400 / DP-400 | camiones naftero/diésel, 1960–1972; 11.754/3.742 unidades ADEFA acumuladas | P2 | `research` | `manufacturer_history_and_ADEFA_1978_model_table` |
 | TRK-024 | Ford F-350 | generaciones 1968–82; cabina y tren motriz por serie | P2 | `research` | `period_local_production_reference` |
