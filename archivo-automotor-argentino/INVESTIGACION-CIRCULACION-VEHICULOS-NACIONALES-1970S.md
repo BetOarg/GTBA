@@ -1,4 +1,4 @@
-# Investigación de circulación local — vehículos nacionales anteriores a 1970
+# Investigación de vehículos nacionales y variantes para el parque automotor de los años setenta
 
 **Corte de investigación:** 26-12-2026  
 **Alcance:** Buenos Aires / CABA y AMBA durante 1970–1979.  
@@ -6,7 +6,7 @@
 
 ## 1. Regla de interpretación
 
-La historia de fabricación nacional demuestra que un modelo existió y pudo integrar el parque argentino; no demuestra por sí sola que siguiera circulando en CABA/AMBA durante los años setenta. Para incorporar un modelo anterior a 1970 al inventario principal se requiere una fuente fechada y localizable que permita identificarlo en la ciudad o el conurbano durante 1970–1979, o un documento de flota/servicio que pruebe su continuidad local en ese período.
+La inclusión de un modelo de época en el inventario no exige una prueba individual de circulación en CABA/AMBA. Los modelos fabricados, ensamblados, carrozados, transformados o comercializados para el mercado argentino durante la ventana de interés se consideran candidatos válidos para reconstruir el parque de Buenos Aires. También se incluyen modelos anteriores a 1970 cuando sean relevantes para comprender los vehículos que podían seguir formando parte del parque durante los setenta. La evidencia local concreta enriquece la ficha y permite describir una unidad, variante, función o decoración específica, pero su ausencia no bloquea la inclusión del modelo. No afirmar como documentada la presencia de una unidad concreta sin respaldo.
 
 La evidencia debe distinguir:
 - **Fabricación / ensamble:** dónde y cuándo se produjo.
@@ -1461,3 +1461,40 @@ La Ranchero fue una pick-up desarrollada en Argentina sobre la plataforma y carr
 - Autocosmos, historia y variantes Ford Ranchero: https://especiales.autocosmos.com.ar/autos-clasicos-argentina/noticias/2024/12/26/autos-clasicos-de-argentina-ford-ranchero
 
 **Control:** se agregan seis registros: CAR-113, CAR-114, TRK-039, TRK-040, BUS-045 y UTL-038. No se modifica ningún ID anterior.
+
+## 2.29 Renault 12 Break y Renault 4F/4F6: carrocerías nacionales que faltaban en el catálogo
+
+La revisión de la gama Renault identificó dos carrocerías de trabajo/familia que estaban cubiertas de manera insuficiente: la rural del Renault 12 y el furgón Renault 4. Se agregan registros propios porque la geometría y el uso difieren de los sedanes y del R4 de pasajeros.
+
+### 2.29.1 Renault 12 Break — CAR-115
+
+- **Origen:** fabricación nacional en la planta de Santa Isabel, Córdoba.
+- **Carrocería:** rural de cinco puertas, con techo prolongado, ventanillas laterales traseras y portón posterior; no es una conversión artesanal del sedán.
+- **Cronología:** la fecha de lanzamiento argentina aparece como 1973 en Archivo de autos y TN, mientras Autocosmos indica 1974. Se conserva el intervalo 1973/1974 hasta cotejar el folleto o comunicado de lanzamiento.
+- **Evolución:** el restyling del R12 de 1976 también debe cotejarse en la Break; las variantes Base y TS no deben confundirse con la berlina.
+- **Relación con catálogo:** CAR-022 continúa como Renault 12 sedán. CAR-115 registra la carrocería Break, sin reemplazar ni renumerar la ficha previa.
+- **Conversión especial:** VEFRA realizó ambulancias sobre la base Break; registrar como conversión específica solo cuando haya referencias suficientes de carrocería, techo, portón y equipamiento.
+
+### 2.29.2 Renault 4F / 4F6 — UTL-039
+
+- **Origen:** fabricación nacional en Santa Isabel.
+- **Carrocería:** furgón derivado del Renault 4, disponible en configuraciones cerradas y vidriadas según época/equipamiento. Se separa del Renault 4 de pasajeros.
+- **Cronología:** el furgón se produjo desde 1964; la denominación 4F corresponde a la evolución de 1970 con motor 1.020 cm³. En 1975 apareció el 4F6, con plataforma 80 mm más larga.
+- **Carga:** la documentación oficial de Renault indica capacidades de 400 kg para el 4F y de 400/440 kg en el 4F6 según motorización; no generalizar una cifra a toda la familia.
+- **Variantes posteriores:** el 4F4 corresponde a una evolución de 1985–1987 y queda fuera del núcleo de los setenta, aunque se conserva como continuidad. La pick-up del R4 llegó después y no debe confundirse con el furgón.
+- **Relación con catálogo:** CAR-023 permanece como Renault 4 de pasajeros. UTL-039 identifica el furgón; no se modifica ni reutiliza ningún ID existente.
+
+### 2.29.3 Fuentes
+
+- Renault Argentina, historia oficial del Renault 4 y del 4F/4F6: https://prensa.renault.com.ar/comunicado/historia-del-renault-4-en-argentina
+- Renault Classic, dossier internacional Renault 4 con cronología argentina: https://cdn.group.renault.com/ren/master/renault-classic/tools-and-services/Renault4T2.pdf
+- Autocosmos, Renault 12 argentino y llegada de la Break: https://noticias.autocosmos.com.ar/2025/02/27/autos-clasicos-de-argentina-renault-12
+- TN, Renault 12 y variantes nacionales: https://tn.com.ar/autos/2021/05/18/el-renault-12-cumple-50-anos-la-historia-del-auto-que-dejo-su-huella-en-las-familias-argentinas/
+- Archivo de autos, lanzamiento local de la Renault 12 Break: https://archivodeautos.wordpress.com/2015/01/19/la-break-del-renault-12/
+- Autoweb, furgones fabricados en Argentina: https://www.autoweb.com.ar/2024/02/16/del-2cv-al-hiace-todos-los-furgones-que-se-hicieron-en-la-argentina/
+
+### 2.29.4 Auditoría de identificadores Scania L 111
+
+El CSV conserva dos filas con la misma denominación general: TRK-013 (variante genérica tractor o rígido, estado backlog y detalle pendiente) y TRK-039 (camión 4x2 nacional con datos técnicos y cronología documentados). No se fusionan ni se elimina ninguna. La primera se mantiene como registro histórico amplio; la segunda contiene la identificación técnica desarrollada en la investigación. Queda pendiente cotejar su relación y decidir si TRK-013 debe funcionar como ficha paraguas o si describe otra configuración. Hasta entonces, no asignarles mallas 3D distintas ni considerar duplicado resuelto.
+
+**Control:** se agregan CAR-115 y UTL-039. Los registros CAR-022 y CAR-023, y todos los IDs previos, permanecen intactos.
