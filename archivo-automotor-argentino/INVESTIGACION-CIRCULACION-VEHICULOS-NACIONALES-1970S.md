@@ -1657,3 +1657,31 @@ Esta tanda resuelve cuatro pendientes de identificación y variantes. Se reutili
 - Fuentes: Citroën Club Buenos Aires, historia y tabla de producción https://www.citroclub.com.ar/historia.htm ; Uno Cuarenta y Tres Ortúzar, cronología AK/AK 400 https://unocuarentaytresortuzar.blog/2026/08/09/citroen-3cv-ak-1970/ ; Archivo de autos, diferencias del IES Carga de 1983 https://archivodeautos.wordpress.com/2019/11/06/ies-carga-1983/ ; AUTOWEB, evolución posterior IES https://www.autoweb.com.ar/2023/04/10/a-40-anos-del-debut-del-ies-3cv/.
 
 **Control de conservación:** se modificó únicamente la descripción técnica/evidencia del ID UTL-009 ya existente. No se eliminaron filas ni se alteraron identificadores.
+
+
+## 2.35 Cotejo de familias con solapamientos: Estanciera, Siambretta y Zanella-Ceccato (26-12-2026)
+
+### IKA Estanciera, Furgón Utilitario y Baqueano
+
+- La documentación consultada distingue tres carrocerías de la familia: **Rural** vidriada para pasajeros, con asientos traseros y portón horizontal dividido; **Furgón Utilitario** con paneles laterales ciegos y puertas traseras de dos hojas; y **Baqueano** con caja abierta.
+- Las tres comparten la base general, pero no son la misma carrocería. La línea recibió una actualización frontal importante en 1966; las variantes previas y posteriores no deben mezclarse en una única malla sin verificar los cambios.
+- **UTL-007** (Rural), **UTL-015** (Furgón) y **UTL-014** (Baqueano) representan funciones y carrocerías diferentes. **UTL-013** corresponde a Jeep IKA largo y no debe confundirse con Baqueano.
+- Resolución: conservar los cuatro IDs; no fusionar. Para 3D se requieren tres carrocerías distintas y revisión de frente/año. Las cronologías exactas de Baqueano y las versiones posteriores al rediseño siguen abiertas.
+- Fuentes: Test del Ayer, prueba contemporánea de Estanciera https://www.testdelayer.com.ar/ikaestanciera.htm ; IKA/Estanciera, descripción de carrocerías y rediseño 1966 https://www.iprofesional.com/actualidad/163143-ahora-proponen-una-auto-popular-para-para-todos-y-todas-reavivan-la-idea-de-fabricar-la-ika-estanciera ; Ortúzar, comparación visual Rural/Furgón/Baqueano https://unocuarentaytresortuzar.blog/2022/08/14/ika-estanciera-servicio-ika-1965/.
+
+### SIAM Siambretta — registros paraguas y variantes
+
+- La documentación especializada distingue la 125 D/LD, la 175 TV, la 175 AV, el Motofurgón y el ciclomotor 48. La 175 AV se describe como un diseño argentino singular, combinando elementos de la 125 D con el bastidor/motor 175 TV.
+- La 125 D/LD dejó de fabricarse a comienzos de los años sesenta; la 175 TV continuó hasta 1967. La 150 LI fue importada terminada desde Italia y no debe contarse como fabricación nacional. El Motofurgón tuvo caja abierta, caja cerrada y cabina cerrada/caja abierta; sus primeras unidades fueron importadas/ensambladas y luego hubo producción local del cuadro y nacionalización de componentes.
+- **MOT-002** y **MOT-009** son registros paraguas redundantes de la familia, no dos vehículos ni dos mallas. **MOT-032** conserva el Siambretta 48 como ciclomotor separado. No fusionar ni borrar IDs; vincular ambos paraguas como posible solapamiento y no generar dos activos genéricos.
+- Resolución: usar las fichas específicas por modelo/carrocería cuando existan; mantener MOT-002/MOT-009 como referencias heredadas hasta una revisión estructural futura. Separar explícitamente la LI 150 importada de la producción nacional.
+- Fuentes: El Siambrettista, historia de producción y variantes https://www.elsiambrettista.com.ar/nota/historia-de-la-siambretta ; historia de la 150 LI importada https://www.elsiambrettista.com.ar/nota/historia-siambretta-li150 ; manual original Siambretta 125 D/LD https://www.elsiambrettista.com.ar/wp-content/uploads/2018/09/siamlambretta_125DLD_instrucciones.pdf#page=11 ; Testimonios BA, cierre de producción local y LI importada https://testimoniosba.com/2021/08/24/la-siambretta/.
+
+### Zanella-Ceccato
+
+- Zanella comenzó su producción de motocicletas en 1957 bajo licencia/colaboración Ceccato. Las fuentes históricas distinguen los motores Ceccato de 100 y 125 cm³ montados en bastidores Zanella; la documentación disponible atribuye una integración local creciente y una fuerte orientación al mercado argentino.
+- La familia **Ceccato** no debe confundirse automáticamente con todos los modelos posteriores denominados Zanella 100 Turismo/Super Sport o 125 Turismo/Super Sport. La publicidad argentina de 1961 identifica las variantes Turismo y Super Sport como modelos diferenciados; aún deben cotejarse sus bastidores, depósitos, horquillas, ruedas y carrocería para decidir qué piezas 3D comparten.
+- **MOT-004** conserva la familia histórica Zanella-Ceccato; **MOT-055/056/057** conservan variantes específicas. No fusionar ni crear activos duplicados hasta completar el cotejo geométrico.
+- Fuentes: documental institucional Zanella 60 años Ceccato https://www.youtube.com/watch?v=4kAu7HCuYho ; historia técnica de Ceccato y Zanella https://www.icenicam.org.uk/articles9/art0146.html ; publicidad/cronología ya documentada en el dossier de motocicletas.
+
+**Control de conservación:** esta revisión no crea ni modifica IDs. Se mantienen UTL-007/013/014/015, MOT-002/004/009/032/055/056/057. No se fusionan registros ni se asignan mallas 3D nuevas por mera similitud nominal.
