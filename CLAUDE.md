@@ -8,13 +8,21 @@ Antes de trabajar:
 4. Consultar Assets/Vehicles/catalog.csv y los dossiers existentes antes de proponer nuevos IDs.
 5. Consultar el estado actual de GitHub; no asumir que la rama, HEAD o PR siguen iguales a la última sesión.
 
+## Criterio vigente de inclusión del Archivo Automotor Argentino
+
+Desde el 25-12-2026, la inclusión de un vehículo de época **no requiere una prueba individual de circulación en CABA/AMBA**. Los modelos correspondientes a la época y al mercado argentino se consideran candidatos válidos para el inventario de vehículos que pudieron formar parte del parque de Buenos Aires.
+
+La prioridad es la industria nacional: fabricación, ensamble/licencia, carrozado y transformación local. Se conserva la cobertura secundaria de importados ya registrados, sin abrir nuevas líneas extensas mientras haya familias nacionales relevantes pendientes. La ventana principal es 1970–1979; también se incluyen modelos anteriores cuando sean relevantes para reconstruir el parque de la década. GTBA conserva su ambientación jugable específica en 1978, pero ese año no limita el archivo.
+
+Registrar por separado cronología, origen industrial, mecánica, variantes, carrocerías, disponibilidad comercial y referencias visuales. La evidencia porteña concreta puede enriquecer una ficha, pero su ausencia **no bloquea la inclusión**. No afirmar como hecho documentado la presencia de una unidad específica si no existe evidencia que lo respalde. Este criterio reemplaza cualquier instrucción anterior que exigiera fotos, patentamientos o pruebas locales para incorporar cada modelo.
+
 ## Alcance del proyecto
 
 - GTBA mantiene su ambientación jugable específica en Buenos Aires de 1978.
-- El Archivo Automotor Argentino es independiente del año de GTBA y cubre la circulación en Buenos Aires durante toda la década de 1970 (1970–1979).
-- También incluye modelos de décadas anteriores cuando exista evidencia de que seguían circulando en CABA/AMBA durante los años setenta.
+- El Archivo Automotor Argentino es independiente del año de GTBA y cubre vehículos de época correspondientes al mercado argentino durante toda la década de 1970 (1970–1979), sin exigir prueba individual de circulación porteña para cada modelo.
+- También incluye modelos de décadas anteriores cuando sean relevantes para reconstruir el parque automotor de los setenta; la evidencia de supervivencia local es complementaria, no condición de inclusión.
 - La prioridad de investigación es la industria nacional: fabricación, ensamble/licencia y carrozado/transformación local. Los importados ya registrados se conservan como referencias secundarias.
-- La fabricación o venta en Argentina no demuestra por sí sola circulación en Buenos Aires.
+- No afirmar circulación documentada de una unidad concreta sin evidencia; no convertir esa cautela en un bloqueo de inclusión del modelo como candidato de época.
 
 ## Conservación obligatoria
 
@@ -34,7 +42,7 @@ No modifiques main, no fuerces ni rebases ramas, no fusiones PR, no borres traba
 
 ## Reglas de investigación
 
-- No afirmar que un modelo circulaba en CABA solo porque se fabricó en Argentina o aparece en otra provincia.
+- Distinguir posibilidad histórica de circulación y presencia documentada de una unidad concreta. No exigir fotos o patentamientos locales para incluir un modelo de época en el inventario.
 - Los hallazgos conversacionales son pistas de investigación, no evidencia primaria. Cotejar las fuentes enlazadas antes de elevar su estado.
 - No inventar medidas ni detalles de diseño a partir de una imagen sin escala.
 - Mantener las fuentes y licencias separadas de los archivos de modelos 3D.
