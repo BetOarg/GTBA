@@ -19,7 +19,7 @@ No se exige prueba individual de circulación en CABA/AMBA para incluir un model
 | CAR-009 | Dodge Coronado | sedan | P2 | `backlog` | `needs_variant_validation` |
 | CAR-010 | Dodge GTX | Coupé V8 318 1978 | P1 | `research` | `1978_variant_documented_local_frequency_pending` |
 | CAR-011 | Dodge RT | Coupe | P2 | `backlog` | `needs_variant_validation` |
-| CAR-012 | Dodge 1500 | sedan_1978_redesign | P1 | `backlog` | `needs_1978_variant_confirmation` |
+| CAR-012 | Dodge 1500 | sedán 1978 / variante GT-100 | P1 | `research` | `period_test_and_specification_documented` |
 | CAR-013 | Dodge 1500 | Rural | P1 | `research` | `1978_period_test_confirmed_local_frequency_pending` |
 | CAR-014 | Fiat 600 | E_R_S_by_year | P2 | `backlog` | `needs_variant_validation` |
 | CAR-015 | Fiat 128 | sedán primera serie 1971–1978 | P1 | `research` | `local_production_and_period_versions_documented` |
@@ -39,7 +39,7 @@ No se exige prueba individual de circulación en CABA/AMBA para incluir un model
 | CAR-029 | Citroen 3CV | sedan | P2 | `backlog` | `needs_variant_validation` |
 | CAR-030 | Citroen Ami 8 | sedan | P3 | `backlog` | `needs_1978_evidence` |
 | CAR-031 | Citroen Mehari | utility | P3 | `backlog` | `needs_1978_evidence` |
-| CAR-032 | Opel K-180 | sedan | P2 | `backlog` | `needs_variant_validation` |
+| CAR-032 | Opel K-180 | sedán / Rally / LX 1976–1978 | P2 | `research` | `1977_period_advertisement_and_contemporary_Corsa_test` |
 | CAR-033 | Valiant II_III_IV | sedan | P3 | `backlog` | `needs_1978_evidence` |
 | CAR-034 | Ford Taunus | sedán L / GXL | P2 | `backlog` | `needs_variant_validation` |
 | CAR-035 | Ford Fairlane | sedan | P3 | `backlog` | `needs_1978_evidence` |
