@@ -222,6 +222,66 @@ Fuentes:
 5. No inferir colores, filetes, destinos, carteleras, matrículas, internos ni detalles de carrocería que no aparezcan en la fuente de la unidad concreta.
 6. No se crean, eliminan, fusionan ni renumeran registros del catálogo en esta ampliación.
 
+### 2.11 Carrocerías argentinas: fabricantes, combinaciones y referencias de época
+
+El archivo debe identificar por separado el fabricante del chasis y el constructor de la carrocería. Una misma carrocera podía trabajar sobre distintas marcas de chasis; una misma línea podía incorporar carrocerías diferentes a lo largo de los años. No asignar el diseño de una unidad a la marca del chasis.
+
+#### Fabricantes y combinaciones con referencias identificables
+
+- **El Detalle:** firma argentina activa desde fines de los años cincuenta como fabricante de carrocerías para transporte público y vehículos especiales. La fuente histórica de Autohistoria señala que durante décadas produjo carrocerías urbanas, frecuentemente montadas sobre chasis derivados de camión. Su conversión en terminal automotriz ocurrió en 1987; por tanto, el OA 101 queda fuera del núcleo 1970–1979 y no debe confundirse con las carrocerías previas de la firma.
+  - Referencias visuales de época recopiladas: Bedford de línea 12 (1962); Ford B-600 de línea 152 (1969); Mercedes-Benz LO 911 de línea 77 (1969); Mercedes-Benz LO 1112 de línea 60 (1970).
+  - Fuentes: https://autohistoria.com.ar/marcas-de-autos/el-detalle/ ; https://revistacolectibondi.com.ar/2019/02/03/para-fanaticos-la-galeria-con-todos-los-colectivos-restaurados-hasta-la-fecha-2/
+
+- **A.L.A. (Talleres A.L.A.):** aparece asociado a Bedford de la línea 19 (1961), Mercedes-Benz L 312 de la línea 45 (1962), Chevrolet C-50 de la línea 121 (1969) y otras unidades posteriores. La referencia de un International de 1935 recarrozado en 1962 por Talleres A.L.A. es particularmente útil: demuestra que una carrocería podía ser reemplazada o reconstruida y que el año del chasis no equivale al año de carrozado.
+  - Fuente: https://revistacolectibondi.com.ar/2019/02/03/para-fanaticos-la-galeria-con-todos-los-colectivos-restaurados-hasta-la-fecha-2/
+
+- **La Favorita:** aparece en unidades de Mercedes-Benz LO 911 de línea 28 (1967), LO 1112 de línea 45 (1970), y en otros chasis y épocas. Para cada ficha registrar por separado modelo de chasis, año de carrocería, interno y línea.
+  - Fuente: https://revistacolectibondi.com.ar/2019/02/03/para-fanaticos-la-galeria-con-todos-los-colectivos-restaurados-hasta-la-fecha-2/
+
+- **Luna:** referencia de Mercedes-Benz LO 911 en línea 25 (1969). La misma recopilación incluye una unidad Luna de línea 218 de Rosario (1971); esta última es solo evidencia de fabricación/configuración en Argentina, no prueba de circulación en Buenos Aires.
+  - Fuente: https://revistacolectibondi.com.ar/2019/02/03/para-fanaticos-la-galeria-con-todos-los-colectivos-restaurados-hasta-la-fecha-2/
+
+- **Vaccaro:** Mercedes-Benz LO 911 de línea 25 (1969) y Mercedes-Benz LO 911 de línea 183 (1974). La segunda referencia es especialmente relevante para la ventana de los setenta; verificar la localización y fecha originales de la imagen antes de usarla como evidencia fuerte.
+  - Fuente: https://revistacolectibondi.com.ar/2019/02/03/para-fanaticos-la-galeria-con-todos-los-colectivos-restaurados-hasta-la-fecha-2/
+
+- **El Cóndor:** se reconoce como carrocera argentina en fotografías y bibliografía del transporte; las referencias compiladas incluyen unidades de otras décadas y carrocerías de larga distancia. No trasladar automáticamente las referencias de 1982–1984 al período 1970–1979. Para el núcleo del archivo, buscar fotografías porteñas fechadas de LO 911/1112/1114 con identificación segura de El Cóndor.
+  - Referencia de contexto industrial y empresarial: https://cdi.mecon.gob.ar/bases/docelec/fd1169.pdf
+  - Referencia de tipología visual de colectivos: https://studylib.es/doc/2794602/fisonomia-del-transporte-urbano-argentino-roberto-tomassi...
+
+- **Braje Hermanos, Alcorta, F.A.C., La Perlita, QuilmesCar, Gnecco, El Trébol, Vaccaro, San Juan, Eivar y otras:** aparecen en el archivo fotográfico compilado como fabricantes de carrocerías o identificaciones de carrozado de unidades históricas. No todas las referencias disponibles corresponden a CABA/AMBA ni a los años setenta. Mantenerlas como nombres de fabricantes a investigar, sin crear automáticamente un registro de modelo o afirmar circulación local.
+
+#### Registro administrativo de fabricantes
+
+El compendio normativo del Registro Nacional de la Propiedad del Automotor incluye un anexo titulado “Fábricas terminales de carrocerías para vehículos destinados a transporte de pasajeros”. En el listado aparecen, entre otras, CEAP, Roher, El Diseño, El Indio, Ottaviano, San Miguel, Eivar, La Buena Estrella, Limetal, San Juan, Splendid, González, Alcar, Bi-Met, BUS Carrocerías, Suyai, DIC, El Detalle, Troyano y Produc ar. También consigna domicilios industriales en Capital Federal y distintos partidos bonaerenses.
+
+Este anexo es una pista documental de fabricantes registrados, no un padrón histórico fechado específicamente en 1970–1979. No debe utilizarse para afirmar que todas las firmas estuvieron activas durante toda la década ni que sus carrocerías circularon en CABA/AMBA. Verificar la fecha de vigencia del listado y buscar catálogos, avisos, fotografías fechadas o unidades identificadas para cada firma.
+
+Fuente administrativa: https://www.dnrpa.gov.ar/portal_dnrpa/regimen_juridico/informacion/Titulo2.pdf (anexo de fabricantes de carrocerías; revisar edición y fecha aplicable).
+
+#### Protocolo de ficha para una unidad carrozada
+
+Cada unidad de colectivo/ómnibus debe registrar, cuando exista evidencia:
+
+1. Chasis: marca, modelo exacto, variante, distancia entre ejes y año.
+2. Carrocería: fabricante, modelo o serie, año de fabricación y eventuales reformas.
+3. Operador y línea: nombre de empresa, número de línea e interno.
+4. Localización: CABA, AMBA, otra ciudad o indeterminada; distinguir jurisdicción de la línea y lugar de la fotografía.
+5. Fecha de evidencia: día/mes/año si consta; si no, intervalo estimado y fundamento.
+6. Estado de uso: servicio regular, exposición, restauración, unidad preservada, vehículo escolar o indeterminado.
+7. Fuente primaria y secundaria: fotografía/metraje original, ficha del archivo, catálogo o bibliografía.
+8. Confianza: alta cuando coinciden imagen original, fecha/localización y datos de unidad; media cuando depende de atribución especializada; baja cuando solo existe una restauración, comentario o referencia sin fecha.
+
+La recopilación de colectivos restaurados es útil como índice visual, pero el propio artículo advierte que algunas unidades carecen de año o carrocería confirmados y que son vehículos preservados. Por eso sus imágenes actuales sirven para estudiar formas, interiores y componentes; no deben presentarse como fotografías de circulación histórica.
+
+#### Aplicación al modelado
+
+- Modelar primero carrocerías con dos o más referencias independientes y una unidad concreta localizada en CABA/AMBA.
+- Mantener variantes de frente, ventanillas, luneta, puerta, paragolpes, guardabarros y tablero como variantes separadas cuando la evidencia muestre diferencias.
+- No extrapolar una carrocería de 1962 a una unidad de 1977 sin comparar fotografías.
+- No inventar fileteado, esquema de pintura, cartelera, interno o matrícula a partir de una foto parcial.
+- No convertir un nombre de carrocera en un nuevo ID de vehículo. Los IDs existentes identifican registros del catálogo y deben permanecer intactos.
+- Esta sección es un mapa de fabricantes y referencias; no modifica el catálogo maestro.
+
 ## 3. Base industrial confirmada y candidatos que requieren prueba local
 
 Las siguientes familias cuentan con evidencia de fabricación o ensamble argentino. Se mantienen como **candidatos de investigación** para el parque porteño de los setenta; salvo los casos específicos de la sección 2, las fuentes citadas no prueban por sí mismas circulación en CABA/AMBA en 1970–1979.
