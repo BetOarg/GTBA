@@ -7,7 +7,7 @@ No se exige una prueba individual de circulación en CABA/AMBA para incorporar u
 Distinguir siempre la existencia del modelo, su cronología, origen industrial, variante técnica y carrocería de la presencia documentada de una unidad específica. No inventar detalles de diseño, pero tampoco descartar un modelo por falta de fotografía o patentamiento porteño. Los estados `needs_1978_evidence`, `local_circulation_pending` y similares deben leerse como falta de documentación de una unidad concreta o de una afirmación local, no como prohibición de incluir el modelo de época.
 
 
-**Registros actuales:** 21. Fuente de verdad: [catálogo maestro](../../../catalog.csv).
+**Registros actuales:** 22. Fuente de verdad: [catálogo maestro](../../../catalog.csv).
 
 | ID | Modelo | Variante/configuración | Prioridad | Estado | Evidencia |
 |---|---|---|---|---|---|
@@ -34,6 +34,7 @@ Distinguir siempre la existencia del modelo, su cronología, origen industrial, 
 | BUS-042 | Fiat 319 NB | chasis de ómnibus, 18 unidades en 1973 | P3 | `research` | `adefa_model_table` |
 | BUS-043 | Fiat 391 | chasis de ómnibus, producción 1975–1976 | P3 | `research` | `adefa_model_table` |
 | BUS-044 | Mercedes-Benz O-6600 T | trolebús importado, servicio CABA 1952–1966 | P2 | `research` | `CABA_trolleybus_service_documented` |
+| BUS-045 | Scania BR 116 | chasis nacional para ómnibus de larga distancia desde 1978 | P2 | `research` | `manufacturer_first_local_bus_chassis_1978` |
 
 ## Carpeta individual
 
