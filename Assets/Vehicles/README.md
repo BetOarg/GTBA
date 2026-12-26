@@ -1,6 +1,6 @@
 # Biblioteca de vehículos — GTBA / Buenos Aires 1978
 
-Biblioteca central de modelos históricos del proyecto. El catálogo maestro sigue siendo `catalog.csv`; esta carpeta organiza la investigación, producción y entregas. **Total actual: 364 registros**, distribuidos por familia:
+Biblioteca central de modelos históricos del proyecto. El catálogo maestro sigue siendo `catalog.csv`; esta carpeta organiza la investigación, producción y entregas. **Total actual: 365 registros**, distribuidos por familia:
 
 ## Familias
 
@@ -8,7 +8,7 @@ Biblioteca central de modelos históricos del proyecto. El catálogo maestro sig
 - [Taxis y configuraciones de servicio](Library/Taxis/README.md) — 7 registros
 - [Chasis de colectivos](Library/Buses/Chassis/README.md) — 28 registros
 - [Carrocerías de colectivos](Library/Buses/Bodies/README.md) — 23 registros
-- [Camiones](Library/Trucks/README.md) — 51 registros
+- [Camiones](Library/Trucks/README.md) — 52 registros
 - [Pick-ups](Library/Utility/Pickups/README.md) — 17 registros
 - [Utilitarios especializados](Library/Utility/Specialized/README.md) — 24 registros
 - [Emergencias](Library/Emergency/README.md) — 6 registros
@@ -92,3 +92,9 @@ El Falcon Standard conceptual existente se conserva como antecedente de pipeline
 - Se actualizan 18 fichas existentes con cronologías, variantes y cifras ADEFA 1978 por modelo.
 - El catálogo maestro pasa de 362 a 364 registros; el índice de camiones pasa de 49 a 51.
 - Los acumulados ADEFA se documentan como producción histórica y no como parque circulante. Las cifras no desglosadas permanecen a nivel de familia.
+
+## Ampliación Chevrolet — C-30 y códigos internos GM
+
+- Se incorpora TRK-052 Chevrolet C-30 (CS 31003), camión liviano naftero de 1969–1973, 1.404 unidades.
+- Se documentan en TRK-007 los códigos internos D-6503/D-6803 y CD 51703/52003/61703/62003/71703/72003, sin asignar equivalencias comerciales no demostradas.
+- El catálogo maestro alcanza 365 registros y el índice de camiones 52.
