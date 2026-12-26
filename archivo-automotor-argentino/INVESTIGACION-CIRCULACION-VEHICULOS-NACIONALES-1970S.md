@@ -1904,3 +1904,43 @@ Se ampliaron las notas de los registros existentes TRK-001, TRK-009, TRK-026, TR
 - Colectibondi, Bedford J6LZ1: https://revistacolectibondi.com.ar/2020/12/03/bigdatabus-bedford-j6lz1/
 
 La ficha técnica ampliada y las discrepancias abiertas están en [MERCEDES-BENZ-BEDFORD-ARGENTINA-1960-1980.md](MERCEDES-BENZ-BEDFORD-ARGENTINA-1960-1980.md).
+
+
+## 2.41 — DECA / Magirus-Deutz: camiones y ómnibus nacionales (1969–1978)
+
+La producción de vehículos pesados Magirus-Deutz en Argentina debe tratarse como una familia industrial nacional fabricada por DECA en Haedo, no como importaciones terminadas. La autorización industrial se tramitó bajo el régimen de promoción de camiones pesados de 1967–1968 y la producción comenzó en 1969. La documentación ADEFA permite separar las líneas de camiones frontales y chasis de ómnibus.
+
+### Camiones
+
+- **200 D 16 FL — TRK-043:** ADEFA registra 155 unidades acumuladas hasta 1971 (87 en el acumulado 1959/70 y 68 en 1971). Referencias secundarias describen batalla de 4.800 mm y carga útil de 10.325 kg.
+- **200 D 16 FS — TRK-044:** ADEFA registra 55 unidades (22 en 1970 y 33 en 1971). Referencias secundarias describen batalla de 3.500 mm y carga útil de 10.175 kg.
+- **200 D 19 FL / FS:** ADEFA registra 198 FL y 131 FS acumulados hasta 1975. Se mantiene pendiente la ficha individual por variante y año.
+- **200 D 24 FS / FK:** ADEFA registra 138 FS y 33 FK acumulados hasta 1975. Las variantes FK/FS no deben tratarse como una misma geometría hasta verificar bastidor, batalla y ejes.
+
+La familia de motores citada para los primeros D16 es el Deutz F8L 413 V8 diésel refrigerado por aire, 11.296 cm³ y 220 HP SAE. No trasladar automáticamente esa potencia a las series D19/D24 sin ficha de fábrica.
+
+### Ómnibus
+
+- **150 L 12 — BUS-048:** chasis autoportante de motor trasero, producción 1969–1974; ADEFA 1976 suma 212 unidades. La referencia secundaria describe capacidad de 41 pasajeros y motor Deutz de seis cilindros refrigerado por aire.
+- **200 RS 12 — BUS-049:** chasis autoportante de motor trasero V8, producción 1969–1978. ADEFA registra 939 unidades hasta 1975; una ficha técnica secundaria publica las longitudes A/AL/SL de 11.740/12.640/13.240 mm y batallas de 6.000/6.900/7.500 mm. Se utilizó con carrocerías nacionales como San Antonio y DIC, que deben catalogarse por separado.
+- **210 EV 120 — BUS-050:** ADEFA registra 127 unidades entre 1973 y 1975. El anuario de 1985 agrupa posteriormente 210 EV 120/150 L12; la equivalencia precisa y los cambios de denominación quedan pendientes de folleto original.
+
+### Límites y asuntos abiertos
+
+- ADEFA 1976 es la fuente primaria para los totales anuales y acumulados indicados; no resuelve por sí sola todas las especificaciones técnicas.
+- No se atribuye una carrocería específica a cada chasis sin evidencia individual.
+- Las variantes D19/D24 y los modelos 245 RS / 280 RS requieren fichas y cronologías independientes.
+- El código Fiat 697 B continúa sin identificación técnica concluyente; ADEFA lo ubica en el bloque de chasis para camiones, pero no se infiere carrocería ni función adicional.
+- Fiat 130 AU es una presentación de 1986 y queda fuera del núcleo 1960–1980; conservarlo solo en la lista de candidatos fuera de ventana si se amplía el alcance cronológico.
+
+### Fuentes
+
+- ADEFA, Anuario 1976, producción por modelo: https://www.adefa.org.ar/upload/anuarios/anuarios_old/1976.pdf#page=9
+- ADEFA, Anuario 1973, Fiat Concord 697 B y chasis 341 A / 319 NA: https://www.adefa.org.ar/upload/anuarios/anuarios_old/1973.pdf#page=7
+- ADEFA, Anuario 1985, acumulados Deutz 1959–1980: https://www.adefa.org.ar/upload/anuarios/anuarios_old/1985.pdf#page=10
+- Autohistoria, Deutz / Magirus-Deutz argentinos: https://autohistoria.com.ar/marcas-de-autos/deutz/
+- Archivo de autos, Magirus-Deutz 200 D16 FL/FS: https://archivodeautos.wordpress.com/2024/02/09/magirus-deutz-200-d16-fl-y-fs-fabricados-por-deca-en-argentina/
+- Archivo de autos, Magirus-Deutz 200 RS 12: https://archivodeautos.blogspot.com/2019/10/magirus-deutz-200-rs-12-de-1977.html
+- Archivo de autos, Magirus-Deutz 150 L 12: https://archivodeautos.blogspot.com/2026/07/magirus-deutz-150-l-12-fabricando-en-el.html
+
+**Conservación:** se agregan cinco IDs nuevos al catálogo (TRK-043/044 y BUS-048/049/050). No se modifica, fusiona ni elimina ningún registro anterior. Las carrocerías siguen siendo inventario independiente.
