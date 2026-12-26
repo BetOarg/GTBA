@@ -17,7 +17,7 @@ Distinguir siempre la existencia del modelo, su cronología, origen industrial, 
 | TRK-004 | Mercedes-Benz L 1514_L1517_L1521 | rigid_or_tractor | P3 | `backlog` | `needs_model_year_validation` |
 | TRK-005 | Ford F-600 | generaciones 1968–74 y 1973–83; motor/carrozado por variante | P2 | `research` | `Argentine_production_history_and_period_technical_sheet` |
 | TRK-006 | Ford F-700 / F-7000 | F-700 1968; transición F-7000 1973 y gama desde 1974 | P2 | `research` | `period_model_and_variant_documented` |
-| TRK-007 | Chevrolet C-60_C-70 | cargo_body | P2 | `backlog` | `needs_variant_validation` |
+| TRK-007 | Chevrolet C-60 / C-70 | camiones de la gama anterior a 1975; no confundir con chasis colectivo ni 714/814 | P2 | `research` | `period_model_family_documented` |
 | TRK-008 | Dodge DP-600_DP-800 | cargo_body | P3 | `backlog` | `needs_model_year_validation` |
 | TRK-009 | Bedford J6 | rigid_truck | P3 | `backlog` | `needs_1978_evidence` |
 | TRK-010 | Fiat 619 | N1_T1_rigid_or_tractor | P2 | `backlog` | `needs_exact_variant_validation` |

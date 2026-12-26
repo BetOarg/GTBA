@@ -4,7 +4,7 @@ Biblioteca central de modelos históricos del proyecto. El catálogo maestro sig
 
 ## Familias
 
-- [Automóviles](Library/Cars/README.md) — 106 registros
+- [Automóviles](Library/Cars/README.md) — 116 registros
 - [Taxis y configuraciones de servicio](Library/Taxis/README.md) — 7 registros
 - [Chasis de colectivos](Library/Buses/Chassis/README.md) — 24 registros
 - [Carrocerías de colectivos](Library/Buses/Bodies/README.md) — 23 registros
