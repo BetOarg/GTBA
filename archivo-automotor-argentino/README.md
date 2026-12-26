@@ -50,6 +50,10 @@ Hasta que se realice la separación del repositorio:
 
 No mantener catálogos paralelos mientras el catálogo maestro siga alojado en GTBA. Los documentos de este directorio organizan la metodología, las fuentes y los hallazgos pendientes de cotejo.
 
+## Conservación de registros
+
+- [Política de conservación de registros e identificadores](POLITICA-CONSERVACION-REGISTROS.md): prohíbe eliminar registros, renumerar IDs o fusionar posibles duplicados sin conservar su identidad e historial.
+
 ## Estructura prevista
 
 - README.md: propósito, alcance y navegación.
