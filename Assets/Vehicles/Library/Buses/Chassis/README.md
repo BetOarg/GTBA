@@ -40,6 +40,7 @@ Distinguir siempre la existencia del modelo, su cronología, origen industrial, 
 | BUS-048 | Magirus-Deutz 150 L 12 | ómnibus autoportante, 1969–1974 | P3 | `research` | `ADEFA_1976_model_table_and_DECA_history` |
 | BUS-049 | Magirus-Deutz 200 RS 12 | ómnibus autoportante V8, 1969–1978 | P2 | `research` | `ADEFA_1976_model_table_and_period_chassis_dimensions` |
 | BUS-050 | Magirus-Deutz 210 EV 120 | chasis de ómnibus, producción 1973–1975 | P3 | `research` | `ADEFA_1976_and_1985_model_tables` |
+| BUS-051 | Fiat 697 B | chasis de ómnibus identificado para 1972–1973; carrocería y carrocero desconocidos | P2 | `research` | `vehicle_identification_manual_and_ADEFA_1973` |
 
 ## Carpeta individual
 
@@ -118,3 +119,13 @@ Fuente: [Mercedes-Benz Argentina, historia industrial](https://www.daimlerchrysl
 ## Bedford J6LZ1 y chasis Mercedes-Benz anteriores — ampliación documental
 
 Se precisó la producción nacional de la serie Bedford J6 (1960–1968) y la aplicación J6LZ1 como chasis de colectivo. BUS-011 permanece separado del camión J6 (TRK-009), del camión Chevrolet C-60 y de las carrocerías de terceros. También se ampliaron las relaciones entre LO 1112, LO 911, L 1112 y LA 1112. Fichas, cronología y fuentes: [investigación Mercedes-Benz y Bedford 1960–1980](../../../../../archivo-automotor-argentino/MERCEDES-BENZ-BEDFORD-ARGENTINA-1960-1980.md).
+
+## Fiat 697 B — chasis de ómnibus 1972–1973
+
+El manual técnico *Automotores: su identificación (1928–1997)* lista expresamente el **Fiat 697 B OMNIBUS** para 1972 y 1973. El texto indica que la unidad salía de fábrica como «chasis para ómnibus» y que el autor no había localizado un ejemplar carrozado ni identificado al carrocero. Por tanto, BUS-051 representa el chasis y no una carrocería terminada.
+
+ADEFA 1973 registra 62 unidades (30 en 1971 y 32 en 1972), pero incluye la fila 697 B dentro del subtotal «chasis p/camiones», aunque el manual de identificación lo clasifica como ómnibus. Se conserva explícitamente esta discrepancia estadística; no se altera la tabla de producción ni se inventa una explicación. Separar BUS-051 del 697 N/T 6x4 y del 697 BN militar 6x6 (TRK-049).
+
+**Pendiente:** folleto Fiat, dimensiones y batalla, ubicación del motor, capacidad y carrocerías compatibles, identificación de un chasis superviviente y carrocero.
+
+Fuentes: [Diego P. Roda, *Automotores: su identificación (1928–1997)*, sección Fiat–Ómnibus](https://cidepasoc.wordpress.com/wp-content/uploads/2016/10/automotores-su-identificacion-1928-1997-1c2ba-parte1.pdf#page=47); [ADEFA, Anuario 1973, tabla Fiat Concord](https://www.adefa.org.ar/upload/anuarios/anuarios_old/1973.pdf#page=7).
