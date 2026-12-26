@@ -1316,3 +1316,49 @@ Esta tanda incorpora denominaciones que estaban mencionadas en la investigación
 - Mercedes-Benz O 6600 T, datos del archivo histórico de Daimler citados por MB Passion: https://mbpassion.de/2020/12/die-mercedes-benz-o-6600-omnibusse-von-1951/
 
 **Control:** esta ampliación incorpora 15 filas nuevas al catálogo, sin modificar los 312 registros anteriores ni sus IDs. Las variantes de carrocería y detalles de diseño no respaldados permanecen pendientes.
+
+## 2.25 Preparaciones y transformaciones nacionales: IAVA y Lutteral
+
+Las preparaciones nacionales deben quedar representadas como variantes identificables, sin borrar ni reemplazar las fichas del vehículo base. La modificación puede afectar mecánica, suspensión, carrocería, interior o decoración; cada nivel debe documentarse por separado.
+
+### 2.25.1 Fiat 128 IAVA
+
+IAVA (Industria Argentina de Vehículos de Avanzada) desarrolló versiones de mayores prestaciones sobre el Fiat 128. El archivo ya tenía CAR-017 como ficha paraguas de la familia IAVA; se agregan registros específicos para separar tres etapas visuales/mecánicas:
+
+| ID | Variante | Cronología de trabajo | Rasgos diferenciadores |
+|---|---|---|---|
+| CAR-107 | IAVA TV 1100 | 1971/1972–1973 | Motor 1.116 cm³ potenciado; se citan 71 CV, carburador de doble boca, admisión y escape propios, suspensión más firme, butacas deportivas e instrumental adicional. La fecha de primera presentación varía entre fuentes. |
+| CAR-108 | IAVA TV 1300 | 1973/1974–1978 | Motor 1.290 cm³; 82 CV en la primera configuración y 90/100 CV en evoluciones posteriores. Franja ancha, doble línea y triple línea son tratamientos sucesivos de gráfica y equipamiento, no tres modelos completamente distintos. |
+| CAR-109 | IAVA TV 1300 Europa | desde 1978 | Basado en la carrocería Europa, con frente renovado, faldón delantero, faros auxiliares, llantas específicas, gráfica degradé e interior particular. Se publican configuraciones de 88 y 102 CV. |
+
+**Reglas para modelado**
+- Conservar el Fiat 128 de serie y la ficha paraguas CAR-017.
+- IAVA TV 1100 y TV 1300 requieren piezas y materiales específicos; no basta con cambiar calcomanías.
+- En TV 1300, la potencia publicada varía por carburador, árbol de levas y configuración. No fijar 100 CV para todas las unidades.
+- El IAVA Europa temprano de 1978 tiene detalles de casco, tapizado y terminación distintos de unidades posteriores; no transferir al vehículo 1978 el equipamiento del Super Europa 1983.
+- El proyecto IAVA Súper Europa no se incluye como modelo de serie de los setenta: las fuentes hablan de prototipos/unidades muy limitadas y no hay documentación fabril suficiente para una ficha de tráfico.
+
+### 2.25.2 Torino Lutteral Comahue y Safari
+
+Lutteral Automóviles Especiales realizó transformaciones sobre la base del Torino. No se debe representar a todos los Comahue con una única carrocería: las configuraciones se ofrecían a pedido y podían variar en trompa, cola, mecánica y equipamiento.
+
+- **Comahue 175 KB:** versión con remate posterior similar al Torino de serie, dentro de la línea de 1970.
+- **Comahue 175 TT:** remate trasero más cuadrado, con piezas de plástico reforzado.
+- **Comahue GTA 175 KB:** configuración de cola fastback y perfil más deportivo.
+- **Comahue SST:** evolución presentada en 1977, ofrecida hasta 1979. La fuente secundaria consultada cita 43 unidades. Incorporó paragolpes envolventes de resina, parrilla plástica de ancho completo, butacas anatómicas e instrumental digital opcional. Una publicidad de 1978 ofrecía convertir un Torino usado de 1974 en adelante al estándar Comahue SST 1980; por eso debe diferenciarse la versión comercializada de las conversiones realizadas a pedido.
+- **Safari:** rural construida sobre cascos Torino de cuatro puertas, con techo extendido, vidrios laterales traseros, portaequipajes y portón. No confundir con el sedán Torino ni con una rural de fábrica IKA-Renault.
+
+**IDs nuevos:** CAR-110 Comahue, CAR-111 Comahue SST y CAR-112 Safari. Los registros del Torino base permanecen sin cambios. Las variantes de trompa/cola y los niveles de potencia se documentan como opciones solo cuando una referencia concreta los respalda.
+
+### 2.25.3 Fuentes
+
+- Clarín, historia de IAVA y cronología de versiones Fiat 128: https://www.clarin.com/autos/fiat-128-50-anos-aparicion-auto-amado-argentinos_0_BgVfAkb5E.html
+- Autocosmos, historia técnica de Fiat IAVA: https://noticias.autocosmos.com.ar/2024/09/19/autos-clasicos-de-argentina-fiat-iava
+- Fiat 128 del Sur, cronología y detalles de IAVA TV/Europa: https://www.fiat128delsur.com.ar/iava/
+- Fiat 128 del Sur, primeras unidades IAVA Europa 1978: https://www.fiat128delsur.com.ar/2024/01/15/los-primeros-iava-europa-1978-eran-diferentes/
+- Autohistoria, Lutteral y versiones Comahue/Safari: https://autohistoria.com.ar/autos-fuera-de-serie-fabricados-en-argentina/lutteral/
+- Archivo de autos, publicidad y conversión Torino Comahue SST 1980 en 1978: https://archivodeautos.wordpress.com/2025/03/31/lutteral-y-la-conversion-de-un-torino-de-calle-en-1978/
+- El Tribuno, cronología de Comahue y Comahue SST: https://www.eltribuno.com/vida-y-tendencia/2025-6-25-6-21-0-torino-lutteral-comahue-un-verdadero-gt-a-la-argentina
+- Autocosmos, evolución de la línea Dodge para cotejar diferencias entre Polara Coupé, RT y GTX: https://especiales.autocosmos.com.ar/autos-clasicos-argentina/noticias/2024/11/07/autos-clasicos-de-argentina-linea-dodge
+
+**Control:** se agregan seis registros de variantes especiales; CAR-017 y las fichas Torino existentes permanecen intactas. Los detalles de cada conversión se conservan como configuraciones, no como afirmaciones universales para todos los vehículos modificados por Lutteral o IAVA.
