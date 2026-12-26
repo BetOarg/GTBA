@@ -1,6 +1,6 @@
 # Motocicletas y motonetas — Biblioteca GTBA
 
-**Registros actuales:** 88. Fuente de verdad: [catálogo maestro](../../catalog.csv).
+**Registros actuales:** 90. Fuente de verdad: [catálogo maestro](../../catalog.csv).
 
 Esta carpeta separa motocicletas, motonetas/scooters y vehículos motorizados de carga liviana. No se exige evidencia individual de circulación en Buenos Aires para incluir un modelo de época. Las notas de presencia local pendiente se conservan como información adicional, no como bloqueo de inventario.
 
@@ -95,6 +95,8 @@ Esta carpeta separa motocicletas, motonetas/scooters y vehículos motorizados de
 | MOT-086 | Moto Guzzi 850 Le Mans | 850cc_V_twin_late_1970s_import | `research` | `late_1970s_argentina_import_very_few_units_documented` |
 | MOT-087 | Honda C110 | 49cc_1961_import_racing_presence | `research` | `1961_Buenos_Aires_autodrome_racing_presence_documented` |
 | MOT-088 | Honda CB92 Benly Super Sport 125 | 125cc_1961_import_racing_presence | `research` | `1961_Buenos_Aires_autodrome_racing_presence_documented` |
+| MOT-089 | Gilera 200 | 200cc_single_cylinder_4T_1978_14HP | `research` | `1978_model_presentation_documented` |
+| MOT-090 | Gilera 200 S | 200cc_single_cylinder_4T_1979_16HP | `research` | `1979_model_launch_documented` |
 
 ## Criterio vigente de inclusión
 
