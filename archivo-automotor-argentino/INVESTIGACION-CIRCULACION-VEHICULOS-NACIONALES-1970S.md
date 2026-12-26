@@ -989,3 +989,28 @@ La familia Franbretta debe incorporarse a la investigación de vehículos comerc
 - Centro Documental de la Cuenca Matanza Riachuelo / Archivo General de la Nación, registro de Siambretta fabricada en Avellaneda entre 1954 y 1967: https://centrodocumental.acumar.gob.ar/items/show/8259
 
 **Límite:** esta incorporación documenta una familia comercial nacional y un anuncio porteño de 1978, pero no permite afirmar todavía que una unidad específica fue fotografiada en circulación en CABA/AMBA. No se crea ni modifica ningún ID del catálogo en esta etapa.
+
+## 2.21 Aclaración de nomenclatura y cronología Gilera 200 / 200 S (1978–1979)
+
+La revisión de las notas históricas y de sus referencias periodísticas permite precisar una distinción que debe mantenerse en el inventario:
+
+| Denominación | Fecha documentada | Diferencia / interpretación | Estado |
+|---|---:|---|---|
+| Gilera 200 | Presentada/ofrecida en 1978 | Motor monocilíndrico 4T de 200 cc, 14 HP SAE; desarrollo atribuido al ingeniero Guillermo Yur | DOCUMENTADA como modelo 1978 |
+| Gilera 200 S | Lanzada en 1979 | Evolución de la 200 de 1978; potencia declarada de 16 HP, mejoras de refrigeración, laterales, tanque, asiento y manubrio | DOCUMENTADA como versión 1979 |
+| Gilera S 200 | 1979–1980 según compilación secundaria | Denominación de la tabla de prefijos/modelos; no asumir automáticamente que es idéntica a “200 S” sin cotejar números de cuadro, motor o catálogo | PENDIENTE de equivalencia |
+| Gilera G 200 | 1979–1980 según compilación secundaria | Mantener como denominación separada hasta verificar su relación con 200 / 200 S | PENDIENTE de equivalencia |
+
+- La nota de Archivo de autos sobre la Gilera 200 reproduce información técnica atribuida a un artículo de *La Prensa* del 13 de noviembre de 1978. Esto fija una referencia contemporánea para la presentación/oferta de la Gilera 200.
+- La nota sobre la 200 S indica que fue lanzada en 1979 y que era una evolución de la 200 presentada el año anterior. Cita un artículo de *La Prensa* del 19 de febrero de 1979.
+- **Corrección interpretativa:** no usar la fila agregada “S 200 / G 200” de la matriz anterior como si resolviera por sí sola la identidad de la 200 S. Se conserva el registro previo y se agrega esta aclaración; la equivalencia queda pendiente de documentación primaria.
+- **Presencia CABA/AMBA:** la referencia a *La Prensa* acredita presentación y difusión en el mercado argentino, no una unidad individual fotografiada en circulación ni su frecuencia en Buenos Aires. Estado local: PENDIENTE.
+- Para modelado, la Gilera 200 y la 200 S deben conservarse como variantes diferenciadas hasta comparar fotografías de fábrica: la fuente describe cambios visibles de tanque, tapas laterales, asiento, manubrio y aletas de cilindro. No trasladar detalles de una a la otra.
+
+**Fuentes:**
+- Archivo de autos, “Gilera 200 del año 1978” (8-02-2021; información técnica atribuida a *La Prensa*, 13-11-1978): https://archivodeautos.wordpress.com/2021/02/08/gilera-200-del-ano-1978/
+- Archivo de autos, “Gilera 200 S del año 1979” (29-03-2021; referencia a *La Prensa*, 19-02-1979): https://archivodeautos.wordpress.com/2021/03/29/gilera-200-s-del-ano-1979/
+- Archivo de autos, “Gilera 215 GT del año 1980”, para el cuadro general de modelos y años atribuidos: https://archivodeautos.wordpress.com/2020/12/28/gilera-215-gt-del-ano-1980/
+- Gilera Argentina, historia institucional: https://gilera.com.ar/conocenos/
+
+**Límite:** se aclara la cronología comercial de 200 y 200 S, pero no se resuelve todavía la equivalencia exacta entre las denominaciones 200 S, S 200 y G 200. No se modifica el catálogo ni se asignan IDs.
