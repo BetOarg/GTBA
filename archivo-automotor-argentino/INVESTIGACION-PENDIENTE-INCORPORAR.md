@@ -308,3 +308,15 @@ Fuentes: https://archivodeautos.wordpress.com/2025/06/17/lionnette-la-gama-de-ci
 Se agregan MOT-079 a MOT-088: Puch Maxi; Yamaha RD 400D y RD 400F; Moto Guzzi V7, V35, V50, California 750 y 850 Le Mans; Honda C110 y CB92 Benly Super Sport. La evidencia distingue importación argentina, presencia en CABA y participación deportiva, sin asumir que son equivalentes.
 
 Fuentes: https://archivodeautos.blogspot.com/p/suscripcion.html ; https://www.informoto.com/notic_m/fbtw.html?not=29062 ; https://www.informoto.com/_includes/viewer.php?c=25099&s=notic ; https://archivodeautos.wordpress.com/2023/11/14/yamaha-rd-400f-de-dos-tiempos-del-ano-1979/ ; https://www.informoto.com/revis_s/470.pdf#page=46 ; https://www.elsiambrettista.com.ar/nota/12-horas-en-motoneta.
+
+## Resoluciones documentales incorporadas después del corte (26-12-2026)
+
+Los siguientes puntos ya no deben tratarse como pendientes de identificación básica. Sus dudas restantes se indican por separado:
+
+- **Renault 12 Alpine:** incorporado como CAR-116; véase sección 2.30 del dossier nacional. La cifra oficial de 404 unidades hasta 05-05-1979 y la estimación secundaria de 493 hasta 1980 se conservan como cifras de alcance diferente/no reconciliadas.
+- **Fiat 1500 Familiar:** incorporado como CAR-117; véase sección 2.31. Producción documentada desde fines de 1964 hasta 1972, 24.661 unidades; carrocería separada del sedán y de Multicarga.
+- **Opel K-180 Rally/LX:** variantes documentadas en CAR-032 y sección 2.31. Rally desde 1976, LX desde 1977; el Rally tiene piezas y equipamiento diferenciados. No se crea ID por ser variantes de acabado sobre la misma carrocería base.
+- **Dodge 1500 GT-100:** variante documentada en CAR-012 y sección 2.31; prueba contemporánea disponible. Producción total y cronología exacta de cierre siguen pendientes.
+- **Ford Falcon Ranchero 1978:** UTL-038 actualizado con restyling y opciones de motor/carga; véase sección 2.31.
+
+Estos cierres no equivalen a fichas 3D terminadas. Siguen pendientes las referencias ortogonales, dimensiones de carrocería por serie, interiores, derechos de uso de imágenes y validación de geometría.
