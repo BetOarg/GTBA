@@ -505,3 +505,13 @@ La auditoría de ADEFA 1978 y la incorporación de Unimog U 416/U 421 cierran id
 - **Dinborg Borgward B-611 (TRK-022):** conseguir catálogo, ficha y producción exacta; no inferir su carrocería a partir de fotos de otro Borgward.
 
 Fuentes principales: ADEFA 1978, MECON Fiat Concord y Mercedes-Benz, Autohistoria, Archivo de autos y documentación de fábrica pendiente. Ver sección 2.44 del dossier nacional.
+
+
+## General Motors / Chevrolet — códigos internos de camiones (26-12-2026)
+
+- **C-30 / CS 31003:** identificación básica resuelta, agregado como TRK-052. Falta folleto original para cotas, batalla, PBV, transmisión, cabina y variantes de carrocería.
+- **C-60 / D-6503 y D-6803:** bibliografía secundaria los identifica como largo y corto respectivamente; ADEFA registra 1.824 unidades agrupadas. Conseguir catálogo de GM para verificar código, año, motor y relación con las series CD.
+- **CD 51703, CD 52003, CD 61703, CD 62003, CD 71703 y CD 72003:** manual de identificación brinda rangos de años, pero falta correspondencia inequívoca con C-50/C-60/C-70, capacidades y motores. Mantener los códigos sin normalizarlos a un modelo comercial hasta obtener manuales/folletos GM.
+- **610/614/714/814:** obtener fichas de fábrica para motor, caja, frenos, ejes, batallas, chasis corto/largo y diferencia de capacidad entre 714 y 814. No atribuir cifras ADEFA de códigos CD a estos modelos sin trazabilidad.
+
+Ver sección 2.45 del dossier nacional y TRK-007/TRK-035–038/TRK-052.
