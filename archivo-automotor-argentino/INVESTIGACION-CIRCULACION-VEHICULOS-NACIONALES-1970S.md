@@ -154,6 +154,74 @@ Fuente:
 4. Investigar Leyland Olympic/Royal Tiger y O-6600 T en un bloque separado de ómnibus y trolebuses.
 5. Conservar todos los registros e IDs existentes. Esta ampliación es documental: no crea, elimina, fusiona ni renumera filas del catálogo maestro.
 
+### 2.10 Identificaciones por línea, chasis y carrocería — evidencia adicional de los años sesenta y setenta
+
+Esta sección agrega casos de unidades concretas. Se conserva la diferencia entre fecha de fabricación, fecha atribuida a la fotografía y período de servicio. Los archivos especializados son fuentes de identificación útiles, pero sus dataciones aproximadas y comentarios deben tratarse como tales.
+
+#### Mercedes-Benz: LO 911, LO 1112 y LO 1114 en líneas porteñas
+
+- **Línea 119 — Bedford J6LZ1:** la historia de flota registra Bedford, además de varios Mercedes-Benz de las series L 312, LO 911 y LO 1112. Es una fuente especialmente útil para reconstruir el recambio de chasis de la línea. La tabla no siempre proporciona fecha exacta para cada interno; por ello no se asigna un rango de circulación más preciso que el expresamente consignado.
+- **Línea 119 — LO 1112 La Favorita, coche 13:** chasis LO 1112, carrocería La Favorita (1965), con incorporación de puerta trasera durante 1978. Es un ejemplo concreto de un coche de diseño de los sesenta que recibió una modificación funcional en los setenta.
+- **Línea 119 — LO 911 El Indio, coche 16:** la ficha de flota lo fecha en 1972.
+- **Línea 119 — LO 1112 El Indio, coches 21 y 24:** unidades atribuidas a 1970.
+- **Línea 119 — LO 911 Luna, coches 58 a 64:** incorporaciones consignadas en 1978. La fuente vincula estos coches con la etapa final de la línea, cuyo servicio se paralizó el 30 de noviembre de 1978 y cuya caducidad se formalizó en 1979.
+- **Línea 64 — LO 1114/483 La Unión (1970), interno 124:** fotografía de folleto de Mercedes-Benz atribuida aproximadamente a 1970; el archivo relaciona el coche con Empresa de Transporte Pedro de Mendoza S.A.C.I. La imagen es evidencia de una configuración de época y de su asociación con la línea; la fecha fotográfica sigue siendo aproximada.
+- **Línea 152 — LO 1114/483 El Detalle (1977), interno 33:** fotografía promocional de Carrocerías El Detalle, atribuida aproximadamente a octubre de 1977 y posiblemente tomada en Martínez. La línea es metropolitana y la localización exacta de la toma queda por confirmar.
+- **Línea 67 — LO 1114/483 La Favorita (1973), interno 19:** se mantiene el caso de la sección 2.5, con fecha fotográfica probable 1978–1979.
+
+Fuentes:
+- Historia de la línea 119 y su parque por interno: https://revista.bus-america.com/Notas/119.htm
+- Línea 64, LO 1114/483 La Unión (1970), interno 124: https://bus-america.com/galeria/displayimage.php?album=279&pid=5474
+- Línea 152, LO 1114/483 El Detalle (1977), interno 33: https://bus-america.com/galeria/displayimage.php?pid=5476
+- Línea 67, LO 1114/483 La Favorita (1973), interno 19: https://bus-america.com/galeria/displayimage.php?album=831&pid=48262
+
+#### Bedford: unidades porteñas y metropolitanas en los años sesenta
+
+- **Línea 7 — Bedford J6LZ1 + El Indio (1963), interno 14:** el archivo Bus América atribuye la imagen a julio–septiembre de 1963 y la ubica en Buenos Aires, Capital Federal. Es una referencia fechada y localizada de una combinación de chasis y carrocería.
+- **Línea 12 — Bedford J6LZ1 + El Detalle (1962):** existe una unidad restaurada de la línea 12, identificada como modelo 1962. La fotografía disponible corresponde a una exhibición/restauración en 2022; es útil para la configuración del vehículo, pero no sustituye una foto de época.
+- **Línea 39 — Bedford J6LZ1 + El Indio:** aparece en una fotografía de avenida Santa Fe fechada en 1964, junto con otros colectivos. El archivo atribuye la línea y el chasis, aunque la identificación debe considerarse de confianza media hasta inspeccionar el original.
+- **Línea 119 — Bedford J6LZ1:** aparece en la historia de flota de la línea, pero sin una fecha individual concluyente en la tabla consultada.
+- **Línea 219 — Bedford J6LZ1 + La Estrella (1964–1965):** una escena de la película *Volver* (1965) muestra un coche de Micro Ómnibus Quilmes circulando por avenida Leandro N. Alem. La línea es provincial y la unidad aparece en CABA; no debe confundirse su jurisdicción con una línea municipal porteña.
+- No trasladar a Buenos Aires la historia de los Bedford que sobrevivieron hasta 1979 en Rosario. La fuente rosarina sirve como comparación sobre la retirada de la familia, no como evidencia de continuidad local porteña.
+
+Fuentes:
+- Línea 7, Bedford J6LZ1 + El Indio (1963): https://bus-america.com/galeria/displayimage.php?pid=356
+- Línea 12, Bedford restaurado, El Detalle (1962): https://commons.wikimedia.org/wiki/File:Colectivo_l%C3%ADnea_12,_Bedford.jpg
+- Avenida Santa Fe, 1964, líneas 39 y 302: https://bus-america.com/galeria/displayimage.php?album=5&pid=17846
+- Línea 219, Bedford J6LZ1 + La Estrella (1964–1965), escena de *Volver*: https://bus-america.com/galeria/displayimage.php?pid=25963
+- Línea 119: https://revista.bus-america.com/Notas/119.htm
+
+#### Ford: B-600 en las líneas 60 y 107
+
+- **Línea 60 — Ford B-600 + El Detalle, interno 171:** Bus América conserva una fotografía atribuida a un folleto de Ford Motor Argentina y la fecha como aproximadamente 1968. La asociación con Micro Ómnibus Norte S.A. y la línea 60 está identificada; la fecha exacta y el contexto original de la toma no están cerrados.
+- **Línea 107 — Ford B-600 + A.L.A. (1971):** la ficha identifica a Transportes Colectivos General San Martín S.A., Capital Federal. Un comentario del propio archivo advierte que la unidad podría estar en una exposición. Por ello sirve para documentar la configuración industrial y su asociación con la línea, pero no como prueba concluyente de servicio regular.
+- Mantener diferenciados Ford B-600 y Ford F-600: no asignar a un colectivo el modelo de camión por semejanza visual, ni confundir B-600 con B-7000.
+
+Fuentes:
+- Línea 60, Ford B-600 + El Detalle, interno 171: https://bus-america.com/galeria/displayimage.php?pid=40360
+- Línea 107, Ford B-600 + A.L.A. (1971): https://bus-america.com/galeria/displayimage.php?album=154&pid=22946
+
+#### Chevrolet: evidencia porteña localizada y límites
+
+- **Línea 60 — Chevrolet 4400 + La Favorita (1957), interno 2:** el archivo Bus América atribuye la unidad a Micro Ómnibus Norte S.A. y a la línea 60, con un rango de uso indicado entre 1957 y los años sesenta. Es un antecedente de la presencia de chasis Chevrolet en una línea metropolitana importante, pero no demuestra continuidad durante los setenta.
+- **Línea 107 — Chevrolet C/60 350 H + El Indio:** el índice fotográfico de Bus América registra esta combinación para la línea 107, luego 187. La ficha resumida no aporta fecha firme; se requiere abrir la ficha individual y localizar la fotografía original antes de asignarla a una década o afirmar circulación en servicio.
+- No usar como evidencia porteña los listados de Chevrolet C/60 de Rosario: allí aparecen líneas urbanas y provinciales de esa ciudad, pero no prueban presencia en CABA/AMBA.
+- **Estado:** Chevrolet queda confirmado como familia histórica presente en el transporte metropolitano en décadas anteriores y como candidato para los setenta; las unidades C/60 porteñas necesitan completar fecha, interno y condición de servicio.
+
+Fuentes:
+- Línea 60, Chevrolet 4400 + La Favorita (1957): https://bus-america.com/galeria/displayimage.php?pid=34565
+- Índice Bus América, Chevrolet C/60 350 H + El Indio, línea 107: https://bus-america.com/galeria/thumbnails.php?album=search&keywords=on&search=87
+- Buses Rosarinos, Chevrolet C/60 (solo referencia comparativa de Rosario): https://www.busesrosarinos.com.ar/historia/Chevrolet/Chevrolet.htm
+
+#### Criterio de uso para reconstrucción 3D
+
+1. Las fichas con año de carrocería y chasis, pero fecha de foto aproximada, sirven para definir una configuración candidata; no fijan por sí solas el año de circulación.
+2. Las fotografías de restauraciones y exposiciones sirven para estudiar piezas, interiores y carrocería, pero no demuestran servicio histórico en el año de la toma.
+3. Para escenas de Buenos Aires 1960–1969, priorizar Bedford J6LZ1, Mercedes-Benz L/LO 312, LO 911 y primeras unidades LO 1112, además de ómnibus Leyland y trolebuses O-6600 T donde corresponda por fecha.
+4. Para escenas de 1970–1979, priorizar Mercedes-Benz LO 1112 y LO 1114, con Bedford y LO 911 solo cuando la unidad concreta tenga continuidad documentada. Ford B-600 y Chevrolet C/60 se mantienen en investigación hasta mejorar su evidencia porteña.
+5. No inferir colores, filetes, destinos, carteleras, matrículas, internos ni detalles de carrocería que no aparezcan en la fuente de la unidad concreta.
+6. No se crean, eliminan, fusionan ni renumeran registros del catálogo en esta ampliación.
+
 ## 3. Base industrial confirmada y candidatos que requieren prueba local
 
 Las siguientes familias cuentan con evidencia de fabricación o ensamble argentino. Se mantienen como **candidatos de investigación** para el parque porteño de los setenta; salvo los casos específicos de la sección 2, las fuentes citadas no prueban por sí mismas circulación en CABA/AMBA en 1970–1979.
