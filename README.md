@@ -15,7 +15,7 @@ El proyecto busca reconstruir una ciudad históricamente documentada y jugable, 
 
 ## Prioridad industrial y parque vehicular
 
-La investigación y producción de vehículos prioriza la industria nacional argentina: modelos fabricados, ensamblados bajo licencia, carrozados o transformados localmente. El Archivo Automotor Argentino asociado tiene como ventana principal la década de 1970 (1970–1979) y registra también modelos de décadas anteriores cuando exista evidencia de que seguían circulando en Buenos Aires durante los años setenta. Los importados quedan como referencias secundarias. El juego GTBA mantiene su ambientación específica en 1978, pero ese año no limita el alcance histórico del archivo.
+La investigación y producción de vehículos prioriza la industria nacional argentina: modelos fabricados, ensamblados bajo licencia, carrozados o transformados localmente. El Archivo Automotor Argentino asociado tiene como ventana principal la década de 1970 (1970–1979) e incluye también modelos de décadas anteriores cuando sean relevantes para reconstruir el parque de esa década. No se exige prueba individual de circulación en Buenos Aires para incorporar cada modelo de época correspondiente al mercado argentino; la presencia de unidades concretas se documenta por separado y no se presume sin evidencia. Los importados quedan como referencias secundarias. El juego GTBA mantiene su ambientación específica en 1978, pero ese año no limita el alcance histórico del archivo.
 
 ## Principios
 
