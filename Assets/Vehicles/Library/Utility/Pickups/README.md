@@ -23,7 +23,7 @@ No se exige prueba individual de circulación en CABA/AMBA para incluir un model
 | UTL-026 | Fiat 1600 Multicarga | pick-up 1969–1973 | P3 | `research` | `adefa_model_table` |
 | UTL-027 | Fiat 125 Multicarga | pick-up 1972–1979 | P2 | `research` | `adefa_model_table` |
 | UTL-032 | Peugeot T4B | pick-up derivada del 403, 1967–1973 | P3 | `research` | `production_15878_units_1967_1973_documented_CABA_presence_pending` |
-| UTL-038 | Ford Falcon Ranchero | pick-up nacional 1973–1991, Standard/Deluxe y liviana/pesada | P2 | `research` | `1973_launch_and_factory_variants_documented` |
+| UTL-038 | Ford Falcon Ranchero | pick-up nacional 1973–1991, Standard/Deluxe y liviana/pesada | P2 | `research` | `1973_launch_and_1978_restyle_documented` |
 
 ## Carpeta individual
 
