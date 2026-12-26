@@ -81,4 +81,5 @@ Estados de producción 3D se gestionan por separado. Investigación DOCUMENTADA 
 ## Auditorías y ampliaciones recientes
 
 - [Importados y circulación en Buenos Aires, 1978–1980](IMPORTADOS-CIRCULACION-BUENOS-AIRES-1978-1980.md): apertura legal de 1979, volúmenes y primer cruce entre importaciones por modelo y patentamientos por jurisdicción.
+- [Motocicletas y triciclos de carga, 1978–1980](MOTOCICLETAS-Y-TRICICLOS-1978-1980.md): modelos nacionales e importados, configuraciones y límites de evidencia local.
 - [Propuesta de resolución de duplicados y registros mezclados](PROPUESTA-RESOLUCION-DUPLICADOS.md): clasificación sin fusiones ni eliminaciones automáticas.
