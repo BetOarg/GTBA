@@ -476,3 +476,32 @@ La tanda actual añadió TRK-043/044 y BUS-048/049/050. Los identificadores prev
 - Mantener separados 697 N/T civiles 6x4 (TRK-011), 697 B ómnibus (BUS-051) y 697 BN militar 6x6 (TRK-049). No modelar geometría final hasta reunir cotas y referencias suficientes.
 
 Fuentes: ADEFA 1973 y 1978; MECON, Fiat Concord; Diego P. Roda, *Automotores: su identificación*; catálogo de remate militar 1974. Ver sección 2.43 del dossier nacional.
+
+
+## Camiones nacionales — pendientes tras auditoría ADEFA (26-12-2026)
+
+La auditoría de ADEFA 1978 y la incorporación de Unimog U 416/U 421 cierran identificación básica de varias familias, pero no equivalen a fichas técnicas completas ni a modelos 3D terminados.
+
+### Prioridad alta
+- **Mercedes-Benz L 1517:** cronología desde 1974 y motor OM 352 A turbo documentados; falta folleto primario por año, cotas, batallas, variantes L/LK, cabina anterior/nueva y conciliación de potencia (154/156 CV).
+- **Mercedes-Benz L 1521:** producción desde 1979; verificar folleto original, OM 355/5, caja ZF, multiplicadora, ejes, cotas y cambios de cabina.
+- **Fiat 673 N/T:** ADEFA proporciona acumulados por variante; obtener folleto Fiat para motor CP3, cilindrada, potencia, batallas, cabina y bastidores rígido/tractor.
+- **Unimog U 416/U 421:** localizar manuales locales, variantes de cabina simple/doble, batalla, ejes pórtico, relaciones de caja, equipamiento militar/civil y año exacto de inicio nacional. Resolver si U406, U426 y U431 fueron fabricados localmente en el período y qué diferencias tienen.
+- **Chevrolet/Bedford 610/614/714/814:** identificar cada código con folleto local, motores Bedford 300/350H, capacidades, batallas, cabina y transición de los C-50/C-60/C-70. ADEFA solo agrupa varias series comerciales de GM y no permite repartir los totales por nombre comercial.
+- **Fiat 619/697:** obtener manuales por versión N/T, batalla, cabina, caja, ejes, diferenciales y variantes militares. Mantener 697 B ómnibus y 697 BN 6x6 separados.
+
+### Prioridad media
+- **IME F-71/F-81, SM-81 y M-91:** ADEFA ofrece cifras para F-71 y F-81; falta ficha primaria de SM-81/M-91, confirmar motor, batalla, carga y cronología, y resolver M-71 sin asumir equivalencia.
+- **IKA Carguero:** la presentación de 1964 y motor Continental 4L-151 están documentados; localizar catálogo IKA, volumen de producción, cronología final y carrocerías reales.
+- **Ford F-600/F-6000 y F-700/F-7000:** se documentan generaciones y producción ADEFA; conseguir folletos locales para diferenciar cabinas, motores, ejes, batallas y detalles visuales por año.
+- **Mercedes-Benz L 911, L 1112/LA 1112 y L 1114/LA 1114:** ADEFA ofrece acumulados por modelo; completar motorizaciones, cotas, ejes y variantes de cabina. Resolver OM 321/OM 322 en L 1112 con manual de fábrica.
+- **Scania L 111/LT 111:** el primer L 111 argentino salió en diciembre de 1976; ADEFA informa 474 unidades de Saab-Scania en 1977 sin desglose por modelo. Obtener catálogo argentino que discrimine L 111 rígido/tractor y LT 111 6x2/6x4, motores DN11/DS11, batallas y cabinas.
+
+### Pendientes de clasificación/origen
+- **Deutz A-110/A-130 (TRK-014):** no se ha demostrado que sean camiones fabricados en Argentina; podrían ser designaciones de tractores/maquinaria. No asignarles una malla de camión ni cambiar el ID hasta hallar fuente industrial primaria.
+- **Scania L 110 (TRK-012):** no confundir con L 111, primer camión fabricado en Tucumán en 1976. Aclarar origen y variantes del L 110 en el mercado argentino.
+- **Mack, Leyland e International (TRK-015–017):** los registros son contenedores genéricos de vehículos importados antiguos. Identificar modelos concretos solo con documentación; prioridad inferior a la industria nacional.
+- **Bedford J6 (TRK-009):** confirmar códigos de chasis, motores naftero/diésel y variantes rígidas. Mantener separado del J6LZ1 colectivo.
+- **Dinborg Borgward B-611 (TRK-022):** conseguir catálogo, ficha y producción exacta; no inferir su carrocería a partir de fotos de otro Borgward.
+
+Fuentes principales: ADEFA 1978, MECON Fiat Concord y Mercedes-Benz, Autohistoria, Archivo de autos y documentación de fábrica pendiente. Ver sección 2.44 del dossier nacional.
