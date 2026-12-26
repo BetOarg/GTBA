@@ -77,6 +77,83 @@ No se incorporan filas nuevas en esta tanda. Se preservan todos los IDs y fichas
 - **Conclusión:** DOCUMENTADO que esas líneas y unidades de transporte colectivo aparecen en material audiovisual porteño fechado en 1979. La descripción disponible no determina por sí sola chasis, carrocería ni año de cada coche; la identificación de modelos requiere inspección de fotogramas.
 - Fuente: https://www.youtube.com/watch?v=wzLKm18gBcI (DiFilm, código D-02895).
 
+### 2.9 Colectivos y ómnibus de las décadas de 1960 y 1970 — familias prioritarias
+
+Esta ampliación responde a la necesidad de estudiar el parque de transporte colectivo porteño de **ambas décadas**, sin reducir la investigación a los coches nuevos de 1978. Para el Archivo Automotor Argentino, la ventana principal sigue siendo 1970–1979; las unidades de los años sesenta se incorporan cuando se documenta su circulación o continuidad en CABA/AMBA durante los setenta, y se conservan además como contexto histórico de la década anterior.
+
+#### Mercedes-Benz LO 911, LO 1112 y LO 1114
+
+- **LO 911:** chasis para colectivo producido desde 1967, sucesor del L 312 en esta aplicación. Hay referencias de unidades porteñas de fines de los sesenta y de incorporaciones a líneas durante 1978. La historia de la línea 119 registra LO 911 carrozados por Luna incorporados en 1978; la misma fuente enumera otros coches LO 911 de su parque. La identificación de cada interno y su fecha debe cotejarse con las fotografías originales.
+- **LO 1112:** familia de transición de fines de los sesenta y comienzos de los setenta. La cronología industrial consultada registra producción del LO 1112 y el anuario ADEFA contabiliza unidades entre 1965 y 1970. La historia de la línea 119 documenta un LO 1112 El Indio de 1970; otras referencias de líneas porteñas muestran coches LO 1112 en la etapa 1968–1973.
+- **LO 1114:** chasis emblemático de la década de 1970. El anuario ADEFA registra producción nacional desde 1970; la documentación industrial sitúa su introducción con motor OM 352. Hay referencias fotográficas de unidades de líneas porteñas y del área metropolitana, entre ellas un coche de la línea 67 con carrocería La Favorita (1973; fecha de foto estimada 1978–1979, ver sección 2.5).
+- **Criterio:** mantener separados LO 911, LO 1112 y LO 1114. No tratarlos como una sola variante visual o mecánica; documentar distancia entre ejes, motor, año de chasis, carrocería, puertas, ventanillas y línea por unidad.
+
+Fuentes:
+- ADEFA, *Anuario de la industria automotriz 1971*, producción Mercedes-Benz por modelo (incluye LO 911, LO 1112 y LO 1114): https://adefa.org.ar/upload/anuarios/anuarios_old/1971.pdf
+- Historia industrial y cronología de Mercedes-Benz Argentina: https://www.rolcarsa.com.ar/sistema/assets/uploads/files/f3b47-Manual-de-Calidad.pdf
+- Línea 119, flota histórica y unidades LO 911 / LO 1112: https://revista.bus-america.com/Notas/119.php
+- Bus América, línea 67, LO 1114/483 + La Favorita (1973): https://bus-america.com/galeria/displayimage.php?album=831&pid=48262
+
+#### Bedford
+
+- El Bedford J6LZ1 y otros chasis Bedford tuvieron presencia en colectivos porteños durante los años sesenta. Hay referencias de coches de las líneas 6, 16 y 18, con carrocerías de fabricantes argentinos. Una fotografía de la línea 6 en avenida Corrientes está fechada en 1964; otra reconstrucción histórica de la línea 16 describe un Bedford de 1964 que llegó al año 1970 como último coche de esa línea.
+- Para la continuidad en los setenta, una fuente especializada sobre el Bedford urbano señala que la retirada masiva ocurrió entre 1972 y 1974 y que quedaron dos sobrevivientes hasta 1979 en Rosario. **Ese dato rosarino no se debe trasladar a Buenos Aires**: para CABA/AMBA hace falta individualizar unidades y fechas locales.
+- **Estado:** DOCUMENTADO para presencia porteña en los sesenta; continuidad durante los setenta PENDIENTE de evidencia local concreta. Registrar cada superviviente como caso particular, no como parque habitual.
+
+Fuentes:
+- Retro Buses, colectivo de línea 6 fotografiado en avenida Corrientes, 1964: https://retrobuses.blogspot.com/2010/07/carrocerias-el-condor.html
+- Historia de líneas nacionales porteñas, líneas 16 y 18: https://jupacolectivos.blogspot.com/2017/03/dibujos-de-colectivos-lineas-nacionales.html
+- Buses Rosarinos, historia del Bedford y retiro de unidades (referencia comparativa de Rosario, no prueba porteña): https://www.busesrosarinos.com.ar/historia/Bedford/bedford.htm
+
+#### Chevrolet
+
+- **Chevrolet C/50:** aparece como reemplazo de los chasis Bedford en la segunda mitad de los sesenta. La fuente especializada consultada ubica su llegada a servicios urbanos de Rosario en 1968; esto acredita contexto nacional, no por sí solo circulación porteña.
+- **Chevrolet C/60:** chasis para microómnibus de la década de 1970, con referencias de fabricación desde 1973 y carrocerías argentinas. El inventario histórico de la línea 119 incluye un Chevrolet C/60 carrozado por El Indio, pero la fecha exacta de alta y la evidencia fotográfica local deben confirmarse.
+- **Estado:** familia nacional relevante, con referencias de parque urbano argentino y un registro de flota porteña pendiente de fechar y cotejar. No confundir C/50 y C/60 ni identificar un chasis solo por la carrocería.
+
+Fuentes:
+- Buses Rosarinos, historia de Chevrolet C/50 y C/60: https://www.busesrosarinos.com.ar/historia/Chevrolet/Chevrolet.htm
+- Línea 119, registro de Chevrolet C/60 / El Indio: https://revista.bus-america.com/Notas/119.php
+
+#### Ford
+
+- **Ford B-600:** chasis nacional para colectivos presentado en 1968, con motorizaciones Perkins y aptitud para carrocerías locales. Existe documentación de un B-600 carrozado por El Detalle para la línea 60 y una ficha de Bus América identifica un Ford B-600/A.L.A. (1971) de la línea 107 de Capital Federal, aunque la nota del archivo advierte que la unidad podría corresponder a una exposición; por ello no usar esa imagen aislada como prueba inequívoca de servicio regular.
+- **Ford F-600 / B-600 y generaciones previas:** deben distinguirse los chasis de colectivo B-600 de los camiones F-600 adaptados o carrozados para transporte. Se investigarán también las unidades antiguas que continuaron como escolares, turismo o transporte de personal, siempre separando esos usos del colectivo urbano de línea.
+- **Estado:** DOCUMENTADO como oferta industrial nacional y con referencias de unidades asociadas a líneas porteñas; fecha, configuración y condición de servicio de cada ejemplar requieren verificación individual.
+
+Fuentes:
+- Archivo de autos, presentación del Ford B-600 en 1968: https://archivodeautos.wordpress.com/2017/06/14/camion-y-colectivo-ford/
+- Bus América, Ford B-600 / A.L.A. (1971), línea 107: https://bus-america.com/galeria/displayimage.php?album=154&pid=22946
+- Bus América, Ford B-600 / El Detalle, línea 60 (fecha aproximada 1968): https://bus-america.com/galeria/displayimage.php?pid=40360
+
+#### Ómnibus Leyland
+
+- Incluir los Leyland Olympic y Royal Tiger incorporados al sistema de transporte porteño durante la transición tranvía–ómnibus. La documentación histórica consultada describe la compra de 490 unidades en 1961 y el inicio de servicios de las líneas 30 y 31 con Leyland desde noviembre de 1962. También hay referencias de Leyland en otras líneas y de su participación en la reorganización del transporte urbano.
+- Son **ómnibus integrales o de gran porte**, no colectivos convencionales con chasis de camión. Registrar por separado modelo, serie, carrocería (MCW, Marshall u otras), configuración de puertas, operador y línea.
+- **Estado:** DOCUMENTADO para circulación porteña desde 1962 y continuidad en la década de 1960. La fecha final de servicio de cada serie y su posible supervivencia hasta 1970 deben establecerse unidad por unidad; no extender su presencia a toda la década de 1970 sin prueba.
+
+Fuentes:
+- Historia de las líneas 30 y 31, compra de 490 Leyland y puesta en servicio en 1962: https://revista.bus-america.com/Notas/30%2631.htm
+- Biblioteca de la Legislatura porteña, historia del transporte y sustitución de tranvías por ómnibus Leyland: https://pergamo.legislatura.gob.ar/pgmedia/biblioteca/LIBROS%20DIGITALIZADOS/039524_D.pdf
+
+#### Mercedes-Benz O-6600 T — trolebús
+
+- El O-6600 T no debe clasificarse como colectivo diésel convencional: es un **trolebús eléctrico**. Se incorpora al archivo como categoría separada de transporte público guiado por alimentación eléctrica aérea.
+- Las fuentes consultadas indican que los O-6600 T llegaron a Buenos Aires en 1952 y prestaron servicio porteño hasta 1966. En 1970, quince unidades fueron trasladadas a Rosario, donde continuaron funcionando. Por tanto, su presencia en Buenos Aires corresponde al contexto de los años cincuenta y sesenta, no a circulación porteña durante los setenta.
+- **Estado:** DOCUMENTADO para Buenos Aires hasta 1966. Las unidades trasladadas a Rosario desde 1970 no deben contabilizarse como parque de CABA/AMBA.
+- Registrar por separado fabricante, modelo O-6600 T, número de serie, operador TBA, línea, configuración de dos puertas utilizada en Argentina y fecha de baja/traslado cuando se pueda documentar.
+
+Fuente:
+- Historia de los trolebuses Mercedes-Benz O-6600 T en Argentina: https://revistacolectibondi.com.ar/2020/11/14/los-trolebuses-mercedes-benz-que-partieron-en-la-decada-del-50-desde-alemania-a-argentina-con-los-carteles-peron-cumple/
+
+#### Alcance de la siguiente inspección
+
+1. Relevar fotogramas y fotografías fechadas de líneas porteñas y metropolitanas entre 1960 y 1979.
+2. Identificar por separado chasis y carrocería; no deducir el chasis por la línea, el color o la forma general.
+3. Priorizar Mercedes-Benz LO 911/1112/1114, Bedford, Chevrolet C/50–C/60 y Ford B-600, y construir una cronología visual por década.
+4. Investigar Leyland Olympic/Royal Tiger y O-6600 T en un bloque separado de ómnibus y trolebuses.
+5. Conservar todos los registros e IDs existentes. Esta ampliación es documental: no crea, elimina, fusiona ni renumera filas del catálogo maestro.
+
 ## 3. Base industrial confirmada y candidatos que requieren prueba local
 
 Las siguientes familias cuentan con evidencia de fabricación o ensamble argentino. Se mantienen como **candidatos de investigación** para el parque porteño de los setenta; salvo los casos específicos de la sección 2, las fuentes citadas no prueban por sí mismas circulación en CABA/AMBA en 1970–1979.
