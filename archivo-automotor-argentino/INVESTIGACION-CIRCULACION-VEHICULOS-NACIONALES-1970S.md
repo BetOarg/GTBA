@@ -1072,3 +1072,183 @@ Además de las versiones de fábrica, el inventario debe contemplar preparacione
 - Universidad de San Andrés, cronología histórica de la industria automotriz argentina: https://dspaceapi.live.udesa.edu.ar/server/api/core/bitstreams/f855ce41-b6a2-4351-9540-b48cb9fe8000/content
 
 **Límite de esta entrega:** es una matriz de cobertura y criterio, no una afirmación de que todas las fichas estén completas. No se modificó el catálogo ni se asignaron IDs nuevos en esta actualización.
+
+## 2.23 Auditoría ampliada: camiones, chasis de ómnibus y motovehículos nacionales
+
+**Criterio de inclusión aplicado:** no se exige prueba individual de circulación en Buenos Aires para incorporar un modelo de época al inventario. La documentación de fabricación, comercialización y especificaciones se registra por separado. La ausencia de una fotografía porteña no bloquea la ficha ni el futuro modelado como vehículo de época.
+
+### 2.23.1 Camiones Mercedes-Benz: separar chasis, tracción y aplicación
+
+La documentación industrial y los anuarios distinguen familias de camiones y chasis para colectivos. No deben mezclarse las denominaciones **L** (camión) y **LO** (chasis para colectivo), aunque compartan componentes y motorización.
+
+| Familia | Aplicación y rasgos que deben documentarse | Situación en el inventario |
+|---|---|---|
+| L 911 | Camión mediano; motor OM 312. Cabina y bastidor como geometría de camión. | TRK-002 existente. |
+| L 1112 / LA 1112 | Camión 4x2 y variante 4x4. El LA identifica tracción integral; conservarla como configuración mecánica diferenciada. | TRK-025/otras fichas Mercedes existentes deben cotejarse antes de proponer nuevos IDs. |
+| L 1114 / LA 1114 | Camión de mayor potencia con OM 352; la variante LA agrega doble tracción. Distinguir ejes, distancia entre ejes, cabina y caja. | TRK-001 y TRK-026 existentes. |
+| L 608 D | Camión liviano frontal con motor OM 314; apto para múltiples carrozados. | TRK-003 existente. |
+| L 1514 / L 1517 / L 1521 | Gama pesada; rígidos y tractores según versión. No reducir las denominaciones a una única silueta sin comparar cabina, bastidor y tren trasero. | TRK-004 existente; revisar desglose interno. |
+
+La historia institucional de Mercedes-Benz Argentina sitúa la fabricación del L 1114 desde 1967, el L 608 D desde 1969 y el desarrollo de las líneas de camiones y colectivos en Virrey del Pino. El anuario ADEFA 1971 registra producción separada de L 911, LO 911, L 1112, LO 1112, L 1114 y LO 1114. Esto confirma que el inventario debe mantener separados camión y chasis de colectivo, aunque compartan nomenclatura numérica.
+
+**Referencias técnicas:** la documentación oficial de Mercedes-Benz Argentina y los anuarios ADEFA son preferibles para cronología y producción. Las distancias entre ejes, motores, potencias y configuraciones deben anotarse por año y versión, no generalizarse a toda la familia.
+
+### 2.23.2 Fiat Concord: camiones pesados y chasis de ómnibus
+
+La documentación de Fiat Concord y ADEFA permite reconstruir una gama nacional que merece un desglose más preciso que una sola entrada genérica:
+
+| Modelo | Configuración industrial | Nota para el archivo |
+|---|---|---|
+| 619 N1 | Camión 4x2 rígido | Caja de carga y posibilidad de remolque. |
+| 619 T1 | Tractor 4x2 | Cabezal para semirremolque; no confundir con el rígido N1. |
+| 697 N | Camión 6x4 rígido | Doble diferencial y aplicaciones de carga pesada. |
+| 697 T | Tractor 6x4 | Configuración tractora de la familia 697. |
+| 697 B / 697 BN | Variantes registradas en anuarios | Mantener la denominación histórica y no asignar carrocería sin fuente específica. |
+| 673 N / 673 T | Versiones rígida y tractora | Aparecen en las estadísticas ADEFA de 1974–1977; incorporar al mapa de cobertura y cotejar fichas técnicas. |
+| 341 A / 341 A1 | Chasis de ómnibus de larga distancia | Motor trasero horizontal; no confundir con un camión ni con una carrocería integral. |
+| 319 NA / 319 NB | Chasis para ómnibus | Los anuarios registran producción durante los setenta. Mantener ambas denominaciones separadas. |
+| 391 | Chasis para ómnibus | Registrar como denominación de producción ADEFA; aplicación y especificación exactas pendientes de cotejo. |
+
+El informe industrial de Fiat describe el inicio de la producción de camiones pesados en marzo de 1969 y las configuraciones 619 N1/T1 y 697 N/T. ADEFA registra cantidades por modelo y año: 619 N1/T1, 697 N/T/B, 673 N/T y chasis de ómnibus 341 A, 319 NA/NB y 391. La fuente oficial permite confirmar que estas denominaciones no son intercambiables ni meras variantes de carrocería.
+
+**Implicación 3D:** el 619 N1 y el 619 T1 deben compartir solo los componentes que la documentación técnica confirme; la configuración tractora requiere quinta rueda y bastidor/equipamiento propio. El 697 N y el 697 T también deben diferenciarse por aplicación. Los chasis 341 A y 319 requieren una biblioteca separada de carrocerías de ómnibus.
+
+### 2.23.3 Chrysler-Fevre / Dodge: gama comercial completa de los setenta
+
+El anuario ADEFA 1978 contiene producción por separado para:
+
+- Pick-ups D-100, DP-100, D-200 y DP-200.
+- Camiones D-400 y DP-400.
+- Camiones D-500 y DP-500.
+- Camiones DP-600 y DP-800.
+
+La gama de 1979 publicada a partir de folletería de Chrysler-Fevre vuelve a identificar D-500, DP-500, DP-600 y DP-800. Por lo tanto, el inventario debe distinguir:
+
+1. **D-100 / D-200:** pick-ups nafteras, ya contempladas en UTL-004 junto a sus variantes.
+2. **DP-100 / DP-200:** pick-ups diésel; no asumir que son idénticas a las D-100/D-200 en motor, parrilla, emblemas o equipamiento.
+3. **D-400 / DP-400:** camiones medianos, con motorización nafta/diésel diferenciada.
+4. **D-500 / DP-500:** camiones de mayor capacidad; la denominación D-500 no debe perderse por estar ya registrado DP-500.
+5. **DP-600 / DP-800:** camiones diésel de mayor porte, con bastidor, ejes y cabina que requieren referencias propias.
+
+El CSV ya contiene TRK-008, TRK-023 y TRK-028, pero el detalle actual no refleja necesariamente todas las variantes de la gama. No se crean IDs nuevos en esta tanda: primero se cotejarán los registros actuales y la matriz de carrocerías.
+
+### 2.23.4 Ford, General Motors, Bedford e IKA: familias comerciales a completar
+
+La investigación y el catálogo existente deben cubrir como mínimo:
+
+- **Ford:** F-100, F-350, F-500, F-600, F-700/F-7000 y B-600/B-7000. Diferenciar generaciones de cabina, chasis de camión, pick-up y chasis carrozado como colectivo. Los registros UTL-001/002, TRK-005/006, TRK-024, BUS-012 y BUS-033 se conservan como puntos de partida; no fusionarlos.
+- **Chevrolet:** C-10 Brava, C-50, C-60 y C-70. La C-10 pertenece al grupo de pick-ups; C-50/C-60/C-70 son camiones. El chasis C-60 carrozado como colectivo debe vincularse a su ficha de colectivo sin convertirlo en el mismo activo que el camión.
+- **Bedford:** J6 y chasis derivados para carga y transporte de pasajeros. Separar camión Bedford de chasis Bedford carrozado como colectivo.
+- **IKA:** Carguero y Jeep Gladiator/T80/T1000, distinguiendo camioneta, camión liviano y pick-up. El nombre comercial y el código de serie deben cotejarse por año.
+- **Deutz:** A-110/A-130 y las variantes industriales o de camión que se confirmen. No asumir que todo vehículo Deutz agrícola es un camión de tránsito urbano.
+
+### 2.23.5 IME: distinguir Frontalito, Frontal y Rastrojero
+
+La línea IME exige especial cuidado porque nombres populares y denominaciones de fábrica se mezclan en fuentes secundarias:
+
+- **Rastrojero P68 / P70:** pick-ups con caja metálica o de madera, respectivamente, según la etapa y folletería. No asumir que la caja determina por sí sola toda la generación.
+- **Rastrojero P69 / cabina-chasis:** configuración sin caja definitiva para carrozado posterior.
+- **C76:** doble cabina; conservarla como carrocería diferenciada.
+- **X78:** chasis-cabina para carrozar; no confundir con una pick-up terminada.
+- **R-63 Rural, Gauchita y Conosur/S-73:** mantener las variantes y denominaciones históricas existentes, documentando cronología y diferencias.
+- **F-71 Frontalito:** camión liviano frontal derivado de la línea DKW/Borgward, con motor Indenor. No es el mismo vehículo que el Frontal.
+- **O-68 / F-81:** familia Frontal de mayor tamaño; las fuentes describen el cambio de denominación y su discontinuación antes del cierre de IME. No confundir con F-71.
+- **SM-81:** frontal de carga útil superior al F-81; las fuentes consultadas lo sitúan en la etapa final de la década.
+- **M-91:** frontal de mayor porte con motor Indenor de seis cilindros; mantener separado de los frontales de cuatro cilindros.
+
+Las fuentes de Colección Educativa Eduardo Raffo y Archivo de autos describen las diferencias entre F-71, O-68/F-81, SM-81 y M-91, así como los motores Indenor XD 4,88 y XDP 6,90. Para modelado, la cabina frontal no debe tratarse como una única malla genérica: comparar parrilla, parabrisas, puertas, pasos de rueda, bastidor y tren trasero por variante.
+
+### 2.23.6 Colectivos y ómnibus: chasis, carrocería y unidad completa
+
+La base de colectivos ya contiene chasis y carroceros por separado. La matriz de cobertura queda organizada así:
+
+**Chasis nacionales o fabricados localmente**
+- Mercedes-Benz LO 911, LO 1112 y LO 1114.
+- Ford B-600/B-7000 cuando la aplicación y el año estén respaldados.
+- Chevrolet C-60 y Bedford con carrozado local.
+- Fiat 341 A, 319 NA/NB y 391 para ómnibus de larga distancia o aplicaciones que documenten las fuentes.
+- Mercedes-Benz O-120 y O-140 como ómnibus integrales, no como colectivos urbanos convencionales.
+
+**Carrocerías argentinas**
+- El Detalle, La Favorita, A.L.A., La Unión, San Juan, El Indio, DIC, CEAP, Ottaviano, Eivar, Splendid, González, Bi-Met, Bus, Suyai, La Buena Estrella, Limetal, Industrias Alcar, El Diseño, El Cóndor, Fram, Crovara y Biglia.
+- Mantener la relación chasis + carrocera + variante visual como combinación documentada. Una misma carrocera puede cambiar de diseño según año, serie y chasis.
+- No crear una ficha por cada interno o pintura. La unidad concreta se documenta como referencia visual de una combinación de chasis y carrocería.
+- No asumir que una fotografía restaurada conserva todos los detalles de fábrica. Marcar restauración, réplica o unidad preservada.
+
+**Importados o de origen extranjero ya presentes en el catálogo**
+- Leyland Olympic y Royal Tiger, MAN y Henschel trolebuses, Bedford y otras unidades anteriores se conservan como contexto histórico. No abrir una expansión importada nueva mientras queden variantes nacionales sin fichar.
+- Mercedes-Benz O-6600 debe conservar su denominación exacta; no confundirlo con LO-911/LO-1114 ni con O-120/O-140.
+
+### 2.23.7 Motocicletas, ciclomotores y motonetas: prioridad nacional
+
+La cobertura nacional de motos debe completarse antes de ampliar importados. El catálogo ya contiene IDs para las familias siguientes; se debe enriquecer sus fichas, no crear duplicados:
+
+**Zanella**
+- Ceccato 100 y 125 Turismo/Super Sport como antecedentes de los setenta y continuidad histórica.
+- Sapucai 15-5: modelo de calle presentado en 1975, 125 cm³ según las fuentes consultadas.
+- Chacarera 15-5: variante de uso fuera de ruta/enduro según la documentación disponible; cotejar el nombre comercial y la configuración exacta.
+- Surumpio 18-5: presentada en 1976; modelo de orientación motocross, con motor Minarelli bajo licencia.
+- Andina 15-5 Electrónica: presentada en enero de 1978. Folleto citado por Archivo de autos: motor 2T de 123,48 cm³, 15 HP SAE, caja de cinco marchas, encendido electrónico, 105 kg declarados y velocidad máxima publicitada de 120 km/h. Los datos de catálogo deben distinguir valor publicitado de medición independiente.
+- 50 T: ciclomotor de los setenta; año exacto de lanzamiento pendiente.
+- 50 V1: presentación a la prensa a fines de 1979; mantenerla en el borde final de la ventana.
+- Ponderosa 175 y Rutera 125: ya figuran en el catálogo; falta consolidar folletos, fechas y diferencias visuales.
+- No confundir la marca Zanella con modelos importados distribuidos por la empresa, como algunas Yamaha o Piaggio.
+
+**Gilera Argentina**
+- G-150 y familias previas como antecedentes nacionales.
+- 180 TC (1971), 215 SP (1970–1972), Macho 200 S (1974–1976) y Macho 200 L (1974–1978) aparecen en la cronología secundaria consultada.
+- Gilera 200 (1978) y 200 S (1979) deben tratarse como dos variantes hasta cotejar folletos, motor, cuadro y diferencias de carrocería.
+- La equivalencia exacta entre 200 S, S 200 y G 200 sigue pendiente. No fusionar nombres ni IDs.
+- La historia institucional de Gilera documenta la estatización en 1970 y la adquisición por capitales argentinos en 1978; no sustituye la documentación técnica de cada modelo.
+
+**IAME Puma, SIAM Siambretta y Tehuelche**
+- Puma: cinco series históricas, con tercera serie en condición de prototipo; distinguir motores 98/125/200 cm³ y cambios de rodado, transmisión y carrocería.
+- Siambretta: producción local bajo licencia Lambretta entre 1954 y 1967. Separar 125, 150 LD, 175 TV, motofurgón y ciclomotor 48; no incluir automáticamente variantes importadas como fabricación local.
+- Tehuelche 75 Sport y Super Sport: motocicletas nacionales de 75 cm³, cuatro tiempos y árbol de levas a la cabeza, producidas entre 1957 y 1964 según la bibliografía consultada. Se mantienen como modelos anteriores que pueden ser relevantes en el archivo de época, sin afirmar una frecuencia concreta.
+
+**Otros vehículos de dos y tres ruedas**
+- DKW/Bessone RT 125 y RT 150, Veloneta DKW, Moto-Furgón y sus variantes ya presentes se conservan y deben estudiarse como producción/licencia local.
+- Franbretta debe permanecer como familia separada de Siambretta; incluye triciclos motocarga y motofurgones con carrocerías pick-up, furgón, garrafero y volquete.
+- Zanella Motocarga y Z-Carga ya tienen UTL-030 y UTL-036. Distinguirlos de las motocicletas convencionales.
+- Las importadas Peugeot Lionnette, Jawa, CZ, Yamaha, Honda, Kawasaki, Suzuki y otras permanecen en el catálogo, pero no desplazan la prioridad de investigación nacional.
+
+### 2.23.8 Tractores y maquinaria industrial
+
+IAME Pampa y Fiat/Someca ya figuran en la categoría agrícola. La siguiente expansión deberá revisar tractores Deutz/Fahr, Fiat/Someca, Hanomag y maquinaria vial nacional, distinguiendo:
+- tractor agrícola;
+- tractor industrial o vial;
+- motoniveladora, cargadora, excavadora y equipo de obra;
+- camión especial y vehículo autopropulsado.
+
+No deben convertirse automáticamente en vehículos de tráfico urbano: su inclusión en el archivo histórico no equivale a que deban aparecer como tráfico ordinario en GTBA.
+
+### 2.23.9 Control de catálogo y próximos pasos
+
+- El CSV maestro consultado antes de esta ampliación tenía 313 registros de datos y 313 IDs únicos.
+- No se añadió, eliminó ni renumeró ninguna fila en esta sección.
+- Las familias anteriores se deben cotejar contra los IDs existentes antes de crear cualquier registro nuevo.
+- Las variantes de chasis, carrocería, cabina, caja, tracción y motor se deben representar de forma separada solo cuando exista diferencia material y evidencia suficiente.
+- Las fuentes contemporáneas, anuarios, folletos de fábrica, manuales y fotografías deben registrarse por separado. La fuente que acredita producción no necesariamente acredita dimensiones o detalles de carrocería.
+- No descargar ni redistribuir imágenes protegidas por el solo hecho de estar disponibles en línea. Para referencias visuales, guardar procedencia y condiciones de uso.
+
+**Fuentes principales consultadas para esta sección (consulta: 25-12-2026):**
+- ADEFA, Anuario 1971, producción por modelo de Mercedes-Benz y SAFRAR: https://adefa.org.ar/upload/anuarios/anuarios_old/1971.pdf
+- ADEFA, Anuario 1973, producción Fiat Concord de camiones y chasis de ómnibus: https://adefa.org.ar/upload/anuarios/anuarios_old/1973.pdf
+- ADEFA, Anuario 1978, producción Chrysler-Fevre y Fiat Concord: https://adefa.org.ar/upload/anuarios/anuarios_old/1978.pdf
+- Mercedes-Benz Argentina, historia institucional: https://www.daimlerchrysler.com.ar/argentina.html
+- Autohistoria, Mercedes-Benz en Argentina: https://autohistoria.com.ar/marcas-de-autos/mercedes-benz/
+- IVECO Argentina, historia de la División Camiones Fiat Concord: https://www.iveco.com/argentina/sala-de-prensa/Documents/Magazines/El_Camion/2020/el%20Camion5.pdf
+- Archivo de autos, línea de camiones Dodge de 1979: https://archivodeautos.blogspot.com/2023/07/dodge-d500-dp-500-dp-600-y-dp-800.html
+- Archivo de autos, línea IME de 1979: https://archivodeautos.blogspot.com/2011/12/la-linea-de-ime-de-1979.html
+- Colección Educativa Eduardo Raffo, historias de fábrica IME 1976–1977: https://coleccioneducativaeduardoraffo.blogspot.com/2024/08/historias-de-fabrica-1976-y-1977.html
+- Archivo de autos, diferencias entre Frontalito y Frontal IME: https://archivodeautos.blogspot.com/2021/11/frontalito-y-frontal-dos-camiones.html
+- Archivo de autos, Frontal IME y variantes: https://archivodeautos.blogspot.com/2011/07/el-frontal-de-ime.html
+- Archivo de autos, Zanella Sapucai/Surumpio y cronología: https://archivodeautos.wordpress.com/2024/08/02/zanella-sapucai-15-5-y-zanella-surumpio-18-5-del-ano-1976/
+- Archivo de autos, Zanella Andina 15-5 Electrónica 1978: https://archivodeautos.wordpress.com/2020/11/25/zanella-andina-15-5-electronica-1978/
+- Gilera Argentina, historia institucional: https://gilera.com.ar/conocenos/
+- Archivo de autos, cronología de Gilera 200 y modelos de los setenta: https://archivodeautos.wordpress.com/2020/12/28/gilera-215-gt-del-ano-1980/
+- CAFAM, historia de la industria motovehicular: https://cafam.org.ar/institucional/historia
+- Universidad Nacional de Córdoba, motor y series de la Puma: https://fcefyn.unc.edu.ar/facultad/general/museos-fcefyn/museo-cientifico-tecnologico/colecciones/motores-automotrices/motor-puma/
+- Archivo de autos, Franbretta 1978: https://archivodeautos.wordpress.com/2021/10/29/franbretta-y-sus-triciclos-motocarga-y-motofurgon-del-ano-1978/
+
+**Alcance de la evidencia:** los anuarios ADEFA confirman producción industrial por modelo y año, no todos los detalles de carrocería ni la configuración de cada unidad. Los folletos y fuentes secundarias ayudan a completar variantes, pero deben conservar su nivel de certeza. No se afirma que una fotografía o un dato de otra provincia sea prueba de circulación en Buenos Aires.
