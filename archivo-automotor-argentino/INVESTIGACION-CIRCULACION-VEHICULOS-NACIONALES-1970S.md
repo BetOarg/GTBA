@@ -589,3 +589,64 @@ Esta sección organiza las familias de vehículos comerciales livianos que deben
 5. Mantener como candidatos separados Jeep, Estanciera, Baqueano, Argenta y Traveller hasta resolver supervivencia local.
 6. No modificar el catálogo maestro en esta tanda: la ampliación es documental y no asigna IDs nuevos.
 
+
+
+### 2.15 Rastrojero: primera y segunda generación, identificación y variantes
+
+El archivo debe representar las dos generaciones como **familias visuales y técnicas diferenciadas**, sin reducirlas a una única ficha genérica. La separación generacional es especialmente importante para reconstruir vehículos que circularon en Buenos Aires durante los años setenta: la primera generación ya era parque usado, mientras que la segunda era el modelo contemporáneo de la década.
+
+#### Primera generación — diseño original (1952–1968/69, cronología a precisar)
+
+- Presentación pública y comienzo de producción en 1952. El diseño inicial aprovechó componentes disponibles de tractores Empire y tuvo una carrocería de trabajo de líneas redondeadas, capot largo y guardabarros delanteros marcados.
+- Las primeras unidades utilizaron motores nafteros Willys-Overland. La Universidad Nacional de Córdoba informa que los primeros 2.361 Rastrojeros montaron esos motores y que posteriormente se adoptó el diésel Borgward.
+- En 1964 recibió una actualización dentro de la misma generación: parabrisas y luneta más amplios, modificaciones de cabina y guardabarros, además de mejoras mecánicas. También se incorporó una variante de doble cabina.
+- Las denominaciones NP 62 y P 65 aparecen en bibliografía y material histórico como variantes de esta etapa; antes de convertirlas en subfichas técnicas definitivas, verificar nomenclatura, años y diferencias con folletos o manuales originales.
+- **Ventana para el proyecto:** no es un vehículo nuevo de los setenta. Solo incorporarlo a escenas 1970–1979 como superviviente de parque anterior, con evidencia local fechada. Puede ser importante en usos particulares, rurales, talleres, pequeños comercios y servicios.
+- **Estado:** origen, diseño y evolución mecánica DOCUMENTADOS. Circulación en CABA/AMBA durante los setenta PENDIENTE por variante y año.
+
+#### Segunda generación — Rastrojero Caburé (presentación 1968; producción desde 1969 hasta 1979)
+
+- La segunda generación se presentó como Caburé en 1968; varias cronologías la cuentan desde 1969. Mantener por ahora ambas fechas y no imponer un único año de corte sin documentación primaria.
+- El rediseño fue integral: frente más rectilíneo, parrilla de nueva configuración, faros integrados y guardabarros menos prominentes. La cabina y la caja se distinguen claramente de la primera generación.
+- En las primeras unidades de esta etapa se utilizó mecánica Borgward. Desde 1971 se incorporó el motor diésel Indenor de 1.9 litros, fabricado bajo licencia por Borgward Argentina. En 1974 se produjo una actualización estética menor; no debe confundirse ese restyling con una tercera generación.
+- La gama incluyó pickup con caja de madera o metálica, chasis con cabina, doble cabina, furgón, ambulancia, rural y el sedán Conosur (también utilizado como taxi). Cada tipo de carrocería debe tener identificación y referencia visual propias.
+- **Ventana para el proyecto:** modelo contemporáneo central de 1970–1979. Para reconstruirlo, diferenciar al menos la configuración previa al motor Indenor, la configuración 1971–1973 y la actualización de 1974 en adelante, siempre que las diferencias visibles estén respaldadas por material de época.
+- **Estado:** segunda generación, transición mecánica y actualización de 1974 DOCUMENTADAS por fuentes secundarias y universitarias. Falta completar evidencia visual primaria de unidades en CABA/AMBA por año y carrocería.
+
+#### No confundir con los Rastrojero frontales
+
+- Las variantes de cabina frontal o avanzada —incluidos los desarrollos identificados como F-71/Frontalito y SM 81 en bibliografía secundaria— deben estudiarse en una línea separada. No son simplemente una tercera carrocería de la pickup Caburé.
+- El dossier ya contempla el Rastrojero frontal como candidato, pero quedan PENDIENTES la nomenclatura industrial exacta, las fechas de producción, las variantes y la evidencia de circulación porteña.
+- El Conosur, por su parte, es un sedán derivado de la familia Rastrojero; no debe confundirse con una pickup ni con el frontal.
+
+#### Matriz de identificación para fotografías y modelado
+
+| Rasgo | Primera generación | Segunda generación / Caburé |
+|---|---|---|
+| Silueta general | Redondeada, capot largo | Más rectilínea y angular |
+| Frente | Diseño original con guardabarros marcados | Parrilla rediseñada y faros integrados |
+| Parabrisas | Partido en las primeras series; entero y mayor tras actualización de 1964 | Diseño de cabina de segunda generación |
+| Mecánica inicial | Willys naftero; luego Borgward diésel | Borgward al comienzo; Indenor desde 1971 |
+| Actualización conocida | 1964 | 1974 |
+| Uso en escenas 1970s | Superviviente de parque anterior | Vehículo contemporáneo de la década |
+
+La matriz es una guía de identificación, no sustituye la comparación con fotografías originales, folletos y manuales de cada año. El parabrisas entero por sí solo no identifica la segunda generación: también aparece en la actualización de 1964 de la primera.
+
+#### Fuentes y discrepancias cronológicas
+
+1. **Universidad Nacional de Córdoba, Museo Científico Tecnológico, motor Borgward D301 E1.** Fuente universitaria para los primeros 2.361 vehículos con motores Willys, la transición a Borgward y el montaje del D301 E1 desde mayo de 1965 en el NP 66 y modelos posteriores: https://fcefyn.unc.edu.ar/facultad/general/museos-fcefyn/museo-cientifico-tecnologico/colecciones/motores-automotrices/motor-borgward-d301-e1/
+2. **Universidad Nacional de La Plata, homenaje al ingeniero Raúl Gómez.** Contexto de diseño, creación de IAME y origen del vehículo: https://www1.ing.unlp.edu.ar/sitio/institucional/difusion/2014/rastrojero.htm
+3. **Clarín, “Cumple 66 años el querido Rastrojero”.** Cronología del cambio de 1964, lanzamiento del Caburé en 1968, versiones, motor Indenor desde 1971 y actualización de 1974: https://www.clarin.com/de-autos/querido-rastrojero-cumple-66-anos_0_BJrZaJC3f.html
+4. **Autocosmos, “Rastrojero pick-up”.** Síntesis de las dos generaciones, rasgos exteriores y mecánica: https://especiales.autocosmos.com.ar/autos-clasicos-argentina/noticias/2024/07/25/autos-clasicos-argentina-rastrojero-pick-up
+5. **Biblioteca de la FAUD-UNC, “Rastrojero”.** Referencia complementaria sobre generaciones y rediseños: https://bibliotecafaud.blogspot.com/2019/08/ratrojero.html
+
+Las fuentes no usan siempre el mismo año para el cierre de la primera generación y el comienzo de la segunda: algunas ubican el Caburé en 1968, otras cuentan la nueva generación desde 1969. La diferencia queda registrada como discrepancia, no resuelta por inferencia.
+
+#### Criterio de incorporación al catálogo
+
+- Mantener las fichas e identificadores Rastrojero ya existentes; no fusionarlas ni renumerarlas.
+- Asociar las fichas existentes a primera generación, segunda generación, frontal o carrocería derivada solo cuando la identidad esté confirmada.
+- No crear un ID por generación o variante sin revisar antes todas las fichas existentes y las reglas de conservación.
+- No utilizar una fotografía de un Rastrojero restaurado actual como prueba de circulación en Buenos Aires en los setenta.
+- La evidencia local debe incluir fecha, lugar, identificación visible y fuente. Si no se puede identificar generación o variante con seguridad, registrar la imagen como Rastrojero de generación indeterminada y dejar la identificación PENDIENTE.
+- No modificar el catálogo maestro en esta ampliación documental.
