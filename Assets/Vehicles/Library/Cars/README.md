@@ -1,6 +1,6 @@
 # Automóviles — Biblioteca GTBA
 
-**Registros actuales:** 116. Fuente de verdad: [catálogo maestro](../../catalog.csv).
+**Registros actuales:** 117. Fuente de verdad: [catálogo maestro](../../catalog.csv).
 
 ## Criterio vigente de inclusión
 
@@ -210,3 +210,5 @@ La matriz separa generaciones, carrocerías y variantes mecánicas; no implica q
 **Distinciones de carrocería:** Isard T-700 Kombi es la rural y no debe confundirse con la pickup K-700 (UTL-024). Bambi cupé y Pick-up Sporty son carrocerías diferentes. El Heinkel Kabine es un modelo distinto de los Isard aunque Los Cedros se fusionara posteriormente con Isard Argentina.
 
 | CAR-116 | Renault 12 Alpine | sedán deportivo VEFRA 1978–1980 | P1 | `research` | `official_manufacturing_certificate_404_units_1977_1979` |
+
+| CAR-117 | Fiat 1500 Familiar | rural nacional 1964–1972 | P2 | `research` | `manufacturer_model_family_and_production_total_documented` |
