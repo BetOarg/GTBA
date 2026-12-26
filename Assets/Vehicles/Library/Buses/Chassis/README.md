@@ -12,9 +12,9 @@ Distinguir siempre la existencia del modelo, su cronología, origen industrial, 
 | ID | Modelo | Variante/configuración | Prioridad | Estado | Evidencia |
 |---|---|---|---|---|---|
 | BUS-001 | Mercedes-Benz LO 1114 | local_chassis_variants | P0 | `blockout` | `ARTISTICO` |
-| BUS-009 | Mercedes-Benz LO 1112 | period_body_variants | P2 | `backlog` | `needs_1978_survival_evidence` |
-| BUS-010 | Mercedes-Benz LO 911 | period_body_variants | P3 | `backlog` | `needs_1978_survival_evidence` |
-| BUS-011 | Chevrolet C-60 Bedford | local_body_variants | P2 | `backlog` | `needs_exact_chassis_and_body` |
+| BUS-009 | Mercedes-Benz LO 1112 | period_body_variants | P2 | `research` | `manufacturer_and_ADEFA_model_family_documented` |
+| BUS-010 | Mercedes-Benz LO 911 | period_body_variants | P3 | `research` | `manufacturer_and_ADEFA_model_family_documented` |
+| BUS-011 | Chevrolet C-60 Bedford | local_body_variants | P2 | `research` | `local_chassis_J6LZ1_documented` |
 | BUS-012 | Ford B-600 | chasis colectivo convencional 1966–1969; posible superviviente posterior | P3 | `research` | `ADEFA_model_table_1966_1969` |
 
 | BUS-013 | Mercedes-Benz LO-311 / LO-312 | chasis colectivo 1959–1965 | P3 | `research` | `manufacturer_history_documented` |
@@ -109,3 +109,8 @@ Fuente: [ADEFA, Anuario 1971, producción por modelo](https://www.adefa.org.ar/u
 Mercedes-Benz Argentina documenta el comienzo de fabricación del LO 914 en 1977, en paralelo con el camión L 1514 y el ómnibus O 170. Se incorpora como BUS-047. No confundir LO 914 (colectivo urbano de motor delantero) con L 914 (camión mediano, TRK-042) ni con O 170 (ómnibus autoportante).
 
 Fuente: [Mercedes-Benz Argentina, historia industrial](https://www.daimlerchrysler.com.ar/argentina.html).
+
+
+## Bedford J6LZ1 y chasis Mercedes-Benz anteriores — ampliación documental
+
+Se precisó la producción nacional de la serie Bedford J6 (1960–1968) y la aplicación J6LZ1 como chasis de colectivo. BUS-011 permanece separado del camión J6 (TRK-009), del camión Chevrolet C-60 y de las carrocerías de terceros. También se ampliaron las relaciones entre LO 1112, LO 911, L 1112 y LA 1112. Fichas, cronología y fuentes: [investigación Mercedes-Benz y Bedford 1960–1980](../../../archivo-automotor-argentino/MERCEDES-BENZ-BEDFORD-ARGENTINA-1960-1980.md).
