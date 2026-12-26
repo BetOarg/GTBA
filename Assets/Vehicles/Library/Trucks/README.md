@@ -11,51 +11,51 @@ Distinguir siempre la existencia del modelo, su cronología, origen industrial, 
 
 | ID | Modelo | Variante/configuración | Prioridad | Estado | Evidencia |
 |---|---|---|---|---|---|
-| TRK-001 | Mercedes-Benz L 1114 | box_flatbed_or_tipper | P1 | `research` | `manufacturer_and_period_model_documented` |
-| TRK-002 | Mercedes-Benz L 911 | rigid_truck | P2 | `backlog` | `needs_1978_evidence` |
-| TRK-003 | Mercedes-Benz L 608 D | reparto; flota Terrabusi documentada en 1978; carrozado pendiente | P1 | `research` | `1978_Clarín_advertisement_Terrabusi_fleet` |
-| TRK-004 | Mercedes-Benz L 1514_L1517_L1521 | rigid_or_tractor | P3 | `backlog` | `needs_model_year_validation` |
-| TRK-005 | Ford F-600 | generaciones 1968–74 y 1973–83; motor/carrozado por variante | P2 | `research` | `Argentine_production_history_and_period_technical_sheet` |
-| TRK-006 | Ford F-700 / F-7000 | F-700 1968; transición F-7000 1973 y gama desde 1974 | P2 | `research` | `period_model_and_variant_documented` |
-| TRK-007 | Chevrolet C-60 / C-70 | camiones de la gama anterior a 1975; no confundir con chasis colectivo ni 714/814 | P2 | `research` | `period_model_family_documented` |
-| TRK-008 | Dodge DP-600 / DP-800 | Perkins 6-354 diésel, 5.800 cm³, 140 HP; DP-800 con caja de 5 marchas | P2 | `research` | `ADEFA_1978_and_1979_factory_brochure` |
-| TRK-009 | Bedford J6 | rigid_truck | P3 | `research` | `local_production_1960_1968_documented` |
-| TRK-010 | Fiat 619 | 619 N1 rígido / 619 T1 tractor, 2 ejes, 260 CV | P2 | `research` | `government_technical_description_1971_and_ADEFA_1973` |
-| TRK-011 | Fiat 697 | 697 N rígido / 697 T tractor, 3 ejes, doble diferencial, 260 CV | P2 | `research` | `government_technical_description_1971_and_ADEFA_1973` |
-| TRK-012 | Scania L 110 | tractor_or_rigid | P3 | `backlog` | `needs_model_year_validation` |
-| TRK-013 | Scania L 111 | tractor_or_rigid | P2 | `backlog` | `needs_variant_validation` |
-| TRK-014 | Deutz A-110_A-130 | truck_variant | P3 | `backlog` | `needs_model_year_validation` |
-| TRK-015 | Mack | imported_older_models | P3 | `backlog` | `needs_specific_unit_evidence` |
-| TRK-016 | Leyland | imported_older_models | P3 | `backlog` | `needs_specific_unit_evidence` |
-| TRK-017 | International | imported_older_models | P3 | `backlog` | `needs_specific_unit_evidence` |
-| TRK-018 | IKA Carguero | one_ton_truck_1960s | P3 | `backlog` | `needs_1978_unit_evidence` |
+| TRK-001 | Mercedes-Benz L 1114 | box_flatbed_or_tipper | P1 | research | `manufacturer_and_period_model_documented` |
+| TRK-002 | Mercedes-Benz L 911 | rigid_truck | P2 | research | `ADEFA_1978_model_table_and_Mercedes_Benz_industrial_history` |
+| TRK-003 | Mercedes-Benz L 608 D | reparto; flota Terrabusi documentada en 1978; carrozado pendiente | P1 | research | `1978_Clarín_advertisement_Terrabusi_fleet` |
+| TRK-004 | Mercedes-Benz L 1514_L1517_L1521 | rigid_or_tractor | P3 | research | `Mercedes_Benz_factory_history_ADEFA_1978_and_1979_technical_brochures` |
+| TRK-005 | Ford F-600 | generaciones 1968–74 y 1973–83; motor/carrozado por variante | P2 | research | `ADEFA_1978_model_table_and_period_factory_advertising` |
+| TRK-006 | Ford F-700 / F-7000 | F-700 1968; transición F-7000 1973 y gama desde 1974 | P2 | research | `ADEFA_1978_model_table_and_1968_period_technical_sheet` |
+| TRK-007 | Chevrolet C-60 / C-70 | camiones de la gama anterior a 1975; no confundir con chasis colectivo ni 714/814 | P2 | research | `period_model_family_documented` |
+| TRK-008 | Dodge DP-600 / DP-800 | Perkins 6-354 diésel, 5.800 cm³, 140 HP; DP-800 con caja de 5 marchas | P2 | research | `ADEFA_1978_model_table_and_1979_factory_brochure` |
+| TRK-009 | Bedford J6 | rigid_truck | P3 | research | `local_production_1960_1968_documented` |
+| TRK-010 | Fiat 619 | 619 N1 rígido / 619 T1 tractor, 2 ejes, 260 CV | P2 | research | `MECON_1971_technical_description_and_ADEFA_1978_model_table` |
+| TRK-011 | Fiat 697 | 697 N rígido / 697 T tractor, 3 ejes, doble diferencial, 260 CV | P2 | research | `MECON_1971_technical_description_and_ADEFA_1978_model_table` |
+| TRK-012 | Scania L 110 | tractor_or_rigid | P3 | backlog | `needs_model_year_validation` |
+| TRK-013 | Scania L 111 | tractor_or_rigid | P2 | backlog | `needs_variant_validation` |
+| TRK-014 | Deutz A-110_A-130 | truck_variant | P3 | backlog | `needs_model_year_validation` |
+| TRK-015 | Mack | imported_older_models | P3 | backlog | `needs_specific_unit_evidence` |
+| TRK-016 | Leyland | imported_older_models | P3 | backlog | `needs_specific_unit_evidence` |
+| TRK-017 | International | imported_older_models | P3 | backlog | `needs_specific_unit_evidence` |
+| TRK-018 | IKA Carguero | one_ton_truck_1960s | P3 | research | `1964_Rural_exhibition_period_report_and_technical_description` |
 
-| TRK-019 | IME Frontalito F-71 | camión frontal liviano 1971–1979; distinto del O-68/F-81 | P2 | `research` | `period_model_and_factory_history_documented` |
-| TRK-020 | IME O-68 / F-81 / M-71 | camión frontal mediano; O-68 evoluciona a F-81; M-71 pendiente | P2 | `research` | `period_model_family_and_name_transition_documented` |
-| TRK-021 | IME SM-81 / M-91 | camiones frontales 1978–79; M-91 3,5 t, Indenor 6 cil. | P3 | `research` | `period_model_family_and_factory_history_documented` |
-| TRK-022 | Dinborg Borgward B-611 | camión frontal 1960–1963 | P3 | `research` | `local_production_plan_and_history` |
-| TRK-023 | Chrysler Dodge D-400 / DP-400 | camiones naftero/diésel, 1960–1972; 11.754/3.742 unidades ADEFA acumuladas | P2 | `research` | `manufacturer_history_and_ADEFA_1978_model_table` |
-| TRK-024 | Ford F-350 | generaciones 1968–82; cabina y tren motriz por serie | P2 | `research` | `period_local_production_reference` |
-| TRK-029 | Ford F-500 | camión superviviente de producción anterior a 1973 | P3 | `research` | `ADEFA_1959_1972_816_units_no_1973_1977_production` |
-| TRK-030 | Mercedes-Benz L 1112 | camión rígido 1965–1973 | P2 | `research` | `adefa_model_table` |
-| TRK-031 | Mercedes-Benz LA 1112 | camión 4x4 1967–1970 | P3 | `research` | `manufacturer_history_documented` |
-| TRK-032 | Dodge D-500 | Slant Work RG 225 naftero, 3.668 cm³, 137 HP | P2 | `research` | `ADEFA_1978_and_1979_factory_brochure` |
-| TRK-033 | Fiat 673 N | camión rígido 1974–1977 | P2 | `research` | `adefa_model_table` |
-| TRK-034 | Fiat 673 T | tractor 1975–1977 | P2 | `research` | `adefa_model_table` |
-| TRK-035 | Chevrolet 610 | camión 1975–1978, Bedford 300 Diesel | P2 | `research` | `period_model_family_documented` |
-| TRK-036 | Chevrolet 614 | camión 1975–1978, chasis C-50 y motor Bedford 350H | P3 | `research` | `period_model_family_documented` |
-| TRK-037 | Chevrolet 714 | camión 1975–1978, sucesor del C-60 | P2 | `research` | `period_model_family_documented` |
-| TRK-038 | Chevrolet 814 | camión 1975–1978, sucesor del C-70 | P3 | `research` | `period_model_family_documented` |
-| TRK-039 | Scania L 111 | camión 4x2 nacional, 1976–1982 | P2 | `research` | `manufacturer_first_local_truck_documented` |
-| TRK-040 | Scania LT 111 | tractor 6x2/6x4, desde 1976 | P2 | `research` | `manufacturer_model_family_documented` |
-| TRK-025 | Mercedes-Benz L-311 / L-312 | camión 1959–1965 | P3 | `research` | `manufacturer_history_documented` |
+| TRK-019 | IME Frontalito F-71 | camión frontal liviano 1971–1979; distinto del O-68/F-81 | P2 | research | `ADEFA_1978_model_table_and_IME_factory_history` |
+| TRK-020 | IME O-68 / F-81 / M-71 | camión frontal mediano; O-68 evoluciona a F-81; M-71 pendiente | P2 | research | `ADEFA_1978_model_table_and_IME_factory_history` |
+| TRK-021 | IME SM-81 / M-91 | camiones frontales 1978–79; M-91 3,5 t, Indenor 6 cil. | P3 | research | `period_model_family_and_factory_history_documented` |
+| TRK-022 | Dinborg Borgward B-611 | camión frontal 1960–1963 | P3 | research | `local_production_plan_and_history` |
+| TRK-023 | Chrysler Dodge D-400 / DP-400 | camiones naftero/diésel, 1960–1972; 11.754/3.742 unidades ADEFA acumuladas | P2 | research | `ADEFA_1978_model_table_and_Chrysler_Fevre_history` |
+| TRK-024 | Ford F-350 | generaciones 1968–82; cabina y tren motriz por serie | P2 | research | `ADEFA_1978_model_table_and_local_production_reference` |
+| TRK-029 | Ford F-500 | camión superviviente de producción anterior a 1973 | P3 | research | `ADEFA_1959_1972_816_units_no_1973_1977_production` |
+| TRK-030 | Mercedes-Benz L 1112 | camión rígido 1965–1973 | P2 | research | `ADEFA_1978_model_table_and_Mercedes_Benz_history` |
+| TRK-031 | Mercedes-Benz LA 1112 | camión 4x4 1967–1970 | P3 | research | `ADEFA_1978_model_table_and_Mercedes_Benz_history` |
+| TRK-032 | Dodge D-500 | Slant Work RG 225 naftero, 3.668 cm³, 137 HP | P2 | research | `ADEFA_1978_and_1979_factory_brochure` |
+| TRK-033 | Fiat 673 N | camión rígido 1974–1977 | P2 | research | `ADEFA_1978_model_table_and_Fiat_Concord_history` |
+| TRK-034 | Fiat 673 T | tractor 1975–1977 | P2 | research | `ADEFA_1978_model_table_and_Fiat_Concord_history` |
+| TRK-035 | Chevrolet 610 | camión 1975–1978, Bedford 300 Diesel | P2 | research | `period_model_family_documented` |
+| TRK-036 | Chevrolet 614 | camión 1975–1978, chasis C-50 y motor Bedford 350H | P3 | research | `period_model_family_documented` |
+| TRK-037 | Chevrolet 714 | camión 1975–1978, sucesor del C-60 | P2 | research | `period_model_family_documented` |
+| TRK-038 | Chevrolet 814 | camión 1975–1978, sucesor del C-70 | P3 | research | `period_model_family_documented` |
+| TRK-039 | Scania L 111 | camión 4x2 nacional, 1976–1982 | P2 | research | `manufacturer_first_local_truck_documented` |
+| TRK-040 | Scania LT 111 | tractor 6x2/6x4, desde 1976 | P2 | research | `manufacturer_model_family_documented` |
+| TRK-025 | Mercedes-Benz L-311 / L-312 | camión 1959–1965 | P3 | research | `manufacturer_history_documented` |
 
-| TRK-026 | Mercedes-Benz LA 1114 | camión todo terreno 4x4 1972–1980 | P2 | `research` | `manufacturer_and_period_model_documented` |
-| TRK-027 | Mercedes-Benz L 1518 | camión pesado 1980 | P2 | `research` | `manufacturer_history_1980` |
-| TRK-028 | Dodge DP-500 | Perkins 6-305, 5.000 cm³, 105 HP; cisterna candidata 1978 | P2 | `research` | `1979_factory_brochure_and_1998_Official_Bulletin_Argentine_Navy_vehicle_auction` |
+| TRK-026 | Mercedes-Benz LA 1114 | camión todo terreno 4x4 1972–1980 | P2 | research | `manufacturer_and_period_model_documented` |
+| TRK-027 | Mercedes-Benz L 1518 | camión pesado 1980 | P2 | research | `manufacturer_history_1980` |
+| TRK-028 | Dodge DP-500 | Perkins 6-305, 5.000 cm³, 105 HP; cisterna candidata 1978 | P2 | research | `ADEFA_1978_1979_factory_brochure_and_1998_Argentine_Navy_inventory` |
 
-| TRK-043 | Magirus-Deutz 200 D16 FL | camión frontal nacional DECA, 1969–1971 | P3 | `research` | `ADEFA_1976_model_table_and_DECA_history` |
-| TRK-044 | Magirus-Deutz 200 D16 FS | camión frontal nacional DECA, 1970–1971 | P3 | `research` | `ADEFA_1976_model_table_and_DECA_history` |
+| TRK-043 | Magirus-Deutz 200 D16 FL | camión frontal nacional DECA, 1969–1971 | P3 | research | `ADEFA_1976_model_table_and_DECA_history` |
+| TRK-044 | Magirus-Deutz 200 D16 FS | camión frontal nacional DECA, 1970–1971 | P3 | research | `ADEFA_1976_model_table_and_DECA_history` |
 
 
 ## Fiat Concord — separación de 697 B y 697 BN
@@ -179,8 +179,8 @@ Es un documento primario valioso para identificar dos combinaciones de camión c
 
 **Decisión:** no abrir una ficha de vehículo 1978 ni cambiar TRK-008 a DP-800 por esta evidencia. Mantener DP-800 y Mercedes-Benz 1112 como identificaciones municipales posteriores, útiles para buscar legajos de compra, fotografías de flota y números de motor/chasis.
 
-| TRK-041 | Ford F-250 | chasis de camión nacional, serie desde 1977; nafta/diésel | P2 | `research` | `ADEFA_model_table_and_local_assembly_reference` |
-| TRK-042 | Mercedes-Benz L 914 | camión mediano, fabricación 1975–1981 | P2 | `research` | `manufacturer_history_1975_launch` |
+| TRK-041 | Ford F-250 | chasis de camión nacional, serie desde 1977; nafta/diésel | P2 | research | `ADEFA_model_table_and_local_assembly_reference` |
+| TRK-042 | Mercedes-Benz L 914 | camión mediano, fabricación 1975–1981 | P2 | research | `manufacturer_history_1975_launch` |
 
 
 ## Ford F-700 / F-7000 — distinguir transición y chasis de colectivo
@@ -235,13 +235,13 @@ Se amplió la investigación de las familias L/LO/LA 1112, 911, 1114, 914, 1514,
 
 | ID | Modelo | Variante/configuración | Prioridad | Estado | Evidencia |
 |---|---|---|---|---|---|
-| TRK-045 | Magirus-Deutz 200 D19 FL | camión frontal chasis largo, 1972–1976 | P3 | `research` | `ADEFA_1978_model_table_and_period_technical_specification` |
-| TRK-046 | Magirus-Deutz 200 D19 FS | tractor frontal chasis corto, 1972–1976 | P3 | `research` | `ADEFA_1978_model_table_and_period_technical_specification` |
-| TRK-047 | Magirus-Deutz 200 D24 FS | tractor frontal 6x4, 1970–1976 | P3 | `research` | `ADEFA_1978_model_table_and_period_technical_specification` |
-| TRK-048 | Magirus-Deutz 200 D24 FK | camión frontal volcador 6x4, 1971–1976 | P3 | `research` | `ADEFA_1978_model_table_and_period_technical_specification` |
-| TRK-049 | Fiat 697 BN | camión militar especial 6x6, ADEFA registra 34 unidades en 1973; cronología exacta pendiente | P2 | `research` | `ADEFA_1978_1973_model_table_and_1974_military_vehicle_record` |
-| TRK-050 | Mercedes-Benz Unimog U 416 | todoterreno 4x4 nacional, motor OM 352; variantes de cabina pendientes | P1 | `research` | `MECON_1972_ADEFA_1978_and_local_production_history` |
-| TRK-051 | Mercedes-Benz Unimog U 421 | todoterreno 4x4 nacional, motor OM 615 | P2 | `research` | `MECON_1972_ADEFA_1978_and_local_production_history` |
+| TRK-045 | Magirus-Deutz 200 D19 FL | camión frontal chasis largo, 1972–1976 | P3 | research | `ADEFA_1978_model_table_and_period_technical_specification` |
+| TRK-046 | Magirus-Deutz 200 D19 FS | tractor frontal chasis corto, 1972–1976 | P3 | research | `ADEFA_1978_model_table_and_period_technical_specification` |
+| TRK-047 | Magirus-Deutz 200 D24 FS | tractor frontal 6x4, 1970–1976 | P3 | research | `ADEFA_1978_model_table_and_period_technical_specification` |
+| TRK-048 | Magirus-Deutz 200 D24 FK | camión frontal volcador 6x4, 1971–1976 | P3 | research | `ADEFA_1978_model_table_and_period_technical_specification` |
+| TRK-049 | Fiat 697 BN | camión militar especial 6x6, ADEFA registra 34 unidades en 1973; cronología exacta pendiente | P2 | research | `ADEFA_1978_1973_model_table_and_1974_military_vehicle_record` |
+| TRK-050 | Mercedes-Benz Unimog U 416 | todoterreno 4x4 nacional, motor OM 352; variantes de cabina pendientes | P1 | research | `MECON_1972_ADEFA_1978_and_local_production_history` |
+| TRK-051 | Mercedes-Benz Unimog U 421 | todoterreno 4x4 nacional, motor OM 615 | P2 | research | `MECON_1972_ADEFA_1978_and_local_production_history` |
 
 **D19:** ADEFA 1978 informa 237 unidades del FL y 196 del FS hasta 1976. La ficha técnica de época atribuye a la familia el motor Deutz F8L-413 V8 refrigerado por aire, 11.300 cm³, 210 CV DIN / 230 HP SAE. FL: batalla 4.800 mm, carga útil de chasis 13.030 kg. FS: batalla 3.500 mm, carga útil 13.165 kg. La variante FK volcadora aparece en bibliografía técnica secundaria, pero se deja pendiente como registro independiente hasta confirmar su desglose productivo y especificación primaria.
 
