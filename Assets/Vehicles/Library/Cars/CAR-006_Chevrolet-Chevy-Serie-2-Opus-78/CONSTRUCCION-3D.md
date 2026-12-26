@@ -126,6 +126,18 @@ Se identificaron tres manuales complementarios en fichas comerciales; ninguno fu
 
 Las tres referencias son comerciales/reimpresiones; no se adquirieron ni inspeccionaron. No se localizaron copias gratuitas con derechos claros. No comprar ni incorporar sin autorización del usuario. Sus descripciones no permiten derivar medidas ni procedimientos específicos. El manual local anunciado como Opus 78 sigue sin validación: la ficha visible declara fecha de edición 1972 y no muestra un enlace directo al PDF.
 
+## Control de transferencia de cotas del Nova estadounidense
+
+Se localizó una tabla de dimensiones del Chevrolet Nova 1968 para carrocería 2-door sedan que publica batalla de 111 pulgadas, largo total de 189,4 pulgadas, voladizo delantero de 29,8 pulgadas, trasero de 48,6 pulgadas, trochas de 59,0/58,9 pulgadas y ancho máximo de 72,4 pulgadas. Es una referencia de comparación del modelo de origen, no una ficha de la coupé argentina Serie 2 Opus 78.
+
+La coincidencia de batalla (111 pulgadas = 2.819,4 mm) con la cota argentina de 2.819 mm no autoriza a transferir los voladizos ni la geometría exterior. La longitud publicada para la Chevy argentina es 4.860 mm, distinta de la cifra del Nova 2-door sedan; además, las publicaciones estadounidenses consultadas no son consistentes entre sí en ancho/altura y pueden usar carrocerías o criterios de medición distintos.
+
+**Decisión:** usar el Nova 1968 solo para estudiar genealogía de arquitectura y localizar documentación Fisher/GM; no usar sus cotas de carrocería, cristales, voladizos, trochas ni paneles como dimensiones de la Chevy argentina. Las medidas locales del road test Serie 2 siguen siendo la referencia preliminar de familia, sujetas a confirmación para 1978.
+
+Fuentes comparativas:
+- Tabla de dimensiones Nova 1968, con variantes y códigos de medición: https://www.novaresource.org/dimensions.htm
+- Folleto Chevrolet Chevy II/Nova 1968, especificaciones de época: https://xr793.com/wp-content/uploads/2017/08/1968-Chevrolet-Chevy-II-Nova.pdf
+
 ## Pistas de manuales Chevrolet argentinos y control de edición
 
 Auto-mobilia, librería argentina de bibliografía automotriz, ofrece en su catálogo:
