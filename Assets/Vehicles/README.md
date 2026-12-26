@@ -1,14 +1,14 @@
 # Biblioteca de vehículos — GTBA / Buenos Aires 1978
 
-Biblioteca central de modelos históricos del proyecto. El catálogo maestro sigue siendo `catalog.csv`; esta carpeta organiza la investigación, producción y entregas. **Total actual: 360 registros**, distribuidos por familia:
+Biblioteca central de modelos históricos del proyecto. El catálogo maestro sigue siendo `catalog.csv`; esta carpeta organiza la investigación, producción y entregas. **Total actual: 362 registros**, distribuidos por familia:
 
 ## Familias
 
-- [Automóviles](Library/Cars/README.md) — 116 registros
+- [Automóviles](Library/Cars/README.md) — 117 registros
 - [Taxis y configuraciones de servicio](Library/Taxis/README.md) — 7 registros
-- [Chasis de colectivos](Library/Buses/Chassis/README.md) — 27 registros
+- [Chasis de colectivos](Library/Buses/Chassis/README.md) — 28 registros
 - [Carrocerías de colectivos](Library/Buses/Bodies/README.md) — 23 registros
-- [Camiones](Library/Trucks/README.md) — 48 registros
+- [Camiones](Library/Trucks/README.md) — 49 registros
 - [Pick-ups](Library/Utility/Pickups/README.md) — 17 registros
 - [Utilitarios especializados](Library/Utility/Specialized/README.md) — 24 registros
 - [Emergencias](Library/Emergency/README.md) — 6 registros
@@ -78,3 +78,10 @@ El Falcon Standard conceptual existente se conserva como antecedente de pipeline
 - BUS-012 queda identificado como Ford B-600, chasis de colectivo, separado del camión F-600 TRK-005.
 - UTL-038 (Ford Falcon Ranchero) se clasifica correctamente como pick-up; conserva su ID.
 - El índice de vehículos mantiene separados camiones, chasis de colectivos y pick-ups. Los registros existentes no se eliminan ni se renumeran.
+
+## Ampliación Fiat Concord — 26-12-2026
+
+- Se incorporan **TRK-049 Fiat 697 BN**, camión militar especial 6x6, y **BUS-051 Fiat 697 B**, chasis de ómnibus.
+- Se separan ambas denominaciones del 697 N/T civil; no se fusionan registros.
+- El catálogo pasa a **362 registros**: 49 camiones y 28 chasis de colectivos. Los 360 IDs previos permanecen intactos.
+- La discrepancia entre la clasificación de ADEFA para 697 B y el manual técnico de identificación queda documentada en los índices y el dossier histórico.
