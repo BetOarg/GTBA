@@ -239,3 +239,19 @@ Fuente: https://www.informoto.com/_includes/viewer.php?c=25099&s=notic.
 Honda participó en las competencias de motonetas del Autódromo Municipal de Buenos Aires en 1961. La C110 de 49 cm³ estuvo en la primera edición de las 12 Horas en Motoneta; la CB92 Benly Super Sport de 125 cm³ corrió en junio de ese año en una prueba reservada a motos sport. Es evidencia directa de presencia deportiva en Buenos Aires, no de distribución masiva o uso cotidiano.
 
 Fuentes: https://www.informoto.com/revis_s/470.pdf#page=46 ; https://www.elsiambrettista.com.ar/nota/12-horas-en-motoneta.
+
+## Gilera 200 y Gilera 200 S (1978–1979): variantes nacionales diferenciadas
+
+La investigación distingue la Gilera 200 presentada en 1978 de su evolución Gilera 200 S lanzada en 1979. No deben confundirse con Gilera Macho 200 S y Macho 200 L (MOT-028/029), que son modelos anteriores de otra familia.
+
+- **Gilera 200 (1978):** motor monocilíndrico de cuatro tiempos y 200 cm³, diseñado por el ingeniero Guillermo Yur; 14 HP a 7.000 rpm según la nota técnica que remite a *La Prensa*.
+- **Gilera 200 S (1979):** evolución con 16 HP y velocidad máxima publicada de 110 km/h; consumo declarado de 2,7 l/100 km. Incorporó mayor superficie de refrigeración en las aletas del cilindro, laterales y tanque rediseñados, tanque de 14 litros, asiento distinto y manubrio 7 cm más ancho. Las llantas de aleación eran opcionales.
+- **S 200 / G 200:** la tabla secundaria de modelos Gilera las ubica en 1979–1980, pero su equivalencia exacta con la 200 S no está probada. Mantener esa relación pendiente y no fusionar denominaciones ni IDs.
+- **Modelado:** mantener tanque, tapas laterales, asiento, manubrio, aletas y opción de llantas como diferencias visibles. No usar la malla de Macho 200 L ni transferir su equipamiento.
+
+**Fuentes:**
+- Archivo de autos, Gilera 200 de 1978: https://archivodeautos.wordpress.com/2021/02/08/gilera-200-del-ano-1978/
+- Archivo de autos, Gilera 200 S de 1979: https://archivodeautos.wordpress.com/2021/03/29/gilera-200-s-del-ano-1979/
+- Archivo de autos, cuadro de modelos Gilera: https://archivodeautos.wordpress.com/2020/12/28/gilera-215-gt-del-ano-1980/
+
+**IDs de catálogo:** MOT-089 y MOT-090. Los IDs anteriores MOT-028 y MOT-029 se conservan.
