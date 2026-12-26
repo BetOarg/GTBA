@@ -352,6 +352,105 @@ Este orden es una prioridad de investigación/modelado, no una clasificación de
 - Cuando una referencia nueva contradiga una ficha existente, conservar ambos registros y documentar la discrepancia; no fusionar ni borrar.
 - No se modifica el catálogo maestro en esta sección.
 
+### 2.13 Camiones y utilitarios nacionales: familias, variantes y cronología industrial
+
+Esta sección amplía el archivo desde los colectivos hacia vehículos de carga. El objetivo es registrar modelos fabricados o ensamblados en Argentina que pudieron formar parte del parque circulante de Buenos Aires en 1970–1979. La cronología industrial prueba disponibilidad nacional, no presencia concreta en CABA/AMBA. Para esta última se requiere fotografía, filmación, registro de flota o documento local fechado.
+
+#### Ford: F-100, F-350, F-600, F-700 y B-600/B-700
+
+- La producción local de la F-100, los camiones F-600 y el chasis para colectivos B-600 comenzó a fines de los cincuenta. En 1971, el anuario industrial de Ford enumera F-100, F-350, F-600, F-700 y B-600; incluye versiones nafteras y diésel, varias potencias y distancias entre ejes.
+- Distinguir siempre la pick-up F-100 del camión F-350/F-600/F-700 y del chasis B-600 para colectivos. No tratar B-600 como camión de carga convencional ni F-600 como chasis de colectivo.
+- La documentación industrial de 1971 acredita producción y ventas de F-100 y camiones Ford, pero todavía falta una fotografía fechada que identifique con certeza cada variante en CABA/AMBA durante la década.
+- Variantes para investigar: F-100 con motor V8, seis cilindros y diésel; camiones F-350/F-600/F-700; cabinas, distancias entre ejes, parrillas, ópticas y emblemas según año.
+
+Fuentes:
+- Anuario industrial ADEFA/Ford 1971: https://cdi.mecon.gov.ar/greenstone/collect/informac/index/assoc/HASH01dc/aeed8f33.dir/doc.pdf
+- Historia industrial Ford y planta de General Pacheco: https://www.argentina.gob.ar/sites/default/files/2023/08/libro_historiografico.pdf
+- Estudio histórico de Ford Motor Company en Argentina: https://dialnet.unirioja.es/descarga/articulo/9515531.pdf
+
+#### Chevrolet: C-50 y C-60
+
+- La bibliografía especializada sobre transporte argentino distingue el chasis Chevrolet C-50 del C-60: la denominación C-60 se utiliza desde 1973 y la producción de chasis Chevrolet se discontinuó en 1978, coincidiendo con el cierre de General Motors Argentina.
+- El C-50/C-60 tuvo aplicación tanto en camiones como en chasis para colectivos. Mantener separados los registros de camión y colectivo, aunque compartan base mecánica o denominación comercial.
+- La fuente técnica describe competencia con Ford B-600/B-700 y Mercedes-Benz LO 911 en el mercado de chasis convencionales para transporte de pasajeros; no constituye por sí sola prueba de presencia de cada camión en CABA.
+- Para el catálogo de carga, investigar cabina, parrilla, guardabarros, distancia entre ejes, configuración de ruedas, motor y carrocería de carga. Evitar asumir que toda unidad C-60 tenía la misma carrocería o configuración.
+- **Estado local:** existen imágenes generales de camiones en el Mercado de Abasto de Buenos Aires en 1970, pero no identifican marca ni modelo. La circulación porteña de cada variante C-50/C-60 queda PENDIENTE de evidencia individual.
+
+Fuentes:
+- Roberto Tomassiello, *Fisonomía del transporte urbano argentino*: https://studylib.es/doc/2794602/fisonomia-del-transporte-urbano-argentino-roberto-tomassi...
+- Fotografía de camiones en Mercado de Abasto, Buenos Aires, 1970: https://commons.wikimedia.org/wiki/File:Camiones_en_mercado_abasto_bsas_1970.jpg
+
+#### Mercedes-Benz: L/LA/LS 1112, L/LA/LK/LS 1114, L 911 y L 608 D
+
+- El L 1112 se montaba/fabricaba localmente desde 1965; la variante LA 1112 incorporó tracción 4×4.
+- El L 1114 se fabricaba desde 1967, con motor OM 352 de inyección directa. La variante LA 1114 4×4 se lanzó en enero de 1970. Para los setenta, el L 1114 fue una familia central de camiones nacionales.
+- El L 911 comenzó a fabricarse en 1967; diferenciarlo del LO 911 destinado a colectivos. La letra inicial y la aplicación del chasis son fundamentales para no mezclar fichas.
+- El L 608 D, camión liviano con motor OM 314, se lanzó en 1969 y es candidato relevante para reparto urbano y servicios.
+- La documentación industrial registra diferentes distancias entre ejes, configuraciones y aplicaciones. No reducir la familia a un único modelo visual: cabina, capó, guardabarros, ejes, caja, volcadora y carrocerías especiales pueden variar.
+- **Estado:** fabricación nacional y cronología industrial DOCUMENTADAS; presencia local en CABA/AMBA debe reforzarse con imágenes o registros porteños fechados para cada variante.
+
+Fuentes:
+- Cronología industrial Mercedes-Benz Argentina / manual de calidad: https://www.rolcarsa.com.ar/sistema/assets/uploads/files/f3b47-Manual-de-Calidad.pdf
+- Historia Mercedes-Benz Argentina: https://autohistoria.com.ar/marcas-de-autos/mercedes-benz/
+- Anuario industrial de la década: https://cdi.mecon.gov.ar/greenstone/collect/informac/index/assoc/HASH01dd.dir/doc.pdf
+
+#### Fiat Concord: 619 N1, 619 T1, 697 N, 697 T y 697 B
+
+- Fiat Concord inició en marzo de 1969 la producción nacional de chasis para camiones pesados.
+- El anuario ADEFA de 1973 registra producción de 619 N1, 619 T1, 697 N, 697 T y 697 B entre 1969 y 1972. En 1970–1972 se produjeron unidades de varias de estas versiones; por ello constituyen familias inequívocas de la industria argentina de los setenta.
+- Diferenciar camión rígido, tractor de semirremolque y configuraciones especiales por sufijo. No utilizar “Fiat 619” como denominación única para todas las variantes.
+- La fuente de ADEFA registra también chasis Fiat 341 A y 319 NA para ómnibus. Estos deben investigarse en una sección de transporte de pasajeros, no clasificarse como camiones.
+- **Estado local:** fabricación nacional DOCUMENTADA; falta identificar unidades concretas en fotografías de Buenos Aires 1970–1979 y establecer qué carrocerías, cajas, volcadoras o acoplados llevaban.
+
+Fuentes:
+- Anuario ADEFA 1973, tabla de chasis para camiones y ómnibus: https://www.adefa.org.ar/upload/anuarios/anuarios_old/1973.pdf
+- Historia industrial Fiat Concord, producción de chasis pesados desde 1969: https://cdi.mecon.gov.ar/greenstone/collect/informac/index/assoc/HASH01dc/8eed4f32.dir/doc.pdf
+- Historia de Fiat en Argentina: https://www.media.stellantis.com/ar-es/fiat/press/fiat-celebra-sus-100-anos-de-historia-en-el-pais
+
+#### Chrysler / Fevre y Basset: Dodge D-100, D-400 y gama pesada 1979
+
+- Fevre y Basset / Chrysler Argentina fabricó localmente las pick-ups D-100 y los camiones D-400 desde 1960. En la primera mitad de los sesenta se comercializaron también bajo las marcas De Soto y Fargo; desde 1965 se utilizó la marca Dodge para estos productos.
+- La gama pesada documentada para 1979 incluía Dodge D-500, DP-500, DP-600 y DP-800. Esta evidencia permite incluirlos como candidatos concretos del final de la década, pero no demuestra por sí misma su circulación en CABA/AMBA.
+- En 1970 Chrysler Fevre adquirió la antigua planta de SIAM Di Tella en Monte Chingolo, preparada para producción de camiones y camionetas. Es un dato industrial relevante del conurbano sur, no una prueba de que cada variante se haya fabricado allí desde ese mismo año.
+- Distinguir pick-up D-100, camión D-400 y gamas D/DP 500–800. Verificar motores, cabinas, parrillas, ejes y carrocerías por folleto de año/modelo; no proyectar la estética de 1979 a los D-400 de los sesenta.
+
+Fuentes:
+- Chrysler / Fevre y Basset, historia industrial y D-100/D-400: https://economicas.unlam.edu.ar/descargas/5_B139.pdf
+- Gama Dodge de camiones 1979: https://archivodeautos.blogspot.com/2023/07/dodge-d500-dp-500-dp-600-y-dp-800.html
+- Planta de Monte Chingolo y camiones Chrysler: https://www.planetacamion.com.ar/dodge-deutz-1000-el-ultimo-de-la-especie/
+
+#### DINFIA / IME: Rastrojero y derivados de carga
+
+- La familia Rastrojero ya figura en el catálogo maestro con varios registros de utilitarios. Mantener esos IDs y consultar su contenido exacto antes de proponer ampliaciones.
+- La continuidad industrial de Rastrojero durante los setenta hace que sus versiones de carga sean prioritarias para investigar, junto con cabina, caja, pick-up, furgón y eventuales transformaciones.
+- No usar una fotografía genérica de Rastrojero para atribuir año, motor o variante. Distinguir versiones diésel y nafteras, cambios de frente, caja y componentes por año.
+- **Estado:** familia nacional y relevancia histórica DOCUMENTADAS en el marco del proyecto; para cada versión, verificar producción, fecha de fabricación y evidencia de circulación local. Evitar asignar un año por apariencia sin catálogo/ficha contemporánea.
+
+#### Alcance local y prueba fotográfica
+
+La imagen de camiones en el Mercado de Abasto de Buenos Aires, fechada en 1970, prueba que había vehículos de carga en ese entorno urbano, pero el registro no identifica marca, modelo, matrícula ni empresa. Por ello no se puede utilizar como prueba específica para Ford, Chevrolet, Mercedes-Benz, Fiat, Dodge o Rastrojero.
+
+Para pasar una variante de “fabricación nacional documentada” a “circulación local demostrada”, se requiere al menos una fuente que permita asociar modelo identificable y lugar/fecha de CABA o AMBA. Una foto de fábrica, publicidad, catálogo, exposición o vehículo preservado no sustituye esa prueba.
+
+#### Orden de investigación y modelado 3D
+
+1. **Ford F-100**: alta prioridad por presencia industrial y variedad de usos urbanos; reconstruir generaciones y variantes 1970–79.
+2. **Mercedes-Benz L 1114**: alta prioridad para camión rígido, caja y volcadora, sin confundir con LO 1114 colectivo.
+3. **Dodge D-400 / D-500 / DP-500 / DP-600 / DP-800**: priorizar documentación de folletos 1970–79, con atención a la gama de 1979.
+4. **Fiat 619 N1/T1 y 697 N/T/B**: alta prioridad para transporte pesado y semirremolque; separar configuraciones por sufijo.
+5. **Ford F-600/F-700 y Chevrolet C-50/C-60**: reconstruir cabinas, ejes y aplicaciones; obtener prueba local por modelo.
+6. **Mercedes-Benz L 608 D y Rastrojero**: representar reparto urbano, utilitarios y servicios, con variantes verificadas.
+7. Ampliar después a camiones medianos y especiales, volcadores, cisternas, grúas y acoplados cuando haya evidencia local.
+
+Esta prioridad es de investigación y potencial de modelado, no una clasificación de frecuencia de circulación.
+
+#### Tratamiento del catálogo
+
+- No se agregan ni modifican IDs en esta ampliación.
+- Los registros existentes de F-100, F-600, B-600, Fiat 619, Dodge/Fargo y Rastrojero deben revisarse por contenido exacto antes de cualquier actualización.
+- No duplicar camión, pick-up, chasis de colectivo ni versión tractora por semejanza de nombre.
+- No eliminar ni fusionar registros, incluso si parecen representar la misma variante. Documentar las relaciones y discrepancias manteniendo los identificadores originales.
+
 ## 3. Base industrial confirmada y candidatos que requieren prueba local
 
 Las siguientes familias cuentan con evidencia de fabricación o ensamble argentino. Se mantienen como **candidatos de investigación** para el parque porteño de los setenta; salvo los casos específicos de la sección 2, las fuentes citadas no prueban por sí mismas circulación en CABA/AMBA en 1970–1979.
