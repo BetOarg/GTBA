@@ -7,7 +7,7 @@ No se exige una prueba individual de circulación en CABA/AMBA para incorporar u
 Distinguir siempre la existencia del modelo, su cronología, origen industrial, variante técnica y carrocería de la presencia documentada de una unidad específica. No inventar detalles de diseño, pero tampoco descartar un modelo por falta de fotografía o patentamiento porteño. Los estados `needs_1978_evidence`, `local_circulation_pending` y similares deben leerse como falta de documentación de una unidad concreta o de una afirmación local, no como prohibición de incluir el modelo de época.
 
 
-**Registros actuales:** 44. Fuente de verdad: [catálogo maestro](../../catalog.csv).
+**Registros actuales:** 48. Fuente de verdad: [catálogo maestro](../../catalog.csv).
 
 | ID | Modelo | Variante/configuración | Prioridad | Estado | Evidencia |
 |---|---|---|---|---|---|
@@ -221,3 +221,18 @@ Fuente: [MECON, descripción técnica oficial de Fiat Concord, camiones pesados]
 ## Mercedes-Benz y Bedford — ampliación de familias 1960–1980
 
 Se amplió la investigación de las familias L/LO/LA 1112, 911, 1114, 914, 1514, 1517 y 1521, y de los Bedford J6. Se actualizaron las notas de TRK-001, TRK-009, TRK-026, TRK-030 y TRK-031 sin cambiar IDs. La distinción entre camión, chasis colectivo y tracción 4x4 queda explicitada. La investigación completa y sus fuentes están en [Mercedes-Benz y Bedford en Argentina](../../../../archivo-automotor-argentino/MERCEDES-BENZ-BEDFORD-ARGENTINA-1960-1980.md).
+
+## Magirus-Deutz DECA — ampliación de camiones D19 y D24
+
+| ID | Modelo | Variante/configuración | Prioridad | Estado | Evidencia |
+|---|---|---|---|---|---|
+| TRK-045 | Magirus-Deutz 200 D19 FL | camión frontal chasis largo, 1972–1976 | P3 | `research` | `ADEFA_1978_model_table_and_period_technical_specification` |
+| TRK-046 | Magirus-Deutz 200 D19 FS | tractor frontal chasis corto, 1972–1976 | P3 | `research` | `ADEFA_1978_model_table_and_period_technical_specification` |
+| TRK-047 | Magirus-Deutz 200 D24 FS | tractor frontal 6x4, 1970–1976 | P3 | `research` | `ADEFA_1978_model_table_and_period_technical_specification` |
+| TRK-048 | Magirus-Deutz 200 D24 FK | camión frontal volcador 6x4, 1971–1976 | P3 | `research` | `ADEFA_1978_model_table_and_period_technical_specification` |
+
+**D19:** ADEFA 1978 informa 237 unidades del FL y 196 del FS hasta 1976. La ficha técnica de época atribuye a la familia el motor Deutz F8L-413 V8 refrigerado por aire, 11.300 cm³, 210 CV DIN / 230 HP SAE. FL: batalla 4.800 mm, carga útil de chasis 13.030 kg. FS: batalla 3.500 mm, carga útil 13.165 kg. La variante FK volcadora aparece en bibliografía técnica secundaria, pero se deja pendiente como registro independiente hasta confirmar su desglose productivo y especificación primaria.
+
+**D24:** ADEFA 1978 informa 149 unidades del FS y 33 del FK hasta 1976. La fuente técnica de época describe dos ejes traseros motrices Eaton 30D3, diferenciales de tres velocidades y caja ZF de seis marchas. FS: batalla 2.850 mm y carga útil de chasis 16.500 kg. FK: batalla 3.500 mm y carga útil 16.880 kg. El FK se identifica como chasis volcador; el FS como tractor. No fusionar variantes ni inventar carrocerías.
+
+Fuentes: ADEFA, Anuario 1978, producción por modelo (https://www.adefa.org.ar/upload/anuarios/anuarios_old/1978.pdf#page=9); Camión Argentino, D19 FL/FS/FK y ficha técnica de época (https://camionargentino.blogspot.com/2014/06/); Camión Argentino, D24 FK/FS, fuente Mecánica Automotriz N.º 395, marzo de 1971 (https://camionargentino.blogspot.com/2013/02/magirus-deutz-200-d-24-fkfs.html); Autohistoria, historia DECA (https://autohistoria.com.ar/marcas-de-autos/deutz/).
