@@ -11,7 +11,7 @@ No se exige prueba individual de circulación en CABA/AMBA para incluir un model
 | UTL-005 | IME Rastrojero Diesel | pickup | P2 | `backlog` | `needs_variant_validation` |
 | UTL-006 | IME Rastrojero Diesel | van | P2 | `backlog` | `needs_variant_validation` |
 | UTL-007 | IKA Estanciera | Rural pasajeros / Utilitario panel van | P2 | `research` | `needs_1978_survival_and_body_evidence` |
-| UTL-009 | Citroen 3CV AK | AK400_cargo_van | P2 | `backlog` | `needs_exact_local_name` |
+| UTL-009 | Citroën 3CV AK 400 | furgón 1978–1979, chasis/cabina argentinos y caja ensamblada en Uruguay | P2 | `research` | `argentina_chassis_cab_uruguay_body_1978` |
 | UTL-011 | IES Carga | post_1983_model | PX | `excluded` | `confirmed_later_than_period` |
 | UTL-015 | IKA Estanciera | Utilitario panel van | P3 | `backlog` | `needs_1978_survival_and_body_evidence` |
 | UTL-016 | IAME Justicialista Chatita | pick-up 1953–1955 | P3 | `research` | `official_iame_family_documented` |
