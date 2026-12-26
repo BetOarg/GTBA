@@ -282,6 +282,76 @@ La recopilación de colectivos restaurados es útil como índice visual, pero el
 - No convertir un nombre de carrocera en un nuevo ID de vehículo. Los IDs existentes identifican registros del catálogo y deben permanecer intactos.
 - Esta sección es un mapa de fabricantes y referencias; no modifica el catálogo maestro.
 
+### 2.12 Configuraciones de carrocería documentadas y referencias para reconstrucción visual
+
+Esta sección selecciona unidades que aportan información concreta para diferenciar carrocerías argentinas. Varias referencias proceden de vehículos restaurados o de galerías retrospectivas. Son útiles para reconocer modelos, pero no todas constituyen fotografías contemporáneas del servicio. La fecha de fabricación indicada por el archivo y la fecha de la fotografía deben permanecer como campos distintos.
+
+#### Unidades de los años setenta especialmente útiles
+
+| Chasis | Carrocería | Línea / interno | Año atribuido | Valor documental y límite |
+|---|---|---|---:|---|
+| Mercedes-Benz LO 1112 | El Indio | 60 / 157 | 1970 | Referencia de generación temprana de la década; unidad preservada/restaurada, cotejar fotos de época. |
+| Mercedes-Benz LO 1112 | La Favorita | 45 / 39 | 1970 | Configuración concreta de línea nacional; fuente retrospectiva. |
+| Mercedes-Benz LO 1114 | El Indio | 64 | 1976 | Referencia de configuración de mediados de década; fotografía de unidad restaurada en exposición 2022. |
+| Mercedes-Benz LO 1114 | Crovara | 60 | 1977 | Referencia de carrocería de fines de década; unidad preservada/restaurada. |
+| Mercedes-Benz LO 1114 | San Miguel | 333 / 6 | 1978 | Referencia de unidad original de empresa, expuesta/restaurada; jurisdicción metropolitana, confirmar localización de servicio. |
+| Mercedes-Benz LO 911 | El Cóndor | 17 | 1972 | Referencia de generación temprana de los setenta; unidad restaurada. |
+| Mercedes-Benz LO 911 | A.L.A. | 271 | 1974 | Referencia de carrocería y chasis de 1974; unidad preservada/restaurada. |
+| Mercedes-Benz LO 911 | Vaccaro | 183 | 1974 | Registro retrospectivo de línea e interno; verificar foto contemporánea y jurisdicción. |
+| Mercedes-Benz LO 911 | San Juan | 620 / 300 | 1970 | Referencia de carrocería y línea; verificar condición de servicio y fotografía de época. |
+| Mercedes-Benz LO 1114/48 | El Indio Campeón | unidad de referencia | 1970s/80s | Existe material gráfico/plano de la familia Campeón, pero la ficha consultada no fija una unidad porteña ni año de fabricación. No usar como prueba de circulación. |
+
+Fuentes:
+- Galería de colectivos restaurados, con identificación de chasis, carrocería, línea e internos: https://revistacolectibondi.com.ar/2019/02/03/para-fanaticos-la-galeria-con-todos-los-colectivos-restaurados-hasta-la-fecha-2/
+- Exposición de unidades restauradas en Avellaneda, 2022: https://revistacolectibondi.com.ar/2022/05/08/avellaneda-dia-2-los-colectivos-restaurados-que-estuvieron-presentes-en-expofierros-2022/
+- El Indio Campeón, archivo gráfico/plano: https://bus-america.com/galeria/displayimage.php?pid=13243
+
+#### Referencias anteriores a 1970 que sirven para estudiar evolución
+
+- **Bedford J6LZ1 + Alcorta, línea 208 (actual 28), 1962:** útil para comparar el volumen de carrocería, distribución de ventanillas y frente de los colectivos de principios de los sesenta. La unidad restaurada no prueba por sí sola cada detalle original.
+- **Bedford + Braje Hermanos, línea 37, 1966:** referencia de fabricante y combinación; confirmar variante de chasis y fecha exacta antes de modelar.
+- **Mercedes-Benz LO 911 + La Favorita, línea 28, 1967:** antecedente de la carrocería La Favorita antes de las unidades LO 1112 de 1970.
+- **Mercedes-Benz LO 911 + El Detalle, línea 77, 1969:** referencia de una generación de El Detalle previa a la década siguiente.
+- **Mercedes-Benz LO 911 + A.L.A., línea 60, 1968:** antecedente para estudiar cambios entre las carrocerías A.L.A. de fines de los sesenta y las posteriores.
+- **Ford B-600 + El Detalle, línea 152, 1969:** útil para estudiar la relación entre carrocería y chasis Ford, sin extrapolar la configuración a Mercedes-Benz.
+
+Fuente de las combinaciones e identificaciones: https://revistacolectibondi.com.ar/2019/02/03/para-fanaticos-la-galeria-con-todos-los-colectivos-restaurados-hasta-la-fecha-2/
+
+#### Advertencia sobre las líneas y jurisdicciones
+
+- El número de línea no basta para establecer que una unidad circuló dentro de CABA. Varias líneas provinciales o metropolitanas ingresaban a Capital Federal; otras prestaban servicio en el conurbano.
+- Una unidad expuesta con número de línea puede ser una réplica, una restauración o un coche repintado. Verificar si conserva chasis, carrocería, interno y esquema originales.
+- Una imagen panorámica de avenida Cabildo, por ejemplo, identifica colectivos de líneas metropolitanas y carrocerías El Cóndor/El Indio, pero su datación es aproximada (197x). Sirve como pista visual, no como datación anual concluyente.
+  - Fuente: https://bus-america.com/galeria/displayimage.php?album=277&pid=12095
+
+#### Matriz de observación para futuras fotografías
+
+Para cada carrocería, la investigación visual debe intentar conseguir:
+
+1. **Frente:** parabrisas (cantidad, curvatura y división), inclinación del frente, máscara, faros, parrilla, paragolpes y posición de cartelera.
+2. **Lateral:** cantidad y proporción de ventanillas, montantes, línea de cintura, pasarruedas, guardabarros, ubicación de puertas y distancia entre ejes.
+3. **Parte trasera:** luneta, ventilaciones, ópticas, tapa de motor, paragolpes y diseño de culata.
+4. **Interior:** tablero, volante, puesto del conductor, pasamanos, asientos, revestimientos, iluminación y disposición de puertas.
+5. **Detalles de época:** espejos, limpiaparabrisas, señalización, emblemas, chapas, filetes y accesorios. No inventar los que no se vean.
+6. **Variantes:** registrar cambios por año, serie, taller o reforma; no tratar como idénticas todas las unidades de una misma carrocera.
+
+#### Orden de prioridad para el modelado 3D
+
+1. Mercedes-Benz LO 1112 + El Indio (1970) y LO 1114 + El Indio (1976): dos generaciones para comparar evolución de una misma carrocera.
+2. Mercedes-Benz LO 1114 + San Miguel (1978): configuración tardía de los setenta.
+3. Mercedes-Benz LO 1114 + Crovara (1977): incorporar como segunda carrocería tardía, una vez reunidas vistas suficientes.
+4. Mercedes-Benz LO 911 + El Cóndor (1972) y LO 911 + A.L.A. (1974): estudiar diferencias entre carrocerías sobre chasis de la generación anterior.
+5. Bedford + Alcorta (1962) y Ford B-600 + El Detalle (1969): modelos de transición para escenas de los sesenta y persistencia de vehículos anteriores cuando haya prueba local.
+
+Este orden es una prioridad de investigación/modelado, no una clasificación de frecuencia histórica. No implica que todas las unidades hayan circulado regularmente en CABA ni que los vehículos restaurados conserven todos sus componentes originales.
+
+#### Estado y tratamiento de catálogo
+
+- No se agregan IDs a partir de una fotografía de restauración.
+- No se convierten carrocerías en registros de vehículos independientes si el catálogo ya representa la unidad/chasis.
+- Cuando una referencia nueva contradiga una ficha existente, conservar ambos registros y documentar la discrepancia; no fusionar ni borrar.
+- No se modifica el catálogo maestro en esta sección.
+
 ## 3. Base industrial confirmada y candidatos que requieren prueba local
 
 Las siguientes familias cuentan con evidencia de fabricación o ensamble argentino. Se mantienen como **candidatos de investigación** para el parque porteño de los setenta; salvo los casos específicos de la sección 2, las fuentes citadas no prueban por sí mismas circulación en CABA/AMBA en 1970–1979.
