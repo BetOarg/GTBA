@@ -320,3 +320,8 @@ Los siguientes puntos ya no deben tratarse como pendientes de identificación b�
 - **Ford Falcon Ranchero 1978:** UTL-038 actualizado con restyling y opciones de motor/carga; véase sección 2.31.
 
 Estos cierres no equivalen a fichas 3D terminadas. Siguen pendientes las referencias ortogonales, dimensiones de carrocería por serie, interiores, derechos de uso de imágenes y validación de geometría.
+
+- **Fiat 128 / IAVA:** cotejadas primera serie, Europa y variantes TV 1100/1300 (CAR-015/016/017; CAR-107–109); ver sección 2.32. Inicio del TV 1100 conserva discrepancia 1971/1972.
+- **Peugeot 404:** documentadas variantes 404 S, 404 D y Grand Prix; sedán, rural, pick-up y furgón mantienen carrocerías/IDs separados (CAR-025; UTL-010/032); ver sección 2.32.
+- **Peugeot 504:** documentadas línea X, motor 2.0, TN 1977 y diésel 1979; la pick-up local comienza en 1983, fuera de la ventana (CAR-026/039); ver sección 2.32.
+- **Renault 6 GTL:** documentada la versión 1978 con motor M1400 1.397 cm³ y 60 CV (CAR-024); ver sección 2.32.
