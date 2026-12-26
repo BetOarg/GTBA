@@ -22,18 +22,18 @@ No se exige prueba individual de circulación en CABA/AMBA para incluir un model
 | CAR-012 | Dodge 1500 | sedan_1978_redesign | P1 | `backlog` | `needs_1978_variant_confirmation` |
 | CAR-013 | Dodge 1500 | Rural | P1 | `research` | `1978_period_test_confirmed_local_frequency_pending` |
 | CAR-014 | Fiat 600 | E_R_S_by_year | P2 | `backlog` | `needs_variant_validation` |
-| CAR-015 | Fiat 128 | first_series | P1 | `backlog` | `needs_variant_validation` |
-| CAR-016 | Fiat 128 | Europa | P1 | `backlog` | `needs_1978_variant_confirmation` |
-| CAR-017 | Fiat 128 IAVA | TV_or_Europa_by_year | P2 | `backlog` | `needs_exact_year` |
+| CAR-015 | Fiat 128 | sedán primera serie 1971–1978 | P1 | `research` | `local_production_and_period_versions_documented` |
+| CAR-016 | Fiat 128 | Europa sedán desde 1978 | P1 | `research` | `1978_local_restyle_documented` |
+| CAR-017 | Fiat 128 IAVA | TV 1100 / TV 1300 / Europa por serie | P2 | `research` | `period_IAVA_variants_and_technical_features_documented` |
 | CAR-018 | Fiat 1500 | sedan | P2 | `backlog` | `needs_1978_evidence` |
 | CAR-019 | Fiat 1600 | sedan | P2 | `backlog` | `needs_1978_evidence` |
 | CAR-020 | Fiat 125 | sedan | P2 | `backlog` | `needs_variant_validation` |
 | CAR-021 | Fiat 1100 | sedan | P3 | `research` | `local_production_23152_units_1960_1963_1978_presence_pending` |
 | CAR-022 | Renault 12 | sedan | P1 | `backlog` | `needs_variant_validation` |
 | CAR-023 | Renault 4 | 4L_or_4S | P2 | `backlog` | `needs_variant_validation` |
-| CAR-024 | Renault 6 | sedan | P3 | `backlog` | `needs_1978_evidence` |
-| CAR-025 | Peugeot 404 | sedan | P1 | `backlog` | `needs_variant_validation` |
-| CAR-026 | Peugeot 504 | sedan | P1 | `backlog` | `needs_variant_validation` |
+| CAR-024 | Renault 6 | sedán / GTL M1400 1978 | P2 | `research` | `1978_GTL_local_variant_and_engine_documented` |
+| CAR-025 | Peugeot 404 | sedán 404 S / 404 D / Grand Prix | P1 | `research` | `local_production_and_1970s_variants_documented` |
+| CAR-026 | Peugeot 504 | sedán Standard / línea X / 2000 / TN / Diesel | P1 | `research` | `manufacturer_history_and_1970s_versions_documented` |
 | CAR-027 | Peugeot 403 | sedan | P3 | `research` | `assembly_1958_local_manufacture_1960_to_1965_1978_presence_pending` |
 | CAR-028 | Citroen 2CV | sedan | P2 | `backlog` | `needs_variant_validation` |
 | CAR-029 | Citroen 3CV | sedan | P2 | `backlog` | `needs_variant_validation` |
@@ -46,7 +46,7 @@ No se exige prueba individual de circulación en CABA/AMBA para incluir un model
 | CAR-036 | Fiat 133 | sedan | P2 | `backlog` | `needs_variant_validation` |
 | CAR-037 | SIAM Di Tella 1500 | sedan | P3 | `backlog` | `needs_1978_evidence` |
 | CAR-038 | SIAM Argenta | sedan | P3 | `backlog` | `needs_1978_evidence` |
-| CAR-039 | Peugeot 504 | TN_1978 | P1 | `research` | `1978_period_test_confirmed_local_frequency_pending` |
+| CAR-039 | Peugeot 504 | TN 1977–1978 | P1 | `research` | `1977_TN_launch_and_1978_period_test_documented` |
 | CAR-040 | IKA Torino | 380 W Coupé 1966–1970 | P1 | `research` | `model_documented_1978_survival_pending` |
 | CAR-041 | Kaiser Carabela | sedan_1958_1961 | P3 | `backlog` | `needs_1978_survival_evidence` |
 | CAR-042 | Kaiser Bergantin | sedan_1960_1962 | P3 | `backlog` | `needs_1978_survival_evidence` |
