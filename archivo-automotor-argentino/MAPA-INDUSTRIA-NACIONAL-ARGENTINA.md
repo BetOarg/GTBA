@@ -197,3 +197,13 @@ No crear una ficha de vehículo solo porque un proveedor fabricó su motor. Los 
 - ASET, estudio con serie histórica de producción de tractores 1955–1966: https://aset.org.ar/congresos-anteriores/9/ponencias/p8_Bil.pdf
 
 **Resultado de esta primera etapa:** se establece una matriz industrial nacional transversal y se identifica maquinaria agrícola como la mayor brecha inmediata. Los registros actuales no se alteran en este documento; la incorporación de nuevos modelos queda sujeta a la investigación y validación individual de cada familia.
+
+
+## Ampliación de maquinaria agrícola — John Deere Argentina (27-12-2026)
+
+- Se incorporan AGR-003 (John Deere 1420), AGR-004 (2420) y AGR-005 (3420), modelos de la Nueva Línea fabricada en Granadero Baigorria y presentada en 1971.
+- La fuente primaria contemporánea describe motores diésel de 3, 4 y 6 cilindros y potencias de 43,31 / 66,05 / 101,98 CV en la polea, respectivamente; el 1420 tuvo versiones de uso general y viñatero.
+- La publicación declara una línea de cuatro tractores, pero solo identifica nominalmente tres en el texto recuperado. El cuarto permanece pendiente; no se asigna automáticamente la denominación 4420.
+- El índice agrícola se amplía de 2 a 5 registros. Se agrega además un inventario de cosechadoras y maquinaria agrícola nacional como candidatos pendientes, sin crear fichas prematuras.
+- Fuente de época: *Revista Carreteras*, año XVI, n.º 57, enero-marzo de 1971, pp. 20–21. [Documento](https://www.aacarreteras.org.ar/pdfs/revista-carreteras/57.pdf).
+- Los nuevos IDs son aditivos. No se modifica ni elimina ningún identificador previo.
