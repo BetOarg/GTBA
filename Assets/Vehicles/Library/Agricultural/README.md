@@ -1,6 +1,6 @@
 # Tractores y maquinaria agrícola — Biblioteca GTBA
 
-**Registros actuales:** 37. Fuente de verdad: [catálogo maestro](../../catalog.csv).
+**Registros actuales:** 52. Fuente de verdad: [catálogo maestro](../../catalog.csv).
 
 ## Tractores con ficha de catálogo
 
@@ -43,6 +43,21 @@
 | AGR-035 | Vassalli P14 Arrocera | cosechadora arrocera 4x4, desde 1969 | P2 | `research` | `period_model_technical_description_and_academic_history` |
 | AGR-036 | Vassalli 4-17 | cosechadora automotriz, desde 1970 | P2 | `research` | `company_brochure_and_academic_history` |
 | AGR-037 | Vassalli 900 | cosechadora automotriz, desde 1975 | P2 | `research` | `period_government_export_publication_and_company_history` |
+| AGR-038 | Bernardín M11 | cosechadora automotriz desde 1952 | P2 | `research` | `period_model_history_and_academic_history` |
+| AGR-039 | Bernardín ML60 | 1960/61–1965, cronología aproximada | P2 | `research` | `period_brochure_and_academic_history` |
+| AGR-040 | Bernardín SH61 | hileradora de arrastre, 1961 | P2 | `research` | `academic_history` |
+| AGR-041 | Bernardín M17 | presentada en 1964; variantes de cultivo | P2 | `research` | `period_brochure_and_academic_history` |
+| AGR-042 | Bernardín M19 | desarrollo desde 1974; fabricación desde 1975 | P2 | `research` | `academic_history_and_model_technical_description` |
+| AGR-043 | Bernardín M21 | cronología conflictiva 1978/1981 | P3 | `research` | `academic_history_and_secondary_chronology_conflict` |
+| AGR-044 | Giubergia Super G-66 | presentada en 1963; cambios desde 1973 | P2 | `research` | `period_brochure_and_secondary_model_history` |
+| AGR-045 | Giubergia Super G | presentada en 1971 | P3 | `research` | `secondary_model_chronology` |
+| AGR-046 | GEMA Super | presentada en 1963 | P2 | `research` | `secondary_model_history_and_period_technical_data` |
+| AGR-047 | GEMA S-110 Special | prototipo presentado en 1967 | P2 | `research` | `period_press_report_and_secondary_model_history` |
+| AGR-048 | GEMA 70 | presentada en 1970; fabricación desde 1969? | P2 | `research` | `period_brochure_and_secondary_model_history` |
+| AGR-049 | Aumec A-M | presentada en 1964 | P3 | `research` | `secondary_model_chronology` |
+| AGR-050 | Aumec 1070 Arrocera Extra | presentada en 1970; fabricación desde 1973 | P2 | `research` | `period_model_technical_description_and_secondary_chronology` |
+| AGR-051 | Araus 500 Gigante | presentada en 1965 | P3 | `research` | `secondary_model_chronology` |
+| AGR-052 | Rotania N8S H | presentada en 1975 | P2 | `research` | `secondary_model_chronology` |
 
 ## Hanomag Argentina — modelos fabricados localmente
 
@@ -90,13 +105,13 @@ Estos modelos se conservan como inventario de investigación y no como registros
 |---|---|---|---|
 | SENOR | modelos B3, B3A, JE 40, JE 50, V60, B4 y B4 DT | Incorporados como AGR-025–031; quedan pendientes fichas técnicas primarias y cronologías finas | REGISTRADOS; investigación técnica en curso |
 | Vassalli | 3-16, 3-16 JMR, P14, P14 Arrocera, 4-17 y 900 | Incorporados como AGR-032–037; 900 JMR brasileña no se atribuye como producción argentina | REGISTRADOS; investigación técnica en curso |
-| Bernardín | M11, M17, M19 | Fuentes sectoriales; M17 presentado en 1964 | PENDIENTE de documentación primaria |
-| Giubergia | Super G-66, Super G | Cronología de presentaciones 1963 y 1971 | PENDIENTE de ficha |
-| GEMA | Super, S-110 Special, modelo 70 | Cronología de presentaciones 1963, 1967 y 1970 | PENDIENTE de ficha |
-| Aumec | A-M, 1070 Arrocera Extra | Cronología de presentaciones 1964 y 1970 | PENDIENTE de ficha |
-| Araus | 500 Gigante, 410 | Cronología de presentaciones 1965 y 1975 | PENDIENTE de ficha |
-| Rotania | N8S H y otras cosechadoras | Cronología sectorial y documentación de la firma | PENDIENTE de ficha |
-| Bernardín | ML60, SH61 | Estudio académico: cosechadora ML60 (1960) e hileradora SH61 (1961) | PENDIENTE de confirmar fichas y tipología |
+| Bernardín | M11, ML60, SH61, M17, M19, M21 | Incorporados como AGR-038–043; M21 conserva discrepancia 1978/1981 | REGISTRADOS; cronología/técnica en revisión |
+| Giubergia | Super G-66 y Super G | Incorporados como AGR-044–045 | REGISTRADOS; fichas técnicas en revisión |
+| GEMA | Super, S-110 Special y 70 | Incorporados como AGR-046–048; S-110 es prototipo documentado | REGISTRADOS; producción seriada de S-110 pendiente |
+| Aumec | A-M y 1070 Arrocera Extra | Incorporados como AGR-049–050; 1070: presentación 1970 y fabricación desde 1973 | REGISTRADOS; cronología diferenciada |
+| Araus | 500 Gigante | Incorporado como AGR-051; Araus 410 permanece pendiente de identificación precisa | PARCIALMENTE REGISTRADO |
+| Rotania | N8S H | Incorporado como AGR-052; otras cosechadoras permanecen pendientes | PARCIALMENTE REGISTRADO |
+| Bernardín | ML60 y SH61 | Incorporados como AGR-039 y AGR-040; SH61 clasificada como hileradora de arrastre | REGISTRADOS; técnica en revisión |
 
 Fuentes sectoriales y académicas:
 - [CAFMA — historia de la maquinaria agrícola argentina](https://cafma.org.ar/index.php/nosotros).
@@ -160,3 +175,8 @@ Fuentes principales:
 ## Dossier de cosechadoras SENOR y Vassalli
 
 Se incorpora [Cosechadoras SENOR y Vassalli (1943–1978)](../../../../archivo-automotor-argentino/COSECHADORAS-SENOR-VASSALLI-1960-1978.md), con cronologías, variantes, características verificadas y límites de evidencia. Los modelos registrados no son modelos 3D terminados.
+
+
+## Dossier de otros fabricantes nacionales
+
+Se incorpora [Bernardín, Giubergia, GEMA, Aumec, Araus y Rotania](../../../../archivo-automotor-argentino/COSECHADORAS-BERNARDIN-GIUBERGIA-GEMA-AUMEC-ARAUZ-ROTANIA.md), con cronologías, modelos, discrepancias y límites técnicos.
