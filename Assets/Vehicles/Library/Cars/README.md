@@ -123,7 +123,7 @@ No se exige prueba individual de circulación en CABA/AMBA para incluir un model
 | CAR-110 | Torino Lutteral Comahue | 175 KB / 175 TT / GTA 175 KB | P2 | `research` | `period_model_family_documented` |
 | CAR-111 | Torino Lutteral Comahue SST | 1977–1979 | P2 | `research` | `period_model_family_documented` |
 | CAR-112 | Torino Lutteral Safari | conversión rural | P3 | `research` | `period_model_family_documented` |
-| CAR-113 | IME Conosur / Rastrojero S-73 | sedán cuatro puertas, taxi y particular 1975–1977 | P2 | `research` | `production_716_units_1975_1977_documented` |
+| CAR-113 | IME Conosur / Rastrojero S-73 | sedán cuatro puertas, taxi y particular 1975–1977 | P2 | `research` | `production_716_units_1975_1977_and_technical_description` |
 | CAR-114 | Fiat 125 Familiar | rural/familiar 1973–1982 | P2 | `research` | `manufacturer_model_family_documented` |
 | CAR-115 | Renault 12 Break | rural nacional, lanzamiento 1973/1974 | P1 | `research` | `national_production_documented_launch_year_disagreement` |
 
