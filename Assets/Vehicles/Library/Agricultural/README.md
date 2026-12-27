@@ -1,6 +1,6 @@
 # Tractores y maquinaria agrícola — Biblioteca GTBA
 
-**Registros actuales:** 12. Fuente de verdad: [catálogo maestro](../../catalog.csv).
+**Registros actuales:** 37. Fuente de verdad: [catálogo maestro](../../catalog.csv).
 
 ## Tractores con ficha de catálogo
 
@@ -18,6 +18,31 @@
 | AGR-010 | Hanomag R57 | Rheinstahl Hanomag-Cura, desde 1960 | P3 | `research` | `manufacturer_history_and_secondary_model_history_documented` |
 | AGR-011 | Hanomag R60 | Rheinstahl Hanomag-Cura, desde 1960 | P3 | `research` | `manufacturer_history_and_secondary_model_history_documented` |
 | AGR-012 | Hanomag R75 | Rheinstahl Hanomag-Cura, desde 1960 | P3 | `research` | `manufacturer_history_and_secondary_model_history_documented` |
+| AGR-013 | Deutz A65 | Haedo, desde 1969; motores 1114/2114 según año | P3 | `research` | `specialist_model_history` |
+| AGR-014 | Deutz A72 | Haedo, 1976–1979 | P3 | `research` | `specialist_model_history` |
+| AGR-015 | Deutz A100 | Haedo, 1973–1974 | P3 | `research` | `specialist_model_history` |
+| AGR-016 | Deutz A130 | fabricación local identificada en MECON 1973 | P3 | `research` | `period_government_industry_publication` |
+| AGR-017 | Massey Ferguson MF 155 | Granadero Baigorria, desde 1971 | P3 | `research` | `period_government_industry_publication` |
+| AGR-018 | Massey Ferguson MF 165 | Granadero Baigorria, desde 1971 | P3 | `research` | `period_government_industry_publication` |
+| AGR-019 | Massey Ferguson MF 150 | modelo para viñedos, años setenta | P3 | `research` | `period_government_industry_publication` |
+| AGR-020 | Massey Ferguson MF 1075 | Granadero Baigorria, 1972–1973 | P3 | `research` | `period_government_industry_publication` |
+| AGR-021 | Massey Ferguson MF 1095 | Granadero Baigorria, 1972–1973 | P3 | `research` | `period_government_industry_publication` |
+| AGR-022 | Massey Ferguson MF 1078 | reemplazo de MF 1075, mediados de los setenta | P3 | `research` | `period_government_industry_publication` |
+| AGR-023 | Massey Ferguson MF 1098 | reemplazo de MF 1095, mediados de los setenta | P3 | `research` | `period_government_industry_publication` |
+| AGR-024 | Massey Ferguson MF 1088 | modelo intermedio, mediados de los setenta | P3 | `research` | `period_government_industry_publication` |
+| AGR-025 | SENOR B3 | cosechadora automotriz 1943–1970 | P2 | `research` | `academic_history_and_model_technical_description` |
+| AGR-026 | SENOR B3A | variante arrocera sobre orugas, desde 1953 | P2 | `research` | `academic_history_and_period_model_description` |
+| AGR-027 | SENOR JE 40 | cosechadora liviana arrocera, desde 1960 | P2 | `research` | `academic_history_and_period_model_description` |
+| AGR-028 | SENOR JE 50 | 14 pies; folleto de época y cronología desde 1964 | P2 | `research` | `period_brochure_and_academic_history` |
+| AGR-029 | SENOR V60 | cosechadora automotriz, desde fines de los sesenta | P2 | `research` | `academic_history_and_period_model_description` |
+| AGR-030 | SENOR B4 | cosechadora automotriz, desde 1972 | P2 | `research` | `period_brochure_and_academic_history` |
+| AGR-031 | SENOR B4 DT | doble tracción arrocera, desde 1974 | P2 | `research` | `period_brochure_and_academic_history` |
+| AGR-032 | Vassalli 3-16 | cosechadora automotriz, desde 1967 | P2 | `research` | `academic_history_and_company_model_history` |
+| AGR-033 | Vassalli 3-16 JMR | variante arrocera, desde 1968 | P2 | `research` | `academic_history_and_company_model_history` |
+| AGR-034 | Vassalli P14 | cosechadora automotriz, desde 1969 | P2 | `research` | `academic_history_and_model_technical_description` |
+| AGR-035 | Vassalli P14 Arrocera | cosechadora arrocera 4x4, desde 1969 | P2 | `research` | `period_model_technical_description_and_academic_history` |
+| AGR-036 | Vassalli 4-17 | cosechadora automotriz, desde 1970 | P2 | `research` | `company_brochure_and_academic_history` |
+| AGR-037 | Vassalli 900 | cosechadora automotriz, desde 1975 | P2 | `research` | `period_government_export_publication_and_company_history` |
 
 ## Hanomag Argentina — modelos fabricados localmente
 
@@ -63,8 +88,8 @@ Estos modelos se conservan como inventario de investigación y no como registros
 
 | Fabricante | Modelo / familia | Evidencia disponible | Estado |
 |---|---|---|---|
-| SENOR | JE 40, JE 50, V 60, B3, B4 y B4 DT | Cronología técnica 1960–1974: JE 40, JE 50, V60, B4 y versión arrocera doble tracción | PENDIENTE de ficha individual |
-| Vassalli | P14, P14 arrocera, 3-16, 3-16 JMR, 4-17, 900/900 JMR | Estudio académico: P14/P14 arrocera (1969), 4-17 (1970), exportaciones y modelos 900 | PENDIENTE de cotejo de variantes |
+| SENOR | modelos B3, B3A, JE 40, JE 50, V60, B4 y B4 DT | Incorporados como AGR-025–031; quedan pendientes fichas técnicas primarias y cronologías finas | REGISTRADOS; investigación técnica en curso |
+| Vassalli | 3-16, 3-16 JMR, P14, P14 Arrocera, 4-17 y 900 | Incorporados como AGR-032–037; 900 JMR brasileña no se atribuye como producción argentina | REGISTRADOS; investigación técnica en curso |
 | Bernardín | M11, M17, M19 | Fuentes sectoriales; M17 presentado en 1964 | PENDIENTE de documentación primaria |
 | Giubergia | Super G-66, Super G | Cronología de presentaciones 1963 y 1971 | PENDIENTE de ficha |
 | GEMA | Super, S-110 Special, modelo 70 | Cronología de presentaciones 1963, 1967 y 1970 | PENDIENTE de ficha |
@@ -130,3 +155,8 @@ Fuentes principales:
 2. Fiat Someca: identificar denominaciones individuales y variantes nacionales con catálogos argentinos.
 3. Cosechadoras SENOR y Vassalli: convertir cronologías documentadas en fichas por modelo, conservando separadas las variantes arroceras y de doble tracción.
 4. Completar documentación técnica primaria de Deutz y Massey Ferguson.
+
+
+## Dossier de cosechadoras SENOR y Vassalli
+
+Se incorpora [Cosechadoras SENOR y Vassalli (1943–1978)](../../../archivo-automotor-argentino/COSECHADORAS-SENOR-VASSALLI-1960-1978.md), con cronologías, variantes, características verificadas y límites de evidencia. Los modelos registrados no son modelos 3D terminados.
