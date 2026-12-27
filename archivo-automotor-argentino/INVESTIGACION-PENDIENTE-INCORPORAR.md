@@ -515,3 +515,12 @@ Fuentes principales: ADEFA 1978, MECON Fiat Concord y Mercedes-Benz, Autohistori
 - **610/614/714/814:** obtener fichas de fábrica para motor, caja, frenos, ejes, batallas, chasis corto/largo y diferencia de capacidad entre 714 y 814. No atribuir cifras ADEFA de códigos CD a estos modelos sin trazabilidad.
 
 Ver sección 2.45 del dossier nacional y TRK-007/TRK-035–038/TRK-052.
+
+
+## Tractores nacionales — Hanomag y Fiat Someca (27-12-2026)
+
+- **Hanomag Argentina / InSud:** Hanomag Argentina S.A. fabricó R35 y R55 entre 1952 y 1959. Rheinstahl Hanomag-Cura, establecida en 1960 en Granadero Baigorria, produjo R35, R40, R46, R55, R57, R60 y R75. La sociedad cesó operaciones en 1969. Se agregan AGR-006 a AGR-012, una ficha por modelo comercial; R35 y R55 conservan en una sola ficha la sucesión empresarial.
+- **Pendiente Hanomag:** localizar catálogos argentinos y manuales para motor, potencia, cilindrada, caja, tracción, cotas, años exactos por modelo y posibles variantes. No extrapolar especificaciones de modelos alemanes.
+- **Fiat Someca:** Fiat Someca Construcciones Córdoba inició producción de tractores en Ferreyra en 1954; MECON describe la sociedad con Fiat, IAME y Sevitar. Se amplía AGR-002 sin desglosarlo todavía en modelos por falta de catálogo local verificado.
+- Fuentes: Hanomag Argentina (historia institucional); Réussir Machinisme, 20-05-2020; Fiat/Stellantis; MECON.
+- Se amplía el índice agrícola a 12 registros y se actualizan los conteos de la biblioteca. No se eliminan ni renumeran registros previos.
