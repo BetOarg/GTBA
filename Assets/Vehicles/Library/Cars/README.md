@@ -34,7 +34,7 @@ No se exige prueba individual de circulación en CABA/AMBA para incluir un model
 | CAR-024 | Renault 6 | sedán / GTL M1400 1978 | P2 | `research` | `1978_GTL_local_variant_and_engine_documented` |
 | CAR-025 | Peugeot 404 | sedán 404 S / 404 D / Grand Prix | P1 | `research` | `local_production_and_1970s_variants_documented` |
 | CAR-026 | Peugeot 504 | sedán Standard / línea X / 2000 / TN / Diesel | P1 | `research` | `manufacturer_history_and_1970s_versions_documented` |
-| CAR-027 | Peugeot 403 | sedan | P3 | `research` | `assembly_1958_local_manufacture_1960_to_1965_1978_presence_pending` |
+| CAR-027 | Peugeot 403 | sedán argentino 1958–1965; 22.120 unidades ADEFA | P2 | `research` | `ADEFA_22120_units_1959_1965_and_local_manufacture_1960_1965` |
 | CAR-028 | Citroen 2CV | sedan | P2 | `backlog` | `needs_variant_validation` |
 | CAR-029 | Citroen 3CV | sedan | P2 | `backlog` | `needs_variant_validation` |
 | CAR-030 | Citroen Ami 8 | sedan | P3 | `backlog` | `needs_1978_evidence` |
