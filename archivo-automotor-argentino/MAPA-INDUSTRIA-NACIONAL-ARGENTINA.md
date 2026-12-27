@@ -97,6 +97,38 @@ No limitar el inventario a motos de dos ruedas. Revisar motofurgones, triciclos,
 
 La investigación académica de la producción de tractores (1955–1978) documenta el paso de una estructura con IAME/DINFIA, Fiat, Hanomag, Deutz, Fahr, John Deere y RyCSA a una concentración en cuatro fabricantes durante los setenta: Fiat, Massey Ferguson, Deutz y John Deere. Para 1970–1975 ofrece series de producción por empresa; esos totales no deben atribuirse a modelos individuales.
 
+
+
+### 4.3 Producción sectorial documentada: cifras de control
+
+El estudio académico de Damián Bil (UNLP/CONICET, 2014), basado en estadísticas AFAT, informes oficiales y fuentes de época, permite usar las siguientes cifras como control sectorial:
+
+| Año | Fiat | Massey Ferguson | Deutz | John Deere | Total |
+|---|---:|---:|---:|---:|---:|
+| 1970 | 5.620 | 735 | 2.415 | 2.220 | 10.990 |
+| 1971 | 5.989 | 1.643 | 3.150 | 3.040 | 13.822 |
+| 1972 | 5.850 | 2.583 | 3.235 | 3.744 | 15.412 |
+| 1973 | 6.956 | 6.000 | 3.700 | 4.650 | 21.306 |
+| 1974 | 7.392 | 7.662 | 4.600 | 4.919 | 24.573 |
+| 1975 | 6.020 | 5.975 | 3.299 | 3.533 | 18.827 |
+
+El mismo estudio registra 20.229 tractores producidos en 1960: Fiat 12.154, John Deere 3.087, Deutz 2.256, Fahr 1.787, DINFIA 645 y Hanomag 300. Para 1968 presenta Fiat 3.715, John Deere 2.072, Deutz/Fahr 2.620 y Hanomag 1.426. Las categorías Deutz/Fahr pueden estar agregadas en algunas tablas y no deben repartirse sin fuente.
+
+Estas cifras demuestran que la maquinaria agrícola no es un apéndice menor: en 1974 la producción de las cuatro firmas principales alcanzó 24.573 tractores. Son totales por empresa y año, no cantidades por modelo ni estimaciones de parque circulante.
+
+### 4.4 Nomenclaturas y candidatos de modelo a cotejar
+
+Como pistas de búsqueda —no como altas confirmadas de catálogo— se registran las siguientes denominaciones que aparecen en fuentes técnicas, archivos especializados o documentación de mercado:
+
+- **FIAT / Someca:** 411 R y 411 T; familias 450/500; 600/700/780/800; cotejar designación comercial exacta, planta y año.
+- **John Deere:** 445 y 730; series 20 (1420, 2420, 3420, 4420) y 30 (2330, 2530, 2730, 3330, 3530, 4530). Verificar cuáles se fabricaron localmente y desde qué año; no extrapolar fabricación de una serie a todos sus miembros.
+- **Deutz / DECA:** A-55, A-85, A-110 y la evolución de alta potencia A-130/A-144. Confirmar denominaciones de fábrica y cambios de motor; la fuente académica solo confirma que Deutz fabricó en 1969 un tractor de 130 CV, no su nombre comercial.
+- **Hanomag / Massey Ferguson:** Hanomag 68 y las gamas Massey Ferguson 1075/1078 como candidatos para cotejar. Confirmar continuidad entre Hanomag y Massey Ferguson sin asumir que comparten plataforma o componentes.
+- **Fahr:** modelos de la marca que aparecen en catálogos de repuestos y documentación de coleccionistas; falta consolidar una tabla de modelos fabricados en Argentina y sus años.
+
+Los nombres anteriores no se deben transformar en filas hasta obtener al menos una fuente que conecte el modelo específico con fabricación o ensamble argentino. Los anuncios de usados y catálogos de repuestos sirven como pistas de nomenclatura, no como prueba suficiente de origen fabril.
+
+
 ### 4.2 Otras máquinas agrícolas e industriales
 
 Ampliar más allá del tractor: cosechadoras, cosechadoras automotrices, sembradoras, pulverizadoras, arados, rastras, acoplados, motores estacionarios, bombas, elevadores, máquinas viales y equipos industriales autopropulsados. Relevar fabricantes de Santa Fe, Córdoba y Buenos Aires, distinguiendo fabricantes completos, licenciatarios, talleres y proveedores de implementos.
