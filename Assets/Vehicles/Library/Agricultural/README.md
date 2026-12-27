@@ -1,18 +1,51 @@
 # Tractores y maquinaria agrícola — Biblioteca GTBA
 
-**Registros actuales:** 5. Fuente de verdad: [catálogo maestro](../../catalog.csv).
+**Registros actuales:** 12. Fuente de verdad: [catálogo maestro](../../catalog.csv).
 
 ## Tractores con ficha de catálogo
 
 | ID | Modelo | Variante/configuración | Prioridad | Estado | Evidencia |
 |---|---|---|---|---|---|
 | AGR-001 | IAME Pampa | tractor agrícola 1952–1963 | P3 | `research` | `museum_history_documented` |
-| AGR-002 | FIAT Someca | tractores de producción local 1954–1979 | P3 | `research` | `company_history_pending` |
+| AGR-002 | FIAT Someca | tractores locales desde 1954 | P3 | `research` | `company_history_documented_model_breakdown_pending` |
 | AGR-003 | John Deere 1420 | uso general y viñatero; Nueva Línea 1971 | P3 | `research` | `period_factory_publication_and_technical_specs_documented` |
 | AGR-004 | John Deere 2420 | Nueva Línea 1971 | P3 | `research` | `period_factory_publication_and_technical_specs_documented` |
 | AGR-005 | John Deere 3420 | Nueva Línea 1971 | P3 | `research` | `period_factory_publication_and_technical_specs_documented` |
+| AGR-006 | Hanomag R35 | InSud 1952–1959; Rheinstahl Hanomag-Cura desde 1960 | P3 | `research` | `manufacturer_history_and_secondary_model_history_documented` |
+| AGR-007 | Hanomag R55 | InSud 1952–1959; Rheinstahl Hanomag-Cura desde 1960 | P3 | `research` | `manufacturer_history_and_secondary_model_history_documented` |
+| AGR-008 | Hanomag R40 | Rheinstahl Hanomag-Cura, desde 1960 | P3 | `research` | `manufacturer_history_and_secondary_model_history_documented` |
+| AGR-009 | Hanomag R46 | Rheinstahl Hanomag-Cura, desde 1960 | P3 | `research` | `manufacturer_history_and_secondary_model_history_documented` |
+| AGR-010 | Hanomag R57 | Rheinstahl Hanomag-Cura, desde 1960 | P3 | `research` | `manufacturer_history_and_secondary_model_history_documented` |
+| AGR-011 | Hanomag R60 | Rheinstahl Hanomag-Cura, desde 1960 | P3 | `research` | `manufacturer_history_and_secondary_model_history_documented` |
+| AGR-012 | Hanomag R75 | Rheinstahl Hanomag-Cura, desde 1960 | P3 | `research` | `manufacturer_history_and_secondary_model_history_documented` |
 
-## Modelos de John Deere documentados en 1971
+## Hanomag Argentina — modelos fabricados localmente
+
+La historia institucional de Hanomag Argentina confirma que Hanomag Argentina S.A., formada junto con la firma argentina InSud, fabricó los tractores R35 y R55. En 1960 se constituyó Rheinstahl Hanomag-Cura, con planta en Granadero Baigorria (Santa Fe). La historia institucional fecha el cese de operaciones en 1969.
+
+Una investigación sectorial especializada publicada por *Réussir Machinisme* el 20 de mayo de 2020 identifica la gama producida en Argentina:
+- **InSud / Hanomag Argentina (1952–1959):** R35 y R55.
+- **Rheinstahl Hanomag-Cura (desde 1960):** R35, R40, R46, R55, R57, R60 y R75.
+
+Los modelos R35 y R55 aparecen en ambas etapas empresariales. Se conservan como una ficha por denominación comercial, con la sucesión de fabricantes/etapas descrita en la variante; no se crean duplicados por cambio societario.
+
+**Datos técnicos pendientes:** no se incorporan motores, potencia, cilindrada, caja, velocidades, tracción, batalla ni dimensiones hasta localizar catálogos, manuales o pruebas argentinas específicas. Las denominaciones y la cronología general están documentadas, pero la precisión de años de fabricación por modelo aún requiere verificación.
+
+Fuentes:
+- [Hanomag Argentina — historia institucional](https://hanomag.com.ar/web/empresa).
+- [Réussir Machinisme, «Des tracteurs Hanomag construits en Argentine», 20-05-2020](https://www.reussir.fr/articles/des-tracteurs-hanomag-construits-en-argentine).
+
+## Fiat Someca — implantación industrial
+
+Fiat Someca Construcciones Córdoba inició la fabricación de tractores agrícolas en 1954, en Ferreyra, Córdoba. MECON identifica la sociedad como integrada por Fiat, IAME y Sevitar, filial de una empresa francesa productora de tractores. La historia institucional de Fiat también fecha la apertura de la planta de tractores en Córdoba en 1954.
+
+AGR-002 conserva por ahora la familia Fiat Someca como un registro paraguas. No se crean fichas individuales de modelos hasta obtener catálogos argentinos que permitan distinguir denominaciones, versiones y cronología. Quedan pendientes los modelos de agricultura extensiva y uso general descritos en la documentación histórica del proyecto industrial.
+
+Fuentes:
+- [Fiat/Stellantis — 100 años de historia en Argentina](https://www.media.stellantis.com/ar-es/fiat/press/fiat-celebra-sus-100-anos-de-historia-en-el-pais).
+- [MECON — historia industrial de Fiat](https://cdi.mecon.gob.ar/greenstone/collect/informac/index/assoc/HASH013d/6fbb10ce.dir/doc.pdf).
+
+## Modelos John Deere documentados en 1971
 
 La publicación contemporánea de John Deere Argentina en *Revista Carreteras*, año XVI, n.º 57 (enero-marzo de 1971), describe la Nueva Línea fabricada en Granadero Baigorria:
 
@@ -30,20 +63,21 @@ Estos modelos se conservan como inventario de investigación y no como registros
 
 | Fabricante | Modelo / familia | Evidencia disponible | Estado |
 |---|---|---|---|
-| SENOR | B3, JE 40, JE 50, V 60, B4 | Cronología técnica sectorial: B3/JE 40 en 1960, JE 50 en 1964, V 60 en 1968 y B4 en 1972 | PENDIENTE de ficha individual |
-| Vassalli | P 13, P 14, 3-16, J.M.R., 4-17, 900/900 RG | Cronologías de cosechadoras argentinas; la 3-16 aparece también documentada como unidad de 1968 | PENDIENTE de cotejo de variantes |
-| Bernardín | M 11, M 17, M 19 | Fuentes sectoriales y memoria de modelos fabricados en el período | PENDIENTE de documentación primaria |
-| Giubergia | Super G-66, Super G | Cronología de presentaciones de 1963 y 1971 | PENDIENTE de ficha |
+| SENOR | JE 40, JE 50, V 60, B3, B4 y B4 DT | Cronología técnica 1960–1974: JE 40, JE 50, V60, B4 y versión arrocera doble tracción | PENDIENTE de ficha individual |
+| Vassalli | P14, P14 arrocera, 3-16, 3-16 JMR, 4-17, 900/900 JMR | Estudio académico: P14/P14 arrocera (1969), 4-17 (1970), exportaciones y modelos 900 | PENDIENTE de cotejo de variantes |
+| Bernardín | M11, M17, M19 | Fuentes sectoriales; M17 presentado en 1964 | PENDIENTE de documentación primaria |
+| Giubergia | Super G-66, Super G | Cronología de presentaciones 1963 y 1971 | PENDIENTE de ficha |
 | GEMA | Super, S-110 Special, modelo 70 | Cronología de presentaciones 1963, 1967 y 1970 | PENDIENTE de ficha |
 | Aumec | A-M, 1070 Arrocera Extra | Cronología de presentaciones 1964 y 1970 | PENDIENTE de ficha |
 | Araus | 500 Gigante, 410 | Cronología de presentaciones 1965 y 1975 | PENDIENTE de ficha |
 | Rotania | N8S H y otras cosechadoras | Cronología sectorial y documentación de la firma | PENDIENTE de ficha |
+| Bernardín | ML60, SH61 | Estudio académico: cosechadora ML60 (1960) e hileradora SH61 (1961) | PENDIENTE de confirmar fichas y tipología |
 
-Fuentes sectoriales:
+Fuentes sectoriales y académicas:
 - [CAFMA — historia de la maquinaria agrícola argentina](https://cafma.org.ar/index.php/nosotros).
-- [Historia de la mecanización agrícola argentina, capítulo 7](https://www.produccion-animal.com.ar/temas_historia/24-mecanizacion.pdf).
-- [Damián Bil — desarrollo y límites de la industria argentina de tractores (1955–1978)](https://sedici.unlp.edu.ar/bitstream/handle/10915/36496/Documento_completo.pdf?sequence=1).
-- [Pesados Argentinos — cronología de cosechadoras nacionales](https://pesadosargentinos.blogspot.com/search?max-results=7&updated-max=2022-01-31T13%3A32%3A00-03%3A00).
+- [INTA y colaboradores — Historia de la mecanización agrícola argentina, capítulo 7](https://www.produccion-animal.com.ar/temas_historia/24-mecanizacion.pdf).
+- [Damián Bil — Procesos de trabajo en la fabricación de maquinaria agrícola en Argentina (1920–1975)](https://www.researchgate.net/publication/294427076_Procesos_de_trabajo_en_la_fabricacion_de_maquinaria_agricola_en_la_Argentina_1920-1975).
+- [Damián Bil — Desarrollo y límites de la industria argentina de tractores (1955–1978)](https://sedici.unlp.edu.ar/bitstream/handle/10915/36496/Documento_completo.pdf?sequence=1).
 
 ## Criterio
 
