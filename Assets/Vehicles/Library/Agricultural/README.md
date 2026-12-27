@@ -82,3 +82,51 @@ Fuentes sectoriales y académicas:
 ## Criterio
 
 Son máquinas agrícolas e industriales, no tráfico urbano común. La inclusión en el Archivo Automotor Argentino sirve para preservar la historia de la industria nacional y construir una base reutilizable; no implica que cada máquina deba aparecer en GTBA. No confundir producción de tractores con producción de cosechadoras, implementos o parque circulante.
+
+
+## Deutz Argentina — tractores fabricados en Haedo
+
+La publicación industrial del Ministerio de Economía de mayo de 1973 identifica a Deutz Argentina (originariamente DECA Industrial y Comercial), con planta en Haedo, y documenta que la empresa fabricaba tractores desde sus comienzos. Informa más de 35.000 tractores producidos hasta 1972 y una gama de potencias entre 46 y 130 HP. La misma publicación incluye una fotografía identificada como **Deutz A-130 fabricado por Deutz Argentina**. Estas cifras son de empresa/gama y no deben asignarse a un modelo individual.
+
+La investigación sectorial especializada permite identificar los siguientes modelos argentinos adicionales:
+
+| ID | Modelo | Cronología / evidencia | Estado |
+|---|---|---|---|
+| AGR-013 | Deutz A65 | Haedo, desde 1969; evolución de motor 1114 a 2114 desde 1974; producción hasta 1978 según fuente especializada | DOCUMENTADO; falta folleto de fábrica |
+| AGR-014 | Deutz A72 | Haedo, 1976–1979; motor F3L2114 según fuente especializada | DOCUMENTADO; falta cotejo primario |
+| AGR-015 | Deutz A100 | Haedo, 1973–1974; motor F6L1114 según fuente especializada | DOCUMENTADO; baja producción indicada por fuente especializada |
+| AGR-016 | Deutz A130 | Modelo y fabricación argentina identificados explícitamente en publicación MECON de 1973 | DOCUMENTADO; ficha técnica individual pendiente |
+
+No atribuir al A130 la potencia máxima de 130 HP de la gama sin una ficha técnica individual. La potencia y configuración de cada modelo requieren catálogos argentinos de época.
+
+## Massey Ferguson Argentina — gama nacional de los años setenta
+
+MECON documenta la adquisición del control de Rheinstahl Hanomag-Cura por Massey Ferguson en agosto de 1969, la continuidad fabril en Granadero Baigorria y el comienzo de la venta de tractores MF en agosto de 1971. La fuente oficial de época identifica:
+
+| ID | Modelo | Aplicación / cronología documentada | Estado |
+|---|---|---|---|
+| AGR-017 | MF 155 | Introducido en julio de 1971; fruticultura, horticultura y establecimientos pequeños | DOCUMENTADO |
+| AGR-018 | MF 165 | Introducido en julio de 1971; yerba mate, té y explotaciones medianas | DOCUMENTADO |
+| AGR-019 | MF 150 | Lanzado para viñedos; fecha exacta pendiente | DOCUMENTADO; cronología por precisar |
+| AGR-020 | MF 1075 | Incorporado a mediados de 1972 / comienzos de 1973 para cultivos extensivos | DOCUMENTADO |
+| AGR-021 | MF 1095 | Incorporado a mediados de 1972 / comienzos de 1973 para cultivos extensivos | DOCUMENTADO |
+| AGR-022 | MF 1078 | Sustitución de la generación 1075 a mediados de los setenta | DOCUMENTADO; cronología exacta pendiente |
+| AGR-023 | MF 1098 | Sustitución de la generación 1095 a mediados de los setenta | DOCUMENTADO; cronología exacta pendiente |
+| AGR-024 | MF 1088 | Modelo intermedio de la gama renovada de mediados de los setenta | DOCUMENTADO; cronología exacta pendiente |
+
+MECON informa también que la planta superaba los 1.300 empleados y que la participación de Massey Ferguson en el mercado local creció desde 11 % en 1971 a 35,2 % en 1976. Esos porcentajes describen participación de mercado, no cuotas de producción por modelo.
+
+**Datos técnicos pendientes para toda la gama MF:** motores exactos de las versiones argentinas, cilindrada, potencia y norma de medición, transmisión, velocidades, tracción, trochas, batalla, peso, cambios anuales y producción por modelo. No completar esos campos con fichas de otros países sin verificar equivalencia local.
+
+Fuentes principales:
+- MECON, *Información Económica de la Argentina*, n.º 61, mayo de 1973, sección «Deutz Argentina I.C.F.», pp. 27–28. https://cdi.mecon.gob.ar/greenstone/collect/informac/index/assoc/HASH7c6f.dir/doc.pdf
+- MECON, *Información Económica de la Argentina*, n.º 70–71, sección «Massey Ferguson Ltda. — Tractores para el país y el exterior», pp. 36–39. https://cdi.mecon.gob.ar/greenstone/collect/informac/index/assoc/HASH011d/3a62273c.dir/doc.pdf
+- Damián Bil, «Desarrollo y límites de la producción argentina de tractores (1955–1978)», *Mundo Agrario*, vol. 15, n.º 28, 2014. https://www.memoria.fahce.unlp.edu.ar/art_revistas/pr.6172/pr.6172.pdf
+- Pesados Argentinos, fichas de Deutz A65, A72 y A100. https://pesadosargentinos.blogspot.com/2014/01/deutz-65.html ; https://pesadosargentinos.blogspot.com/2016/11/ ; https://pesadosargentinos.blogspot.com/search/label/1973
+
+## Próximas investigaciones
+
+1. Fahr: modelos fabricados localmente hasta 1966, distinguiéndolos de tractores Deutz comercializados posteriormente.
+2. Fiat Someca: identificar denominaciones individuales y variantes nacionales con catálogos argentinos.
+3. Cosechadoras SENOR y Vassalli: convertir cronologías documentadas en fichas por modelo, conservando separadas las variantes arroceras y de doble tracción.
+4. Completar documentación técnica primaria de Deutz y Massey Ferguson.
