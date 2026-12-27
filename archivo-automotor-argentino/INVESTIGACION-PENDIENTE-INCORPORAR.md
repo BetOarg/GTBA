@@ -528,13 +528,14 @@ Ver sección 2.45 del dossier nacional y TRK-007/TRK-035–038/TRK-052.
 
 ## Maquinaria agrícola — siguiente bloque después de la consolidación de cosechadoras (27-12-2026)
 
-Se incorporaron al catálogo AGR-025–037 (SENOR y Vassalli) y AGR-038–052 (Bernardín, Giubergia, GEMA, Aumec, Araus y Rotania). Dossiers:
+Se incorporaron al catálogo AGR-025–037 (SENOR y Vassalli), AGR-038–052 (Bernardín, Giubergia, GEMA, Aumec, Araus y Rotania) y AGR-053–058 (Boffelli y Daniele). Dossiers:
 - `archivo-automotor-argentino/COSECHADORAS-SENOR-VASSALLI-1960-1978.md`
 - `archivo-automotor-argentino/COSECHADORAS-BERNARDIN-GIUBERGIA-GEMA-AUMEC-ARAUZ-ROTANIA.md`
+- `archivo-automotor-argentino/COSECHADORAS-BOFFELLI-DANIELE.md`
 
 Pendientes prioritarios, aún sin altas individuales:
-- **Daniele:** JS61, D-66 y variantes del período; distinguir cambios de cabina, plataforma y motorización.
-- **Boffelli y Flamini:** identificar cosechadoras completas, prototipos y continuidad industrial. Boffelli vendió instalaciones a Bernardín en 1974; no confundir activos fabriles con modelos de ambas marcas.
+- **Flamini:** identificar prototipos y unidades de pequeña escala en San Vicente; distinguirlo de una fábrica seriada.
+- **Rector:** Super Rector C.63/C.64 y variantes, con cronología y fabricación local por confirmar.
 - **Rector:** Super Rector C.63/C.64 y variantes, con cronología y fabricación local por confirmar.
 - **Magnano:** cosechadoras y maquinaria agrícola, distinguir modelos de implementos y chasis industriales.
 - **Susana:** cosechadoras automotrices y de arrastre; identificar modelos y cronologías de la década.
