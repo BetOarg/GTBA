@@ -80,7 +80,7 @@ No limitar el inventario a motos de dos ruedas. Revisar motofurgones, triciclos,
 
 ## 4. Tractores y maquinaria agrícola
 
-**Esta es una de las brechas más claras del catálogo actual:** solo hay dos registros de tractores (IAME Pampa y FIAT Someca), mientras que la historiografía documenta una industria con numerosos fabricantes y un volumen significativo de producción local.
+**Esta es una de las brechas más claras del catálogo actual:** hay 24 registros de tractores (IAME Pampa, FIAT Someca, John Deere, Hanomag, Deutz y Massey Ferguson), mientras que la historiografía documenta una industria con numerosos fabricantes y un volumen significativo de producción local.
 
 ### 4.1 Empresas documentadas
 
@@ -88,8 +88,8 @@ No limitar el inventario a motos de dos ruedas. Revisar motofurgones, triciclos,
 |---|---|---|
 | IAME / DINFIA | Tractor Pampa, iniciado en 1952; producción discontinuada a comienzos de los sesenta | Series, motores, transmisiones, cambios por año y unidades |
 | FIAT / FIAT Concord / Someca | Producción nacional desde 1952 con asistencia técnica Fiat; luego gran escala en Sauce Viejo | Separar Pampa/Someca de gamas Fiat; identificar modelos y cronología |
-| Hanomag Cura | Fabricación local desde fines de los cincuenta; instalaciones transferidas a Massey Ferguson en 1971 | Modelos, variantes, motores y continuidad industrial |
-| DECA / Deutz | Producción nacional; gama ampliada en los sesenta y setenta, incluido un modelo de 130 CV en 1969 | Identificar A-55/A-65/A-85/A-100/A-130 y confirmar nomenclatura local |
+| Hanomag Cura / Massey Ferguson | Hanomag R35/R40/R46/R55/R57/R60/R75 y gama MF desde 1971; MF 150/155/165/1075/1095/1078/1088/1098 identificados | Completar variantes, motores, cronología exacta y continuidad industrial |
+| DECA / Deutz | Producción nacional en Haedo; A65, A72, A100 y A130 ya identificados en el catálogo | Completar gama A-30/A-35/A-40/A-45/A-50/A-55/A-70/A-85/A-110/A-144 y confirmar cronologías con catálogos argentinos |
 | Fahr Argentina | Producción local desde fines de los cincuenta; cesó en 1966 y Deutz asumió comercialización de unidades | Modelos argentinos, cronología y transición de marca |
 | John Deere Argentina | Planta en Granadero Baigorria; producción local desde fines de los cincuenta | Modelos por año, series, motores y evolución |
 | RyCSA / Case | Producción de tractores en los primeros sesenta; salida del mercado en 1964 | Identificar modelos y confirmar alcance de fabricación local |
