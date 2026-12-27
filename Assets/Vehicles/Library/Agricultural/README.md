@@ -159,4 +159,4 @@ Fuentes principales:
 
 ## Dossier de cosechadoras SENOR y Vassalli
 
-Se incorpora [Cosechadoras SENOR y Vassalli (1943–1978)](../../../archivo-automotor-argentino/COSECHADORAS-SENOR-VASSALLI-1960-1978.md), con cronologías, variantes, características verificadas y límites de evidencia. Los modelos registrados no son modelos 3D terminados.
+Se incorpora [Cosechadoras SENOR y Vassalli (1943–1978)](../../../../archivo-automotor-argentino/COSECHADORAS-SENOR-VASSALLI-1960-1978.md), con cronologías, variantes, características verificadas y límites de evidencia. Los modelos registrados no son modelos 3D terminados.
