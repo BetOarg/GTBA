@@ -2052,3 +2052,52 @@ Fuentes:
 - Camión Argentino, Chevrolet C-60 y códigos D-6803/D-6503: https://camionargentino.blogspot.com/2015/08/chevrolet-c-60-1966.html
 
 **Conservación:** se agrega TRK-052 sin modificar IDs anteriores. TRK-007 mantiene su ID y conserva códigos internos sin correspondencias no probadas.
+
+
+## 2.46 — Peugeot 403, pick-up T4B y Rastrojero Conosur / S-73
+
+### Peugeot 403 sedán argentino — CAR-027
+
+- I.A.F.A. comenzó el ensamblaje local del 403 en 1958; la fabricación nacional en la planta de Berazategui se inició en 1960. La producción continuó hasta 1965 bajo las estructuras empresariales sucesoras.
+- ADEFA, Anuario 1968, registra **22.120 Peugeot 403** en su tabla histórica 1959/67: 13.646 acumulados en el bloque 1959/62, 5.702 en 1963, 1.972 en 1964 y 800 en 1965. La tabla es fuente estadística primaria para el total; la periodización 1958 ensamblaje / 1960 fabricación surge de la reconstrucción histórica de la planta.
+- La versión argentina se produjo como sedán. Las carrocerías rural, furgón y otras variantes europeas no deben incorporarse como fabricación nacional sin prueba específica.
+- Mecánica de referencia documentada: cuatro cilindros, aproximadamente 1.5 litros, 58 CV, caja manual de cuatro marchas con palanca al volante. Verificar códigos y cambios de serie antes de preparar una unidad 3D.
+- **Cronología:** distinguir 1958 como inicio de ensamblaje de 1960 como comienzo de fabricación nacional en Berazategui. Algunas notas institucionales retrospectivas sitúan el inicio de producción en 1961; mantener la diferencia de términos y no reducirla a una fecha única sin documentación fabril adicional.
+
+**Fuentes:**
+- ADEFA, *Industria Automotriz Argentina 1968*, tabla SAFRAR, Peugeot 403: https://adefa.org.ar/upload/anuarios/anuarios_old/1968.pdf#page=9
+- Autocosmos, historia del Peugeot 403 argentino y de I.A.F.A.: https://especiales.autocosmos.com.ar/autos-clasicos-argentina/noticias/2025/10/02/autos-clasicos-de-argentina-peugeot-403
+- Peugeot / Stellantis, historia institucional de la marca en Argentina: https://www.media.stellantis.com/ar-es/peugeot/press/peugeot-celebra-sus-60-anos-en-autoclasica
+
+### Peugeot T4B — UTL-032
+
+- Pick-up nacional de SAFRAR presentada a la prensa en agosto de 1967. El frente y la cabina derivan visualmente del 403; utiliza el motor XC6-B y la caja del 404. Es una combinación industrial específica y no una 403 sedán convertida artesanalmente.
+- Se documentan cabina simple y una variante posterior de doble cabina, descrita por Autocosmos como carrocería exclusiva del mercado argentino. Mantener ambas dentro del ID UTL-032 mientras no se demuestre que requieren registros independientes; no duplicar identificadores.
+- La prueba contemporánea publicada en *Automundo* N.º 117 (agosto de 1967) informa motor XC6-B naftero de 1.618 cm³ y 76 HP SAE a 5.500 rpm, caja de cuatro marchas sincronizadas con palanca al volante, tracción trasera y carga útil de 850 kg. La cifra de 76 HP SAE es compatible aproximadamente con 65 CV en otras fuentes; no tratarlo automáticamente como motores diferentes.
+- Cotas publicadas para la configuración ensayada: batalla 2.900 mm; largo 4.630 mm; ancho 1.680 mm; alto 1.510 mm; trochas 1.340/1.320 mm; caja 2.020 × 1.380 × 410 mm. La fuente describe dos o tres plazas. Estas medidas no se deben aplicar a la doble cabina sin cotejo.
+- ADEFA 1968 registra 811 unidades T4B-5821 para 1967. Fuentes especializadas que reproducen los totales ADEFA informan 15.878 unidades acumuladas entre 1967 y 1973. La pick-up cesó en 1973 y fue sucedida por la 404 Pick-up.
+- Separación obligatoria: Peugeot 403 sedán CAR-027; T4B UTL-032; Peugeot 404 Pick-up UTL-010. No intercambiar carrocerías, cotas ni motorizaciones sin verificar el año/variante.
+
+**Fuentes:**
+- Test del Ayer, transcripción de la presentación y prueba de época, *Automundo* N.º 117, agosto de 1967: https://www.testdelayer.com.ar/industria/peugeot-t4b/peugeot-t4b.htm
+- ADEFA, *Industria Automotriz Argentina 1968*, fila T4B-5821: https://adefa.org.ar/upload/anuarios/anuarios_old/1968.pdf#page=9
+- Autocosmos, historia del 403 y T4B, incluida doble cabina: https://especiales.autocosmos.com.ar/autos-clasicos-argentina/noticias/2025/10/02/autos-clasicos-de-argentina-peugeot-403
+- Autoweb, producción nacional Peugeot y cifras ADEFA: https://test.autoweb.com.ar/2024/04/26/2008-nacional-todos-los-peugeot-que-se-hicieron-en-la-argentina/
+
+### IME Rastrojero Conosur / S-73 — CAR-113
+
+- El Conosur (uso particular) y S-73 (taxi) corresponden al sedán de cuatro puertas desarrollado sobre el bastidor/plataforma del Rastrojero. No es una pick-up ni una carrocería sedán de producción integral en la línea principal de IME.
+- La versión apareció en la renovación de la gama de 1974; la producción documentada comenzó en 1975. La carrocería se construía fuera de la fábrica. La fuente consultada no identifica de manera concluyente al carrocero: no atribuirla a Bernametal ni a otro constructor sin documento primario.
+- Motor diésel Indenor XD-4.88, cuatro cilindros, 1.948 cm³, compartido con la familia Rastrojero. Bastidor; suspensión delantera independiente de paralelogramo deformable con barras de torsión; eje trasero rígido con elásticos longitudinales.
+- Dimensiones publicadas: largo 4.390 mm, alto 1.630 mm, batalla 2.680 mm. Habitáculo con dos asientos enterizos y capacidad declarada de hasta seis pasajeros.
+- Producción: 452 unidades en 1975, 33 en 1976 y 221 en 1977; total **716 unidades**. Se conserva la cifra como producción, no como parque circulante.
+- Mantenerlo separado de las pick-ups Rastrojero Diesel (UTL-005) y de las transformaciones doble cabina de camionetas, así como del prototipo taxi anterior de 1974.
+
+**Fuente principal:** Gustavo Feder, «El Rastrojero taxi», *Autos del Podio*, 4-04-2020: https://autosdelpodio.com/autos/el-rastrojero-taxi/
+
+### Estado de esta tanda
+
+- CAR-027: cronología, producción total y mecánica base ampliadas; detalles de serie y documentación fabril siguen pendientes.
+- UTL-032: identificación, variantes simple/doble cabina, ficha técnica contemporánea y producción ampliadas; cotas de doble cabina y despiece por año siguen pendientes.
+- CAR-113: mecánica, dimensiones y producción ampliadas; constructor exacto de carrocería y documentación de fábrica siguen pendientes.
+- No se crean registros nuevos ni se modifican IDs. Se conservan las tres fichas existentes y la separación entre sedán, pick-up y sucesor.
