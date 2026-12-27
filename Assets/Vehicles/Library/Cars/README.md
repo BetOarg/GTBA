@@ -21,7 +21,7 @@ No se exige prueba individual de circulación en CABA/AMBA para incluir un model
 | CAR-011 | Dodge RT | Coupe | P2 | `backlog` | `needs_variant_validation` |
 | CAR-012 | Dodge 1500 | sedán 1978 / variante GT-100 | P1 | `research` | `period_test_and_specification_documented` |
 | CAR-013 | Dodge 1500 | Rural | P1 | `research` | `1978_period_test_confirmed_local_frequency_pending` |
-| CAR-014 | Fiat 600 | E_R_S_by_year | P2 | `backlog` | `needs_variant_validation` |
+| CAR-014 | Fiat 600 | 600 inicial, D, E, R y S por serie/año (1960–1982) | P1 | `research` | `FIAT_STELLANTIS_FACTORY_HISTORY_AND_ADEFA_294197_UNITS_1960_1982` |
 | CAR-015 | Fiat 128 | sedán primera serie 1971–1978 | P1 | `research` | `local_production_and_period_versions_documented` |
 | CAR-016 | Fiat 128 | Europa sedán desde 1978 | P1 | `research` | `1978_local_restyle_documented` |
 | CAR-017 | Fiat 128 IAVA | TV 1100 / TV 1300 / Europa por serie | P2 | `research` | `period_IAVA_variants_and_technical_features_documented` |
@@ -215,3 +215,29 @@ La matriz separa generaciones, carrocerías y variantes mecánicas; no implica q
 
 
 **Corrección de clasificación:** el ID histórico `CAR-038` se conserva, pero la SIAM Argenta es una pick-up, no un sedán. Su primera serie (Austin A55 derivada, ensamblada) se encuentra ahora en el índice de pick-ups; la segunda serie de diseño local se registra como `UTL-040`. No se elimina ni renumera CAR-038.
+
+
+## Fiat 600 — series nacionales y cronología (CAR-014)
+
+La documentación institucional de Fiat/Stellantis y las estadísticas de ADEFA permiten reconstruir la evolución argentina del 600 sin reducirla a una única carrocería genérica:
+
+| Serie | Cronología argentina | Identificación principal |
+|---|---|---|
+| 600 inicial | Desde abril de 1960 | Motor 633 cm³; primeras carrocerías importadas desarmadas, nacionalización de estampados desde 1963. |
+| 600 D | Desde 1962 | Motor 767 cm³ y 32 hp; puertas de apertura contraviento. |
+| Evolución D | 1964 | Mejoras de refrigeración, lubricación, carburación, tablero e interior; conserva motor 767 cm³. |
+| 600 E | Desde abril de 1965 | Puertas convencionales abisagradas en el pilar delantero; cambios de frontal y detalles hasta 1968. |
+| E actualizado | 1968–noviembre 1970 | Motor 797 cm³ y 36 hp; paragolpes y detalles exteriores revisados. |
+| 600 R | Noviembre 1970–julio 1977 | Motor 797 cm³ con compresión 7,8:1; frente, llantas, volante, asientos y tapizados actualizados. |
+| 600 S | Desde julio 1977; hasta abril 1982 | Motor 843 cm³ derivado del Fiat 133, giro inverso del cigüeñal; paragolpes en U y eliminación de cromados. |
+
+**Producción:** ADEFA registra 271.088 unidades acumuladas hasta 1977, más 6.351 (1978), 5.610 (1979), 7.251 (1980), 2.872 (1981) y 1.025 (1982): **294.197 unidades** en total. La última se fabricó el 9 de abril de 1982.
+
+**Criterio visual para el futuro modelado:** distinguir las puertas suicidas de las convencionales; los cambios de escudo, paragolpes, llantas, molduras, tablero, asientos y volante; y sobre todo el motor 797 de las series E/R frente al 843 de la S. Para un vehículo de 1978 corresponde la serie S, no una R tardía ni los detalles estéticos de 1981.
+
+**Fuentes:**
+- [Fiat/Stellantis — El Fiat 600 y su legado de 65 años en Argentina](https://www.media.stellantis.com/ar-es/fiat/press/el-fiat-600-y-su-legado-de-65-anos-en-la-cultura-automotriz-argentina).
+- [ADEFA — Anuario 1982, producción acumulada del Fiat 600](https://adefa.org.ar/upload/anuarios/anuarios_old/1982.pdf#page=8).
+- [Universidad Nacional de Córdoba — Motor Fiat 600](https://fcefyn.unc.edu.ar/facultad/general/museos-fcefyn/museo-cientifico-tecnologico/colecciones/motores-automotrices/motor-fiat-600/).
+
+**Conservación:** se mantiene el ID CAR-014. No se crean fichas separadas para las series mientras sean evoluciones de la misma familia de carrocería.
