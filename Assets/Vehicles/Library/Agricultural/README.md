@@ -18,7 +18,7 @@
 | AGR-010 | Hanomag R57 | Rheinstahl Hanomag-Cura, desde 1960 | P3 | `research` | `manufacturer_history_and_secondary_model_history_documented` |
 | AGR-011 | Hanomag R60 | Rheinstahl Hanomag-Cura, desde 1960 | P3 | `research` | `manufacturer_history_and_secondary_model_history_documented` |
 | AGR-012 | Hanomag R75 | Rheinstahl Hanomag-Cura, desde 1960 | P3 | `research` | `manufacturer_history_and_secondary_model_history_documented` |
-| AGR-013 | Deutz A65 | Haedo, desde 1969; motores 1114/2114 según año | P3 | `research` | `specialist_model_history_and_local_factory_data` |
+| AGR-013 | Deutz A65 | Haedo, desde 1969; motores 1114/2114 según año | P2 | `research` | `period_model_history_and_local_factory_data` |
 | AGR-014 | Deutz A72 | Haedo, 1976–1979 | P3 | `research` | `specialist_model_history` |
 | AGR-015 | Deutz A100 | Haedo, 1973–1974 | P3 | `research` | `specialist_model_history` |
 | AGR-016 | Deutz A130 | fabricación local identificada en MECON 1973 | P3 | `research` | `period_government_industry_publication` |
