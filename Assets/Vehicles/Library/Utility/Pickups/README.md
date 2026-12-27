@@ -59,3 +59,36 @@ Fuentes:
 - [UNLa, folleto histórico Chrysler-Fevre, seis versiones D-100/D-200](https://institutodehistoria.unlam.edu.ar/upload/adjuntos/articulo/105_Banners.pdf#page=2).
 - [ADEFA, Anuario 1978, producción por modelo de D-100/DP-100/D-200/DP-200](https://adefa.org.ar/upload/anuarios/anuarios_old/1978.pdf#page=7).
 - [Autocosmos, historia argentina de Dodge D-100 y D-200](https://especiales.autocosmos.com.ar/autos-clasicos-argentina/noticias/2025/01/30/autos-clasicos-de-argentina-dodge-d-100).
+
+
+## Peugeot T4B — pick-up derivada del 403 (1967–1973)
+
+La T4B es una pick-up argentina de SAFRAR, presentada a la prensa en agosto de 1967. Su cabina y sector delantero conservan la identidad visual del Peugeot 403, mientras que el motor y la caja proceden del 404. No es una 403 sedán modificada ni debe compartir sin ajustes la geometría de la Peugeot 404 Pick-up (UTL-010).
+
+**Variantes de carrocería**
+- Cabina simple: configuración de trabajo, dos o tres plazas según la ficha contemporánea.
+- Doble cabina: variante posterior de cuatro puertas, descrita por fuentes especializadas como exclusiva de Argentina. Mantenerla como configuración diferenciada dentro de UTL-032; no crear otro ID hasta establecer si hay diferencias estructurales y cronológicas suficientes para una ficha independiente.
+- No transferir las dimensiones publicadas para la cabina simple a la doble cabina.
+
+**Ficha técnica de época para la cabina simple**
+- Motor Peugeot XC6-B, naftero, cuatro cilindros, 1.618 cm³; 76 HP SAE a 5.500 rpm (cifra que otras fuentes expresan como aproximadamente 65 CV).
+- Tracción trasera; caja C3 de cuatro marchas sincronizadas, con palanca en la columna.
+- Suspensión delantera similar a la del 403, con elástico transversal; eje trasero rígido y elásticos semielípticos.
+- Frenos hidráulicos a tambor en las cuatro ruedas.
+- Batalla 2.900 mm; largo 4.630 mm; ancho 1.680 mm; alto 1.510 mm.
+- Trochas: 1.340 mm delante y 1.320 mm detrás.
+- Caja de carga: 2.020 × 1.380 × 410 mm.
+- Carga útil declarada: 850 kg; peso en orden de marcha 1.250 kg; peso total autorizado 2.100 kg.
+
+**Producción y cronología**
+- Presentación documentada en agosto de 1967; ADEFA registra 811 unidades para 1967.
+- Producción total 1967–1973: 15.878 unidades, cifra atribuida a ADEFA por fuentes históricas especializadas.
+- Discontinuada en 1973 y sucedida por la Peugeot 404 Pick-up.
+
+**Fuentes**
+- [Test del Ayer — presentación y prueba contemporánea, Automundo N.º 117, agosto de 1967](https://www.testdelayer.com.ar/industria/peugeot-t4b/peugeot-t4b.htm).
+- [ADEFA — Anuario 1968, tabla de producción, fila T4B-5821](https://adefa.org.ar/upload/anuarios/anuarios_old/1968.pdf#page=9).
+- [Autocosmos — Peugeot 403 y T4B, variante doble cabina y transición a 404 Pick-up](https://especiales.autocosmos.com.ar/autos-clasicos-argentina/noticias/2025/10/02/autos-clasicos-de-argentina-peugeot-403).
+- [Autoweb — producción nacional Peugeot, totales ADEFA](https://test.autoweb.com.ar/2024/04/26/2008-nacional-todos-los-peugeot-que-se-hicieron-en-la-argentina/).
+
+**Conservación:** se mantiene el ID UTL-032. La Peugeot 404 Pick-up continúa separada en UTL-010.
