@@ -80,7 +80,7 @@ No limitar el inventario a motos de dos ruedas. Revisar motofurgones, triciclos,
 
 ## 4. Tractores y maquinaria agrícola
 
-**Esta es una de las brechas más claras del catálogo actual:** hay 24 registros de tractores y 13 cosechadoras (SENOR y Vassalli), además de otros fabricantes pendientes, mientras que la historiografía documenta una industria con numerosos fabricantes y un volumen significativo de producción local.
+**Esta es una de las brechas más claras del catálogo actual:** hay 24 registros de tractores y 28 cosechadoras/hileradoras de SENOR, Vassalli, Bernardín, Giubergia, GEMA, Aumec, Araus y Rotania, además de otros fabricantes pendientes, mientras que la historiografía documenta una industria con numerosos fabricantes y un volumen significativo de producción local.
 
 ### 4.1 Empresas documentadas
 
@@ -131,7 +131,7 @@ Los nombres anteriores no se deben transformar en filas hasta obtener al menos u
 
 ### 4.2 Otras máquinas agrícolas e industriales
 
-La base ya incorpora cosechadoras SENOR B3/B3A, JE40, JE50, V60, B4/B4 DT y Vassalli 3-16/JMR, P14/P14 Arrocera, 4-17 y 900 (AGR-025–037). La siguiente prioridad es completar Bernardín, Giubergia, GEMA, Aumec, Araus, Rotania, Daniele y otros fabricantes, además de sembradoras, pulverizadoras, arados, rastras, acoplados, motores estacionarios, bombas, elevadores y máquinas viales.
+La base ya incorpora cosechadoras/hileradoras SENOR, Vassalli, Bernardín, Giubergia, GEMA, Aumec, Araus y Rotania (AGR-025–052). La siguiente prioridad es completar Daniele, Boffelli, Flamini, Rector, Magnano, Susana, Marani, MaGar, Aipridec, Folguera, Pecayna y otros fabricantes, además de sembradoras, pulverizadoras, arados, rastras, acoplados, motores estacionarios, bombas, elevadores y máquinas viales.
 
 ## 5. Camiones, ómnibus, colectivos y carrocerías
 
