@@ -1,6 +1,6 @@
 # Biblioteca de vehículos — GTBA / Buenos Aires 1978
 
-Biblioteca central de modelos históricos del proyecto. El catálogo maestro sigue siendo `catalog.csv`; esta carpeta organiza la investigación, producción y entregas. **Total actual: 387 registros**, distribuidos por familia:
+Biblioteca central de modelos históricos del proyecto. El catálogo maestro sigue siendo `catalog.csv`; esta carpeta organiza la investigación, producción y entregas. **Total actual: 400 registros**, distribuidos por familia:
 
 ## Familias
 
@@ -13,7 +13,7 @@ Biblioteca central de modelos históricos del proyecto. El catálogo maestro sig
 - [Utilitarios especializados](Library/Utility/Specialized/README.md) — 24 registros
 - [Emergencias](Library/Emergency/README.md) — 6 registros
 - [Motocicletas, motonetas y ciclomotores](Library/Motorcycles/README.md) — 90 registros
-- [Tractores y maquinaria agrícola](Library/Agricultural/README.md) — 24 registros
+- [Tractores y maquinaria agrícola](Library/Agricultural/README.md) — 37 registros
 
 Los conteos son los índices vigentes de la rama de trabajo y deben mantenerse sincronizados con `catalog.csv`. Chasis y carrocerías de colectivos son inventarios separados, no duplicados de una misma unidad.
 
