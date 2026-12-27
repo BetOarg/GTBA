@@ -1,6 +1,6 @@
 # Tractores y maquinaria agrícola — Biblioteca GTBA
 
-**Registros actuales:** 52. Fuente de verdad: [catálogo maestro](../../catalog.csv).
+**Registros actuales:** 58. Fuente de verdad: [catálogo maestro](../../catalog.csv).
 
 ## Tractores con ficha de catálogo
 
@@ -58,6 +58,12 @@
 | AGR-050 | Aumec 1070 Arrocera Extra | presentada en 1970; fabricación desde 1973 | P2 | `research` | `period_model_technical_description_and_secondary_chronology` |
 | AGR-051 | Araus 500 Gigante | presentada en 1965 | P3 | `research` | `secondary_model_chronology` |
 | AGR-052 | Rotania N8S H | presentada en 1975 | P2 | `research` | `secondary_model_chronology` |
+| AGR-053 | Boffelli J24 | cosechadora automotriz, modelo más fabricado de la firma | P2 | `research` | `period_industry_history_and_secondary_model_history` |
+| AGR-054 | Boffelli J14 | cosechadora automotriz desde circa 1961 | P2 | `research` | `period_advertising_and_secondary_technical_description` |
+| AGR-055 | Boffelli J70 | cosechadora automotriz, mediados/fines de los sesenta | P2 | `research` | `period_brochure_and_secondary_model_history` |
+| AGR-056 | Boffelli 7020 | cosechadora automotriz, 1966–1975 aprox. | P2 | `research` | `secondary_model_technical_description` |
+| AGR-057 | Daniele JS61 | cosechadora automotriz, 1961–1964 | P2 | `research` | `period_industry_history_and_secondary_model_history` |
+| AGR-058 | Daniele D-66 | cosechadora automotriz de los años setenta | P2 | `research` | `period_market_history_and_secondary_model_history` |
 
 ## Hanomag Argentina — modelos fabricados localmente
 
@@ -111,6 +117,8 @@ Estos modelos se conservan como inventario de investigación y no como registros
 | Aumec | A-M y 1070 Arrocera Extra | Incorporados como AGR-049–050; 1070: presentación 1970 y fabricación desde 1973 | REGISTRADOS; cronología diferenciada |
 | Araus | 500 Gigante | Incorporado como AGR-051; Araus 410 permanece pendiente de identificación precisa | PARCIALMENTE REGISTRADO |
 | Rotania | N8S H | Incorporado como AGR-052; otras cosechadoras permanecen pendientes | PARCIALMENTE REGISTRADO |
+| Boffelli | J24, J14, J70 y 7020 | Incorporados como AGR-053–056; fabricación local en San Vicente | REGISTRADOS; series técnicas en revisión |
+| Daniele | JS61 y D-66 | Incorporados como AGR-057–058; JS61 1961–64 y D-66 en los setenta | REGISTRADOS; cronología/técnica en revisión |
 | Bernardín | ML60 y SH61 | Incorporados como AGR-039 y AGR-040; SH61 clasificada como hileradora de arrastre | REGISTRADOS; técnica en revisión |
 
 Fuentes sectoriales y académicas:
@@ -180,3 +188,8 @@ Se incorpora [Cosechadoras SENOR y Vassalli (1943–1978)](../../../../archivo-a
 ## Dossier de otros fabricantes nacionales
 
 Se incorpora [Bernardín, Giubergia, GEMA, Aumec, Araus y Rotania](../../../../archivo-automotor-argentino/COSECHADORAS-BERNARDIN-GIUBERGIA-GEMA-AUMEC-ARAUZ-ROTANIA.md), con cronologías, modelos, discrepancias y límites técnicos.
+
+
+## Dossier Boffelli y Daniele
+
+Se incorpora [Boffelli y Daniele (1958–1978)](../../../../archivo-automotor-argentino/COSECHADORAS-BOFFELLI-DANIELE.md), con modelos, cronologías y límites de evidencia.
