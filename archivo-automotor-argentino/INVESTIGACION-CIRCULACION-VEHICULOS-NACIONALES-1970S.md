@@ -2101,3 +2101,47 @@ Fuentes:
 - UTL-032: identificación, variantes simple/doble cabina, ficha técnica contemporánea y producción ampliadas; cotas de doble cabina y despiece por año siguen pendientes.
 - CAR-113: mecánica, dimensiones y producción ampliadas; constructor exacto de carrocería y documentación de fábrica siguen pendientes.
 - No se crean registros nuevos ni se modifican IDs. Se conservan las tres fichas existentes y la separación entre sedán, pick-up y sucesor.
+
+
+## 2.47 — Fiat 600 argentino: series 600, D, E, R y S
+
+La reconstrucción de Fiat/Stellantis y las estadísticas oficiales ADEFA permiten precisar la familia ya registrada como **CAR-014**. No se crean IDs independientes para cada serie porque corresponden a evoluciones de la misma familia de carrocería; sí deben tratarse como variantes visuales y mecánicas por año.
+
+### Cronología y diferencias
+
+- **600 inicial (desde abril de 1960):** primer Fiat de producción nacional. Motor trasero de cuatro cilindros, 633 cm³ y aproximadamente 22 hp. Las primeras unidades usaron carrocerías desarmadas importadas de Italia; la sección de estampados local comenzó a operar en 1963, mientras motores, cajas y otros componentes mecánicos se producían en Córdoba.
+- **600 D (desde 1962):** motor de 767 cm³ y 32 hp. Conservó las puertas de apertura contraviento y sumó ventiletes.
+- **Evolución D (agosto de 1964):** mejoras de refrigeración sellada, filtrado de aceite, carburador, ventilación del cárter, llave de encendido, asientos, volante e insignias. No confundirla con una nueva cilindrada.
+- **600 E (abril de 1965):** cambio de puertas a bisagras delanteras. A fines de 1966 recibió ópticas de mayor diámetro, llantas ventiladas, panel frontal y escudo revisados.
+- **E actualizado (1968–noviembre de 1970):** paragolpes rediseñados y motor de 797 cm³, 36 hp.
+- **600 R (noviembre de 1970–julio de 1977):** mantiene 797 cm³; relación de compresión 7,8:1, nueva ornamentación frontal, menos cromados, llantas sin tazas, volante de dos rayos, asientos y tapizados renovados. Fue la serie más longeva.
+- **600 S (desde julio de 1977):** motor 100 R7.038 de 843 cm³ derivado del Fiat 133, con giro del cigüeñal en sentido contrario a las agujas del reloj. Se distingue por paragolpes de sección U, uñas de goma, eliminación de ornamentación cromada y escudo frontal negro con filetes.
+- En 1981 recibió aros de ópticas y escudo en plástico negro satinado. Estos detalles quedan fuera de una escena fechada en 1978.
+- La última unidad se fabricó el 9 de abril de 1982.
+
+### Producción acumulada
+
+ADEFA 1982 registra 271.088 Fiat 600 acumulados hasta 1977 y la siguiente producción anual:
+- 1978: 6.351
+- 1979: 5.610
+- 1980: 7.251
+- 1981: 2.872
+- 1982: 1.025
+
+**Total nacional: 294.197 unidades (1960–1982).** No confundir este acumulado oficial con cifras secundarias diferentes ni utilizarlo como estimación del parque circulante.
+
+### Relevancia para el inventario de los setenta
+
+- Para 1970–noviembre de 1970, corresponde la serie E actualizada.
+- Desde noviembre de 1970 hasta julio de 1977, corresponde la serie R.
+- Desde julio de 1977 y durante 1978–1979, corresponde la serie S.
+- Para GTBA 1978, la variante correcta es **Fiat 600 S**, con motor 843 cm³ y rasgos exteriores de la serie S previa a los cambios de 1981.
+
+### Fuentes
+
+- Fiat/Stellantis, «El Fiat 600 y su legado de 65 años en la cultura automotriz argentina», 8-04-2025: https://www.media.stellantis.com/ar-es/fiat/press/el-fiat-600-y-su-legado-de-65-anos-en-la-cultura-automotriz-argentina
+- ADEFA, *Industria Automotriz Argentina 1982*, tabla Sevel/FIAT 600: https://adefa.org.ar/upload/anuarios/anuarios_old/1982.pdf#page=8
+- Universidad Nacional de Córdoba, ficha del motor Fiat 600: https://fcefyn.unc.edu.ar/facultad/general/museos-fcefyn/museo-cientifico-tecnologico/colecciones/motores-automotrices/motor-fiat-600/
+- Autocosmos, historia del Fiat 600 argentino: https://especiales.autocosmos.com.ar/autos-clasicos-argentina/noticias/2024/07/11/autos-clasicos-de-argentina-fiat-600
+
+**Estado:** CAR-014 pasa de ficha genérica pendiente de variantes a investigación documentada de series, cronología y producción. Quedan pendientes las diferencias menores de carrocería por año, cotas de cada serie y manuales de taller originales para validar detalles de mecánica y tablero.
