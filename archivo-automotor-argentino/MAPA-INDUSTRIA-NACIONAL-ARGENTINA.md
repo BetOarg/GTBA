@@ -207,3 +207,11 @@ No crear una ficha de vehículo solo porque un proveedor fabricó su motor. Los 
 - El índice agrícola se amplía de 2 a 5 registros. Se agrega además un inventario de cosechadoras y maquinaria agrícola nacional como candidatos pendientes, sin crear fichas prematuras.
 - Fuente de época: *Revista Carreteras*, año XVI, n.º 57, enero-marzo de 1971, pp. 20–21. [Documento](https://www.aacarreteras.org.ar/pdfs/revista-carreteras/57.pdf).
 - Los nuevos IDs son aditivos. No se modifica ni elimina ningún identificador previo.
+
+
+## Tractores nacionales — Hanomag y Fiat Someca (27-12-2026)
+
+- **Hanomag / InSud:** fabricación argentina de R35 y R55 durante 1952–1959. Desde 1960, Rheinstahl Hanomag-Cura produjo R35, R40, R46, R55, R57, R60 y R75 en Granadero Baigorria; cese societario en 1969.
+- Se agregan AGR-006 a AGR-012, una ficha por denominación comercial, evitando duplicar R35/R55 por cambio de socio fabricante. Los datos técnicos detallados quedan pendientes de catálogos argentinos.
+- **Fiat Someca:** inicio de producción de tractores en Ferreyra, Córdoba, en 1954. La sociedad integró Fiat, IAME y Sevitar. Se enriquece AGR-002, aún como familia paraguas hasta identificar modelos argentinos con documentación de fábrica.
+- Fuentes: [Hanomag Argentina](https://hanomag.com.ar/web/empresa), [Réussir Machinisme (2020)](https://www.reussir.fr/articles/des-tracteurs-hanomag-construits-en-argentine), [Fiat/Stellantis](https://www.media.stellantis.com/ar-es/fiat/press/fiat-celebra-sus-100-anos-de-historia-en-el-pais), [MECON](https://cdi.mecon.gob.ar/greenstone/collect/informac/index/assoc/HASH013d/6fbb10ce.dir/doc.pdf).
