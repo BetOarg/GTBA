@@ -526,18 +526,24 @@ Ver sección 2.45 del dossier nacional y TRK-007/TRK-035–038/TRK-052.
 - Se amplía el índice agrícola a 12 registros y se actualizan los conteos de la biblioteca. No se eliminan ni renumeran registros previos.
 
 
-## Maquinaria agrícola — siguiente bloque después de SENOR y Vassalli (27-12-2026)
+## Maquinaria agrícola — siguiente bloque después de la consolidación de cosechadoras (27-12-2026)
 
-Se incorporaron al catálogo los modelos SENOR B3, B3A, JE 40, JE 50, V60, B4 y B4 DT (AGR-025–031), y Vassalli 3-16, 3-16 JMR, P14, P14 Arrocera, 4-17 y 900 (AGR-032–037). Sus cronologías y límites de evidencia están en `archivo-automotor-argentino/COSECHADORAS-SENOR-VASSALLI-1960-1978.md`.
+Se incorporaron al catálogo AGR-025–037 (SENOR y Vassalli) y AGR-038–052 (Bernardín, Giubergia, GEMA, Aumec, Araus y Rotania). Dossiers:
+- `archivo-automotor-argentino/COSECHADORAS-SENOR-VASSALLI-1960-1978.md`
+- `archivo-automotor-argentino/COSECHADORAS-BERNARDIN-GIUBERGIA-GEMA-AUMEC-ARAUZ-ROTANIA.md`
 
 Pendientes prioritarios, aún sin altas individuales:
-- **Bernardín:** M11, M17, M19, ML60, SH61 y sucesores; distinguir cosechadoras de hileradoras y variantes.
-- **Giubergia:** Super G-66, Super G y modelos posteriores de la década de 1970.
-- **GEMA:** Super, S-110 Special y modelo 70.
-- **Aumec:** A-M y 1070 Arrocera Extra.
-- **Araus:** 410, 500 Gigante y modelos de transición.
-- **Rotania:** N8S H y otras cosechadoras nacionales.
-- **Daniele:** JS61, D-66 y variantes del período.
-- **Otros fabricantes:** Boffelli, Flamini y talleres industriales de San Vicente y la región; priorizar fabricantes de equipos completos antes que pequeños carroceros.
+- **Daniele:** JS61, D-66 y variantes del período; distinguir cambios de cabina, plataforma y motorización.
+- **Boffelli y Flamini:** identificar cosechadoras completas, prototipos y continuidad industrial. Boffelli vendió instalaciones a Bernardín en 1974; no confundir activos fabriles con modelos de ambas marcas.
+- **Rector:** Super Rector C.63/C.64 y variantes, con cronología y fabricación local por confirmar.
+- **Magnano:** cosechadoras y maquinaria agrícola, distinguir modelos de implementos y chasis industriales.
+- **Susana:** cosechadoras automotrices y de arrastre; identificar modelos y cronologías de la década.
+- **Marani:** Super 90 CCB y modelos posteriores.
+- **MaGar:** equipos para cosecha de caña de azúcar; verificar tipología y producción nacional.
+- **Aipridec:** cosechadoras de maní y prototipos; distinguir fabricación seriada y prototipo.
+- **Folguera:** modelo 518 y otras máquinas de la década.
+- **Pecayna:** identificar modelos y período de producción.
+- **Araus 410:** confirmar denominación, año y relación con 500 Gigante antes de asignar un ID.
+- **Sembradoras, pulverizadoras, arados, rastras, acoplados, motores estacionarios, bombas, elevadores y maquinaria vial:** abrir líneas separadas por fabricante y tipo de equipo.
 
-Para cada modelo faltan folletos/manuales argentinos, motores y transmisiones exactos, dimensiones, cambios de serie, volúmenes por año y cronología final. Mantener separadas las variantes arroceras, doble tracción, semioruga y orugas. No crear registros por nombres de versiones sin comprobar que son denominaciones de fábrica y no apodos, mercados de exportación o reformas posteriores.
+Para cada modelo faltan folletos/manuales argentinos, motores y transmisiones exactos, dimensiones, cambios de serie, volúmenes por año y cronología final. Mantener separadas cosechadoras automotrices, hileradoras, cabezales e implementos. No crear registros por nombres de versiones sin comprobar que son denominaciones de fábrica y no apodos, mercados de exportación o reformas posteriores.
