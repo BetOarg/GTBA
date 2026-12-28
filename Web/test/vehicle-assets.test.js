@@ -1,20 +1,60 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { readFileSync } from "node:fs";
+import { mkdtempSync, mkdirSync, rmSync, writeFileSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
+import { validateVehicleManifest } from "../scripts/validate-vehicle-assets.js";
 
-const manifestUrl = new URL("../src/vehicle-asset-manifest.json", import.meta.url);
-const manifest = JSON.parse(readFileSync(manifestUrl, "utf8"));
+const validManifest = {
+  schemaVersion: 1,
+  coordinateSystem: "gltf-y-up",
+  origin: "rear-axle-center-ground-plane",
+  assets: [{
+    vehicleId: "CAR-006",
+    status: "placeholder",
+    modelPath: null,
+    unitScale: 1,
+    rotationY: 0,
+  }],
+};
 
-test("vehicle manifest declares the GLB coordinate and origin contract", () => {
-  assert.equal(manifest.schemaVersion, 1);
-  assert.equal(manifest.coordinateSystem, "gltf-y-up");
-  assert.equal(manifest.origin, "rear-axle-center-ground-plane");
+test("accepts the current explicit placeholder without requiring a GLB", () => {
+  const root = mkdtempSync(join(tmpdir(), "gtba-vehicles-"));
+  try {
+    assert.deepEqual(validateVehicleManifest(validManifest, root), []);
+  } finally {
+    rmSync(root, { recursive: true, force: true });
+  }
 });
 
-test("first priority vehicle remains an explicit placeholder until a real GLB exists", () => {
-  const asset = manifest.assets.find((entry) => entry.vehicleId === "CAR-006");
-  assert.ok(asset);
-  assert.equal(asset.status, "placeholder");
-  assert.equal(asset.modelPath, null);
-  assert.equal(asset.unitScale, 1);
+test("rejects duplicate IDs, invalid transforms and placeholder paths", () => {
+  const invalid = structuredClone(validManifest);
+  invalid.assets.push({ ...invalid.assets[0], unitScale: 0, modelPath: "/assets/vehicles/fake.glb" });
+  const errors = validateVehicleManifest(invalid, tmpdir());
+  assert.ok(errors.some((error) => error.includes("duplicado")));
+  assert.ok(errors.some((error) => error.includes("unitScale")));
+  assert.ok(errors.some((error) => error.includes("placeholder")));
+});
+
+test("rejects ready assets with traversal or non-GLB paths", () => {
+  const invalid = structuredClone(validManifest);
+  invalid.assets[0] = { ...invalid.assets[0], status: "ready", modelPath: "/assets/vehicles/../../secret.glb" };
+  assert.ok(validateVehicleManifest(invalid, tmpdir()).some((error) => error.includes("modelPath")));
+  invalid.assets[0].modelPath = "/assets/vehicles/model.gltf";
+  assert.ok(validateVehicleManifest(invalid, tmpdir()).some((error) => error.includes("modelPath")));
+});
+
+test("rejects a ready GLB that is missing and accepts one that exists", () => {
+  const root = mkdtempSync(join(tmpdir(), "gtba-vehicles-"));
+  const vehicles = join(root, "assets", "vehicles");
+  mkdirSync(vehicles, { recursive: true });
+  const manifest = structuredClone(validManifest);
+  manifest.assets[0] = { ...manifest.assets[0], status: "ready", modelPath: "/assets/vehicles/test.glb" };
+  try {
+    assert.ok(validateVehicleManifest(manifest, root).some((error) => error.includes("no existe")));
+    writeFileSync(join(vehicles, "test.glb"), "test");
+    assert.deepEqual(validateVehicleManifest(manifest, root), []);
+  } finally {
+    rmSync(root, { recursive: true, force: true });
+  }
 });
