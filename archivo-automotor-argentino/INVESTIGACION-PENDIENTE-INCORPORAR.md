@@ -548,3 +548,14 @@ Pendientes prioritarios, aún sin altas individuales:
 - **Sembradoras, pulverizadoras, arados, rastras, acoplados, motores estacionarios, bombas, elevadores y maquinaria vial:** abrir líneas separadas por fabricante y tipo de equipo.
 
 Para cada modelo faltan folletos/manuales argentinos, motores y transmisiones exactos, dimensiones, cambios de serie, volúmenes por año y cronología final. Mantener separadas cosechadoras automotrices, hileradoras, cabezales e implementos. No crear registros por nombres de versiones sin comprobar que son denominaciones de fábrica y no apodos, mercados de exportación o reformas posteriores.
+
+
+## Renault — revisión de registros existentes (27-12-2026)
+
+Se enriquecieron los registros existentes sin crear ni eliminar identificadores:
+- CAR-023 Renault 4: fabricación desde septiembre de 1963, variantes 4L/4S/4F, Correcaminos y rediseño 4S de fines de 1978. Se separa el conteo de sedanes y comerciales.
+- CAR-024 Renault 6: producción desde 1969, motor 1.118 cm³ y GTL M1400 de 1978. La diferencia de totales publicados (80.869/80.872) queda abierta.
+- CAR-057 Renault 850: variante económica de 1967–1970, 7.235 unidades.
+- UTL-039 Renault 4F/4F6: furgoneta desde 1964, evolución de motor y plataforma larga 4F6 de 1975; se separa la pickup CKD/VEFRA de 1985.
+
+Fuentes primarias y de referencia: Renault Argentina, Renault Classic, anuarios ADEFA y folletos/manuales de época enlazados en las bibliotecas Cars y Utility. No se incorporan nuevos IDs en esta tanda.
