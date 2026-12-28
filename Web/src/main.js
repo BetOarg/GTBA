@@ -1,0 +1,267 @@
+import {
+  Color3,
+  Color4,
+  DirectionalLight,
+  Engine,
+  FollowCamera,
+  FreeCamera,
+  HemisphericLight,
+  MeshBuilder,
+  Scene,
+  StandardMaterial,
+  TransformNode,
+  Vector3,
+} from "@babylonjs/core";
+import "./style.css";
+
+const canvas = document.querySelector("#renderCanvas");
+const statusNode = document.querySelector("#status");
+const speedNode = document.querySelector("#speed");
+const cameraLabel = document.querySelector("#cameraLabel");
+const errorNode = document.querySelector("#error");
+
+const engine = new Engine(canvas, true, {
+  preserveDrawingBuffer: false,
+  stencil: true,
+  adaptToDeviceRatio: true,
+});
+const scene = new Scene(engine);
+scene.clearColor = new Color4(0.56, 0.69, 0.76, 1);
+
+new HemisphericLight("skyLight", new Vector3(0, 1, 0), scene).intensity = 0.82;
+const sun = new DirectionalLight("sun", new Vector3(-0.35, -1, 0.45), scene);
+sun.position = new Vector3(25, 45, -20);
+sun.intensity = 0.72;
+
+function material(name, hex, roughness = 0.85) {
+  const mat = new StandardMaterial(name, scene);
+  mat.diffuseColor = Color3.FromHexString(hex);
+  mat.specularColor = new Color3(0.12, 0.12, 0.12);
+  mat.specularPower = Math.max(8, 64 * (1 - roughness));
+  return mat;
+}
+
+const asphalt = material("asphalt", "#343a3e");
+const concrete = material("concrete", "#8b9291");
+const lanePaint = material("lanePaint", "#e8dfc5");
+const buildingA = material("buildingA", "#b9b0a0");
+const buildingB = material("buildingB", "#8d999b");
+const placeholderPaint = material("temporaryVehicle", "#c47b35", 0.45);
+const glass = material("placeholderGlass", "#344e59", 0.25);
+const rubber = material("rubber", "#17191a");
+const metal = material("metal", "#aeb4b5", 0.35);
+const interior = material("interior", "#292d30");
+
+const ground = MeshBuilder.CreateGround("ground", { width: 260, height: 260 }, scene);
+ground.position.y = -0.08;
+ground.material = concrete;
+
+const road = MeshBuilder.CreateGround("testRoad", { width: 18, height: 190 }, scene);
+road.position.y = 0.005;
+road.material = asphalt;
+
+for (let z = -88; z <= 88; z += 12) {
+  const dash = MeshBuilder.CreateBox("centerLine", { width: 0.16, height: 0.025, depth: 5 }, scene);
+  dash.position.set(0, 0.035, z);
+  dash.material = lanePaint;
+}
+for (const x of [-9, 9]) {
+  const edge = MeshBuilder.CreateBox("roadEdge", { width: 0.18, height: 0.04, depth: 190 }, scene);
+  edge.position.set(x, 0.025, 0);
+  edge.material = lanePaint;
+}
+
+// Neutral blockout buildings provide scale only; they are not historical Buenos Aires assets.
+for (let i = 0; i < 18; i += 1) {
+  for (const side of [-1, 1]) {
+    const width = 5 + (i % 3) * 1.4;
+    const depth = 5 + (i % 4);
+    const height = 5 + ((i * 7) % 15);
+    const building = MeshBuilder.CreateBox("testBlock", { width, depth, height }, scene);
+    building.position.set(side * (15 + (i % 2) * 4), height / 2 - 0.05, -82 + i * 9.5);
+    building.material = i % 2 === 0 ? buildingA : buildingB;
+  }
+}
+
+const vehicle = new TransformNode("temporaryVehicleRoot", scene);
+const body = MeshBuilder.CreateBox("vehicleBody", { width: 1.9, height: 0.68, depth: 4.25 }, scene);
+body.parent = vehicle;
+body.position.y = 0.82;
+body.material = placeholderPaint;
+
+const cabin = MeshBuilder.CreateBox("vehicleCabin", { width: 1.55, height: 0.78, depth: 1.95 }, scene);
+cabin.parent = vehicle;
+cabin.position.set(0, 1.48, -0.28);
+cabin.material = glass;
+
+const hood = MeshBuilder.CreateBox("vehicleHood", { width: 1.82, height: 0.12, depth: 1.18 }, scene);
+hood.parent = vehicle;
+hood.position.set(0, 1.18, 1.28);
+hood.material = placeholderPaint;
+
+const dashboard = MeshBuilder.CreateBox("temporaryDashboard", { width: 1.38, height: 0.13, depth: 0.34 }, scene);
+dashboard.parent = vehicle;
+dashboard.position.set(0, 1.17, 0.42);
+dashboard.material = interior;
+
+for (const x of [-0.98, 0.98]) {
+  for (const z of [-1.35, 1.35]) {
+    const wheel = MeshBuilder.CreateCylinder("wheel", { diameter: 0.72, height: 0.24, tessellation: 20 }, scene);
+    wheel.parent = vehicle;
+    wheel.rotation.z = Math.PI / 2;
+    wheel.position.set(x, 0.43, z);
+    wheel.material = rubber;
+    const hub = MeshBuilder.CreateCylinder("hub", { diameter: 0.31, height: 0.255, tessellation: 16 }, scene);
+    hub.parent = vehicle;
+    hub.rotation.z = Math.PI / 2;
+    hub.position.set(x * 1.01, 0.43, z);
+    hub.material = metal;
+  }
+}
+
+const cameras = [
+  new FreeCamera("driverCamera", new Vector3(0, 1.45, 0.55), scene),
+  new FreeCamera("cabinCamera", new Vector3(0, 1.72, -0.38), scene),
+  new FollowCamera("closeFollowCamera", new Vector3(0, 4, -8), scene),
+  new FollowCamera("farFollowCamera", new Vector3(0, 7, -14), scene),
+  new FreeCamera("sideCamera", new Vector3(5, 2.7, -1), scene),
+];
+cameras[2].radius = 7;
+cameras[2].heightOffset = 2.7;
+cameras[2].rotationOffset = 180;
+cameras[3].radius = 13;
+cameras[3].heightOffset = 5;
+cameras[3].rotationOffset = 180;
+cameras[2].lockedTarget = body;
+cameras[3].lockedTarget = body;
+cameras.forEach((camera) => {
+  camera.minZ = 0.08;
+  camera.maxZ = 500;
+  camera.fov = 0.82;
+});
+
+const cameraNames = ["Conductor", "Cabina", "Seguimiento cercano", "Seguimiento lejano", "Lateral"];
+let activeCameraIndex = 0;
+function setCamera(index) {
+  activeCameraIndex = (index + cameras.length) % cameras.length;
+  scene.activeCamera = cameras[activeCameraIndex];
+  if (activeCameraIndex !== 2 && activeCameraIndex !== 3) {
+    cameras[activeCameraIndex].setTarget(vehicle.position.add(new Vector3(0, 1.15, 8)));
+  }
+  document.querySelectorAll("[data-camera]").forEach((button) => {
+    button.classList.toggle("selected", Number(button.dataset.camera) === activeCameraIndex);
+  });
+  cameraLabel.textContent = `Cámara ${activeCameraIndex + 1} · ${cameraNames[activeCameraIndex]}`;
+}
+document.querySelectorAll("[data-camera]").forEach((button) => {
+  button.addEventListener("click", () => setCamera(Number(button.dataset.camera)));
+});
+
+const input = { accelerate: false, brake: false, left: false, right: false, handbrake: false };
+const keyMap = {
+  KeyW: "accelerate", ArrowUp: "accelerate",
+  KeyS: "brake", ArrowDown: "brake",
+  KeyA: "left", ArrowLeft: "left",
+  KeyD: "right", ArrowRight: "right",
+  Space: "handbrake",
+};
+window.addEventListener("keydown", (event) => {
+  const action = keyMap[event.code];
+  if (action) {
+    input[action] = true;
+    event.preventDefault();
+  }
+  if (/^[1-5]$/.test(event.key)) setCamera(Number(event.key) - 1);
+});
+window.addEventListener("keyup", (event) => {
+  const action = keyMap[event.code];
+  if (action) {
+    input[action] = false;
+    event.preventDefault();
+  }
+});
+window.addEventListener("blur", () => Object.keys(input).forEach((key) => { input[key] = false; }));
+
+document.querySelectorAll("[data-control]").forEach((button) => {
+  const action = button.dataset.control;
+  const release = () => { input[action] = false; };
+  button.addEventListener("pointerdown", (event) => {
+    event.preventDefault();
+    input[action] = true;
+    button.setPointerCapture?.(event.pointerId);
+  });
+  button.addEventListener("pointerup", release);
+  button.addEventListener("pointercancel", release);
+  button.addEventListener("lostpointercapture", release);
+});
+
+let speed = 0;
+let steering = 0;
+const forward = new Vector3();
+const right = new Vector3();
+const up = new Vector3(0, 1, 0);
+const cameraTarget = new Vector3();
+
+function updateCamera() {
+  const yaw = vehicle.rotation.y;
+  forward.set(Math.sin(yaw), 0, Math.cos(yaw));
+  right.set(Math.cos(yaw), 0, -Math.sin(yaw));
+  if (activeCameraIndex === 0 || activeCameraIndex === 1) {
+    const localHeight = activeCameraIndex === 0 ? 1.48 : 1.72;
+    const localDepth = activeCameraIndex === 0 ? 0.55 : -0.38;
+    cameras[activeCameraIndex].position.copyFrom(vehicle.position)
+      .addInPlace(up.scale(localHeight))
+      .addInPlace(forward.scale(localDepth));
+    cameraTarget.copyFrom(vehicle.position).addInPlace(up.scale(localHeight - 0.08)).addInPlace(forward.scale(12));
+    cameras[activeCameraIndex].setTarget(cameraTarget);
+  } else if (activeCameraIndex === 4) {
+    cameras[4].position.copyFrom(vehicle.position)
+      .addInPlace(right.scale(5.2))
+      .addInPlace(up.scale(2.1))
+      .subtractInPlace(forward.scale(0.8));
+    cameraTarget.copyFrom(vehicle.position).addInPlace(up.scale(1.05));
+    cameras[4].setTarget(cameraTarget);
+  }
+}
+
+scene.activeCamera = cameras[0];
+statusNode.textContent = "Motor 3D listo · circuito de prueba";
+setCamera(0);
+
+engine.runRenderLoop(() => {
+  const dt = Math.min(engine.getDeltaTime() / 1000, 0.05);
+  const acceleration = input.accelerate ? 8.5 : 0;
+  const braking = input.brake ? 13 : 0;
+  if (acceleration > 0) speed += acceleration * dt;
+  if (braking > 0) speed -= Math.sign(speed || 1) * braking * dt;
+  if (!input.accelerate && !input.brake) speed *= Math.pow(0.985, dt * 60);
+  if (input.handbrake) speed *= Math.pow(0.91, dt * 60);
+  speed = Math.max(-5.5, Math.min(28, speed));
+
+  const steerInput = Number(input.right) - Number(input.left);
+  steering += (steerInput - steering) * Math.min(1, dt * 7);
+  if (Math.abs(speed) > 0.15) {
+    vehicle.rotation.y += steering * Math.min(1, Math.abs(speed) / 5) * Math.sign(speed) * dt * 0.78;
+  }
+  const yaw = vehicle.rotation.y;
+  vehicle.position.x += Math.sin(yaw) * speed * dt;
+  vehicle.position.z += Math.cos(yaw) * speed * dt;
+  vehicle.position.x = Math.max(-7.3, Math.min(7.3, vehicle.position.x));
+  vehicle.position.z = Math.max(-94, Math.min(94, vehicle.position.z));
+
+  speedNode.textContent = String(Math.round(Math.abs(speed) * 3.6));
+  updateCamera();
+  scene.render();
+});
+
+window.addEventListener("resize", () => engine.resize());
+setCamera(0);
+
+window.addEventListener("error", (event) => {
+  errorNode.hidden = false;
+  errorNode.textContent = `Error de ejecución: ${event.message}`;
+});
+window.addEventListener("unhandledrejection", (event) => {
+  errorNode.hidden = false;
+  errorNode.textContent = `Error de recurso: ${String(event.reason)}`;
+});
