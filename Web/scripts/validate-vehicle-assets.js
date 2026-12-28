@@ -39,7 +39,7 @@ export function validateVehicleManifest(manifest, publicRoot) {
         || !modelPath.startsWith("/assets/vehicles/")
         || !modelPath.toLowerCase().endsWith(".glb")
         || modelPath.includes("..")
-        || modelPath.includes("\\\\")) {
+        || modelPath.includes("\\")) {
         errors.push(`${asset.vehicleId}: modelPath debe ser una ruta GLB local bajo /assets/vehicles/.`);
       } else {
         const diskPath = resolve(publicRoot, modelPath.slice(1));
