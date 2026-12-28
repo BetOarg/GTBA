@@ -1,6 +1,6 @@
 # Vehículos importados y circulación en Buenos Aires, 1978–1980
 
-**Estado:** primera investigación documental. **No se agregan filas al catálogo todavía.**
+**Estado:** investigación documental de importaciones 1979–1980 y evidencia local. Los candidatos post-período se mantienen fuera del catálogo de tráfico 1978–1980.
 **Ámbito:** Ciudad de Buenos Aires y Gran Buenos Aires; distinguir importación nacional, patentamiento por jurisdicción y circulación observada.
 **Regla:** que un modelo haya ingresado al país no demuestra que una unidad circulara en CABA/AMBA; que una marca tenga patentamientos locales tampoco identifica cuál de sus modelos fue patentado.
 
