@@ -30,8 +30,8 @@ No se exige prueba individual de circulación en CABA/AMBA para incluir un model
 | CAR-020 | Fiat 125 | sedan | P2 | `backlog` | `needs_variant_validation` |
 | CAR-021 | Fiat 1100 | sedan | P3 | `research` | `local_production_23152_units_1960_1963_1978_presence_pending` |
 | CAR-022 | Renault 12 | sedán argentino 1971–79, primera serie y restyling 1976; TL/TS | P1 | `research` | `IKA_RENAULT_SANTA_ISABEL_1971_1994_AND_1976_RESTYLE_DOCUMENTED` |
-| CAR-023 | Renault 4 | 4L_or_4S | P2 | `backlog` | `needs_variant_validation` |
-| CAR-024 | Renault 6 | sedán / GTL M1400 1978 | P2 | `research` | `1978_GTL_local_variant_and_engine_documented` |
+| CAR-023 | Renault 4 | 4L/4S y edición Correcaminos; actualización 4S de 1978 | P1 | `research` | `RENAULT_ARGENTINA_FACTORY_HISTORY_AND_ADEFA` |
+| CAR-024 | Renault 6 | sedán 1969–1984; motor 1.1 y GTL M1400 desde 1978 | P2 | `research` | `RENAULT_6_ARGENTINA_FACTORY_CHRONOLOGY_AND_PERIOD_TESTS` |
 | CAR-025 | Peugeot 404 | sedán 404 S / 404 D / Grand Prix | P1 | `research` | `local_production_and_1970s_variants_documented` |
 | CAR-026 | Peugeot 504 | sedán Standard / línea X / 2000 / TN / Diesel | P1 | `research` | `manufacturer_history_and_1970s_versions_documented` |
 | CAR-027 | Peugeot 403 | sedán argentino 1958–1965; 22.120 unidades ADEFA | P2 | `research` | `ADEFA_22120_units_1959_1965_and_local_manufacture_1960_1965` |
@@ -64,7 +64,7 @@ No se exige prueba individual de circulación en CABA/AMBA para incluir un model
 | CAR-054 | IKA-Renault Torino | Grand Routier sedán 1978–1981 | P3 | `research` | `late_1978_visual_and_unit_confirmation_pending` |
 | CAR-055 | IKA Renault Gordini | TC_competition_1966 | PX | `backlog` | `needs_racing_reference_validation` |
 | CAR-056 | IKA Torino | 380W_Nurburgring_competition_1969 | PX | `backlog` | `needs_racing_reference_validation` |
-| CAR-057 | Renault 850 | sedán 1967–1970 | P3 | `backlog` | `needs_1978_survival_evidence` |
+| CAR-057 | Renault 850 | sedán económico 1967–1970; 7.235 unidades | P3 | `research` | `RENAULT_ARGENTINA_DAUPHINE_GORDINI_850_CHRONOLOGY` |
 | CAR-058 | IKA Torino | S / Flotillero sedán 1970–1974 | P3 | `backlog` | `needs_1978_survival_evidence` |
 | CAR-059 | IKA-Renault Torino | SE sedán 1974–1978 | P2 | `research` | `1978_exact_trim_and_unit_confirmation_pending` |
 | CAR-060 | Renault Torino | ZX Coupé 1979–1981 | P3 | `backlog` | `not_present_in_1978` |
@@ -157,6 +157,37 @@ Fuentes:
 - [Citroën Club Buenos Aires — producción anual por modelo](https://www.citroclub.com.ar/historia.htm).
 - [Autocosmos — Ami 8 argentino, carrocería Break y versiones](https://especiales.autocosmos.com.ar/autos-clasicos-argentina/noticias/2025/06/12/autos-clasicos-de-argentina-citroen-ami-8).
 - [Stellantis — Méhari, producción argentina 1971–1980](https://www.media.stellantis.com/ar-es/citroen/press/herencia-citroen-mehari).
+
+## Renault 4, Renault 6 y Renault 850 — revisión documental (27-12-2026)
+
+### Renault 4 (CAR-023)
+- IKA-Renault comenzó la fabricación en Santa Isabel el 26 de septiembre de 1963; la presentación a la prensa se realizó el 7 de noviembre.
+- El R4 argentino inicial utilizó el motor Ventoux de 845 cm³ y caja de tres relaciones; en 1965 incorporó caja de cuatro.
+- En 1970 la gama local se reorganizó en 4L (base), 4S (lujo) y 4F (furgón). El 4L se discontinuó en 1971.
+- El Correcaminos se presentó a fines de 1970 sobre la base del 4S y se fabricó hasta 1974.
+- A fines de 1978 el 4S recibió una actualización exterior e interior: parrilla gris, luces delanteras rectangulares, molduras y paragolpes revisados, espejo exterior negro y mejoras de habitáculo.
+- Renault informa 157.315 unidades para la familia argentina: 148.170 sedanes y 9.145 vehículos comerciales, incluidas 173 pickups. La cifra total no debe atribuirse únicamente al sedán.
+- La furgoneta comenzó a fabricarse en febrero de 1964; su detalle queda en UTL-039.
+
+### Renault 6 (CAR-024)
+- Producción argentina desde mediados de 1969; lanzamiento comercial en marzo de 1970.
+- Motor inicial 1.118 cm³ y 51 CV; potencia aumentada a 59 CV en 1971.
+- En 1978 apareció el GTL con M1400 de 1.397 cm³ y 60 HP SAE, frente renovado con faros cuadrados y parrilla, paragolpes y detalles interiores modificados.
+- Fin de producción en 1984. Se encuentran totales publicados de 80.869 y 80.872 unidades; la diferencia queda documentada, sin elegir una cifra sin estadística primaria.
+
+### Renault 850 (CAR-057)
+- Versión económica derivada de la familia Dauphine, presentada en 1967; motor Ventoux 845 cm³, caja de cuatro marchas y equipamiento simplificado.
+- Producción nacional hasta septiembre de 1970: 7.235 unidades.
+- Se conserva como registro independiente de Dauphine (CAR-046) y Gordini (CAR-047), evitando confundir nombres comerciales.
+
+Fuentes:
+- [Renault Argentina — Historia del Renault 4](https://prensa.renault.com.ar/comunicado/historia-del-renault-4-en-argentina).
+- [Renault Classic — Renault 4 en Sudamérica](https://cdn.group.renault.com/ren/master/renault-classic/tools-and-services/Renault4T2.pdf#page=12).
+- [ADEFA — Anuario 1973](https://www.adefa.org.ar/upload/anuarios/anuarios_old/1973.pdf#page=8).
+- [ADEFA — Anuario 1976](https://www.adefa.org.ar/upload/anuarios/anuarios_old/1976.pdf#page=8).
+- [Autocosmos — Renault 6 argentino](https://noticiasautocosmos.elsol.com.ar/2025/08/14/autos-clasicos-de-argentina-renault-6).
+- [Archivo de autos — Renault 6 GTL 1978, datos de folleto/manual](https://archivodeautos.blogspot.com/2012/01/renault-6-gtl-1978.html).
+- [Autocosmos — Renault Dauphine, Gordini y 850](https://especiales.autocosmos.com.ar/autos-clasicos-argentina/noticias/2025/11/06/autos-clasicos-de-argentina-renault-dauphinegordini).
 
 ## Inventario histórico nacional
 
