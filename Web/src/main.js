@@ -13,12 +13,14 @@ import {
   Vector3,
 } from "@babylonjs/core";
 import "./style.css";
+import { createAdaptiveQuality } from "./adaptive-quality.js";
 
 const canvas = document.querySelector("#renderCanvas");
 const statusNode = document.querySelector("#status");
 const speedNode = document.querySelector("#speed");
 const cameraLabel = document.querySelector("#cameraLabel");
 const errorNode = document.querySelector("#error");
+const qualityNode = document.querySelector("#qualityLabel");
 
 const engine = new Engine(canvas, true, {
   preserveDrawingBuffer: false,
@@ -26,6 +28,7 @@ const engine = new Engine(canvas, true, {
   adaptToDeviceRatio: true,
 });
 const scene = new Scene(engine);
+const adaptiveQuality = createAdaptiveQuality(engine, qualityNode);
 scene.clearColor = new Color4(0.56, 0.69, 0.76, 1);
 
 new HemisphericLight("skyLight", new Vector3(0, 1, 0), scene).intensity = 0.82;
@@ -230,6 +233,7 @@ setCamera(0);
 
 engine.runRenderLoop(() => {
   const dt = Math.min(engine.getDeltaTime() / 1000, 0.05);
+  adaptiveQuality.update(dt);
   const acceleration = input.accelerate ? 8.5 : 0;
   const braking = input.brake ? 13 : 0;
   if (acceleration > 0) speed += acceleration * dt;
