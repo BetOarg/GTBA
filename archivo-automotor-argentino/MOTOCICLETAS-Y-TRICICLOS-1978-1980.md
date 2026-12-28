@@ -52,17 +52,15 @@ La revisión de fuentes secundarias permite identificar tres modelos adicionales
 
 - **Gilera Patrullera 200** — una tabla de modelos atribuye fabricación 1979–1980. No se localizó todavía una ficha de fábrica, publicidad contemporánea ni evidencia fechada de una unidad de esa variante en CABA/AMBA. No confundir con las Patrulleras 300 de décadas anteriores.
 - **Gilera S 200** — la misma tabla atribuye fabricación 1979–1980; faltan imágenes identificadas, ficha técnica y documentación de comercialización local.
-- **Gilera G 200** — la tabla atribuye fabricación 1979–1980, pero existe un video retrospectivo cuyo título la fecha en 1978. Esa diferencia no está resuelta y no debe corregirse por inferencia.
+- **Gilera G 200** — la tabla atribuye fabricación 1979–1980, pero una referencia retrospectiva la fecha en 1978. Esa diferencia no está resuelta y no debe corregirse por inferencia.
 
-**Calidad y límites de la evidencia:** el artículo de *Archivo de autos* del 28-12-2020 cita expresamente al sitio Motos Gileras Clásicas como fuente de estos modelos y declara que no encontró muchos más datos. La tabla conservada por *Motos Antiguas* indica que fue recuperada de una antigua página y que compila datos sueltos publicados en consultas de lectores de *Informoto*. Son pistas útiles, pero no equivalen a documentación primaria independiente. El video sobre G 200 es una referencia retrospectiva, no un documento de época.
+**Calidad y límites de la evidencia:** el artículo de *Archivo de autos* del 28-12-2020 cita expresamente al sitio Motos Gileras Clásicas como fuente de estos modelos y declara que no encontró muchos más datos. La tabla conservada por *Motos Antiguas* indica que fue recuperada de una antigua página y que compila datos sueltos publicados en consultas de lectores de *Informoto*. Son pistas útiles, pero no equivalen a documentación primaria independiente. La referencia retrospectiva sobre G 200 no equivale a un documento de época.
 
 **Decisión GTBA:** mantener los tres nombres como candidatos de investigación fuera del CSV hasta obtener al menos una corroboración independiente por modelo y material visual/técnico que permita distinguir sus carrocerías. No asignar cilindrada, potencia, equipamiento, variante policial ni frecuencia porteña sin evidencia específica.
 
 Fuentes:
 - *Archivo de autos*, Gilera 215 GT y modelos contemporáneos, 28-12-2020: https://archivodeautos.wordpress.com/2020/12/28/gilera-215-gt-del-ano-1980/
 - *Motos Antiguas*, listado Gilera Argentina; tabla atribuida a compilaciones de consultas de lectores de *Informoto*: https://motosantiguas-javier.blogspot.com/p/gilera.html
-- Mundo Gilera, “Gilera G 200 1978 (primera parte)”, video retrospectivo publicado 08-10-2025: https://www.youtube.com/watch?v=YvnDPedgeCI
-- Catálogo de manuales Gilera que enumera Patrullera 200, S 200 y G 200, sin aportar por sí solo fechas ni autenticidad de cada manual: https://manualesmotos.com/gilera-manual-taller-despiece/
 
 ### Gilera 215 GT (1980)
 
