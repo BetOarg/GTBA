@@ -110,5 +110,6 @@ Estados de producción 3D se gestionan por separado. Investigación DOCUMENTADA 
 
 - [Investigación de circulación de vehículos nacionales en Buenos Aires durante los setenta](INVESTIGACION-CIRCULACION-VEHICULOS-NACIONALES-1970S.md): modelos nacionales, cronologías, especificaciones y variantes para el archivo de época; no altera por sí solo el catálogo maestro.
 
-- [Importados y circulación en Buenos Aires, 1978–1980](IMPORTADOS-CIRCULACION-BUENOS-AIRES-1978-1980.md): apertura legal de 1979, volúmenes y primer cruce entre importaciones por modelo y patentamientos por jurisdicción.
+- [Importados y circulación en Buenos Aires, 1978–1980](IMPORTADOS-CIRCULACION-BUENOS-AIRES-1978-1980.md): apertura legal de 1979, volúmenes, importadores y evidencia comercial porteña.
+- [Motocicletas y triciclos de carga, 1978–1980](MOTOCICLETAS-Y-TRICICLOS-1978-1980.md): catálogo ampliado y normalizado, fichas técnicas, variantes y límites de evidencia local.
 - [Propuesta de resolución de duplicados y registros mezclados](PROPUESTA-RESOLUCION-DUPLICADOS.md): clasificación sin fusiones ni eliminaciones automáticas.
