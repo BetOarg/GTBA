@@ -103,9 +103,9 @@ No se exige prueba individual de circulación en CABA/AMBA para incluir un model
 | CAR-092 | CIDASA Morris Traveller | rural 1966–1967 | P3 | `research` | `production_documented` |
 | CAR-093 | CIDASA Riley Pick-up | utilitario 1966–1967 | P3 | `research` | `production_documented` |
 | CAR-094 | Auto Union 1000 Fissore Spyder | deportivo abierto, producción pendiente | P3 | `research` | `production_scope_pending` |
-| CAR-095 | Fiat 1500 | coupé Vignale 1966–1970 | P2 | `research` | `model_identity_and_period_production_documented_1978_presence_pending` |
-| CAR-096 | Fiat 1600 Sport | coupé fastback 1970–1972 | P1 | `research` | `Argentine_fastback_development_documented_local_1978_presence_pending` |
-| CAR-097 | Fiat 125 Sport | coupé fastback 1972–1978 | P1 | `research` | `Argentine_only_coupe_nearly_10000_produced_through_1978` |
+| CAR-095 | Fiat 1500 Coupé Vignale | coupé nacional 1966–1970; 5.228 unidades; Vignale | P2 | `research` | `FIAT_ADEFA_AND_PERIOD_COACHWORKER_HISTORY` |
+| CAR-096 | Fiat 1600 Sport | coupé fastback argentina 1970–1972; 4.605 unidades ADEFA | P1 | `research` | `ADEFA_1973_AND_FIAT_STELLANTIS_MODEL_HISTORY` |
+| CAR-097 | Fiat 125 Sport | coupé fastback 1972–1978; bialbero 100/110 HP | P1 | `research` | `ADEFA_1973_AND_FIAT_STELLANTIS_MODEL_HISTORY` |
 | CAR-098 | Fiat 800 Coupe | coupé 1965–1970 | P2 | `research` | `model_family_documented_1978_presence_pending` |
 | CAR-099 | Fiat 800 Spider | spider 1965–1970 | P2 | `research` | `model_family_documented_1978_presence_pending` |
 | CAR-100 | Fiat 770 Coupe | coupé 1965–1970 | P3 | `research` | `grouped_factory_production_770_800_coupe_spider_7807_units` |
@@ -222,6 +222,23 @@ Fuentes:
 - [Autocosmos — Fiat 125 argentino y diferencias con el 1600](https://especiales.autocosmos.com.ar/autos-clasicos-argentina/noticias/2025/01/16/autos-clasicos-de-argentina-fiat-125).
 - [Autoweb — Fiat 125, versiones y evolución](https://www.autoweb.com.ar/2022/09/01/el-fiat-125-cumple-50-anos-en-la-argentina/).
 - [Automobile-Catalog — Fiat 1600 90, ficha de versión 1972](https://www.automobile-catalog.com/make/fiat_argentina/1600_berlina/1600_berlina/1972.html).
+
+## Fiat 1500 Coupé Vignale, 1600 Sport y 125 Sport — evolución de la coupé nacional
+
+- **CAR-095 — 1500 Coupé Vignale (1966–1970):** diseño de Vignale/Michelotti, fabricado por Fiat Concord para el mercado argentino. Carrocería específica de dos puertas sobre plataforma 1500 C. Motor 1.481 cm³ en la primera etapa y evolución a 1.625 cm³ hacia 1969. ADEFA registra 5.228 unidades. No confundir con la coupé italiana Pininfarina.
+- **CAR-096 — 1600 Sport (1970–1972):** reemplazó a la Vignale con una carrocería fastback de diseño argentino, paneles y cola trunca propios. ADEFA registra 4.605 unidades en el periodo 1970–1972. La potencia de aproximadamente 92 CV aparece en fuentes secundarias y requiere confirmar la norma de medición.
+- **CAR-097 — 125 Sport (transición 1972/73–1978):** evolución de la fastback, vinculada a la nueva gama 125 y a su motor 1.6 bialbero. Se documentan configuraciones de 100 HP y 110 HP Potenciada. La transición de denominación no fue idéntica en todas las estadísticas: ADEFA 1973 registra 790 unidades como 125 Sport en 1972, mientras mantiene 4.605 unidades 1600 Sport para 1970–1972. Mantener el corte anual y las denominaciones tal como aparecen en cada fuente.
+- La cifra de casi 10.000 unidades publicada para la coupé 1600/125 Sport corresponde a la familia combinada, no solo al CAR-097. ADEFA 1973 permite separar el tramo 1600 Sport; falta cotejar los anuarios siguientes para cerrar el total anual exacto 1973–1978.
+- Las tres fichas requieren carrocerías 3D diferenciadas: Vignale clásica, fastback 1600 Sport y fastback 125 Sport. No reutilizar geometría de sedán ni intercambiar paneles sin evidencia.
+
+Fuentes:
+- [ADEFA — Anuario 1973, producción anual por modelo y variante](https://www.adefa.org.ar/upload/anuarios/anuarios_old/1973.pdf#page=7).
+- [Stellantis — 60 años del Fiat 1500](https://www.media.stellantis.com/ar-es/fiat/press/60-anos-del-fiat-1500).
+- [Autoweb — Fiat 1500, producción y carrocerías](https://www.autoweb.com.ar/2023/09/01/fiat-festeja-los-60-anos-del-1500-en-la-argentina/).
+- [Carburando — Fiat 1500 Coupé y evolución a 1600 Sport](https://www.carburando.com/notas/fiat-1500-coupe-el-deportivo-mas-seductor).
+- [Autoweb — ocho coupés argentinas, Fiat 1600/125 Sport](https://www.autoweb.com.ar/2021/10/25/ocho-coupes-historicas-fabricadas-en-la-argentina/).
+- [Stellantis — 50 años del Fiat 125](https://www.media.stellantis.com/ar-es/fiat/press/fiat-celebra-los-50-anos-del-fiat-125-en-argentina).
+- [Vignale Gamine — datos históricos Fiat Vignale Argentina](https://www.vignalegamine.net/vignale_argentina.html).
 
 ## Inventario histórico nacional
 
