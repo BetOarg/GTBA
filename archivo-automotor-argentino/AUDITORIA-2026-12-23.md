@@ -1,5 +1,8 @@
 # Auditoría del archivo y plan de trabajo — 23-12-2026
 
+> **Actualización de criterio (25-12-2026):** este documento conserva el estado y las conclusiones de su fecha de corte. La prueba individual de circulación en CABA/AMBA dejó de ser requisito para incluir un modelo de época. Las menciones a “presencia pendiente”, “sin evidencia local” o “no probado en CABA” se conservan como límites de afirmaciones sobre unidades concretas, no como bloqueos del inventario. Aplicar el criterio vigente del README y de AGENTS.md.
+
+
 **Rama:** `feat/project-foundation`. **HEAD auditado:** `c3f4349`. **Autor:** Claude. **Revisión cruzada:** pendiente.
 
 ## 1. Estado encontrado
