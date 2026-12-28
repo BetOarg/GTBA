@@ -109,8 +109,8 @@ El mismo aviso ofrece una «KAWA 650 cc» modelo 1979, original, con teléfono c
 La revista *Corsa* n.º 675 (9–15 de mayo de 1979) publica un anuncio de Salatino, Baña & Cía. como distribuidor oficial Suzuki, con concesionarios en Juan B. Justo 7747, Belgrano 2310 y Av. La Plata 444, Capital Federal, además de puntos de Ramos Mejía, San Fernando, San Miguel, Merlo y Lomas de Zamora. Es evidencia contemporánea de red comercial Suzuki en CABA/AMBA; el anuncio no permite identificar con certeza el modelo ilustrado ni atribuir cada motocicleta del catálogo a esa red.
 
 **Fuentes adicionales:**
-- [*Parabrisas-Corsa* n.º 894, 19–25-07-1983, pp. 53–54: aviso Zanella RZF 200 y Kawasaki 650](https://www.docdroid.net/file/download/kOHjNnV/parabrisas-corsa-19830725-894-pdf.pdf#page=50).
-- [*Parabrisas-Corsa* n.º 675, 9–15-05-1979, p. 7: publicidad y red Suzuki](https://www.docdroid.net/file/download/Rjajpyn/parabrisas-corsa-19790515-675-pdf.pdf#page=7).
+- *Parabrisas-Corsa* n.º 894, 19–25-07-1983, pp. 53–54: aviso Zanella RZF 200 y Kawasaki 650 (ejemplar argentino; no se incorpora un enlace a un alojamiento documental externo).
+- *Parabrisas-Corsa* n.º 675, 9–15-05-1979, p. 7: publicidad y red Suzuki (ejemplar argentino; no se incorpora un enlace a un alojamiento documental externo).
 
 **Fuentes:**
 - [Honda Argentina — cronología institucional](https://www.honda.com.ar/honda-argentina.php).
