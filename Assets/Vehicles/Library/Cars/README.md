@@ -240,9 +240,47 @@ Fuentes:
 - [Stellantis — 50 años del Fiat 125](https://www.media.stellantis.com/ar-es/fiat/press/fiat-celebra-los-50-anos-del-fiat-125-en-argentina).
 - [Vignale Gamine — datos históricos Fiat Vignale Argentina](https://www.vignalegamine.net/vignale_argentina.html).
 
+## Peugeot — sedanes y rurales nacionales (cotejo 27-12-2026)
+
+### Peugeot 404 sedán (CAR-025)
+- Producción argentina desde 1962: IAFA inicialmente y SAFRAR desde 1965; continuidad hasta 1980, con interrupción temporal reportada en 1978 por fuentes secundarias.
+- Motores nacionales: 1.6 L naftero de 65 CV (tres bancadas) y 73 CV (cinco bancadas); 404 S con doble carburación Weber y 115 CV; 404 D con motor diésel 1.9 L/68 CV desde 1972.
+- La Grand Prix se distingue por caja al piso, consola central, faros auxiliares en parrilla y llantas específicas. No extrapolar su equipamiento a todos los 404.
+- ADEFA 1978 registra 120.048 404 nafteros y 14.698 404 diésel acumulados hasta 1977. Las cifras globales publicadas para la familia pueden variar según qué variantes se agregan.
+- La 404 Rural Familiar de 1963 se mantiene aparte en CAR-119; la Pick-up desde 1973 en UTL-010.
+
+### Peugeot 504 sedán (CAR-026) y TN (CAR-039)
+- Lanzamiento argentino en 1969 y producción SAFRAR en Berazategui; desde 1981 continuó en SEVEL/El Palomar. La fabricación del sedán finalizó en 1999.
+- Inicial: motor 1.657 cm³, Standard y De Lujo. En 1973 aparece la línea X con motor 1.813 cm³, palanca al piso y variantes XE/XL/XSE. En 1976 se introduce el motor 2.0 en versiones de 96 y 110 CV; el TN llega en 1977 con equipamiento y puesta a punto deportiva.
+- Primer 504 diésel argentino en 1979, importante para taxis y uso intensivo. No extrapolar todas las mecánicas a cada acabado.
+- La Rural Familiar nacional se incorpora en 1980–1983 como CAR-120, fuera del periodo del videojuego ambientado en 1978.
+
+### Peugeot 404 Rural Familiar (CAR-119)
+- ADEFA registra 357 unidades bajo la denominación «Peugeot Rural Familiar»; AUTOWEB incluye una 404 Familiar nacional en 1963.
+- Archivo de autos advierte que, por el bajo volumen y las irregularidades de IAFA, no está completamente probado si se trató de fabricación en serie o ensamblaje de pequeña escala. Se conserva en estado `research`, sin atribuirle producción industrial sostenida.
+- No confundir con rurales 403 europeas importadas ni con la 504 Familiar de SEVEL.
+
+### Peugeot 504 Familiar (CAR-120)
+- Producción nacional SEVEL 1980–1983, total ADEFA: 1.930 unidades. Se incluye como apéndice de industria nacional posterior a 1980; no formaba parte del parque de modelos nuevos de 1978.
+- Folleto de época: motor naftero XN1 de 1.971 cm³, 105 HP SAE/96 CV DIN, caja BA7 de cuatro marchas, tracción trasera, tres filas y siete plazas. La variante nacional se diferencia de rurales importadas y no tuvo versión diésel documentada.
+
+Fuentes:
+- [Stellantis — Peugeot 504, cronología oficial](https://www.media.stellantis.com/ar-es/peugeot/press/peugeot-504-una-leyenda-que-cumple-50-anos).
+- [Stellantis — historia de Planta Palomar y transición SAFRAR/SEVEL](https://www.media.stellantis.com/ar-es/peugeot/press/planta-palomar-su-historia).
+- [ADEFA — Anuario 1978, producción acumulada 403/404/504](https://www.adefa.org.ar/upload/anuarios/anuarios_old/1978.pdf#page=8).
+- [ADEFA — Anuario 1985, producción 504 Familiar](https://www.adefa.org.ar/upload/anuarios/anuarios_old/1985.pdf#page=10).
+- [AUTOWEB — todos los Peugeot fabricados en Argentina](https://test.autoweb.com.ar/2024/04/26/2008-nacional-todos-los-peugeot-que-se-hicieron-en-la-argentina/).
+- [Autocosmos — Peugeot 404 argentino](https://noticias.autocosmos.com.ar/2025/02/20/autos-clasicos-de-argentina-peugeot-404).
+- [Archivo de autos — Peugeot 404 Rural Familiar 1963](https://archivodeautos.wordpress.com/2021/03/05/los-peugeot-403-404-y-404-rural-del-ano-1963/).
+- [Archivo de autos — Peugeot 504 Familiar 1980, ficha de folleto](https://archivodeautos.wordpress.com/2016/09/21/peugeot-504-familiar-1980/).
+
 ## Inventario histórico nacional
 
 Ver [inventario histórico de vehículos fabricados o ensamblados en Argentina hasta 1979](../../../../docs/inventario-historico-vehiculos-argentinos-hasta-1979.md). Se agregaron CAR-061 a CAR-094 para fabricantes y modelos históricos de baja escala y terminales locales; los casos dudosos permanecen en `research`.
+
+### Peugeot — carrocerías nacionales adicionales
+- CAR-119 — Peugeot 404 Rural Familiar (1963, baja escala; atribución IAFA en revisión).
+- CAR-120 — Peugeot 504 Familiar (SEVEL, 1980–1983; apéndice posterior a 1980).
 
 ## Fichas individuales — familia Rambler
 
