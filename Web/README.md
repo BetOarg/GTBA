@@ -8,9 +8,15 @@ Aplicación web independiente para validar conducción 3D desde navegador. No re
 - Vehículo geométrico temporal para validar escala, cámaras e input. **No es una Chevy ni un modelo histórico.**
 - Cinco vistas: conductor, cabina de prueba, seguimiento cercano, seguimiento lejano y lateral.
 - Conducción simplificada con teclado y botones táctiles.
-- Circuito neutro de prueba con edificios geométricos de escala; no es una reconstrucción de Buenos Aires.
+- Calidad adaptativa inicial con perfiles Bajo/Medio/Alto y ajuste gradual de resolución interna según FPS.
+- HUD con perfil de calidad activo, pausa manual y suspensión/reanudación al cambiar de pestaña.
+- Entrada táctil con punteros simultáneos; controles de acelerar, frenar, dirección y freno de mano.
+- Guía al usuario para girar el dispositivo a horizontal; márgenes compatibles con safe areas.
+- Circuito neutro de prueba con edificios geométricos; no es una reconstrucción de Buenos Aires.
 - Sin tráfico, peatones, misiones, audio, guardado ni física vehicular avanzada.
 - Sin despliegue público configurado.
+
+La calidad adaptativa y la interfaz móvil son una primera implementación técnica en revisión. Los umbrales requieren calibración en hardware real; no se declara compatibilidad validada con Android/iPhone hasta realizar pruebas en dispositivos físicos.
 
 ## Requisitos
 
@@ -29,14 +35,15 @@ npm run dev
 
 Abrir la URL local que indique Vite.
 
-## Compilar
+## Pruebas y compilación
 
 ```sh
+npm test
 npm run build
 npm run preview
 ```
 
-La compilación genera `Web/dist/`. No subir ese directorio al repositorio.
+Las pruebas unitarias verifican la selección inicial de perfiles y los cambios graduales por rendimiento. La compilación genera `Web/dist/`; no subir ese directorio al repositorio.
 
 ## Controles
 
@@ -45,16 +52,19 @@ La compilación genera `Web/dist/`. No subir ese directorio al repositorio.
 | Acelerar | W / Flecha arriba | Acelerar |
 | Frenar / reversa | S / Flecha abajo | Freno |
 | Girar | A-D / flechas izquierda-derecha | ◀ ▶ |
-| Freno de mano | Espacio | — |
-| Cambiar cámara | 1–5 | Barra superior |
+| Freno de mano | Espacio | Mano |
+| Cambiar cámara | 1–5 | Barra de cámaras |
+| Pausar / continuar | Botón Pausar | Botón Pausar |
 
 ## Próximos hitos
 
-1. Ejecutar y validar el build en CI y en un navegador real.
-2. Medir FPS, carga y memoria en PC y Android.
-3. Corregir los problemas detectados antes de ampliar la escena.
-4. Integrar un GLB histórico solo después de validar el modelo y sus referencias argentinas.
-5. Crear un escenario porteño cuando exista documentación visual argentina suficiente.
+1. Completar CI de la implementación adaptativa.
+2. Medir FPS sostenidos, memoria, temperatura y consumo en PC, Android y iPhone.
+3. Calibrar perfiles y umbrales con equipos reales de gama baja, media y alta.
+4. Validar orientación, multitouch, pausa/reanudación y recuperación WebGL en Safari iOS y navegadores Android.
+5. Integrar un GLB histórico solo después de validar el modelo y sus referencias argentinas.
+6. Sustituir el circuito neutro por sectores porteños cuando exista documentación visual argentina suficiente.
+7. Añadir tráfico, peatones, misiones, audio, guardado y física vehicular por etapas.
 
 ## Integridad histórica
 
