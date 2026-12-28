@@ -31,6 +31,9 @@ jobs:
       - name: Install dependencies
         working-directory: Web
         run: npm install --no-audit --no-fund
+      - name: Run adaptive quality tests
+        working-directory: Web
+        run: npm test
       - name: Build production bundle
         working-directory: Web
         run: npm run build
