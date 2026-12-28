@@ -1,0 +1,62 @@
+# CAR-006 — Chevrolet Chevy Coupé Serie 2, línea Opus ’78
+
+**Estado:** expediente histórico preliminar. **No existe todavía un modelo 3D aprobado.**
+
+## Identificación
+
+- Fabricante local: General Motors Argentina.
+- Modelo/carrocería: Chevrolet Chevy, cupé Serie 2.
+- Línea comercial: Opus ’78.
+- Presentación de la gama 1978: octubre de 1977.
+- Año de referencia para el vehículo del juego: 1978.
+- Tipo: cupé de dos puertas, motor delantero y tracción trasera.
+- Relación con la gama: la Serie 2 era la cupé; Chevy Super y Chevy Malibú eran sedanes de cuatro puertas.
+
+La denominación Opus ’78 corresponde a la campaña/línea comercial de la gama Chevy 1978, no a una nueva carrocería independiente. No confundir la cupé Serie 2 con los sedanes Super o Malibú.
+
+## Cronología documentada
+
+1. La cupé Chevy se presentó en Argentina a fines de 1970, dentro de la gama local.
+2. La denominación Serie 2 aparece en 1972.
+3. General Motors Argentina presentó la gama Opus ’78 en octubre de 1977 para el año-modelo 1978.
+4. La Serie 2 integró esa gama como cupé, junto con los sedanes Super y Malibú.
+
+## Características documentadas de la línea Opus ’78
+
+La documentación argentina consultada identifica mejoras de equipamiento en la gama: butacas delanteras reclinables de diseño anatómico, tapizados nuevos, mayor espacio para los ocupantes traseros, rediseño de tablero y consola, pasacasete y faros auxiliares de iodo. Se ofrecían opcionales como dirección hidráulica, aire acondicionado, caja automática y antena eléctrica.
+
+Archivo de autos indica que el motor Chevrolet 250 equipaba al Malibú y a la cupé Serie 2 de esa línea. La ficha técnica publicada por Test del Ayer corresponde a un road test de una Chevy Serie 2 anterior (1973); sus valores no deben trasladarse automáticamente al ejemplar Opus ’78 sin una fuente específica de 1978.
+
+## Datos dimensionales y mecánicos: cautela
+
+Test del Ayer conserva una prueba histórica de la Chevy 250 Serie 2 de 1973, con ficha técnica detallada. Sirve como referencia de arquitectura y como punto de partida para investigación, pero no se adopta como especificación certificada de la unidad Opus ’78. Antes de fijar medidas definitivas para el modelado, se debe cotejar una fuente argentina específica del año 1978 o documentación de fábrica.
+
+No inferir de esta ficha antigua detalles de llantas, franjas, interior, accesorios, carburación o potencia exacta de la versión 1978.
+
+## Criterios para el modelado 3D
+
+- Mantener una silueta de cupé Chevy Serie 2 argentina; no sustituir por un Chevrolet Nova extranjero ni por un modelo de otra generación.
+- Resolver la carrocería y los rasgos exteriores usando referencias argentinas de la Serie 2 y de la publicidad Opus ’78.
+- Registrar por separado los rasgos confirmados para 1978 y los detalles aún pendientes de verificación.
+- No copiar fotografías, dibujos técnicos, logotipos, emblemas ni texturas de las fuentes dentro del activo final sin una licencia o autorización adecuada.
+- Crear geometría original del proyecto; conservar el expediente de procedencia y las decisiones de reconstrucción.
+- No marcar el activo como `ready` ni asignarle una ruta GLB hasta que el modelo exista, sea revisado y pase el validador.
+
+## Pendientes de investigación antes del blockout
+
+- Confirmar visualmente los cambios exteriores exactos de la cupé Serie 2 Opus ’78 respecto de las versiones 1977.
+- Confirmar medidas de la versión 1978 con una fuente argentina del año o documentación de fábrica.
+- Documentar con evidencia local la disposición de interior, instrumental, llantas, franjas y emblemas de 1978.
+- Definir la variante de color para el primer vehículo del juego sin presentarla como color único de fábrica.
+
+## Fuentes argentinas
+
+1. Archivo de autos, **La línea Chevrolet Chevy de General Motors Argentina para el año 1978** (3 de mayo de 2021): https://archivodeautos.blogspot.com/2021/05/la-linea-chevrolet-chevy-de-general.html
+2. Archivo de autos, **El Opus ’78 de Chevrolet** (29 de agosto de 2014): https://archivodeautos.blogspot.com/2014/08/el-opus-78-de-chevrolet.html
+3. Archivo de autos, **Chevrolet Chevy Serie 2 de General Motors Argentina** (11 de septiembre de 2020): https://archivodeautos.blogspot.com/2020/09/chevrolet-chevy-serie-2-de-general.html
+4. Test del Ayer, **Chevrolet Chevy 250 Serie 2** (prueba histórica de 1973): https://www.testdelayer.com.ar/chevyserie2.htm
+5. Archivo de autos, **Presentación de la gama Chevy 1978 en Argentina** (22 de septiembre de 2025): https://archivodeautos.blogspot.com/2025/09/presentacion-de-la-gama-chevy-1978-en.html
+
+## Estado del activo
+
+`CAR-006` permanece en `placeholder` con `modelPath: null`. Este expediente es una base de investigación, no una certificación completa de la variante ni un modelo 3D.
