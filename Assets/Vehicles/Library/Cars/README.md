@@ -25,10 +25,10 @@ No se exige prueba individual de circulación en CABA/AMBA para incluir un model
 | CAR-015 | Fiat 128 | sedán primera serie 1971–1978 | P1 | `research` | `local_production_and_period_versions_documented` |
 | CAR-016 | Fiat 128 | Europa sedán desde 1978 | P1 | `research` | `1978_local_restyle_documented` |
 | CAR-017 | Fiat 128 IAVA | TV 1100 / TV 1300 / Europa por serie | P2 | `research` | `period_IAVA_variants_and_technical_features_documented` |
-| CAR-018 | Fiat 1500 | sedan | P2 | `backlog` | `needs_1978_evidence` |
-| CAR-019 | Fiat 1600 | sedan | P2 | `backlog` | `needs_1978_evidence` |
-| CAR-020 | Fiat 125 | sedan | P2 | `backlog` | `needs_variant_validation` |
-| CAR-021 | Fiat 1100 | sedan | P3 | `research` | `local_production_23152_units_1960_1963_1978_presence_pending` |
+| CAR-018 | Fiat 1500 | sedán 1963–1969; 1500 y 1500 C, 1.481 cm³ | P2 | `research` | `FIAT_STELLANTIS_ADEFA_AND_PERIOD_MODEL_BREAKDOWN` |
+| CAR-019 | Fiat 1600 | sedán 1969–1972, 1.625 cm³; sucesor del 1500 | P2 | `research` | `FIAT_STELLANTIS_AND_CONTEMPORARY_MODEL_DATA` |
+| CAR-020 | Fiat 125 | sedán 1972–1982; bialbero, Potenciado y Mirafiori | P1 | `research` | `FIAT_STELLANTIS_ADEFA_AND_PERIOD_TESTS` |
+| CAR-021 | Fiat 1100 D | sedán 1960–1964, 1.089 cm³, 23.152 unidades | P3 | `research` | `FIAT_STELLANTIS_AND_AUTOCOSMOS_23152_UNITS_1960_1964` |
 | CAR-022 | Renault 12 | sedán argentino 1971–79, primera serie y restyling 1976; TL/TS | P1 | `research` | `IKA_RENAULT_SANTA_ISABEL_1971_1994_AND_1976_RESTYLE_DOCUMENTED` |
 | CAR-023 | Renault 4 | 4L/4S y edición Correcaminos; actualización 4S de 1978 | P1 | `research` | `RENAULT_ARGENTINA_FACTORY_HISTORY_AND_ADEFA` |
 | CAR-024 | Renault 6 | sedán 1969–1984; motor 1.1 y GTL M1400 desde 1978 | P2 | `research` | `RENAULT_6_ARGENTINA_FACTORY_CHRONOLOGY_AND_PERIOD_TESTS` |
@@ -188,6 +188,40 @@ Fuentes:
 - [Autocosmos — Renault 6 argentino](https://noticiasautocosmos.elsol.com.ar/2025/08/14/autos-clasicos-de-argentina-renault-6).
 - [Archivo de autos — Renault 6 GTL 1978, datos de folleto/manual](https://archivodeautos.blogspot.com/2012/01/renault-6-gtl-1978.html).
 - [Autocosmos — Renault Dauphine, Gordini y 850](https://especiales.autocosmos.com.ar/autos-clasicos-argentina/noticias/2025/11/06/autos-clasicos-de-argentina-renault-dauphinegordini).
+
+## Fiat 1100 D, 1500, 1600 y 125 — berlinas nacionales (27-12-2026)
+
+### Fiat 1100 D (CAR-021)
+- Fiat inició la producción automotriz argentina con el 600D en abril de 1960 y también fabricó el 1100 en la planta de Caseros.
+- El 1100 D argentino montaba motor delantero de 1.089 cm³ y 43 CV, tracción trasera y caja de cuatro marchas al volante.
+- La producción local se estima en 23.152 unidades entre 1960 y 1964. Fiat lo discontinuó tras el lanzamiento del 1500. Para el parque de los setenta se clasifica como veterano superviviente.
+
+### Fiat 1500 berlina / 1500 C (CAR-018)
+- La producción nacional comenzó en septiembre de 1963 en El Palomar. El modelo se comercializó entre 1963 y 1969 como sedán; la serie 1500 C apareció en 1965 con mayor distancia entre ejes, longitud y cambios de carrocería.
+- Motor nacional de 1.481 cm³ y 80 HP; fue el primer automóvil nacional con frenos delanteros a disco según las fuentes consultadas.
+- El 1500 berlina fue sucedido por el 1600 en 1969. Los totales publicados por versión son 13.502 unidades de 1500 y 64.844 de 1500 C. Mantener ambos dentro de CAR-018.
+- No incluir aquí la coupé Vignale (CAR-095), rural (CAR-117) ni Multicarga (UTL-025).
+
+### Fiat 1600 berlina (CAR-019)
+- Lanzado en 1969 como sucesor del 1500 sedán y producido hasta 1972.
+- La ficha de versión 1600 90 para 1972 informa motor de 1.625 cm³, 87 HP SAE (88 PS), caja manual de cuatro marchas y tracción trasera. La cifra técnica requiere cotejo futuro con manual de fábrica.
+- Fue reemplazado por el 125. La coupé fastback 1600 Sport (CAR-096) y la Multicarga (UTL-026) son carrocerías/registros separados.
+
+### Fiat 125 berlina (CAR-020)
+- Presentado a la red de concesionarios en septiembre de 1972 y producido en El Palomar hasta 1982.
+- Motor 1.6 bialbero de doble árbol de levas a la cabeza, 100 HP en la configuración inicial; la versión Potenciado apareció en 1976 con 110 HP según pruebas y documentación secundaria. Caja manual de cuatro marchas.
+- Rediseño de la berlina en 1977, con cambios en parrilla, capó, baúl e interior. En 1980 llegó el Mirafiori, primer modelo nacional con caja manual de cinco velocidades.
+- Stellantis informa más de 100.000 unidades de la familia Fiat 125; no atribuir el total completo a la berlina. Mantener coupé Sport (CAR-097), Familiar (CAR-114) y Multicarga (UTL-027) por separado.
+
+Fuentes:
+- [Stellantis — 60 años del Fiat 1500](https://www.media.stellantis.com/ar-es/fiat/press/60-anos-del-fiat-1500).
+- [Autoweb — Fiat 1500: carrocerías, series y producción por variante](https://www.autoweb.com.ar/2023/09/01/fiat-festeja-los-60-anos-del-1500-en-la-argentina/).
+- [Stellantis — 100 años de Fiat en Argentina, inicio 600/1100](https://www.media.stellantis.com/ar-es/fiat/press/fiat-celebra-sus-100-anos-de-historia-en-el-pais).
+- [Autocosmos — Fiat 1100 D argentino, motor y producción](https://especiales.autocosmos.com.ar/autos-clasicos-argentina/noticias/2024/12/19/autos-clasicos-de-argentina-fiat-1100).
+- [Stellantis — 50 años del Fiat 125](https://www.media.stellantis.com/ar-es/fiat/press/fiat-celebra-los-50-anos-del-fiat-125-en-argentina).
+- [Autocosmos — Fiat 125 argentino y diferencias con el 1600](https://especiales.autocosmos.com.ar/autos-clasicos-argentina/noticias/2025/01/16/autos-clasicos-de-argentina-fiat-125).
+- [Autoweb — Fiat 125, versiones y evolución](https://www.autoweb.com.ar/2022/09/01/el-fiat-125-cumple-50-anos-en-la-argentina/).
+- [Automobile-Catalog — Fiat 1600 90, ficha de versión 1972](https://www.automobile-catalog.com/make/fiat_argentina/1600_berlina/1600_berlina/1972.html).
 
 ## Inventario histórico nacional
 
