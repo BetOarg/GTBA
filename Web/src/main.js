@@ -168,10 +168,26 @@ const keyMap = {
   KeyD: "right", ArrowRight: "right",
   Space: "handbrake",
 };
+const pressedKeys = new Set();
+const pointersByAction = new Map();
+
+function refreshInput(action) {
+  const heldByKeyboard = [...pressedKeys].some((code) => keyMap[code] === action);
+  const heldByTouch = (pointersByAction.get(action)?.size ?? 0) > 0;
+  input[action] = heldByKeyboard || heldByTouch;
+}
+
+function clearInputs() {
+  pressedKeys.clear();
+  pointersByAction.clear();
+  Object.keys(input).forEach((action) => { input[action] = false; });
+}
+
 window.addEventListener("keydown", (event) => {
   const action = keyMap[event.code];
   if (action) {
-    input[action] = true;
+    pressedKeys.add(event.code);
+    refreshInput(action);
     event.preventDefault();
   }
   if (/^[1-5]$/.test(event.key)) setCamera(Number(event.key) - 1);
@@ -179,23 +195,32 @@ window.addEventListener("keydown", (event) => {
 window.addEventListener("keyup", (event) => {
   const action = keyMap[event.code];
   if (action) {
-    input[action] = false;
+    pressedKeys.delete(event.code);
+    refreshInput(action);
     event.preventDefault();
   }
 });
-window.addEventListener("blur", () => Object.keys(input).forEach((key) => { input[key] = false; }));
+window.addEventListener("blur", clearInputs);
 
 document.querySelectorAll("[data-control]").forEach((button) => {
   const action = button.dataset.control;
-  const release = () => { input[action] = false; };
+  function releasePointer(pointerId) {
+    const pointers = pointersByAction.get(action);
+    pointers?.delete(pointerId);
+    if (pointers?.size === 0) pointersByAction.delete(action);
+    refreshInput(action);
+  }
   button.addEventListener("pointerdown", (event) => {
     event.preventDefault();
-    input[action] = true;
+    const pointers = pointersByAction.get(action) ?? new Set();
+    pointers.add(event.pointerId);
+    pointersByAction.set(action, pointers);
+    refreshInput(action);
     button.setPointerCapture?.(event.pointerId);
   });
-  button.addEventListener("pointerup", release);
-  button.addEventListener("pointercancel", release);
-  button.addEventListener("lostpointercapture", release);
+  button.addEventListener("pointerup", (event) => releasePointer(event.pointerId));
+  button.addEventListener("pointercancel", (event) => releasePointer(event.pointerId));
+  button.addEventListener("lostpointercapture", (event) => releasePointer(event.pointerId));
 });
 
 let speed = 0;
@@ -231,7 +256,7 @@ scene.activeCamera = cameras[0];
 statusNode.textContent = "Motor 3D listo · circuito de prueba";
 setCamera(0);
 
-engine.runRenderLoop(() => {
+function renderFrame() {
   const dt = Math.min(engine.getDeltaTime() / 1000, 0.05);
   adaptiveQuality.update(dt);
   const acceleration = input.accelerate ? 8.5 : 0;
@@ -256,8 +281,41 @@ engine.runRenderLoop(() => {
   speedNode.textContent = String(Math.round(Math.abs(speed) * 3.6));
   updateCamera();
   scene.render();
+}
+
+let renderLoopActive = false;
+function resumeGame() {
+  if (renderLoopActive || document.hidden) return;
+  engine.resize();
+  engine.runRenderLoop(renderFrame);
+  renderLoopActive = true;
+  statusNode.textContent = "Motor 3D listo · circuito de prueba";
+}
+function pauseGame() {
+  clearInputs();
+  if (!renderLoopActive) return;
+  engine.stopRenderLoop(renderFrame);
+  renderLoopActive = false;
+  statusNode.textContent = "En pausa · vuelve a la pestaña para continuar";
+}
+
+document.addEventListener("visibilitychange", () => {
+  if (document.hidden) pauseGame();
+  else resumeGame();
+});
+window.addEventListener("pagehide", pauseGame);
+window.addEventListener("pageshow", resumeGame);
+
+canvas.addEventListener("webglcontextlost", (event) => {
+  event.preventDefault();
+  pauseGame();
+  statusNode.textContent = "Gráficos suspendidos · recuperando WebGL…";
+});
+canvas.addEventListener("webglcontextrestored", () => {
+  resumeGame();
 });
 
+resumeGame();
 window.addEventListener("resize", () => engine.resize());
 setCamera(0);
 
