@@ -53,6 +53,18 @@ Al iniciar el modelado, crear `<ID>_<modelo>_<año>/` y su ficha `README.md`. Ma
 No asumir detalles ausentes: dejarlos como pendientes. No marcar como modelado ni validado sin comprobación.
 
 
+## Citroën — evolución de furgones nacionales
+
+- **2CV AZU/AZUB:** furgonetas de primera etapa, ensambladas inicialmente en Jeppener y producidas hasta marzo de 1970.
+- **3CV AK/AKR:** nueva familia comercial desde 1969, con variantes de panel cerrado y vidrios laterales; producción hasta 1979.
+- **AK 400:** variante posterior con configuración diferenciada; conservar en UTL-009 para el periodo 1978–79.
+- **IES Carga:** modelo posterior a 1983, fuera del periodo del archivo; se conserva como registro excluido y no se mezcla con la producción Citroën.
+
+Fuentes:
+- [Clarín — cronología de 2CV, AZU/AZUB y 3CV AK](https://www.clarin.com/autos/citroen-cumple-100-anos-auto-mafalda-todavia-sigue-vivo_0_GuNZvdVDd.html).
+- [Citroën Club Buenos Aires — producción anual de AZU/AK/AK 400](https://www.citroclub.com.ar/historia.htm).
+- [MECON — historia industrial Citroën Argentina](https://cdi.mecon.gob.ar/greenstone/collect/informac/index/assoc/HASH5d4e.dir/doc.pdf#page=18).
+
 ## IME Rastrojero Diesel — separar variantes de carrocería
 
 La familia Rastrojero Diesel no debe tratarse como una única pickup genérica. La documentación técnica distingue P-68 con caja metálica, P-70 con caja de madera, P-69 sin caja para carrozar y C-76 doble cabina. Sobre la base P-68 también se construyeron furgón integral, rural y ambulancia; son carrocerías específicas. El X-78 (UTL-020) es chasis-cabina para carrozar, distinto de las versiones P-69 y de la pickup terminada.
