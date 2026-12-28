@@ -1,6 +1,6 @@
 # Utilitarios — Biblioteca GTBA
 
-**Registros actuales:** 25. Fuente de verdad: [catálogo maestro](../../../catalog.csv).
+**Registros actuales:** 27. Fuente de verdad: [catálogo maestro](../../../catalog.csv).
 
 ## Criterio vigente de inclusión
 
@@ -34,6 +34,8 @@ No se exige prueba individual de circulación en CABA/AMBA para incluir un model
 | UTL-035 | DKW Moto-Furgón | 150cc_cargo_motofurgon_1962 | P2 | `research` | `1962_period_advertisement_350kg_payload_documented` |
 | UTL-036 | Zanella Z-Carga | 175cc_motocarga_early_1970s | P2 | `research` | `1971_zero_km_price_listing_documented_exact_body_pending` |
 | UTL-037 | Franbretta Motocarga | triciclo nacional; furgón y pick-up documentados en avisos de 1978–1979 | P2 | `research` | `1978_1979_Clarín_ads_and_CABA_dealer_documented_exact_specs_pending` |
+| UTL-042 | SIAM Siambretta Motofurgón 125 | triciclo de carga FD; caja abierta, furgón cerrado o cabina/caja | P2 | `research` | `argentina_product_family_and_three_body_configurations_documented` |
+| UTL-043 | SIAM Siambretta Motofurgón 150 | derivado 150 cc del FD; tres configuraciones de carrocería | P2 | `research` | `argentina_150cc_derivative_and_body_family_documented` |
 | UTL-039 | Renault 4F / 4F6 | furgoneta nacional desde 1964; 4F6 de plataforma larga desde 1975 | P1 | `research` | `RENAULT_ARGENTINA_FACTORY_HISTORY_AND_ADEFA` |
 | UTL-041 | Piaggio Apecar P.2 | triciclo importado; caja abierta o furgón, oferta CABA en 1980 | P2 | `research` | `1980_Clarín_launch_ad_and_CABA_showrooms_documented_local_frequency_pending` |
 
@@ -119,3 +121,8 @@ Fuentes:
 - [Archivo de autos, Frontalito F-71 y Frontal O-68/F-81](https://archivodeautos.blogspot.com/2021/11/frontalito-y-frontal-dos-camiones.html).
 - [Archivo de autos, línea IME de 1979](https://archivodeautos.blogspot.com/2011/12/la-linea-de-ime-de-1979.html).
 - [Archivo de autos, ficha de variantes Rastrojero y camiones IME 1979](https://archivodeautos.blogspot.com/2011/12/la-linea-de-ime-de-1979.html).
+
+
+## SIAM Siambretta Motofurgón — 125 y 150
+
+Los Motofurgones son triciclos comerciales derivados de la familia Siambretta, no scooters de pasajeros ni equivalentes a la posterior Franbretta. El 125 se ofreció con caja abierta, furgón cerrado y cabina cerrada con caja abierta. El 150 se comercializó entre 1962 y 1965 con el mismo abanico general de carrocerías; hay indicios de una variante de horquilla reforzada. No trasladar motor, transmisión, cotas ni carga útil de Franbretta UTL-037. Fuente argentina especializada: [El Siambrettista — historia de la Siambretta](https://www.elsiambrettista.com.ar/nota/historia-de-la-siambretta).
