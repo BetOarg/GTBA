@@ -55,21 +55,26 @@ const rubber = material("rubber", "#17191a");
 const metal = material("metal", "#aeb4b5", 0.35);
 const interior = material("interior", "#292d30");
 
-const ground = MeshBuilder.CreateGround("ground", { width: 260, height: 260 }, scene);
+function freezeStaticMesh(mesh) {
+  mesh.freezeWorldMatrix();
+  return mesh;
+}
+
+const ground = freezeStaticMesh(MeshBuilder.CreateGround("ground", { width: 260, height: 260 }, scene));
 ground.position.y = -0.08;
 ground.material = concrete;
 
-const road = MeshBuilder.CreateGround("testRoad", { width: 18, height: 190 }, scene);
+const road = freezeStaticMesh(MeshBuilder.CreateGround("testRoad", { width: 18, height: 190 }, scene));
 road.position.y = 0.005;
 road.material = asphalt;
 
 for (let z = -88; z <= 88; z += 12) {
-  const dash = MeshBuilder.CreateBox("centerLine", { width: 0.16, height: 0.025, depth: 5 }, scene);
+  const dash = freezeStaticMesh(MeshBuilder.CreateBox("centerLine", { width: 0.16, height: 0.025, depth: 5 }, scene));
   dash.position.set(0, 0.035, z);
   dash.material = lanePaint;
 }
 for (const x of [-9, 9]) {
-  const edge = MeshBuilder.CreateBox("roadEdge", { width: 0.18, height: 0.04, depth: 190 }, scene);
+  const edge = freezeStaticMesh(MeshBuilder.CreateBox("roadEdge", { width: 0.18, height: 0.04, depth: 190 }, scene));
   edge.position.set(x, 0.025, 0);
   edge.material = lanePaint;
 }
@@ -80,7 +85,7 @@ for (let i = 0; i < 18; i += 1) {
     const width = 5 + (i % 3) * 1.4;
     const depth = 5 + (i % 4);
     const height = 5 + ((i * 7) % 15);
-    const building = MeshBuilder.CreateBox("testBlock", { width, depth, height }, scene);
+    const building = freezeStaticMesh(MeshBuilder.CreateBox("testBlock", { width, depth, height }, scene));
     building.position.set(side * (15 + (i % 2) * 4), height / 2 - 0.05, -82 + i * 9.5);
     building.material = i % 2 === 0 ? buildingA : buildingB;
   }
