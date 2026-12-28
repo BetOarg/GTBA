@@ -27,7 +27,6 @@ const engine = new Engine(canvas, true, {
 });
 const scene = new Scene(engine);
 scene.clearColor = new Color4(0.56, 0.69, 0.76, 1);
-scene.collisionsEnabled = true;
 
 new HemisphericLight("skyLight", new Vector3(0, 1, 0), scene).intensity = 0.82;
 const sun = new DirectionalLight("sun", new Vector3(-0.35, -1, 0.45), scene);
@@ -78,11 +77,7 @@ for (let i = 0; i < 18; i += 1) {
     const width = 5 + (i % 3) * 1.4;
     const depth = 5 + (i % 4);
     const height = 5 + ((i * 7) % 15);
-    const building = MeshBuilder.CreateBox("testBlock", {
-      width,
-      depth,
-      height,
-    }, scene);
+    const building = MeshBuilder.CreateBox("testBlock", { width, depth, height }, scene);
     building.position.set(side * (15 + (i % 2) * 4), height / 2 - 0.05, -82 + i * 9.5);
     building.material = i % 2 === 0 ? buildingA : buildingB;
   }
@@ -151,9 +146,7 @@ function setCamera(index) {
   activeCameraIndex = (index + cameras.length) % cameras.length;
   scene.activeCamera = cameras[activeCameraIndex];
   if (activeCameraIndex !== 2 && activeCameraIndex !== 3) {
-    cameras[activeCameraIndex].setTarget(vehicle.position.add(new Vector3(0, 1.15, 8).rotateByQuaternionToRef
-      ? new Vector3(0, 1.15, 8)
-      : new Vector3(0, 1.15, 8)));
+    cameras[activeCameraIndex].setTarget(vehicle.position.add(new Vector3(0, 1.15, 8)));
   }
   document.querySelectorAll("[data-camera]").forEach((button) => {
     button.classList.toggle("selected", Number(button.dataset.camera) === activeCameraIndex);
@@ -208,7 +201,6 @@ const forward = new Vector3();
 const right = new Vector3();
 const up = new Vector3(0, 1, 0);
 const cameraTarget = new Vector3();
-const cameraOffset = new Vector3();
 
 function updateCamera() {
   const yaw = vehicle.rotation.y;
