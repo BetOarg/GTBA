@@ -559,3 +559,12 @@ Se enriquecieron los registros existentes sin crear ni eliminar identificadores:
 - UTL-039 Renault 4F/4F6: furgoneta desde 1964, evolución de motor y plataforma larga 4F6 de 1975; se separa la pickup CKD/VEFRA de 1985.
 
 Fuentes primarias y de referencia: Renault Argentina, Renault Classic, anuarios ADEFA y folletos/manuales de época enlazados en las bibliotecas Cars y Utility. No se incorporan nuevos IDs en esta tanda.
+
+
+## Peugeot — actualización de la familia nacional (27-12-2026)
+
+Se ampliaron CAR-025 (404 sedán), CAR-026 (504 sedán), CAR-039 (504 TN), UTL-010 (404 Pick-up) y UTL-032 (T4B). Se añadieron dos identificadores nuevos, sin alterar IDs previos:
+- CAR-119 — Peugeot 404 Rural Familiar, 1963, 357 unidades ADEFA; fabricación/ensamblaje de baja escala, atribución IAFA en revisión.
+- CAR-120 — Peugeot 504 Familiar, SEVEL, 1980–1983; 1.930 unidades ADEFA. Apéndice posterior al periodo principal.
+
+Se documentó la distinción T4B/404 Pick-up/504 Pick-up y se cotejaron las cifras con ADEFA 1978/1985. Fuentes y reservas metodológicas incorporadas en las bibliotecas Cars y Utility.
