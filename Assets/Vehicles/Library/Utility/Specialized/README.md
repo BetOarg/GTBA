@@ -34,7 +34,7 @@ No se exige prueba individual de circulación en CABA/AMBA para incluir un model
 | UTL-035 | DKW Moto-Furgón | 150cc_cargo_motofurgon_1962 | P2 | `research` | `1962_period_advertisement_350kg_payload_documented` |
 | UTL-036 | Zanella Z-Carga | 175cc_motocarga_early_1970s | P2 | `research` | `1971_zero_km_price_listing_documented_exact_body_pending` |
 | UTL-037 | Franbretta Motocarga | triciclo nacional con capacidad declarada de 500 kg; pick-up, furgón y carrocerías especiales | P2 | `research` | `period_model_family_documented` |
-| UTL-039 | Renault 4F / 4F6 | furgón nacional, 1970–1985; 4F6 desde 1975 | P1 | `research` | `renault_official_history_local_furgon_production_documented` |
+| UTL-039 | Renault 4F / 4F6 | furgoneta nacional desde 1964; 4F6 de plataforma larga desde 1975 | P1 | `research` | `RENAULT_ARGENTINA_FACTORY_HISTORY_AND_ADEFA` |
 
 ## Carpeta individual
 
@@ -64,6 +64,22 @@ Fuentes:
 - [Clarín — cronología de 2CV, AZU/AZUB y 3CV AK](https://www.clarin.com/autos/citroen-cumple-100-anos-auto-mafalda-todavia-sigue-vivo_0_GuNZvdVDd.html).
 - [Citroën Club Buenos Aires — producción anual de AZU/AK/AK 400](https://www.citroclub.com.ar/historia.htm).
 - [MECON — historia industrial Citroën Argentina](https://cdi.mecon.gob.ar/greenstone/collect/informac/index/assoc/HASH5d4e.dir/doc.pdf#page=18).
+
+## Renault 4 Furgoneta / 4F / 4F6 — variantes comerciales nacionales
+
+- La furgoneta nacional se fabricó desde febrero de 1964. Se ofrecía como furgón de carga con laterales cerrados o como break con asientos traseros y ventanillas.
+- IKA también desarrolló una ambulancia Renault 4F, transformación especial que debe distinguirse de las carrocerías de serie.
+- En 1970 la denominación comercial de la variante de carga pasó a 4F. En 1971 el motor de 747 cm³ fue reemplazado por uno de 782 cm³; también se ofreció el motor de 845 cm³ en la F4.
+- En 1975 la 4F6 incorporó una plataforma 80 mm más larga. La fuente de fábrica indica cargas útiles de 400 o 440 kg según motor.
+- Renault informa 9.145 unidades comerciales dentro del total argentino de la familia R4, cifra que incluye 173 pickups. No usarla como total exclusivo de furgones.
+- La pickup internacional sobre base 4F6 presentada en 1978 se fabricaba en Auvergne; la pickup ensamblada localmente por VEFRA con CKD uruguayo llegó en 1985. Mantenerlas separadas.
+- No confundir UTL-039 con el R4 de pasajeros CAR-023 ni con otros utilitarios derivados.
+
+Fuentes:
+- [Renault Argentina — Historia del Renault 4](https://prensa.renault.com.ar/comunicado/historia-del-renault-4-en-argentina).
+- [Renault Classic — Renault 4 en Sudamérica](https://cdn.group.renault.com/ren/master/renault-classic/tools-and-services/Renault4T2.pdf#page=12).
+- [MotorDigital — dossier Renault 4, datos técnicos F4/4F6](https://motordigital.com.ar/revista/009.pdf#page=34).
+- [MotorMagazine — 60 años del Renault 4 en Argentina](https://motormagazine.com.ar/renault-celebro-el-60-aniversario-de-fabricacion-del-r4-en-argentina/).
 
 ## IME Rastrojero Diesel — separar variantes de carrocería
 
