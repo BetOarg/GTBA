@@ -13,6 +13,7 @@ Aplicación web independiente para validar conducción 3D desde navegador. No re
 - Entrada táctil con punteros simultáneos; controles de acelerar, frenar, dirección y freno de mano.
 - Guía al usuario para girar el dispositivo a horizontal; márgenes compatibles con safe areas.
 - Circuito neutro de prueba con edificios geométricos; no es una reconstrucción de Buenos Aires.
+- Transformaciones de suelo, calzada, señalización y edificios estáticos congeladas después de asignar sus posiciones; el vehículo y las cámaras permanecen dinámicos.
 - Sin tráfico, peatones, misiones, audio, guardado ni física vehicular avanzada.
 - Sin despliegue público configurado.
 
@@ -43,7 +44,7 @@ npm run build
 npm run preview
 ```
 
-Las pruebas unitarias verifican la selección inicial de perfiles y los cambios graduales por rendimiento. La compilación genera `Web/dist/`; no subir ese directorio al repositorio.
+Las pruebas unitarias verifican la selección inicial de perfiles y los cambios graduales por rendimiento. La compilación genera `Web/dist/`; no subir ese directorio al repositorio. La congelación de transformaciones estáticas es una optimización de CPU de la escena; su impacto real en FPS debe medirse en dispositivos y no se considera una mejora cuantificada hasta contar con benchmarks.
 
 ## Controles
 
