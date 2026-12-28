@@ -29,7 +29,7 @@ No se exige prueba individual de circulación en CABA/AMBA para incluir un model
 | CAR-019 | Fiat 1600 | sedan | P2 | `backlog` | `needs_1978_evidence` |
 | CAR-020 | Fiat 125 | sedan | P2 | `backlog` | `needs_variant_validation` |
 | CAR-021 | Fiat 1100 | sedan | P3 | `research` | `local_production_23152_units_1960_1963_1978_presence_pending` |
-| CAR-022 | Renault 12 | sedan | P1 | `backlog` | `needs_variant_validation` |
+| CAR-022 | Renault 12 | sedán argentino 1971–79, primera serie y restyling 1976; TL/TS | P1 | `research` | `IKA_RENAULT_SANTA_ISABEL_1971_1994_AND_1976_RESTYLE_DOCUMENTED` |
 | CAR-023 | Renault 4 | 4L_or_4S | P2 | `backlog` | `needs_variant_validation` |
 | CAR-024 | Renault 6 | sedán / GTL M1400 1978 | P2 | `research` | `1978_GTL_local_variant_and_engine_documented` |
 | CAR-025 | Peugeot 404 | sedán 404 S / 404 D / Grand Prix | P1 | `research` | `local_production_and_1970s_variants_documented` |
@@ -125,7 +125,22 @@ No se exige prueba individual de circulación en CABA/AMBA para incluir un model
 | CAR-112 | Torino Lutteral Safari | conversión rural | P3 | `research` | `period_model_family_documented` |
 | CAR-113 | IME Conosur / Rastrojero S-73 | sedán cuatro puertas, taxi y particular 1975–1977 | P2 | `research` | `production_716_units_1975_1977_and_technical_description` |
 | CAR-114 | Fiat 125 Familiar | rural/familiar 1973–1982 | P2 | `research` | `manufacturer_model_family_documented` |
-| CAR-115 | Renault 12 Break | rural nacional, lanzamiento 1973/1974 | P1 | `research` | `national_production_documented_launch_year_disagreement` |
+| CAR-115 | Renault 12 Break | rural nacional de cinco puertas, lanzamiento 1973/1974 (discrepancia abierta) | P1 | `research` | `national_production_documented_launch_year_disagreement` |
+
+## Renault 12 — evolución argentina (cotejo 27-12-2026)
+
+- **Producción y lanzamiento:** IKA-Renault fabricó el Renault 12 en Santa Isabel desde 1971; una fuente sitúa el comienzo industrial a fines de 1970 y el lanzamiento comercial en 1971.
+- **Primera serie:** sedán de cuatro puertas, motor 1.3 y rasgos locales en paragolpes/deflectores delanteros. No asumir que las especificaciones europeas son idénticas a las argentinas.
+- **Break:** carrocería rural nacional separada en **CAR-115**. Se conserva abierta la discrepancia de lanzamiento 1973/1974: Autoweb y Autohistoria la ubican en 1973; Autocosmos, en 1974.
+- **Restyling 1976:** cambios de paragolpes, parrilla/ópticas, luces traseras, ventilaciones laterales y habitáculo; aparecen las versiones TL y TS con motor 1.4. Las potencias publicadas no son uniformes entre fuentes y unidades de medición; no fijar un valor único sin cotejar la prueba original.
+- **Alpine:** versión deportiva de 1978 desarrollada por VEFRA, registrada por separado como **CAR-116**. No incorporar sus capó, motor ni decoración a la variante sedán común.
+- **Conservación:** se enriquecen CAR-022 y CAR-115; no se crean ni eliminan registros ni se cambian identificadores.
+
+Fuentes:
+- [Autocosmos — Renault 12, evolución argentina y Break](https://especiales.autocosmos.com.ar/autos-clasicos-argentina/noticias/2025/02/27/autos-clasicos-de-argentina-renault-12).
+- [Autoweb — 50 años del Renault 12 argentino](https://www.autoweb.com.ar/2021/05/13/el-renault-12-argentino-cumple-50-anos/).
+- [Autohistoria — Renault 12 argentino](https://autohistoria.com.ar/el-renault-12-argentino-cumple-50-anos/).
+- [Clarín — historia del Renault 12, TL/TS y Alpine](https://www.clarin.com/autos/renault-12-clasico-conquisto-familias-argentinas_0_dOf4T9c5M.html).
 
 ## Inventario histórico nacional
 
