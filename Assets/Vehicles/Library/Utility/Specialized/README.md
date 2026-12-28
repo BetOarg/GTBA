@@ -81,6 +81,26 @@ Fuentes:
 - [MotorDigital — dossier Renault 4, datos técnicos F4/4F6](https://motordigital.com.ar/revista/009.pdf#page=34).
 - [MotorMagazine — 60 años del Renault 4 en Argentina](https://motormagazine.com.ar/renault-celebro-el-60-aniversario-de-fabricacion-del-r4-en-argentina/).
 
+## Peugeot — pick-ups nacionales T4B y 404
+
+### UTL-032 — Peugeot T4B (1967–1973)
+- La T4B es una pick-up nacional basada en estructura/carrocería 403 con mecánica 1.6 de la familia 404. No es una 404 Pick-up.
+- ADEFA acumula 15.878 unidades hasta 1973. En 1973 figuran 54 unidades adicionales.
+- Se ofreció cabina simple y doble cabina; esta última es una configuración singular del mercado argentino. Las cotas conocidas de la cabina simple no deben aplicarse a la doble.
+- La documentación de época informa motor XC6-B 1.618 cm³, 76 HP SAE a 5.500 rpm, caja C3 de cuatro marchas, tracción trasera y carga útil de 850 kg.
+
+### UTL-010 — Peugeot 404 Pick-up (1973–1981)
+- Sucesora de la T4B, con versiones nafteras y diésel. ADEFA 1985 registra 7.248 nafteras y 3.246 diésel, total 10.494 unidades.
+- El 404 D emplea motor diésel 1.9 L de la familia. Mantener separados bastidor, caja de carga y detalles frontales de la T4B.
+- No confundir con la Peugeot 504 Pick-up nacional, cuya producción comenzó en 1983.
+
+Fuentes:
+- [ADEFA — Anuario 1978, producción T4B y 404 Pick-up](https://www.adefa.org.ar/upload/anuarios/anuarios_old/1978.pdf#page=8).
+- [ADEFA — Anuario 1985, acumulados de pick-ups 404](https://www.adefa.org.ar/upload/anuarios/anuarios_old/1985.pdf#page=10).
+- [Autocosmos — historia de la T4B](https://especiales.autocosmos.com.ar/autos-clasicos-argentina/noticias/2025/10/02/autos-clasicos-de-argentina-peugeot-403).
+- [Autocosmos — Peugeot 404, motores y Pick-up](https://noticias.autocosmos.com.ar/2025/02/20/autos-clasicos-de-argentina-peugeot-404).
+- [AUTOWEB — Peugeot nacionales y años de fabricación](https://test.autoweb.com.ar/2024/04/26/2008-nacional-todos-los-peugeot-que-se-hicieron-en-la-argentina/).
+
 ## IME Rastrojero Diesel — separar variantes de carrocería
 
 La familia Rastrojero Diesel no debe tratarse como una única pickup genérica. La documentación técnica distingue P-68 con caja metálica, P-70 con caja de madera, P-69 sin caja para carrozar y C-76 doble cabina. Sobre la base P-68 también se construyeron furgón integral, rural y ambulancia; son carrocerías específicas. El X-78 (UTL-020) es chasis-cabina para carrozar, distinto de las versiones P-69 y de la pickup terminada.
