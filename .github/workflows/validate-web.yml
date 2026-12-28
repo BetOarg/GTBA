@@ -1,0 +1,38 @@
+name: Validate GTBA Web prototype
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - "Web/**"
+      - ".github/workflows/validate-web.yml"
+  push:
+    branches: ["feature/gtba-web-prototype-spec"]
+    paths:
+      - "Web/**"
+      - ".github/workflows/validate-web.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  build-web:
+    name: Build Babylon.js web prototype
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: npm
+          cache-dependency-path: Web/package.json
+      - name: Install dependencies
+        working-directory: Web
+        run: npm install --no-audit --no-fund
+      - name: Build production bundle
+        working-directory: Web
+        run: npm run build
+      - name: Verify output entry point
+        run: test -s Web/dist/index.html
