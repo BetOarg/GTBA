@@ -18,6 +18,7 @@ body { background: #101820; }
 .topbar span, .status, .vehicle-note, .camera-label, .help { font-size: 10px; letter-spacing: .09em; color: #c5d0d4; }
 .topbar span { display: block; margin-top: 3px; }
 .status { text-align: right; }
+.pause-toggle { pointer-events: auto; border: 1px solid #ffffff55; border-radius: 8px; padding: 8px 12px; color: #f4f2eb; background: #101820c9; font: inherit; font-size: 11px; }
 #qualityLabel { display: block; margin-top: 4px; opacity: .82; font-size: 9px; }
 .hud { position: absolute; top: 78px; left: 18px; pointer-events: none; text-shadow: 0 2px 8px #000; }
 .speed { font-size: clamp(36px, 7vw, 58px); line-height: .9; font-weight: 700; font-variant-numeric: tabular-nums; }
@@ -45,13 +46,14 @@ body { background: #101820; }
 .touch-controls button { min-width: 58px; min-height: 54px; font-weight: 700; background: #101820b8; }
 .touch-controls .accelerate { background: #2d7659df; }
 .touch-controls .brake { background: #923d3ddf; }
+.touch-controls .handbrake { min-width: 52px; background: #6b5a39df; }
 .error { position: absolute; left: max(16px, env(safe-area-inset-left)); right: max(16px, env(safe-area-inset-right)); bottom: max(16px, env(safe-area-inset-bottom)); padding: 12px; border-radius: 8px; background: #8b2929; color: white; }
 .orientation-hint { display: none; }
 @media (orientation: portrait) and (pointer: coarse) {
   .orientation-hint { display: block; position: absolute; z-index: 5; inset: 50% 18px auto; transform: translateY(-50%); padding: 16px; text-align: center; border: 1px solid #ffffff40; border-radius: 12px; background: #101820ed; color: #f4f2eb; font-weight: 700; }
 }
 @media (pointer: coarse), (max-width: 760px) {
-  .camera-bar { top: auto; bottom: 16px; left: 50%; max-width: calc(100% - 24px); }
+  .camera-bar { top: auto; bottom: max(16px, env(safe-area-inset-bottom)); left: 50%; max-width: calc(100% - 24px - env(safe-area-inset-left) - env(safe-area-inset-right)); }
   .camera-bar button { padding: 8px 9px; font-size: 10px; }
   .touch-controls { display: flex; bottom: 74px; }
   .help { display: none; }
