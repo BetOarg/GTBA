@@ -27,6 +27,14 @@ La documentación argentina consultada identifica mejoras de equipamiento en la 
 
 Archivo de autos indica que el motor Chevrolet 250 equipaba al Malibú y a la cupé Serie 2 de esa línea. La ficha técnica publicada por Test del Ayer corresponde a un road test de una Chevy Serie 2 anterior (1973); sus valores no deben trasladarse automáticamente al ejemplar Opus ’78 sin una fuente específica de 1978.
 
+## Rasgos exteriores: evidencia y límites
+
+Archivo de autos señala que la gráfica de franjas laterales de la Chevy Serie 2 de 1977 se mantuvo hasta el año siguiente, 1978. Por lo tanto, las franjas laterales forman parte de la evidencia visual relevante para la Opus ’78; el patrón exacto, su recorrido, proporciones y acabado deben cotejarse directamente con la publicidad argentina de la línea Opus ’78 antes de modelarlos.
+
+En una entrevista publicada por Autohistoria, el diseñador Jorge Ferreyra Basso relata el origen de la Serie 2: la identificación lateral se desarrolló sobre la franja a la altura del guardabarros y se complementó con llantas deportivas inspiradas en las del Oldsmobile 442. Este testimonio explica el origen del lenguaje visual de la versión, pero no certifica por sí solo que cada detalle de las primeras unidades se mantuviera sin cambios en Opus ’78.
+
+No convertir el relato de origen en una especificación dimensional ni asumir que las llantas de la primera Serie 2 son idénticas a las de 1978. La publicidad Opus ’78 y las imágenes argentinas de la versión de 1978 deben prevalecer para resolver los detalles finales.
+
 ## Datos dimensionales y mecánicos: cautela
 
 Test del Ayer conserva una prueba histórica de la Chevy 250 Serie 2 de 1973, con ficha técnica detallada. Sirve como referencia de arquitectura y como punto de partida para investigación, pero no se adopta como especificación certificada de la unidad Opus ’78. Antes de fijar medidas definitivas para el modelado, se debe cotejar una fuente argentina específica del año 1978 o documentación de fábrica.
@@ -46,7 +54,8 @@ No inferir de esta ficha antigua detalles de llantas, franjas, interior, accesor
 
 - Confirmar visualmente los cambios exteriores exactos de la cupé Serie 2 Opus ’78 respecto de las versiones 1977.
 - Confirmar medidas de la versión 1978 con una fuente argentina del año o documentación de fábrica.
-- Documentar con evidencia local la disposición de interior, instrumental, llantas, franjas y emblemas de 1978.
+- Cotejar el dibujo exacto de las franjas laterales y las llantas con la publicidad argentina Opus ’78.
+- Documentar con evidencia local la disposición de interior, instrumental y emblemas de 1978.
 - Definir la variante de color para el primer vehículo del juego sin presentarla como color único de fábrica.
 
 ## Fuentes argentinas
@@ -56,6 +65,7 @@ No inferir de esta ficha antigua detalles de llantas, franjas, interior, accesor
 3. Archivo de autos, **Chevrolet Chevy Serie 2 de General Motors Argentina** (11 de septiembre de 2020): https://archivodeautos.blogspot.com/2020/09/chevrolet-chevy-serie-2-de-general.html
 4. Test del Ayer, **Chevrolet Chevy 250 Serie 2** (prueba histórica de 1973): https://www.testdelayer.com.ar/chevyserie2.htm
 5. Archivo de autos, **Presentación de la gama Chevy 1978 en Argentina** (22 de septiembre de 2025): https://archivodeautos.blogspot.com/2025/09/presentacion-de-la-gama-chevy-1978-en.html
+6. Autohistoria, **Entrevista a Jorge Ferreyra Basso — Diseñador de GM Argentina**, testimonio sobre el origen de la cupé Serie 2 y su tratamiento lateral: https://autohistoria.com.ar/entrevistas/entrevista-a-jorge-ferreyra-basso/
 
 ## Estado del activo
 
