@@ -30,7 +30,7 @@ La bibliografía económica identifica como núcleo de terminales de la etapa a 
 | Chrysler-Fevre | Valiant; Dodge Polara/Coronado/GTX/RT; Dodge 1500; D-100/D-200 y D/DP-400/500/600/800 | Representación amplia; continuar cotejo de motores, carrocerías y series |
 | Fiat Concord | 600, 1100 D, 128, 133, 1500, 1600, 125 y coupés; pick-ups/multicargas; camiones 619/673/697; chasis de ómnibus; tractores | Amplia cobertura de autos y camiones; ampliar maquinaria agrícola y variantes |
 | IKA / IKA-Renault / Renault Argentina | Jeep, Estanciera, Carabela, Bergantín, Rambler, Torino, Dauphine/Gordini, Renault 4/6/12; Carguero y utilitarios | Varias familias ya registradas; revisar transformaciones y cronologías |
-| SAFRAR / Peugeot | 403, 404, 504; T4B y 404 Pick-up; variantes deportivas y utilitarias | 403/T4B enriquecidos; ampliar 404/504 y carrocerías |
+| SAFRAR / Peugeot | 403, 404, 504; 404 Rural Familiar; 504 Familiar; T4B, 404 Pick-up y variantes deportivas/utilitarias | 403/T4B/404/504 cotejados con ADEFA; 404 Rural en revisión de escala; 504 Familiar 1980–83 en apéndice |
 | Citroën Argentina | 2CV, 3CV, Ami 8, Mehari, AZU/AK y derivados | Familias principales representadas; revisar series, furgones y adaptaciones |
 | Mercedes-Benz Argentina | automóviles diésel especiales; camiones L/LA; colectivos LO/O/OC; Unimog | Cobertura amplia de pesados; completar derivados y carrocerías |
 | SIAM Di Tella / SIAM Automotores / CIDASA | Di Tella 1500, Traveller, Argenta, Magnette y derivados Riley/Morris/MG | Familias registradas; profundizar Argenta, evolución societaria y variantes |
