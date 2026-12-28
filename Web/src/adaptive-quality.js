@@ -58,13 +58,13 @@ export function createAdaptiveQuality(engine, labelNode, capabilities = readCapa
       highSamples = 0;
     }
 
-    if (lowSamples >= 2 && profileIndex < PROFILES.length - 1) {
-      profileIndex += 1;
+    if (lowSamples >= 2 && profileIndex > 0) {
+      profileIndex -= 1;
       lowSamples = 0;
       highSamples = 0;
       applyProfile();
-    } else if (highSamples >= 6 && profileIndex > 0) {
-      profileIndex -= 1;
+    } else if (highSamples >= 6 && profileIndex < PROFILES.length - 1) {
+      profileIndex += 1;
       lowSamples = 0;
       highSamples = 0;
       applyProfile();
