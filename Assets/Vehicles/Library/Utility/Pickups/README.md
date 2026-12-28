@@ -13,7 +13,7 @@ No se exige prueba individual de circulación en CABA/AMBA para incluir un model
 | UTL-003 | Chevrolet C-10 Brava | local_pickup | P2 | `backlog` | `needs_variant_validation` |
 | UTL-004 | Dodge D-100 / D-200 | D-100/DP-100 750 kg; D-200/DP-200 1.000 kg; versiones nafta/diésel | P2 | `research` | `ADEFA_1978_model_table_and_factory_brochure_1968_1969` |
 | UTL-008 | Jeep IKA Gladiator | T80 / T-1000, nafta y diésel | P2 | `research` | `needs_1978_exact_variant_and_visual_confirmation` |
-| UTL-010 | Peugeot 404 Pick-up | pick-up 1973–1981 | P3 | `research` | `production_1973_1981_documented_CABA_presence_pending` |
+| UTL-010 | Peugeot 404 Pick-up | pick-up nacional 1973–1981, nafta/diésel; 10.494 unidades ADEFA | P2 | `research` | `ADEFA_1985_AND_PERIOD_MODEL_HISTORY` |
 | UTL-012 | Jeep IKA corto | JA-3UA 4x4 / JA-3UB 4x2; Petitero JA-3CB | P2 | `research` | `needs_1978_exact_variant_evidence` |
 | UTL-013 | Jeep IKA largo | JA-2PA 4x4 / JA-2PB 4x2 pickup | P3 | `backlog` | `needs_1978_exact_variant_evidence` |
 | UTL-014 | IKA Baqueano | pickup derivada de Estanciera, 1961–1963 aprox. | P3 | `backlog` | `needs_exact_production_year_and_1978_survival` |
@@ -24,7 +24,7 @@ No se exige prueba individual de circulación en CABA/AMBA para incluir un model
 | UTL-027 | Fiat 125 Multicarga | pick-up 1972–1979 | P2 | `research` | `adefa_model_table` |
 | CAR-038 | SIAM Argenta | primera serie Austin A55 derivada, ensamblada 1961–1963 | P3 | `research` | `period_model_and_assembly_documented` |
 | UTL-040 | SIAM Argenta | segunda serie de diseño local sobre plataforma Di Tella 1500, 1963–1966 | P2 | `research` | `period_test_and_local_design_documented` |
-| UTL-032 | Peugeot T4B | pick-up derivada del 403, cabina simple/doble, 1967–1973 | P2 | `research` | `ADEFA_15878_units_1967_1973_and_1967_period_test` |
+| UTL-032 | Peugeot T4B | pick-up 403/404, cabina simple/doble, 1967–1973; 15.878 unidades | P2 | `research` | `ADEFA_1978_AND_1985_AND_1967_PERIOD_TEST` |
 | UTL-038 | Ford Falcon Ranchero | pick-up 1973–1979, Standard/Deluxe, liviana/pesada; restyling 1978 | P2 | `research` | `1973_launch_and_1978_restyle_documented` |
 
 ## Ford Falcon Ranchero — ópticas y carrocería\n\nLa Ranchero comparte el frente de Taxi/Standard del Falcon en 1973–1977. En 1978–1979 ambas terminaciones Standard y Deluxe mantienen las ópticas redondas tradicionales bajo cubreópticas cuadrados de plástico; no llevan el frente rectangular del sedán Deluxe/Futura. La caja y el panel trasero son específicos de Ranchero. Véase [dossier Ford Falcon 1962–1979](../../../../../archivo-automotor-argentino/FORD-FALCON-ARGENTINA-1962-1979.md).\n\n## Carpeta individual
