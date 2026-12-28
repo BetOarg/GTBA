@@ -58,7 +58,7 @@ const manifest = JSON.parse(readFileSync(manifestPath, "utf8"));
 const errors = validateVehicleManifest(manifest, resolve(root, "public"));
 
 if (errors.length) {
-  console.error(errors.map((error) => `- ${error}`).join("\\n"));
+  console.error(errors.map((error) => `- ${error}`).join("\n"));
   process.exitCode = 1;
 } else {
   console.log(`OK: ${manifest.assets.length} configuración(es) de vehículo; ningún GLB inexistente declarado.`);
