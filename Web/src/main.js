@@ -284,26 +284,38 @@ function renderFrame() {
 }
 
 let renderLoopActive = false;
+let userPaused = false;
+const pauseToggle = document.querySelector("#pauseToggle");
+
 function resumeGame() {
-  if (renderLoopActive || document.hidden) return;
+  if (renderLoopActive || document.hidden || userPaused) return;
   engine.resize();
   engine.runRenderLoop(renderFrame);
   renderLoopActive = true;
   statusNode.textContent = "Motor 3D listo · circuito de prueba";
+  pauseToggle.textContent = "Pausar";
 }
-function pauseGame() {
+function pauseGame(message = "En pausa · vuelve a la pestaña para continuar") {
   clearInputs();
-  if (!renderLoopActive) return;
-  engine.stopRenderLoop(renderFrame);
-  renderLoopActive = false;
-  statusNode.textContent = "En pausa · vuelve a la pestaña para continuar";
+  if (renderLoopActive) {
+    engine.stopRenderLoop(renderFrame);
+    renderLoopActive = false;
+  }
+  statusNode.textContent = message;
 }
 
+pauseToggle.addEventListener("click", () => {
+  userPaused = !userPaused;
+  if (userPaused) pauseGame("Pausa manual");
+  else resumeGame();
+  pauseToggle.textContent = userPaused ? "Continuar" : "Pausar";
+});
+
 document.addEventListener("visibilitychange", () => {
-  if (document.hidden) pauseGame();
+  if (document.hidden) pauseGame("Pestaña en segundo plano");
   else resumeGame();
 });
-window.addEventListener("pagehide", pauseGame);
+window.addEventListener("pagehide", () => pauseGame("Sesión suspendida"));
 window.addEventListener("pageshow", resumeGame);
 
 canvas.addEventListener("webglcontextlost", (event) => {
