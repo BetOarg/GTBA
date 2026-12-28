@@ -35,10 +35,10 @@ No se exige prueba individual de circulación en CABA/AMBA para incluir un model
 | CAR-025 | Peugeot 404 | sedán 404 S / 404 D / Grand Prix | P1 | `research` | `local_production_and_1970s_variants_documented` |
 | CAR-026 | Peugeot 504 | sedán Standard / línea X / 2000 / TN / Diesel | P1 | `research` | `manufacturer_history_and_1970s_versions_documented` |
 | CAR-027 | Peugeot 403 | sedán argentino 1958–1965; 22.120 unidades ADEFA | P2 | `research` | `ADEFA_22120_units_1959_1965_and_local_manufacture_1960_1965` |
-| CAR-028 | Citroen 2CV | sedan | P2 | `backlog` | `needs_variant_validation` |
-| CAR-029 | Citroen 3CV | sedan | P2 | `backlog` | `needs_variant_validation` |
-| CAR-030 | Citroen Ami 8 | sedan | P3 | `backlog` | `needs_1978_evidence` |
-| CAR-031 | Citroen Mehari | utility | P3 | `backlog` | `needs_1978_evidence` |
+| CAR-028 | Citroën 2CV | sedán argentino 1960–1972, series AZL/AZN/AZAM/AZM | P2 | `research` | `CITROEN_ARGENTINA_FACTORY_HISTORY_AND_LOCAL_SERIES_CHRONOLOGY` |
+| CAR-029 | Citroën 3CV | sedán argentino 1969–1979, AZAM-M28/Prestige | P2 | `research` | `CITROEN_ARGENTINA_1969_LAUNCH_AND_602CC_LOCAL_PRODUCTION` |
+| CAR-030 | Citroën Ami 8 | Break/rural argentina 1970–1979, Club/Elysee | P2 | `research` | `CITROEN_ARGENTINA_PRODUCTION_1970_1979_48855_UNITS` |
+| CAR-031 | Citroën Méhari | utilitario abierto termoplástico 1971–1980 | P2 | `research` | `CITROEN_STELLANTIS_ARGENTINA_PRODUCTION_1971_1980` |
 | CAR-032 | Opel K-180 | sedán / Rally / LX 1976–1978 | P2 | `research` | `1977_period_advertisement_and_contemporary_Corsa_test` |
 | CAR-033 | Valiant II_III_IV | sedan | P3 | `backlog` | `needs_1978_evidence` |
 | CAR-034 | Ford Taunus | sedán L / GXL | P2 | `backlog` | `needs_variant_validation` |
@@ -141,6 +141,22 @@ Fuentes:
 - [Autoweb — 50 años del Renault 12 argentino](https://www.autoweb.com.ar/2021/05/13/el-renault-12-argentino-cumple-50-anos/).
 - [Autohistoria — Renault 12 argentino](https://autohistoria.com.ar/el-renault-12-argentino-cumple-50-anos/).
 - [Clarín — historia del Renault 12, TL/TS y Alpine](https://www.clarin.com/autos/renault-12-clasico-conquisto-familias-argentinas_0_dOf4T9c5M.html).
+
+## Citroën Argentina — automóviles y furgones nacionales (cotejo 27-12-2026)
+
+- **2CV (CAR-028):** fabricación nacional desde febrero de 1960 hasta 1972. Se documentan las series AZL/AZN/AZAM/AZM, motor 425 cm³ y evolución de potencia/equipamiento. Los furgones AZU/AZUB son otra carrocería y se mantienen en UTL-029.
+- **3CV (CAR-029):** lanzamiento argentino en noviembre de 1969 con motor 602 cm³ y 32 HP. La variante Prestige de cinco puertas aparece en 1973; producción nacional hasta 1979. Las fuentes consultadas discrepan en el total de producción acumulada (76.164 frente a 79.164 unidades); se preservan ambas cifras.
+- **Ami 8 (CAR-030):** producción local desde 1970 hasta diciembre de 1979, exclusivamente en carrocería Break/rural según la investigación consultada. Versiones Club y Elysee; 48.855 unidades.
+- **Méhari (CAR-031):** fabricación argentina entre 1971 y 1980, carrocería abierta termoplástica sobre plataforma/mecánica de la familia 3CV. Se mantiene separada del Ami 8 y de las carrocerías 2CV/3CV.
+- **Furgones (UTL-029):** AZU/AZUB 1960–1970 y AK/AKR 1969–1979; AK 400 1978–79 permanece en UTL-009. No fusionar generaciones ni carrocerías.
+
+Fuentes:
+- [Stellantis — diferencias entre 2CV y 3CV](https://www.media.stellantis.com/ar-es/citroen/press/conoces-las-diferencias-entre-el-citroen-2cv-y-el-3cv-1633010401).
+- [Clarín — historia argentina del 2CV/3CV y series](https://www.clarin.com/autos/citroen-cumple-100-anos-auto-mafalda-todavia-sigue-vivo_0_GuNZvdVDd.html).
+- [MECON — industria Citroën Argentina](https://cdi.mecon.gob.ar/greenstone/collect/informac/index/assoc/HASH5d4e.dir/doc.pdf#page=18).
+- [Citroën Club Buenos Aires — producción anual por modelo](https://www.citroclub.com.ar/historia.htm).
+- [Autocosmos — Ami 8 argentino, carrocería Break y versiones](https://especiales.autocosmos.com.ar/autos-clasicos-argentina/noticias/2025/06/12/autos-clasicos-de-argentina-citroen-ami-8).
+- [Stellantis — Méhari, producción argentina 1971–1980](https://www.media.stellantis.com/ar-es/citroen/press/herencia-citroen-mehari).
 
 ## Inventario histórico nacional
 
