@@ -74,6 +74,10 @@ No inferir de esta ficha antigua detalles de llantas, franjas, interior, accesor
 7. Carburando, **Chevy SS Coupé Serie 2: el emblema del Moño** (7 de abril de 2020), cronología de franjas, llantas y cambios de carrocería hasta Opus ’78: https://www.carburando.com/notas/chevy-ss-coupe-serie-2-el-emblema-del-mono
 6. Autohistoria, **Entrevista a Jorge Ferreyra Basso — Diseñador de GM Argentina**, testimonio sobre el origen de la cupé Serie 2 y su tratamiento lateral: https://autohistoria.com.ar/entrevistas/entrevista-a-jorge-ferreyra-basso/
 
+## Especificación de blockout
+
+La secuencia de modelado, el sistema de coordenadas, la jerarquía Blender y las puertas de aceptación están documentados en [CAR-006-blockout-spec.md](CAR-006-blockout-spec.md). Las cotas específicas de 1978 permanecen pendientes y no deben completarse con cifras de 1973 ni con estimaciones presentadas como datos de fábrica.
+
 ## Estado del activo
 
 `CAR-006` permanece en `placeholder` con `modelPath: null`. Este expediente es una base de investigación, no una certificación completa de la variante ni un modelo 3D.
