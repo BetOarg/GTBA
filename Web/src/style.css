@@ -18,6 +18,7 @@ body { background: #101820; }
 .topbar span, .status, .vehicle-note, .camera-label, .help { font-size: 10px; letter-spacing: .09em; color: #c5d0d4; }
 .topbar span { display: block; margin-top: 3px; }
 .status { text-align: right; }
+#qualityLabel { display: block; margin-top: 4px; opacity: .82; font-size: 9px; }
 .hud { position: absolute; top: 78px; left: 18px; pointer-events: none; text-shadow: 0 2px 8px #000; }
 .speed { font-size: clamp(36px, 7vw, 58px); line-height: .9; font-weight: 700; font-variant-numeric: tabular-nums; }
 .speed small { font-size: 12px; margin-left: 6px; color: #c5d0d4; }
