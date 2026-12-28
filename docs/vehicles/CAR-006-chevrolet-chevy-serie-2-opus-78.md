@@ -29,6 +29,10 @@ Archivo de autos indica que el motor Chevrolet 250 equipaba al Malibú y a la cu
 
 ## Rasgos exteriores: evidencia y límites
 
+La revista **Autoclub** del Automóvil Club Argentino (año XVII, n.º 94, diciembre de 1977, página impresa 56) publicó una nota titulada “Novedades en la línea Chevy”. El texto identifica específicamente a la cupé Serie 2 de 1978 y documenta faros auxiliares de iodo embutidos en la parrilla. La nota también indica la incorporación de dirección de potencia a la línea. Esta fuente contemporánea es la referencia principal para la configuración frontal del Opus ’78.
+
+Carburando, en su reseña histórica argentina de la Chevy SS Serie 2, distingue la evolución de las franjas: el diseño bajo de 1977 fue sustituido por la versión Opus, presentada en el último trimestre de ese año, con una franja inferior más ancha. También indica que en el rediseño de 1977 las llantas adoptaron el color de la carrocería y se eliminaron las falsas tomas de aire del capó que tenían modelos anteriores. Estos rasgos sirven para descartar detalles de versiones previas, pero la forma exacta debe cotejarse con fotografías contemporáneas de la Opus ’78.
+
 Archivo de autos señala que la gráfica de franjas laterales de la Chevy Serie 2 de 1977 se mantuvo hasta el año siguiente, 1978. Por lo tanto, las franjas laterales forman parte de la evidencia visual relevante para la Opus ’78; el patrón exacto, su recorrido, proporciones y acabado deben cotejarse directamente con la publicidad argentina de la línea Opus ’78 antes de modelarlos.
 
 En una entrevista publicada por Autohistoria, el diseñador Jorge Ferreyra Basso relata el origen de la Serie 2: la identificación lateral se desarrolló sobre la franja a la altura del guardabarros y se complementó con llantas deportivas inspiradas en las del Oldsmobile 442. Este testimonio explica el origen del lenguaje visual de la versión, pero no certifica por sí solo que cada detalle de las primeras unidades se mantuviera sin cambios en Opus ’78.
@@ -52,7 +56,8 @@ No inferir de esta ficha antigua detalles de llantas, franjas, interior, accesor
 
 ## Pendientes de investigación antes del blockout
 
-- Confirmar visualmente los cambios exteriores exactos de la cupé Serie 2 Opus ’78 respecto de las versiones 1977.
+- Cotejar con la publicidad y fotografías argentinas de 1977-1978 la anchura, recorrido, colores y terminación de la franja inferior Opus.
+- Determinar la forma y ubicación exactas de los faros auxiliares embutidos en la parrilla a partir de fotografías frontales argentinas de 1978.
 - Confirmar medidas de la versión 1978 con una fuente argentina del año o documentación de fábrica.
 - Cotejar el dibujo exacto de las franjas laterales y las llantas con la publicidad argentina Opus ’78.
 - Documentar con evidencia local la disposición de interior, instrumental y emblemas de 1978.
@@ -65,6 +70,8 @@ No inferir de esta ficha antigua detalles de llantas, franjas, interior, accesor
 3. Archivo de autos, **Chevrolet Chevy Serie 2 de General Motors Argentina** (11 de septiembre de 2020): https://archivodeautos.blogspot.com/2020/09/chevrolet-chevy-serie-2-de-general.html
 4. Test del Ayer, **Chevrolet Chevy 250 Serie 2** (prueba histórica de 1973): https://www.testdelayer.com.ar/chevyserie2.htm
 5. Archivo de autos, **Presentación de la gama Chevy 1978 en Argentina** (22 de septiembre de 2025): https://archivodeautos.blogspot.com/2025/09/presentacion-de-la-gama-chevy-1978-en.html
+6. Automóvil Club Argentino, revista **Autoclub**, año XVII, n.º 94, diciembre de 1977, p. 56, “Novedades en la línea Chevy” (descripción contemporánea de los faros auxiliares de iodo embutidos en la parrilla y dirección de potencia): https://www.autoclub.org.ar/digital/autoclub/AutoClub_094_Dic77.pdf#page=57
+7. Carburando, **Chevy SS Coupé Serie 2: el emblema del Moño** (7 de abril de 2020), cronología de franjas, llantas y cambios de carrocería hasta Opus ’78: https://www.carburando.com/notas/chevy-ss-coupe-serie-2-el-emblema-del-mono
 6. Autohistoria, **Entrevista a Jorge Ferreyra Basso — Diseñador de GM Argentina**, testimonio sobre el origen de la cupé Serie 2 y su tratamiento lateral: https://autohistoria.com.ar/entrevistas/entrevista-a-jorge-ferreyra-basso/
 
 ## Estado del activo
