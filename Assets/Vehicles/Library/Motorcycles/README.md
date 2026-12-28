@@ -1,6 +1,6 @@
 # Motocicletas y motonetas — Biblioteca GTBA
 
-**Registros actuales:** 90. Fuente de verdad: [catálogo maestro](../../catalog.csv).
+**Registros actuales:** 93. Fuente de verdad: [catálogo maestro](../../catalog.csv).
 
 Esta carpeta separa motocicletas, motonetas/scooters y vehículos motorizados de carga liviana. No se exige evidencia individual de circulación en Buenos Aires para incluir un modelo de época. Las notas de presencia local pendiente se conservan como información adicional, no como bloqueo de inventario.
 
@@ -13,7 +13,7 @@ Esta carpeta separa motocicletas, motonetas/scooters y vehículos motorizados de
 | MOT-005 | Zanella Sapucai | Minarelli_1970s | `research` | `argentina_production_family_documented_local_circulation_pending` |
 | MOT-006 | Zanella Chacarera | Minarelli_1970s | `research` | `argentina_production_family_documented_local_circulation_pending` |
 | MOT-007 | Zanella Surumpio | Minarelli_1970s | `research` | `argentina_production_family_documented_local_circulation_pending` |
-| MOT-008 | Zanella Andina | Electronica_15_5_1978 | `research` | `1978_model_presentation_documented_local_circulation_pending` |
+| MOT-008 | Zanella Andina 15-5 Electrónica | 123_48cc_2T_Minarelli_5speed_electronic_ignition_1978 | `research` | `1978_Clarín_presentation_and_factory_brochure_specs_documented_local_frequency_pending` |
 | MOT-009 | Siambretta | Lambretta_125_150_LI_175_TV | `research` | `argentina_license_production_and_sales_documented_local_circulation_pending` |
 | MOT-010 | Vespa | 150_and_150_GS_Argentina_1956_onward | `research` | `argentina_market_presence_local_circulation_pending` |
 | MOT-011 | Garelli Lido | 75_1957_onward | `research` | `argentina_market_presence_local_circulation_pending` |
@@ -64,7 +64,7 @@ Esta carpeta separa motocicletas, motonetas/scooters y vehículos motorizados de
 | MOT-057 | Zanella 125 Turismo | 123_6cc_2T_1961 | `research` | `1961_argentina_advertisement_and_1963_local_content_documented` |
 | MOT-058 | Zanella 125 Super Sport | 123_6cc_2T_1961 | `research` | `1961_argentina_advertisement_and_1963_local_content_documented` |
 | MOT-059 | Zanella Ponderosa 175 | 175cc_2T_early_1970s | `research` | `1971_zero_km_price_listing_and_period_references_documented_local_frequency_pending` |
-| MOT-060 | Zanella RFZ 200 | 200cc_1979_1980_price_listing | `research` | `1980_argentina_price_list_and_local_model_documented_exact_specs_pending` |
+| MOT-060 | Zanella RFZ 200 | 200cc_1979_1980_price_listing | `research` | `1980_price_list_and_1983_CABA_used_sale_RZF_vs_RFZ_name_pending` |
 | MOT-061 | Zanella RZ 125 E | 125cc_1980_price_listing | `research` | `1980_argentina_price_list_and_local_model_documented_exact_specs_pending` |
 | MOT-062 | Zanella Rutera 125 | 125cc_early_1970s | `research` | `1971_zero_km_price_listing_documented_variant_specs_pending` |
 | MOT-063 | Gilera 180 TC | 180cc_touring_1971 | `research` | `1971_zero_km_price_listing_documented_exact_model_specs_pending` |
@@ -95,8 +95,8 @@ Esta carpeta separa motocicletas, motonetas/scooters y vehículos motorizados de
 | MOT-086 | Moto Guzzi 850 Le Mans | 850cc_V_twin_late_1970s_import | `research` | `late_1970s_argentina_import_very_few_units_documented` |
 | MOT-087 | Honda C110 | 49cc_1961_import_racing_presence | `research` | `1961_Buenos_Aires_autodrome_racing_presence_documented` |
 | MOT-088 | Honda CB92 Benly Super Sport 125 | 125cc_1961_import_racing_presence | `research` | `1961_Buenos_Aires_autodrome_racing_presence_documented` |
-| MOT-089 | Gilera 200 | 200cc_single_cylinder_4T_1978_14HP | `research` | `1978_model_presentation_documented` |
-| MOT-090 | Gilera 200 S | 200cc_single_cylinder_4T_1979_16HP | `research` | `1979_model_launch_documented` |
+| MOT-089 | Gilera 200 | 200cc_single_cylinder_4T_1978_14HP | `research` | `1978_La_Prensa_technical_article_and_local_factory_model_documented_CABA_frequency_pending` |
+| MOT-090 | Gilera 200 S | 200cc_single_cylinder_4T_1979_16HP | `research` | `1979_argentina_model_and_technical_evolution_documented_CABA_frequency_pending` |
 
 ## Criterio vigente de inclusión
 
@@ -208,3 +208,7 @@ Fuentes: https://www.rvm.com.ar/historia/ ; https://archivodeautos.wordpress.com
 - **Honda C110 y CB92 Benly Super Sport:** Honda debutó en competencias argentinas en 1961 con una C110 de 49 cm³; la CB92 SS de 125 cm³ corrió en el Autódromo Municipal de Buenos Aires en junio de 1961. Esto prueba presencia deportiva en CABA, no frecuencia de calle.
 
 Fuentes: https://www.informoto.com/notic_m/fbtw.html?not=29062 ; https://www.informoto.com/_includes/viewer.php?c=25099&s=notic ; https://archivodeautos.wordpress.com/2023/11/14/yamaha-rd-400f-de-dos-tiempos-del-ano-1979/ ; https://archivodeautos.wordpress.com/2025/02/16/ ; https://www.informoto.com/revis_s/470.pdf#page=46 ; https://www.elsiambrettista.com.ar/nota/12-horas-en-motoneta.
+
+| MOT-091 | Gilera 215 GT | 215cc_4T_1980_standard_and_luxury | `research` | `1980_Clarín_ad_and_model_specs_documented_local_frequency_pending` |
+| MOT-092 | Gilera GT/80 | GT80_1980_national_model_displacement_pending | `research` | `1980_Clarín_advertisement_model_documented_specs_pending` |
+| MOT-093 | Fantic Motor | Super_Confort_Issimo_Pedali_Motoneta_Lei_1980_import | `research` | `1980_Clarín_advertisement_import_and_three_versions_documented_specs_pending` |
