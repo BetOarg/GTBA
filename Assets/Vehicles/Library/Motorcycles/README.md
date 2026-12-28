@@ -1,20 +1,20 @@
 # Motocicletas y motonetas — Biblioteca GTBA
 
-**Registros actuales:** 93. Fuente de verdad: [catálogo maestro](../../catalog.csv).
+**Registros actuales:** 99. Fuente de verdad: [catálogo maestro](../../catalog.csv).
 
 Esta carpeta separa motocicletas, motonetas/scooters y vehículos motorizados de carga liviana. No se exige evidencia individual de circulación en Buenos Aires para incluir un modelo de época. Las notas de presencia local pendiente se conservan como información adicional, no como bloqueo de inventario.
 
 | ID | Modelo | Variante/configuración | Estado | Evidencia |
 |---|---|---|---|---|
 | MOT-001 | IAME Puma | series / variants to document | `research` | `museum_history_documented` |
-| MOT-002 | SIAM Siambretta | scooter family / variants to document | `research` | `secondary_model_history` |
+| MOT-002 | SIAM Siambretta | familia histórica paraguas; variantes MOT-094–MOT-099 | `research` | `argentina_family_history_and_local_production_documented` |
 | MOT-003 | Gilera G-150 | Sport_1950s_Argentina | `research` | `argentina_market_presence_local_circulation_pending` |
 | MOT-004 | Zanella Ceccato | licensed_assembly_late_1950s_1960s | `research` | `argentina_assembly_documented_local_circulation_pending` |
 | MOT-005 | Zanella Sapucai | Minarelli_1970s | `research` | `argentina_production_family_documented_local_circulation_pending` |
 | MOT-006 | Zanella Chacarera | Minarelli_1970s | `research` | `argentina_production_family_documented_local_circulation_pending` |
 | MOT-007 | Zanella Surumpio | Minarelli_1970s | `research` | `argentina_production_family_documented_local_circulation_pending` |
 | MOT-008 | Zanella Andina 15-5 Electrónica | 123_48cc_2T_Minarelli_5speed_electronic_ignition_1978 | `research` | `1978_Clarín_presentation_and_factory_brochure_specs_documented_local_frequency_pending` |
-| MOT-009 | Siambretta | Lambretta_125_150_LI_175_TV | `research` | `argentina_license_production_and_sales_documented_local_circulation_pending` |
+| MOT-009 | Siambretta | alias histórico redundante de MOT-002; sin malla propia | `reference_alias` | `legacy_duplicate_alias_preserved` |
 | MOT-010 | Vespa | 150_and_150_GS_Argentina_1956_onward | `research` | `argentina_market_presence_local_circulation_pending` |
 | MOT-011 | Garelli Lido | 75_1957_onward | `research` | `argentina_market_presence_local_circulation_pending` |
 | MOT-012 | Alpino Guizzo | 150_1959_onward | `research` | `argentina_market_presence_local_circulation_pending` |
@@ -23,6 +23,12 @@ Esta carpeta separa motocicletas, motonetas/scooters y vehículos motorizados de
 | MOT-015 | Puch SRA | 150_1959_onward | `research` | `argentina_market_presence_local_circulation_pending` |
 | MOT-016 | Rumi Formichino | 125_1956_onward | `research` | `argentina_market_presence_local_circulation_pending` |
 
+| MOT-094 | SIAM Siambretta 125 D | Standard, 125 cc, 1954–1962 | `research` | `argentina_model_history_and_local_manufacture_documented` |
+| MOT-095 | SIAM Siambretta 125 LD | De Lujo, 125 cc, 1955–1962 | `research` | `argentina_model_history_and_local_manufacture_documented` |
+| MOT-096 | SIAM Siambretta 150 LD | De Lujo, 150 cc, 1957–1962 | `research` | `argentina_market_history_documented_local_manufacturing_scope_pending` |
+| MOT-097 | SIAM Siambretta 175 TV | 175 cc, Serie 2, 1963–1966 | `research` | `argentina_production_and_local_content_documented` |
+| MOT-098 | SIAM Siambretta 175 AV | 175 cc, diseño argentino, 1964–1966 | `research` | `argentina_original_design_documented` |
+| MOT-099 | SIAM Siambretta 150 LI | importada de Italia, 1963 | `research` | `argentina_imported_model_documented` |
 | MOT-021 | Tehuelche 75 Sport | OHV_75cc_1957_1964 | `research` | `argentina_design_and_production_documented_local_circulation_pending` |
 | MOT-022 | Tehuelche 75 Super Sport | OHV_75cc_1957_1964_with_speedometer | `research` | `argentina_design_and_production_documented_local_circulation_pending` |
 | MOT-023 | Gilera Giubileo 175 | 175cc_1963_1965 | `research` | `secondary_model_history_local_circulation_pending` |
@@ -34,7 +40,7 @@ Esta carpeta separa motocicletas, motonetas/scooters y vehículos motorizados de
 | MOT-029 | Gilera Macho 200 L | 200cc_luxury_1974_1978 | `research` | `secondary_model_history_local_circulation_pending` |
 | MOT-030 | Gilera B-300 | 300cc_national_1966_1974 | `research` | `secondary_model_history_local_circulation_pending` |
 | MOT-031 | IAME Puma Super Sport 200 | series_5_200cc_1963_1966 | `research` | `university_collection_and_factory_history_documented` |
-| MOT-032 | SIAM Siambretta 48 | 48cc_moped_1960s | `research` | `secondary_model_history_local_circulation_pending` |
+| MOT-032 | SIAM Siambretta 48 | ciclomotor 48 cc, 1957–1962 | `research` | `argentina_model_history_documented_exact_local_production_process_pending` |
 
 | MOT-033 | Yamaha RX 125 | 123cc_1979_1980_Japan_import_Zanella | `research` | `1979_import_and_1980_price_listing_local_sales_documented_CABA_frequency_pending` |
 | MOT-034 | Honda CG-125 | 124cc_OHV_4T_1976_design_imported_1979 | `research` | `argentina_import_from_1979_and_period_brochure_documented_CABA_frequency_pending` |
@@ -212,3 +218,10 @@ Fuentes: https://www.informoto.com/notic_m/fbtw.html?not=29062 ; https://www.inf
 | MOT-091 | Gilera 215 GT | 215cc_4T_1980_standard_and_luxury | `research` | `1980_Clarín_ad_and_model_specs_documented_local_frequency_pending` |
 | MOT-092 | Gilera GT/80 | GT80_1980_national_model_displacement_pending | `research` | `1980_Clarín_advertisement_model_documented_specs_pending` |
 | MOT-093 | Fantic Motor | Super_Confort_Issimo_Pedali_Motoneta_Lei_1980_import | `research` | `1980_Clarín_advertisement_import_and_three_versions_documented_specs_pending` |
+
+
+## Familia SIAM Siambretta — variantes normalizadas
+
+El registro MOT-002 funciona como familia histórica y no debe convertirse en una malla genérica. Las variantes 125 D, 125 LD, 150 LD, 175 TV, 175 AV y 150 LI tienen IDs propios (MOT-094–MOT-099). MOT-032 conserva el ciclomotor 48 como geometría independiente. El alias MOT-009 se mantiene únicamente por trazabilidad y no genera un activo duplicado. Los Motofurgones 125 y 150 son vehículos comerciales de tres ruedas, separados en UTL-042 y UTL-043.
+
+Fuentes argentinas: [El Siambrettista — historia de la Siambretta](https://www.elsiambrettista.com.ar/nota/historia-de-la-siambretta), [Testimonios BA](https://www.testimoniosba.com/2021/08/24/la-siambretta/), [Clarín](https://www.clarin.com/autos/siam-famosa-marca-heladeras-creo-di-tella-1500-continua-legado-motos_0_TwTTEq28LR.html).
