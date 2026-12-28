@@ -1,6 +1,6 @@
 # Automóviles — Biblioteca GTBA
 
-**Registros actuales:** 116. Fuente de verdad: [catálogo maestro](../../catalog.csv).
+**Registros actuales:** 118. Fuente de verdad: [catálogo maestro](../../catalog.csv).
 
 ## Criterio vigente de inclusión
 
@@ -32,8 +32,8 @@ No se exige prueba individual de circulación en CABA/AMBA para incluir un model
 | CAR-022 | Renault 12 | sedán argentino 1971–79, primera serie y restyling 1976; TL/TS | P1 | `research` | `IKA_RENAULT_SANTA_ISABEL_1971_1994_AND_1976_RESTYLE_DOCUMENTED` |
 | CAR-023 | Renault 4 | 4L/4S y edición Correcaminos; actualización 4S de 1978 | P1 | `research` | `RENAULT_ARGENTINA_FACTORY_HISTORY_AND_ADEFA` |
 | CAR-024 | Renault 6 | sedán 1969–1984; motor 1.1 y GTL M1400 desde 1978 | P2 | `research` | `RENAULT_6_ARGENTINA_FACTORY_CHRONOLOGY_AND_PERIOD_TESTS` |
-| CAR-025 | Peugeot 404 | sedán 404 S / 404 D / Grand Prix | P1 | `research` | `local_production_and_1970s_variants_documented` |
-| CAR-026 | Peugeot 504 | sedán Standard / línea X / 2000 / TN / Diesel | P1 | `research` | `manufacturer_history_and_1970s_versions_documented` |
+| CAR-025 | Peugeot 404 | sedán 1962–1980; 404 S / 404 D / Grand Prix | P1 | `research` | `SAFRAR_ADEFA_AND_PERIOD_VARIANTS` |
+| CAR-026 | Peugeot 504 | sedán 1969–1999; Standard / línea X / 2000 / TN / Diesel | P1 | `research` | `STELLANTIS_ADEFA_AND_PERIOD_MODEL_DATA` |
 | CAR-027 | Peugeot 403 | sedán argentino 1958–1965; 22.120 unidades ADEFA | P2 | `research` | `ADEFA_22120_units_1959_1965_and_local_manufacture_1960_1965` |
 | CAR-028 | Citroën 2CV | sedán argentino 1960–1972, series AZL/AZN/AZAM/AZM | P2 | `research` | `CITROEN_ARGENTINA_FACTORY_HISTORY_AND_LOCAL_SERIES_CHRONOLOGY` |
 | CAR-029 | Citroën 3CV | sedán argentino 1969–1979, AZAM-M28/Prestige | P2 | `research` | `CITROEN_ARGENTINA_1969_LAUNCH_AND_602CC_LOCAL_PRODUCTION` |
@@ -363,6 +363,8 @@ La matriz separa generaciones, carrocerías y variantes mecánicas; no implica q
 | CAR-116 | Renault 12 Alpine | sedán deportivo VEFRA 1978–1980 | P1 | `research` | `official_manufacturing_certificate_404_units_1977_1979` |
 
 | CAR-117 | Fiat 1500 Familiar | rural nacional 1964–1972 | P2 | `research` | `manufacturer_model_family_and_production_total_documented` |
+| CAR-119 | Peugeot 404 Rural Familiar | rural 1963; 357 unidades ADEFA, escala IAFA en revisión | P3 | `research` | `ADEFA_357_UNITS_AND_1963_MODEL_HISTORY` |
+| CAR-120 | Peugeot 504 Familiar | rural SEVEL 1980–1983; 1.930 unidades ADEFA | P2 | `research` | `ADEFA_1985_AND_SAFRAR_SEVEL_PERIOD_BROCHURE` |
 
 
 **Corrección de clasificación:** el ID histórico `CAR-038` se conserva, pero la SIAM Argenta es una pick-up, no un sedán. Su primera serie (Austin A55 derivada, ensamblada) se encuentra ahora en el índice de pick-ups; la segunda serie de diseño local se registra como `UTL-040`. No se elimina ni renumera CAR-038.
