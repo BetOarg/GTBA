@@ -14,7 +14,7 @@ Esta carpeta separa motocicletas, motonetas/scooters y vehículos motorizados de
 | MOT-006 | Zanella Chacarera | Minarelli_1970s | `research` | `argentina_production_family_documented_local_circulation_pending` |
 | MOT-007 | Zanella Surumpio | Minarelli_1970s | `research` | `argentina_production_family_documented_local_circulation_pending` |
 | MOT-008 | Zanella Andina 15-5 Electrónica | 123_48cc_2T_Minarelli_5speed_electronic_ignition_1978 | `research` | `1978_Clarín_presentation_and_factory_brochure_specs_documented_local_frequency_pending` |
-| MOT-009 | Siambretta | alias histórico redundante de MOT-002; sin malla propia | `heritage_reference_only` | `legacy_duplicate_alias_preserved` |
+| MOT-009 | Siambretta | alias histórico redundante de MOT-002; sin malla propia | `research` | `legacy_duplicate_alias_preserved` |
 | MOT-010 | Vespa | 150_and_150_GS_Argentina_1956_onward | `research` | `argentina_market_presence_local_circulation_pending` |
 | MOT-011 | Garelli Lido | 75_1957_onward | `research` | `argentina_market_presence_local_circulation_pending` |
 | MOT-012 | Alpino Guizzo | 150_1959_onward | `research` | `argentina_market_presence_local_circulation_pending` |
