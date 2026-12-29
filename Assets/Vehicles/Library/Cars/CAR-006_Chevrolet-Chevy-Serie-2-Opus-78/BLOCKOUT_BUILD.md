@@ -27,7 +27,9 @@ Web/public/assets/vehicles/CAR-006_Chevy_Serie2_Opus78_BLOCKOUT.glb
 - Paragolpes y ópticas traseras provisionales.
 - Tablero y frente de instrumentos esquemáticos, apertura para pasacasete, consola central, butacas delanteras, asiento trasero, paneles de puerta, apoyabrazos y volante como volúmenes de blockout.
 - Guías de franja inferior Opus separadas, excluidas del GLB preliminar.
-- Volúmenes inferiores simplificados.\n- Motor longitudinal Chevrolet 250 de seis cilindros en línea, bloque y tapa rojos esquemáticos, filtro de aire con propiedad documental 250 Plus, radiador, transmisión, diferencial, árbol y escape esquemáticos.\n- Accesorios opcionales separados: compresor de aire acondicionado, bomba de dirección asistida y antena eléctrica trasera izquierda.
+- Volúmenes inferiores simplificados.
+- Motor longitudinal Chevrolet 250 de seis cilindros en línea, bloque y tapa rojos esquemáticos, filtro de aire con propiedad documental 250 Plus, radiador, transmisión, diferencial, árbol y escape esquemáticos.
+- Accesorios opcionales separados: compresor de aire acondicionado, bomba de dirección asistida y antena eléctrica trasera izquierda.
 
 ## Precisión
 
