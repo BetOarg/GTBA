@@ -1,4 +1,4 @@
-# Mapa: Buenos Aires, referencia 1978
+# Mapa: Buenos Aires, ambientación década de 1970
 
 ## Corredor principal
 
@@ -43,7 +43,7 @@ Ciudad Universitaria y otras áreas de la ribera podrán incorporarse según la 
 
 ## Precaución histórica
 
-La costa, los accesos, los parques y el tejido urbano pueden haber cambiado desde 1978. Los datos actuales de OpenStreetMap sirven como referencia de orientación, no como prueba de la configuración histórica. Cada sector debe compararse con cartografía, fotografía aérea y fuentes fechadas.
+La costa, los accesos, los parques y el tejido urbano cambiaron a lo largo del tiempo. Los datos actuales de OpenStreetMap sirven como referencia de orientación, no como prueba de la configuración histórica de los setenta. Cada sector debe compararse con cartografía, fotografía aérea y fuentes argentinas fechadas dentro de la década. Una fuente de un año concreto documenta ese año y no representa automáticamente los diez años.
 
 ## Prioridad de reconstrucción
 
