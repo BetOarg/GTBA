@@ -56,3 +56,8 @@ No se incorporan fotografías, calcos, emblemas ni texturas de terceros.
 7. Mantener el manifiesto en placeholder hasta aprobación.
 
 No cambiar CAR-006 a ready en esta etapa.
+
+
+## Corrección de revisión geométrica
+
+En la revisión estática del generador se corrigió la ubicación longitudinal del capó: el frente del vehículo es +Z y el capó debe quedar delante del parabrisas, entre el habitáculo y la parrilla. También se retiraron los reflectores laterales genéricos que no estaban respaldados por una referencia visual inequívoca de esta versión. Esto no reemplaza la inspección en Blender.
