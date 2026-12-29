@@ -40,7 +40,7 @@ Los rasgos de diseño se basan en documentación de la línea 1978. Las superfic
 2. **Todo Falcon — línea 1978.** Describe diferencias de parrilla, faros, espejos, molduras, manijas, ventilas y luces traseras: https://todofalcon.com.ar/falcon78.htm
 3. **ACA, revista Autoclub, octubre de 1978.** Publicidad contemporánea del nuevo Falcon '78 y cambios de diseño: https://www.autoclub.org.ar/digital/autoclub/AutoClub_099_Oct%2078.pdf#page=2
 
-La fotografía Commons se atribuye a su autor según la ficha individual y la licencia CC BY 2.0 si se reutiliza. La publicidad del ACA y las imágenes de archivo se consultaron como fuentes; no se incorporaron sus píxeles al GLB. Los derechos de esas publicaciones deben revisarse antes de redistribuir imágenes.
+La publicidad del ACA y las imágenes de archivo se consultaron como fuentes; no se incorporaron sus píxeles al GLB. Los derechos de esas publicaciones deben revisarse antes de redistribuir imágenes.
 
 ## Archivos y reproducción
 
