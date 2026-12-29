@@ -28,3 +28,10 @@
 5. If a value conflicts, preserve the conflict and explain it; do not silently select a number.
 6. Do not mark the asset ready until an original model exists, GLB passes validation, and Unreal import/visual QA are recorded.
 7. Update this handoff when new evidence, decisions or unresolved questions are added.
+
+
+## Criterio 3D visual actualizado
+- La separación de modelos 3D depende solo de diferencias estéticas verificables; cilindrada, potencia y otros cambios mecánicos no justifican mallas separadas.
+- Leer y mantener actualizado el archivo 3D_VISUAL_VARIANTS.md de esta carpeta.
+- Si falta una referencia visual argentina para una variante, escribir SIN REFERENCIA VISUAL ARGENTINA SUFICIENTE y dejarla PENDIENTE. No inventar faros, parrillas, ópticas, molduras ni interiores.
+- Priorizar una carrocería base compartida con kits de piezas cuando la diferencia sea menor; separar mallas cuando cambie la carrocería o la chapa.
