@@ -93,12 +93,12 @@ El estéreo Norman y los dos parlantes traseros se representan como volúmenes e
 
 Se añadió `.github/workflows/car006-blender-blockout.yml`. En pushes a la rama de trabajo y en PR contra `main`, instala Blender desde los repositorios de Ubuntu, ejecuta el generador, comprueba que los archivos .blend y .glb no estén vacíos y publica ambos como artefactos de revisión durante 14 días. El workflow no modifica ni commitea los binarios al repositorio.
 
-La existencia de este workflow no implica que ya haya corrido ni que haya generado artefactos. Verificar el resultado real de GitHub Actions antes de afirmar que el modelo fue generado.
+La existencia del workflow no implica por sí sola que se hayan generado artefactos. El run #8 de la rama base terminó correctamente y publicó el .blend y el GLB del generador anterior. Ese resultado no valida los cambios geométricos posteriores de la PR #46.
 
 
 ### Ajuste detectado en la primera ejecución de CI
 
-Blender 5.0.1 instaló y ejecutó el generador. La validación semántica pasó (23 componentes y cuatro neumáticos) y se guardó el .blend, pero el exportador glTF no pudo importar NumPy en el Python integrado de Blender. Se añadió `python3-numpy` a la instalación de CI y se configuró la carga de artefactos aun cuando una etapa falle. La exportación GLB queda pendiente de confirmar en la siguiente ejecución.
+La primera ejecución con Blender 5.0.1 pasó la validación semántica (23 componentes y cuatro neumáticos), pero falló la exportación GLB por falta de NumPy. Se añadió `python3-numpy` y la comprobación de importación. El run #8 posterior terminó correctamente y verificó ambos archivos. La PR #46 incorpora correcciones geométricas adicionales; se amplió el trigger de push para que su rama también ejecute este workflow. La validación de esa revisión queda pendiente hasta ver un run nuevo.
 
 
 ## Corrección de lados, techo y habitáculo — 29-12-2026
