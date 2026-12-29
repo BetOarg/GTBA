@@ -34,12 +34,15 @@ Registrar por separado cronología, origen industrial, mecánica, variantes, car
 - Cada afirmación relevante debe apuntar a una fuente identificable y conservar fecha de consulta.
 - Marcar las conclusiones como VERIFICADO, DOCUMENTADO, PLAUSIBLE, HIPÓTESIS o PENDIENTE. No elevar un dato de nivel sin nueva evidencia.
 - Corregir contradicciones de forma explícita y conservar la razón de la corrección.
+- Para todo GTBA, las búsquedas de imágenes y referencias históricas/visuales se limitarán a páginas y fuentes de Argentina.
+- MercadoLibre Argentina se utilizará como fuente visual complementaria de unidades supervivientes en todas las familias del catálogo. Sus anuncios no validan por sí solos año-modelo, originalidad ni especificaciones de fábrica; cotejar con documentación argentina histórica/técnica y registrar la fecha de consulta, el título, año declarado, ubicación general, vistas y posibles modificaciones. Aplicar [la política de referencias fotográficas](docs/politica-referencias-fotograficas-vehiculos-argentinos.md).
 
 ## Derechos y procedencia
 - Acceso público no significa licencia abierta.
 - Registrar autor/organización, URL, fecha, licencia, restricciones, jurisdicción y usos permitidos.
 - No incorporar ni redistribuir fotos, planos, manuales, logos, sonidos o modelos 3D protegidos sin permiso o licencia compatible.
 - No inferir que una licencia de una página cubre todo el sitio o todos sus archivos.
+- Las fotografías de anuncios de MercadoLibre son referencias de observación; no descargarlas, incorporarlas al juego ni redistribuirlas sin autorización o licencia compatible.
 
 ## Catálogo y producción 3D
 - Assets/Vehicles/catalog.csv es el catálogo maestro vigente de GTBA. Antes de añadir un modelo, revisar IDs y variantes existentes para evitar duplicados.
