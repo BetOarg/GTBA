@@ -276,11 +276,17 @@ box("CAR006_Dashboard",(0,.98,2.04),(1.30,.22,.20),"05_INTERIOR",TRIM,.035)
 box("CAR006_Dashboard_Fascia",(0,.91,1.94),(1.22,.12,.055),"05_INTERIOR",DARK,.012)
 box("CAR006_Instrument_Binnacle",(-.39,1.00,1.90),(.42,.19,.12),"05_INTERIOR",TRIM,.025)
 for i,xg in enumerate((-.52,-.39,-.26)):
-    cyl_z("CAR006_Gauge_"+str(i),(xg,.98,1.855),.045,.018,"05_INTERIOR",CHROME,24)
+    gauge=cyl_z("CAR006_Gauge_"+str(i),(xg,.98,1.855),.045,.018,"05_INTERIOR",CHROME,24)
+    if i == 1: gauge["documented_speedometer_scale_kmh"] = 220
 box("CAR006_Cassette_Opening",(0,.91,1.895),(.34,.055,.035),"05_INTERIOR",CHROME,.006)
 box("CAR006_Centre_Console",(0,.67,1.43),(.30,.24,.78),"05_INTERIOR",TRIM,.035)
 box("CAR006_Console_Face",(0,.80,1.63),(.24,.025,.30),"05_INTERIOR",DARK,.012)
 box("CAR006_Console_Cassette",(0,.817,1.70),(.16,.018,.045),"05_INTERIOR",CHROME,.004)
+stereo=box("CAR006_Norman_Cassette_Stereo",(0,.823,1.64),(.17,.025,.065),"05_INTERIOR",DARK,.006)
+stereo["documented_brand"]="Norman"
+for side,sgn in (("L",-1),("R",1)):
+    speaker= cyl_z("CAR006_Rear_Speaker_"+side,(sgn*.42,.49,.02),.085,.025,"05_INTERIOR",DARK,24)
+    speaker["location_note"]="rear parcel shelf schematic"
 box("CAR006_Floor_Carpet",(0,.43,1.23),(1.30,.06,1.85),"05_INTERIOR",DARK,.025)
 for side,sgn in (("L",-1),("R",1)):
     x=sgn*.40
@@ -307,7 +313,7 @@ required_objects = (
     "CAR006_Body_Main", "CAR006_Hood", "CAR006_Rear_Deck",
     "CAR006_Windshield", "CAR006_Rear_Window",
     "CAR006_Grille", "CAR006_Front_Bumper", "CAR006_Rear_Bumper",
-    "CAR006_Dashboard", "CAR006_Centre_Console",
+    "CAR006_Dashboard", "CAR006_Centre_Console", "CAR006_Norman_Cassette_Stereo", "CAR006_Rear_Speaker_L", "CAR006_Rear_Speaker_R",
     "CAR006_Rear_Seat_Back", "CAR006_Steering_Wheel",
     "CAR006_Engine_Block", "CAR006_Engine_Cylinder_Head",
     "CAR006_Air_Cleaner_Canister", "CAR006_Radiator",
