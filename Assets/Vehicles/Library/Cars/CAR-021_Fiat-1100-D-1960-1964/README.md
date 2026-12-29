@@ -43,7 +43,7 @@ El manifiesto `References/manifest.csv` registra una prueba contemporánea, hist
 
 - Usar como patrón inicial un Fiat 1100 D argentino 1960–1963, con carrocería sedán local.
 - Registrar diferencias de molduras, cristales, bisagras, paragolpes, frente, ruedas e interior por año antes de fijar un único modelo visual.
-- Mantener la puerta delantera de apertura convencional/central-hinged según configuración argentina documentada por la fuente especializada; inspeccionar unidad patrón para precisar bisagras y sentido de apertura.
+- La fuente argentina especializada describe puertas delanteras de apertura inversa (bisagras traseras); confirmar el sentido de apertura y la configuración exacta en una unidad patrón antes de congelar la geometría.
 - No importar detalles de rurales, furgones ni variantes europeas.
 - Blender source, GLB/FBX, materiales, UV, colisiones, LOD, importación Unreal y QA: pendientes. No hay modelo 3D de producción confirmado.
 
