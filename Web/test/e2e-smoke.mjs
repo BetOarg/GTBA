@@ -81,9 +81,16 @@ try {
     document.querySelector("#status")?.textContent.includes("Motor 3D listo"),
   { timeout: 15000 });
   const accelerator = mobile.locator('[data-control="accelerate"]');
-  await accelerator.dispatchEvent("pointerdown", { pointerId: 7, pointerType: "touch", isPrimary: true });
+  const bounds = await accelerator.boundingBox();
+  assert.ok(bounds, "The mobile accelerator should be visible.");
+  const touch = await mobile.context().newCDPSession(mobile);
+  await touch.send("Input.dispatchTouchEvent", {
+    type: "touchStart",
+    touchPoints: [{ x: bounds.x + bounds.width / 2, y: bounds.y + bounds.height / 2, id: 7 }],
+  });
   await delay(700);
-  await accelerator.dispatchEvent("pointerup", { pointerId: 7, pointerType: "touch", isPrimary: true });
+  await touch.send("Input.dispatchTouchEvent", { type: "touchEnd", touchPoints: [] });
+  await touch.detach();
   const mobileSpeed = Number((await mobile.locator("#speed").textContent()).trim());
   assert.ok(mobileSpeed > 0, "Touch acceleration should increase the speed.");
 
