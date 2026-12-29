@@ -41,13 +41,26 @@ Abrir la URL local que indique Vite.
 ```sh
 npm test
 npm run test:e2e
+npm run validate:vehicles
 npm run build
 npm run preview
 ```
 
-Las pruebas unitarias verifican física, activos y calidad adaptativa. `npm run test:e2e` ejecuta el runner independiente `scripts/e2e-smoke.mjs`, inicia Vite y ejecuta una prueba de navegador con Playwright/Chromium: carga de escena, cámaras, pausa/reanudación, teclado y entrada táctil emulada mediante CDP. Requiere que las dependencias estén instaladas y Chromium esté disponible (`npx playwright install chromium`). La CI instala Chromium y ejecuta esta prueba automáticamente. Esta prueba de escritorio con emulación táctil no sustituye pruebas en Android/iPhone físicos.
+Las pruebas unitarias verifican física, activos, calidad adaptativa y el pipeline GLB con un fixture sintético. `npm run test:e2e` ejecuta el runner independiente `scripts/e2e-smoke.mjs`, inicia Vite y ejecuta una prueba de navegador con Playwright/Chromium: carga de escena, cámaras, pausa/reanudación, teclado y entrada táctil emulada mediante CDP. Requiere que las dependencias estén instaladas y Chromium esté disponible (`npx playwright install chromium`). La CI instala Chromium y ejecuta esta prueba automáticamente. Esta prueba de escritorio con emulación táctil no sustituye pruebas en Android/iPhone físicos.
 
 La compilación genera `Web/dist/`; no subir ese directorio al repositorio. La congelación de transformaciones estáticas es una optimización de CPU de la escena; su impacto real en FPS debe medirse en dispositivos y no se considera una mejora cuantificada hasta contar con benchmarks.
+
+## Pipeline GLB no destructivo
+
+`glTF Transform` se instala como dependencia de desarrollo; no se incorpora al runtime Babylon.js. El comando procesa un GLB de entrada y crea un derivado independiente:
+
+```sh
+npm run optimize:glb -- ../ruta/al/modelo-maestro.glb public/assets/vehicles/optimized/modelo.glb
+```
+
+El piloto aplica únicamente deduplicación de recursos repetidos y poda de recursos no referenciados (`dedup` y `prune`), conservando nombres únicos y `extras`. No aplica compresión con pérdida, reducción de polígonos, cuantización ni conversión de texturas. Rechaza rutas iguales y salidas existentes; nunca sobrescribe el maestro. Informa tamaños antes/después, pero un archivo menor no demuestra por sí solo calidad ni fidelidad.
+
+**Estado del piloto:** el repositorio todavía no contiene archivos GLB. Las pruebas automatizadas usan un GLB sintético para comprobar la seguridad del proceso; la optimización de un modelo histórico real, su carga en Babylon.js, la inspección visual y la comparación de tamaño quedan PENDIENTES hasta disponer de un activo autorizado y revisado. No cambiar CAR-006 a `ready` por esta integración.
 
 ## Controles
 
@@ -66,14 +79,13 @@ La compilación genera `Web/dist/`; no subir ese directorio al repositorio. La c
 2. Medir FPS sostenidos, memoria, temperatura y consumo en PC, Android y iPhone.
 3. Calibrar perfiles y umbrales con equipos reales de gama baja, media y alta.
 4. Validar orientación, multitouch, pausa/reanudación y recuperación WebGL en Safari iOS y navegadores Android.
-5. Integrar un GLB histórico solo después de validar el modelo y sus referencias argentinas.
+5. Completar el piloto GLB con un activo histórico autorizado y revisar modelo, referencias argentinas y carga real.
 6. Sustituir el circuito neutro por sectores porteños cuando exista documentación visual argentina suficiente.
 7. Añadir tráfico, peatones, misiones, audio, guardado y física vehicular por etapas.
 
 ## Integridad histórica
 
 No usar este placeholder para representar ningún modelo del Archivo Automotor Argentino. Las imágenes, fotografías, referencias históricas y visuales del proyecto GTBA deben proceder de páginas y archivos de Argentina. La escena geométrica actual es exclusivamente un banco de pruebas técnico.
-
 
 ## Especificación multiplataforma
 

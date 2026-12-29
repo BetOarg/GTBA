@@ -2,7 +2,7 @@ name: Validate GTBA Web prototype
 
 on:
   pull_request:
-    branches: [main, feat/web-adaptive-quality, feat/web-vehicle-glb-contract, feat/web-glb-runtime-loader]
+    branches: [main, feat/web-adaptive-quality, feat/web-vehicle-glb-contract, feat/web-glb-runtime-loader, feat/web-playwright-smoke-tests]
     paths:
       - "Web/**"
       - ".github/workflows/validate-web.yml"
