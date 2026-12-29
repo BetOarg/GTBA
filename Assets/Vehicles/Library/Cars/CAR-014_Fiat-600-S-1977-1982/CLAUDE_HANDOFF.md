@@ -28,3 +28,10 @@
 5. Maintain exact CSV schema and run repository validators.
 6. Do not change catalog status to ready until original geometry, GLB validation, Unreal import and visual QA are complete.
 7. Update this handoff with every new verified decision and unresolved issue.
+
+
+## Criterio 3D visual actualizado
+- La separación de modelos 3D depende solo de diferencias estéticas verificables; cilindrada, potencia y otros cambios mecánicos no justifican mallas separadas.
+- Leer y mantener actualizado el archivo 3D_VISUAL_VARIANTS.md de esta carpeta.
+- Si falta una referencia visual argentina para una variante, escribir SIN REFERENCIA VISUAL ARGENTINA SUFICIENTE y dejarla PENDIENTE. No inventar faros, parrillas, ópticas, molduras ni interiores.
+- Priorizar una carrocería base compartida con kits de piezas cuando la diferencia sea menor; separar mallas cuando cambie la carrocería o la chapa.
