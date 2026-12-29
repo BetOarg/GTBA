@@ -27,7 +27,7 @@ En la revisión de `main` se encontraron:
 - `Blender/README.md`, con organización prevista para vehículos, edificios, entorno y materiales.
 - `Web/` con Babylon.js 8, Vite, controles PC/táctiles, cámaras, conducción simplificada, calidad adaptativa y pruebas Node.
 - `Web/package.json` no incluye actualmente Rapier, Three.js, React Three Fiber, Drei ni Playwright.
-- `Web/README.md` todavía describe el tráfico como pendiente en la base `main`; existe una PR draft #38 que propone tráfico cinemático. No asumir que esa PR está integrada.
+- `Web/README.md` describe el estado de `main` en la base auditada; la PR #38 propone tráfico cinemático y permanece abierta, sin integrar. No asumir que una PR abierta está incorporada.
 - Workflows existentes: `.github/workflows/validate-repository.yml`, `validate-web-vehicle-assets.yml` y `validate-web.yml`.
 - La documentación de tecnologías mantiene explícitamente UE5, Blender y GIS; no contempla migración de motor.
 
@@ -149,7 +149,7 @@ Este documento no afirma que Blender MCP, Playwright, Rapier ni otras herramient
 6. Evaluar Blender MCP como herramienta de productividad local.
 7. Dejar personajes, navegación avanzada, audio y generación 3D para hitos posteriores.
 
-## 8. Estado y pendientes
+## 8. Estado y pendientes en la base auditada
 
 | Elemento | Estado al crear este plan |
 |---|---|
@@ -166,3 +166,33 @@ Este documento no afirma que Blender MCP, Playwright, Rapier ni otras herramient
 | Build Unreal compilada | PENDIENTE |
 
 Este plan es una guía de implementación revisable. No declara que las fases estén ejecutadas, que el prototipo esté publicado ni que exista una build jugable.
+
+
+## 9. Seguimiento de implementación — 2026-12-29
+
+Auditoría posterior de GitHub: los siguientes cambios existen como pull requests abiertas y **no están integrados en `main`**. Los resultados CI indicados corresponden a los commits concretos revisados, no a pruebas en dispositivos físicos.
+
+| PR | Alcance | Estado GitHub | Validación observada |
+|---|---|---|---|
+| #38 | Tráfico cinemático web de prueba (4 vehículos temporales, 2 carriles y seguimiento básico) | ABIERTA, mergeable; no fusionada | Validate GTBA Web prototype: SUCCESS; Validate repository foundation: SUCCESS; Validate vehicle asset contract: SUCCESS |
+| #39 | Este plan de integración | ABIERTA, mergeable; no fusionada | Validate repository foundation: SUCCESS |
+| #40 | Playwright y pruebas smoke de navegador | ABIERTA, mergeable; no fusionada | Validate repository foundation: SUCCESS; Validate vehicle asset contract: SUCCESS; Validate GTBA Web prototype: SUCCESS |
+| #41 | Pipeline no destructivo glTF Transform | ABIERTA, mergeable; no fusionada; apilada sobre #40 | Validate GTBA Web prototype: SUCCESS |
+
+### Interpretación y límites
+
+- Playwright ya está propuesto en la PR #40 como dependencia de desarrollo y prueba automatizada de escritorio con Chromium. La emulación táctil no sustituye Android/iPhone físicos.
+- glTF Transform ya está propuesto en la PR #41 con `dedup` y `prune`; no aplica compresión con pérdida ni reducción de polígonos. Las pruebas usan un GLB sintético.
+- La auditoría del árbol de `main` registró cero archivos `.glb`. Por tanto, todavía no se validó un vehículo histórico real en Babylon.js ni se midió una reducción real de tamaño.
+- El tráfico de #38 es cinemático y temporal: todavía no incluye semáforos, intersecciones, prioridad vial, peatones ni vehículos históricos.
+- La PR #41 depende de la rama de #40; conservar el orden de integración y volver a comprobar CI/base antes de cualquier fusión.
+- La PR #12 sobre la familia SIAM Siambretta y motofurgones también continúa abierta como borrador; no declarar esos registros integrados en `main`.
+- No se ha fusionado ninguna de estas PR durante esta actualización.
+
+### Próximos criterios de aceptación
+
+1. Revisar los diffs completos y la relación de dependencias de #38–#41.
+2. Integrar solo mediante aprobación explícita y en orden compatible con las ramas apiladas.
+3. Conseguir un GLB histórico con referencias argentinas y derechos de uso aclarados; ejecutar el pipeline en una copia y verificar carga, jerarquía, materiales, escala y pivotes.
+4. Ejecutar pruebas reales en los dispositivos disponibles antes de declarar compatibilidad móvil.
+5. Mantener la implementación Unreal separada: el README de `main` sigue indicando que no existe todavía un `.uproject` compilable.
