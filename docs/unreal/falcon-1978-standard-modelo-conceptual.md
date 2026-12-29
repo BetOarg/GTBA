@@ -39,7 +39,6 @@ Los rasgos de diseño se basan en documentación de la línea 1978. Las superfic
 1. **Archivo de autos — Ford Falcon Standard 1978.** Transcribe dimensiones y ficha mecánica desde folleto de Ford Motor Argentina: https://archivodeautos.blogspot.com/2012/02/ford-falcon-standard-1978.html
 2. **Todo Falcon — línea 1978.** Describe diferencias de parrilla, faros, espejos, molduras, manijas, ventilas y luces traseras: https://todofalcon.com.ar/falcon78.htm
 3. **ACA, revista Autoclub, octubre de 1978.** Publicidad contemporánea del nuevo Falcon '78 y cambios de diseño: https://www.autoclub.org.ar/digital/autoclub/AutoClub_099_Oct%2078.pdf#page=2
-4. **Wikimedia Commons — Ford Falcon 1978.jpg.** Fotografía de un Falcon argentino, licenciada CC BY 2.0; referencia visual auxiliar, no textura incluida en el modelo: https://commons.wikimedia.org/wiki/File:Ford_Falcon_1978.jpg
 
 La fotografía Commons se atribuye a su autor según la ficha individual y la licencia CC BY 2.0 si se reutiliza. La publicidad del ACA y las imágenes de archivo se consultaron como fuentes; no se incorporaron sus píxeles al GLB. Los derechos de esas publicaciones deben revisarse antes de redistribuir imágenes.
 
