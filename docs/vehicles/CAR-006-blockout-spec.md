@@ -96,3 +96,45 @@ Nombres semánticos estables: `CAR006_Body`, `CAR006_Hood`, `CAR006_Trunk`, `CAR
 ## 8. Estado de implementación
 
 No se ha creado todavía el archivo Blender ni el GLB. Esta especificación define el proceso y evita que se presenten dimensiones inferidas o un blockout genérico como reconstrucción histórica terminada.
+
+
+## 9. Generador de blockout completo
+
+Se añadió el generador procedural `scripts/blender/build_car006_chevy_opus78_blockout.py`. Produce una carrocería cupé, greenhouse hardtop, cristales, cuatro conjuntos de ruedas, frente, parrilla, faros, faros auxiliares, paragolpes, ópticas traseras provisionales, volúmenes de interior y guías separadas de la franja Opus.
+
+**Clasificación:** blockout completo de proporciones para revisión, no reconstrucción histórica aprobada. Las cotas de largo/ancho/alto/batalla/trochas se usan como datum provisional de una prueba argentina Serie 2 de 1973; no están certificadas para Opus '78. Radio y ancho de rueda, voladizos, secciones de carrocería, cristales, interior y detalles son estimaciones de autoría, marcadas como tales en los objetos y en la escena.
+
+El script está preparado para generar un maestro editable y un GLB de revisión al ejecutarse en Blender. Los archivos binarios no se consideran generados ni validados hasta que el script se ejecute realmente. No cambiar el manifiesto ni el estado del activo a `ready`.
+
+Comando de ejecución y lista de validación: `Assets/Vehicles/Library/Cars/CAR-006_Chevrolet-Chevy-Serie-2-Opus-78/BLOCKOUT_BUILD.md`.
+
+
+## 10. Interior ampliado
+
+El generador añade volúmenes diferenciados para tablero, frente de instrumentos, indicadores esquemáticos, abertura de pasacasete, consola central, butacas delanteras, asiento trasero, paneles de puerta, apoyabrazos y volante. Se basa en cambios de equipamiento descritos por Archivo de autos y en la transcripción de Revista Corsa 595 publicada por Test del Ayer. La forma y posición exacta de los mandos, los indicadores, las costuras y los tapizados siguen sin validación fotográfica y permanecen como geometría de blockout.
+
+
+## 11. Conjunto mecánico y accesorios
+
+El generador incorpora un conjunto esquemático del Chevrolet 250 longitudinal de seis cilindros en línea: bloque y tapa, filtro de aire con la inscripción documental 250 Plus como propiedad del objeto, admisión, escape, radiador, transmisión, diferencial, árbol y silenciador. El color rojo del motor y la leyenda 250 Plus se basan en una descripción argentina secundaria del Opus; no se incorpora una calcomanía final ni se reconstruye el detalle mecánico interno.
+
+Se agregaron como objetos separados y opcionales el compresor de aire acondicionado, la bomba de dirección asistida y la antena eléctrica trasera izquierda. No deben interpretarse como equipamiento estándar de todas las unidades. Las dimensiones, posiciones y recorridos mecánicos son aproximaciones de blockout.
+
+## 12. Procedencia visual
+
+Consultar `docs/vehicles/CAR-006-reference-audit.md` antes de modelar detalles. Esa auditoría documenta que una composición argentina de imágenes del Opus utiliza como base una Nova III norteamericana y un rodado atribuido a Oldsmobile 442; esa composición no es una fotografía de una Chevy Opus. No utilizarla como plantilla geométrica. La ficha también separa una unidad argentina conservada/restaurada y avisos actuales de venta, que no certifican equipamiento original.
+
+
+## 13. Instrumental y audio
+
+Se añadieron el estéreo de casete Norman y dos parlantes traseros como volúmenes esquemáticos, de acuerdo con la descripción argentina del equipamiento Opus. El velocímetro lleva el dato documental de escala hasta 220 km/h como metadato del objeto; no se generó una gráfica de tablero final. Posiciones, dimensiones y aspecto permanecen pendientes de contraste fotográfico.
+
+
+## 14. Comprobación semántica del generador
+
+Antes de guardar y exportar, el script exige 23 objetos clave, exactamente cuatro neumáticos, guías de franja excluidas y el estado `BLOCKOUT_NOT_APPROVED`. Si falta una pieza requerida, se detiene con un error explícito. Esta prueba valida la construcción nominal del blockout, no su fidelidad visual ni el funcionamiento mecánico.
+
+
+## 15. Gestión de opcionales
+
+El generador conserva el compresor de aire acondicionado, la bomba de dirección asistida y la antena eléctrica trasera izquierda en la colección `09_OPTIONAL_EQUIPMENT`. Permanecen dentro del maestro .blend para configurar variantes, pero se excluyen de la exportación GLB estándar. El bloque de transmisión registra la disponibilidad de caja manual estándar y automática opcional como metadato; la geometría de la caja es genérica y no representa ambas variantes simultáneamente.

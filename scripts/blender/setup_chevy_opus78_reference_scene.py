@@ -57,11 +57,11 @@ root["wheelbase_m"] = WHEELBASE_M
 root["front_track_m"] = FRONT_TRACK_M
 root["rear_track_m"] = REAR_TRACK_M
 root["ground_clearance_m"] = GROUND_CLEARANCE_M
-root["coordinate_system"] = "X forward; Y left; Z up (Blender local)"
-root["datum"] = "rear axle station at X=0; Z position intentionally unresolved"
+root["coordinate_system"] = "+Y up; front +Z; width X (project GLB contract)"
+root["datum"] = "rear axle station at Z=0; centreline X=0; ground plane Y=0"
 root["warning"] = "No body envelope placement, wheel radius, overhang, or hub height is inferred."
 
-# Plan-view station markers. Their Z coordinate is deliberately zero as a
+# Plan-view station markers. Their Y coordinate is deliberately zero as a
 # drafting plane, NOT a claim about the real hub height above the ground.
 stations = [
     ("REAR", 0.0, REAR_TRACK_M),
@@ -75,11 +75,11 @@ for label, x, track in stations:
             "SPHERE",
             0.055,
         )
-        marker.location = (x, y, 0.0)
+        marker.location = (y, 0.0, x)
         marker["station"] = label
         marker["side"] = side
         marker["track_m"] = track
-        marker["meaning"] = "plan-view track coordinate only; hub Z and tyre radius unknown"
+        marker["meaning"] = "plan-view track coordinate only; hub Y and tyre radius unknown"
 
 def get_or_create_curve(name, points):
     obj = bpy.data.objects.get(name)
@@ -104,15 +104,15 @@ def get_or_create_curve(name, points):
 
 get_or_create_curve(
     "CAR006_CENTRELINE_PLAN_ONLY",
-    [(-0.25, 0.0, 0.0), (WHEELBASE_M + 0.25, 0.0, 0.0)],
+    [(0.0, 0.0, -0.25), (0.0, 0.0, WHEELBASE_M + 0.25)],
 )
 get_or_create_curve(
     "CAR006_REAR_AXLE_STATION_PLAN_ONLY",
-    [(0.0, -REAR_TRACK_M / 2.0, 0.0), (0.0, REAR_TRACK_M / 2.0, 0.0)],
+    [(-REAR_TRACK_M / 2.0, 0.0, 0.0), (REAR_TRACK_M / 2.0, 0.0, 0.0)],
 )
 get_or_create_curve(
     "CAR006_FRONT_AXLE_STATION_PLAN_ONLY",
-    [(WHEELBASE_M, -FRONT_TRACK_M / 2.0, 0.0), (WHEELBASE_M, FRONT_TRACK_M / 2.0, 0.0)],
+    [(-FRONT_TRACK_M / 2.0, 0.0, WHEELBASE_M), (FRONT_TRACK_M / 2.0, 0.0, WHEELBASE_M)],
 )
 
 scene["CAR006_reference_setup"] = "measurement scaffold only; no 3D vehicle geometry"
@@ -122,5 +122,5 @@ scene["CAR006_body_geometry_approved"] = False
 
 print("CAR-006 reference scaffold created/updated.")
 print("Wheelbase and track markers are plan-view coordinates only.")
-print("Do not interpret marker Z=0 as actual hub height.")
+print("Do not interpret marker Y=0 as actual hub height.")
 print("No bodywork or tyre geometry has been generated.")

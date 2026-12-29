@@ -1,0 +1,70 @@
+name: CAR-006 Blender blockout
+
+on:
+  push:
+    branches:
+      - main
+      - model/car006-full-vehicle-blockout
+    paths:
+      - "scripts/blender/build_car006_chevy_opus78_blockout.py"
+      - "scripts/blender/setup_chevy_opus78_reference_scene.py"
+      - "Assets/Vehicles/Library/Cars/CAR-006_Chevrolet-Chevy-Serie-2-Opus-78/**"
+      - "docs/vehicles/CAR-006-*.md"
+      - ".github/workflows/car006-blender-blockout.yml"
+  pull_request:
+    branches: [main]
+    paths:
+      - "scripts/blender/build_car006_chevy_opus78_blockout.py"
+      - "scripts/blender/setup_chevy_opus78_reference_scene.py"
+      - "Assets/Vehicles/Library/Cars/CAR-006_Chevrolet-Chevy-Serie-2-Opus-78/**"
+      - "docs/vehicles/CAR-006-*.md"
+      - ".github/workflows/car006-blender-blockout.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: car006-blender-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  generate-and-verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install Blender from Ubuntu repositories
+        run: |
+          sudo apt-get update
+          sudo apt-get install --yes blender python3-numpy
+          blender --version
+
+      - name: Verify Blender Python NumPy dependency
+        run: |
+          blender --background --python-expr "import numpy; print('NumPy:', numpy.__version__)"
+
+      - name: Generate editable Blender master and GLB
+        run: |
+          blender --background --factory-startup --python scripts/blender/build_car006_chevy_opus78_blockout.py
+
+      - name: Verify generated files
+        run: |
+          test -s Blender/CAR-006_Chevy_Serie2_Opus78_Blockout.blend
+          test -s Web/public/assets/vehicles/CAR-006_Chevy_Serie2_Opus78_BLOCKOUT.glb
+          file Blender/CAR-006_Chevy_Serie2_Opus78_Blockout.blend
+          file Web/public/assets/vehicles/CAR-006_Chevy_Serie2_Opus78_BLOCKOUT.glb
+          ls -lh Blender/CAR-006_Chevy_Serie2_Opus78_Blockout.blend Web/public/assets/vehicles/CAR-006_Chevy_Serie2_Opus78_BLOCKOUT.glb
+
+      - name: Upload review artifacts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: car-006-opus-blockout
+          path: |
+            Blender/CAR-006_Chevy_Serie2_Opus78_Blockout.blend
+            Web/public/assets/vehicles/CAR-006_Chevy_Serie2_Opus78_BLOCKOUT.glb
+          if-no-files-found: warn
+          retention-days: 14
