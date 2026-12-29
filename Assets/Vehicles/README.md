@@ -1,4 +1,4 @@
-# Biblioteca de vehículos — GTBA / Buenos Aires 1978
+# Biblioteca de vehículos — GTBA / Buenos Aires, década de 1970
 
 Biblioteca central de modelos históricos del proyecto. El catálogo maestro sigue siendo `catalog.csv`; esta carpeta organiza la investigación, producción y entregas. **Total actual: 427 registros**, distribuidos por familia:
 
@@ -39,7 +39,7 @@ El maestro detallado no se degrada para cumplir el presupuesto del juego: las ve
 
 ## Reglas históricas y técnicas
 
-- 1978 es el año de referencia; vehículos más antiguos solo como supervivientes documentados.
+- La ambientación general abarca 1970–1979. Los años concretos se registran para identificar variantes y cronologías verificables, no para fijar un único año como identidad del juego. Incluir vehículos anteriores cuando correspondan al parque de época; no exigir evidencia individual de circulación en Buenos Aires para cada modelo.
 - No inferir frecuencia en CABA por producción nacional o por una prueba periodística.
 - No mezclar variantes de años distintos ni combinar piezas de diferentes restylings.
 - En colectivos, chasis y carrocería son registros/activos separados.
