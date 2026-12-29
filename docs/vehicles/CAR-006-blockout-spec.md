@@ -133,3 +133,8 @@ Se añadieron el estéreo de casete Norman y dos parlantes traseros como volúme
 ## 14. Comprobación semántica del generador
 
 Antes de guardar y exportar, el script exige 23 objetos clave, exactamente cuatro neumáticos, guías de franja excluidas y el estado `BLOCKOUT_NOT_APPROVED`. Si falta una pieza requerida, se detiene con un error explícito. Esta prueba valida la construcción nominal del blockout, no su fidelidad visual ni el funcionamiento mecánico.
+
+
+## 15. Gestión de opcionales
+
+El generador conserva el compresor de aire acondicionado, la bomba de dirección asistida y la antena eléctrica trasera izquierda en la colección `09_OPTIONAL_EQUIPMENT`. Permanecen dentro del maestro .blend para configurar variantes, pero se excluyen de la exportación GLB estándar. El bloque de transmisión registra la disponibilidad de caja manual estándar y automática opcional como metadato; la geometría de la caja es genérica y no representa ambas variantes simultáneamente.
