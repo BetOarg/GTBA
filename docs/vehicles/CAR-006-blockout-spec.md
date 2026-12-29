@@ -112,3 +112,14 @@ Comando de ejecución y lista de validación: `Assets/Vehicles/Library/Cars/CAR-
 ## 10. Interior ampliado
 
 El generador añade volúmenes diferenciados para tablero, frente de instrumentos, indicadores esquemáticos, abertura de pasacasete, consola central, butacas delanteras, asiento trasero, paneles de puerta, apoyabrazos y volante. Se basa en cambios de equipamiento descritos por Archivo de autos y en la transcripción de Revista Corsa 595 publicada por Test del Ayer. La forma y posición exacta de los mandos, los indicadores, las costuras y los tapizados siguen sin validación fotográfica y permanecen como geometría de blockout.
+
+
+## 11. Conjunto mecánico y accesorios
+
+El generador incorpora un conjunto esquemático del Chevrolet 250 longitudinal de seis cilindros en línea: bloque y tapa, filtro de aire con la inscripción documental 250 Plus como propiedad del objeto, admisión, escape, radiador, transmisión, diferencial, árbol y silenciador. El color rojo del motor y la leyenda 250 Plus se basan en una descripción argentina secundaria del Opus; no se incorpora una calcomanía final ni se reconstruye el detalle mecánico interno.
+
+Se agregaron como objetos separados y opcionales el compresor de aire acondicionado, la bomba de dirección asistida y la antena eléctrica trasera izquierda. No deben interpretarse como equipamiento estándar de todas las unidades. Las dimensiones, posiciones y recorridos mecánicos son aproximaciones de blockout.
+
+## 12. Procedencia visual
+
+Consultar `docs/vehicles/CAR-006-reference-audit.md` antes de modelar detalles. Esa auditoría documenta que una composición argentina de imágenes del Opus utiliza como base una Nova III norteamericana y un rodado atribuido a Oldsmobile 442; esa composición no es una fotografía de una Chevy Opus. No utilizarla como plantilla geométrica. La ficha también separa una unidad argentina conservada/restaurada y avisos actuales de venta, que no certifican equipamiento original.
