@@ -8,10 +8,14 @@ import {
   HemisphericLight,
   MeshBuilder,
   Scene,
+  SceneLoader,
   StandardMaterial,
   TransformNode,
   Vector3,
 } from "@babylonjs/core";
+import "@babylonjs/loaders/glTF";
+import vehicleManifest from "./vehicle-asset-manifest.json";
+import { attachVehicleAsset, findVehicleAsset } from "./vehicle-assets.js";
 import "./style.css";
 import { createAdaptiveQuality } from "./adaptive-quality.js";
 
@@ -92,25 +96,30 @@ for (let i = 0; i < 18; i += 1) {
 }
 
 const vehicle = new TransformNode("temporaryVehicleRoot", scene);
+const placeholderVehicleMeshes = [];
 const body = MeshBuilder.CreateBox("vehicleBody", { width: 1.9, height: 0.68, depth: 4.25 }, scene);
 body.parent = vehicle;
 body.position.y = 0.82;
 body.material = placeholderPaint;
+placeholderVehicleMeshes.push(body);
 
 const cabin = MeshBuilder.CreateBox("vehicleCabin", { width: 1.55, height: 0.78, depth: 1.95 }, scene);
 cabin.parent = vehicle;
 cabin.position.set(0, 1.48, -0.28);
 cabin.material = glass;
+placeholderVehicleMeshes.push(cabin);
 
 const hood = MeshBuilder.CreateBox("vehicleHood", { width: 1.82, height: 0.12, depth: 1.18 }, scene);
 hood.parent = vehicle;
 hood.position.set(0, 1.18, 1.28);
 hood.material = placeholderPaint;
+placeholderVehicleMeshes.push(hood);
 
 const dashboard = MeshBuilder.CreateBox("temporaryDashboard", { width: 1.38, height: 0.13, depth: 0.34 }, scene);
 dashboard.parent = vehicle;
 dashboard.position.set(0, 1.17, 0.42);
 dashboard.material = interior;
+placeholderVehicleMeshes.push(dashboard);
 
 for (const x of [-0.98, 0.98]) {
   for (const z of [-1.35, 1.35]) {
@@ -119,11 +128,13 @@ for (const x of [-0.98, 0.98]) {
     wheel.rotation.z = Math.PI / 2;
     wheel.position.set(x, 0.43, z);
     wheel.material = rubber;
+    placeholderVehicleMeshes.push(wheel);
     const hub = MeshBuilder.CreateCylinder("hub", { diameter: 0.31, height: 0.255, tessellation: 16 }, scene);
     hub.parent = vehicle;
     hub.rotation.z = Math.PI / 2;
     hub.position.set(x * 1.01, 0.43, z);
     hub.material = metal;
+    placeholderVehicleMeshes.push(hub);
   }
 }
 
@@ -164,6 +175,32 @@ function setCamera(index) {
 document.querySelectorAll("[data-camera]").forEach((button) => {
   button.addEventListener("click", () => setCamera(Number(button.dataset.camera)));
 });
+
+const vehicleAsset = findVehicleAsset(vehicleManifest, "CAR-006");
+async function loadVehicleModel() {
+  if (!vehicleAsset || vehicleAsset.status !== "ready") {
+    return { status: "placeholder" };
+  }
+
+  statusNode.textContent = "Cargando modelo 3D del vehículo…";
+  try {
+    const result = await attachVehicleAsset({
+      asset: vehicleAsset,
+      vehicleRoot: vehicle,
+      placeholderMeshes: placeholderVehicleMeshes,
+      importModel: (rootUrl, fileName) => SceneLoader.ImportMeshAsync(null, rootUrl, fileName, scene),
+      createRoot: () => new TransformNode(`${vehicleAsset.vehicleId}_modelRoot`, scene),
+    });
+    statusNode.textContent = result.status === "ready"
+      ? "Modelo 3D cargado · circuito de prueba"
+      : "Vehículo temporal · modelo histórico pendiente";
+    return result;
+  } catch (error) {
+    console.warn("No se pudo cargar el GLB del vehículo; se conserva el placeholder.", error);
+    statusNode.textContent = "Modelo 3D no disponible · vehículo temporal";
+    return { status: "placeholder", error };
+  }
+}
 
 const input = { accelerate: false, brake: false, left: false, right: false, handbrake: false };
 const keyMap = {
@@ -260,6 +297,7 @@ function updateCamera() {
 scene.activeCamera = cameras[0];
 statusNode.textContent = "Motor 3D listo · circuito de prueba";
 setCamera(0);
+void loadVehicleModel();
 
 function renderFrame() {
   const dt = Math.min(engine.getDeltaTime() / 1000, 0.05);
