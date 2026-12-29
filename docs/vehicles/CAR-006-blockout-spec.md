@@ -107,3 +107,8 @@ Se añadió el generador procedural `scripts/blender/build_car006_chevy_opus78_b
 El script está preparado para generar un maestro editable y un GLB de revisión al ejecutarse en Blender. Los archivos binarios no se consideran generados ni validados hasta que el script se ejecute realmente. No cambiar el manifiesto ni el estado del activo a `ready`.
 
 Comando de ejecución y lista de validación: `Assets/Vehicles/Library/Cars/CAR-006_Chevrolet-Chevy-Serie-2-Opus-78/BLOCKOUT_BUILD.md`.
+
+
+## 10. Interior ampliado
+
+El generador añade volúmenes diferenciados para tablero, frente de instrumentos, indicadores esquemáticos, abertura de pasacasete, consola central, butacas delanteras, asiento trasero, paneles de puerta, apoyabrazos y volante. Se basa en cambios de equipamiento descritos por Archivo de autos y en la transcripción de Revista Corsa 595 publicada por Test del Ayer. La forma y posición exacta de los mandos, los indicadores, las costuras y los tapizados siguen sin validación fotográfica y permanecen como geometría de blockout.
