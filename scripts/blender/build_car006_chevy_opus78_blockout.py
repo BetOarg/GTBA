@@ -286,8 +286,8 @@ box("CAR006_Console_Cassette",(0,.817,1.70),(.16,.018,.045),"05_INTERIOR",CHROME
 stereo=box("CAR006_Norman_Cassette_Stereo",(0,.823,1.64),(.17,.025,.065),"05_INTERIOR",DARK,.006)
 stereo["documented_brand"]="Norman"
 for side,sgn in (("L",-1),("R",1)):
-    speaker= cyl_z("CAR006_Rear_Speaker_"+side,(sgn*.42,.49,.02),.085,.025,"05_INTERIOR",DARK,24)
-    speaker["location_note"]="rear parcel shelf schematic"
+    speaker= cyl_y("CAR006_Rear_Speaker_"+side,(sgn*.42,.97,-.15),.085,.025,"05_INTERIOR",DARK,24)
+    speaker["location_note"]="rear parcel shelf, upward-facing schematic"
 box("CAR006_Floor_Carpet",(0,.43,1.23),(1.30,.06,1.85),"05_INTERIOR",DARK,.025)
 for side,sgn in (("L",-1),("R",1)):
     x=sgn*.40
