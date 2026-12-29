@@ -45,7 +45,7 @@ npm run build
 npm run preview
 ```
 
-Las pruebas unitarias verifican física, activos y calidad adaptativa. `npm run test:e2e` inicia Vite y ejecuta una prueba de navegador con Playwright/Chromium: carga de escena, cámaras, pausa/reanudación, teclado y entrada táctil emulada mediante CDP. Requiere que las dependencias estén instaladas y Chromium esté disponible (`npx playwright install chromium`). La CI instala Chromium y ejecuta esta prueba automáticamente. Esta prueba de escritorio con emulación táctil no sustituye pruebas en Android/iPhone físicos.
+Las pruebas unitarias verifican física, activos y calidad adaptativa. `npm run test:e2e` ejecuta el runner independiente `scripts/e2e-smoke.mjs`, inicia Vite y ejecuta una prueba de navegador con Playwright/Chromium: carga de escena, cámaras, pausa/reanudación, teclado y entrada táctil emulada mediante CDP. Requiere que las dependencias estén instaladas y Chromium esté disponible (`npx playwright install chromium`). La CI instala Chromium y ejecuta esta prueba automáticamente. Esta prueba de escritorio con emulación táctil no sustituye pruebas en Android/iPhone físicos.
 
 La compilación genera `Web/dist/`; no subir ese directorio al repositorio. La congelación de transformaciones estáticas es una optimización de CPU de la escena; su impacto real en FPS debe medirse en dispositivos y no se considera una mejora cuantificada hasta contar con benchmarks.
 
