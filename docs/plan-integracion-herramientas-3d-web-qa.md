@@ -179,6 +179,10 @@ Auditoría posterior de GitHub: los siguientes cambios existen como pull request
 | #40 | Playwright y pruebas smoke de navegador | ABIERTA, mergeable; no fusionada | Validate repository foundation: SUCCESS; Validate vehicle asset contract: SUCCESS; Validate GTBA Web prototype: SUCCESS |
 | #41 | Pipeline no destructivo glTF Transform | ABIERTA, mergeable; no fusionada; apilada sobre #40 | Validate GTBA Web prototype: SUCCESS |
 
+
+
+**Actualización de esta revisión:** el seguimiento de esta sección se añadió en el commit `0d7b74a4b57771795c57d100584a7540e11dcd45`. La validación de base del commit anterior `b0d218b1250dac54d2e7ffa6464145e9d7099a85` había terminado en SUCCESS; el workflow de push del nuevo commit quedó QUEUED al momento de la comprobación. No marcar la actualización documental como CI verde hasta que ese workflow finalice.
+
 ### Interpretación y límites
 
 - Playwright ya está propuesto en la PR #40 como dependencia de desarrollo y prueba automatizada de escritorio con Chromium. La emulación táctil no sustituye Android/iPhone físicos.
