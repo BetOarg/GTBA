@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "coordinateSystem": "gltf-y-up",
+  "origin": "rear-axle-center-ground-plane",
+  "assets": [
+    {
+      "vehicleId": "CAR-006",
+      "displayName": "Chevrolet Chevy Coupé Serie 2 Opus 78",
+      "status": "placeholder",
+      "modelPath": null,
+      "unitScale": 1,
+      "rotationY": 0,
+      "notes": "No existe todavía un GLB histórico aprobado. Mantener el vehículo geométrico temporal."
+    }
+  ]
+}
