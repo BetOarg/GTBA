@@ -92,3 +92,8 @@ El estéreo Norman y los dos parlantes traseros se representan como volúmenes e
 Se añadió `.github/workflows/car006-blender-blockout.yml`. En pushes a la rama de trabajo y en PR contra `main`, instala Blender desde los repositorios de Ubuntu, ejecuta el generador, comprueba que los archivos .blend y .glb no estén vacíos y publica ambos como artefactos de revisión durante 14 días. El workflow no modifica ni commitea los binarios al repositorio.
 
 La existencia de este workflow no implica que ya haya corrido ni que haya generado artefactos. Verificar el resultado real de GitHub Actions antes de afirmar que el modelo fue generado.
+
+
+### Ajuste detectado en la primera ejecución de CI
+
+Blender 5.0.1 instaló y ejecutó el generador. La validación semántica pasó (23 componentes y cuatro neumáticos) y se guardó el .blend, pero el exportador glTF no pudo importar NumPy en el Python integrado de Blender. Se añadió `python3-numpy` a la instalación de CI y se configuró la carga de artefactos aun cuando una etapa falle. La exportación GLB queda pendiente de confirmar en la siguiente ejecución.
