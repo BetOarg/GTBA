@@ -30,6 +30,7 @@ El Ford Falcon Standard CAR-001 y los proxies previos son antecedentes técnicos
 - Origen del vehículo: centro del eje trasero en el plano del suelo. Mantenerlo estable en todas las variantes de la misma plataforma.
 - Las ruedas tendrán origen/pivote individual en el centro geométrico de su eje.
 - Aplicar transformaciones antes de exportar.
+- Al exportar a glTF, el frente queda en +Z y el lado izquierdo en +X (ver sección 7 de la [auditoría](auditoria-pipeline-2026-12-23.md)).
 - La conversión de ejes Blender → Unreal debe quedar fijada en un preset reproducible y comprobarse con una pieza de prueba; no corregir importaciones mediante escalas arbitrarias.
 - No usar dimensiones inventadas: registrar la fuente, variante exacta, método y margen de error. Las cotas preliminares no se consideran definitivas.
 

@@ -22,7 +22,7 @@
 
 ## Instructions for continued collaboration
 1. Read this README and manifest before editing.
-2. Keep CAR-015 Berlina, CAR-016 Europa sedan, CAR-118 Familiar, and IAVA variants separate.
+2. Keep CAR-015 Berlina, CAR-016 Europa sedan, the Familiar (no catalog ID assigned yet), and IAVA variants separate.
 3. Add only traceable Argentine sources. Record exact page/issue/date where available.
 4. Distinguish factory specification, period-test unit data, club-survivor observations and seller claims.
 5. If a value conflicts, preserve the conflict and explain it; do not silently select a number.

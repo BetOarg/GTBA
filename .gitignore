@@ -59,3 +59,7 @@ GIS/ReferenceImages/
 
 # Generated local 3D production outputs
 Build/3D/
+
+# Web prototype dependencies and build output
+node_modules/
+Web/dist/
