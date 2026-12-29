@@ -49,7 +49,7 @@ root["estimated_geometry"] = "wheel radius/width, overhangs, body stations, cabi
 root["reference_policy"] = "Argentine sources only; no reference photos, logos or protected decals embedded"
 
 collections = {}
-for n in ("01_BODY","02_GLASS","03_FASCIA","04_WHEELS","05_INTERIOR","06_STRIPE_GUIDES","07_UNDERBODY","08_POWERTRAIN"):
+for n in ("01_BODY","02_GLASS","03_FASCIA","04_WHEELS","05_INTERIOR","06_STRIPE_GUIDES","07_UNDERBODY","08_POWERTRAIN","09_OPTIONAL_EQUIPMENT"):
     c = bpy.data.collections.new("CAR006_" + n)
     scene.collection.children.link(c)
     collections[n] = c
@@ -257,14 +257,15 @@ air_cleaner=cyl_y("CAR006_Air_Cleaner_Canister",(0,.835,2.48),.16,.055,"08_POWER
 air_cleaner["historical_inscription"]="250 Plus"
 air_cleaner["note"]="Inscription reported in Argentine Opus descriptions; lettering mesh not generated."
 # Optional comfort/accessory equipment: schematic, not asserted on every car.
-box("CAR006_AC_Compressor_Optional",(.36,.48,2.72),(.18,.16,.22),"08_POWERTRAIN",CHROME,.025)
-box("CAR006_Power_Steering_Pump_Optional",(-.36,.49,2.70),(.16,.16,.18),"08_POWERTRAIN",CHROME,.025)
+box("CAR006_AC_Compressor_Optional",(.36,.48,2.72),(.18,.16,.22),"09_OPTIONAL_EQUIPMENT",CHROME,.025)
+box("CAR006_Power_Steering_Pump_Optional",(-.36,.49,2.70),(.16,.16,.18),"09_OPTIONAL_EQUIPMENT",CHROME,.025)
 # Electrically operated rear-left antenna, shown retracted/short for blockout.
-box("CAR006_Electric_Antenna_Base_Optional",(-.76,.84,-.76),(.07,.07,.10),"03_FASCIA",CHROME,.018)
-box("CAR006_Electric_Antenna_Optional",(-.76,1.02,-.76),(.018,.32,.018),"03_FASCIA",CHROME,.008)
+box("CAR006_Electric_Antenna_Base_Optional",(-.76,.84,-.76),(.07,.07,.10),"09_OPTIONAL_EQUIPMENT",CHROME,.018)
+box("CAR006_Electric_Antenna_Optional",(-.76,1.02,-.76),(.018,.32,.018),"09_OPTIONAL_EQUIPMENT",CHROME,.008)
 box("CAR006_Radiator",(0,.56,3.55),(.94,.48,.12),"08_POWERTRAIN",DARK,.025)
 box("CAR006_Fan_Shroud",(0,.58,3.43),(.58,.46,.045),"08_POWERTRAIN",CHROME,.025)
-box("CAR006_Transmission",(0,.48,1.55),(.42,.30,.62),"08_POWERTRAIN",DARK,.04)
+transmission=box("CAR006_Transmission",(0,.48,1.55),(.42,.30,.62),"08_POWERTRAIN",DARK,.04)
+transmission["documented_variants"]="manual standard; automatic optional"
 box("CAR006_Rear_Differential",(0,.30,0.0),(.42,.34,.30),"08_POWERTRAIN",CHROME,.045)
 cyl_z("CAR006_Drive_Shaft",(0,.34,.78),.055,1.20,"08_POWERTRAIN",CHROME,20)
 # Exhaust route and muffler are visual guides only; routing/diameter await underbody references.
@@ -329,6 +330,9 @@ if len(tyre_objects) != 4:
     raise RuntimeError("CAR-006 expected four tyres, found " + str(len(tyre_objects)))
 if any(o.get("export", True) for o in collections["06_STRIPE_GUIDES"].objects):
     raise RuntimeError("CAR-006 stripe guides must remain excluded from GLB")
+optional_names = {o.name for o in collections["09_OPTIONAL_EQUIPMENT"].objects}
+if optional_names.intersection({o.name for o in export}):
+    raise RuntimeError("CAR-006 optional equipment must remain outside the default GLB")
 if root.get("asset_state") != "BLOCKOUT_NOT_APPROVED":
     raise RuntimeError("CAR-006 approval state must remain BLOCKOUT_NOT_APPROVED")
 print("CAR-006 semantic validation passed:", len(required_objects), "required parts;", len(tyre_objects), "tyres.")
