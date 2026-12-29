@@ -65,3 +65,10 @@ Registrar por separado cronología, origen industrial, mecánica, variantes, car
 
 ## Idioma
 Documentación principal en español rioplatense claro. Conservar nombres comerciales, términos técnicos y títulos originales de fuentes.
+
+## Variantes 3D: criterio visual obligatorio
+- Las variantes 3D se determinan por diferencias estéticas verificables en carrocería, faros, parrilla, paragolpes, ópticas, cristales, molduras, llantas, emblemas o interior visible.
+- No crear otro modelo 3D por cilindrada, potencia, carburador, caja, diferencial u otra diferencia mecánica que no altere la apariencia.
+- Si la carrocería es común y cambian solo piezas pequeñas, preferir una base compartida con kits visuales intercambiables; reservar mallas separadas para carrocerías o estampados distintos.
+- Toda variante visual debe identificar la pieza, años, fuente argentina, vistas efectivamente verificadas y nivel de confianza. Si falta evidencia: SIN REFERENCIA VISUAL ARGENTINA SUFICIENTE y estado PENDIENTE; nunca inferir el aspecto.
+- La hoja de identidad visual, no la ficha mecánica, es el requisito previo para decidir cuántos modelos 3D producir. Ver archivo-automotor-argentino/CRITERIO-VARIANTES-VISUALES-3D.md.
