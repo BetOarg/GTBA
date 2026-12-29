@@ -81,3 +81,14 @@ La secuencia de modelado, el sistema de coordenadas, la jerarquía Blender y las
 ## Estado del activo
 
 `CAR-006` permanece en `placeholder` con `modelPath: null`. Este expediente es una base de investigación, no una certificación completa de la variante ni un modelo 3D.
+
+
+## Nueva referencia fotográfica localizada (23-05-2016)
+
+Test del Ayer publicó una galería titulada **“Chevy Serie 2 Opus 78 de Gastón Amato”**, correspondiente a una unidad identificada en el aviso como modelo 1978 Opus SS 250 Plus, radicada en Mar del Plata al momento de la publicación. El texto del aviso declara que la pintura había sido restaurada y que el interior también estaba restaurado, aunque todavía pendiente de montaje; menciona además la disponibilidad de un manual original.
+
+Esta galería amplía el conjunto de referencias argentinas de una unidad real y merece una inspección visual toma por toma. Sin embargo, no se considera documentación de fábrica ni certificación independiente de originalidad. Las afirmaciones del vendedor se conservan como declaraciones del aviso, no como hechos técnicos ya verificados. Las piezas restauradas, accesorios, color y estado de conservación no deben asumirse como configuración universal de Opus ’78.
+
+Fuente: https://testdelayer.blogspot.com/2016/05/chevy-serie-2-opus-78-de-gaston-amato.html
+
+**Acción pendiente derivada:** registrar individualmente qué fotografías muestran frente, perfil, cola, llantas e interior; anotar legibilidad y posibles modificaciones de la unidad. Hasta completar ese cotejo no se considera resuelta la vista trasera ni se fijan cotas desde la galería.
