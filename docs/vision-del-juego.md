@@ -2,7 +2,7 @@
 
 ## Concepto
 
-GTBA es un juego de conducción arcade y mundo abierto ambientado en Buenos Aires alrededor de 1978. La ciudad es el elemento central: debe poder recorrerse de forma continua, reconocible y coherente con la documentación histórica disponible.
+GTBA es un juego de conducción arcade y mundo abierto ambientado en Buenos Aires durante la década de 1970, sin fijar un año único. La ciudad es el elemento central: debe poder recorrerse de forma continua, reconocible y coherente con la documentación histórica disponible.
 
 ## Fantasía del jugador
 
@@ -12,7 +12,7 @@ Conducir vehículos inspirados en el parque automotor de la época, recorrer ave
 
 1. **Ciudad reconocible:** geografía y conexiones urbanas coherentes.
 2. **Conducción satisfactoria:** controles arcade accesibles, derrapes y colisiones legibles.
-3. **Ambientación de época:** arquitectura, señalización, tránsito, vestimenta, comercios y sonido investigados.
+3. **Ambientación de época:** arquitectura, señalización, tránsito, vestimenta, comercios y sonido investigados con referencias fechadas a lo largo de la década, sin imponer un único año a todo el mundo.
 4. **Libertad de recorrido:** avenidas principales y calles interiores transitables.
 5. **Mundo vivo:** tráfico, peatones, ciclos de iluminación y eventos.
 6. **Producción sostenible:** rendimiento escalable y recursos con licencias verificadas.
