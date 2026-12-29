@@ -305,7 +305,7 @@ cyl_y("CAR006_Steering_Column",(-.39,.91,2.02),.035,.28,"05_INTERIOR",CHROME)
 for o in collections["06_STRIPE_GUIDES"].objects: o["export"]=False
 scene["CAR006_status"]="BLOCKOUT_NOT_APPROVED"
 scene["CAR006_dimensions"]="1973 Argentine Serie 2 provisional family datum; Opus 78-specific dimensions unverified"
-scene["CAR006_estimates"]="wheel dimensions, overhangs, body loft, cabin, glass, trim, lamps and interior"
+scene["CAR006_estimates"]="wheel dimensions, overhangs, body loft, cabin, glass, trim, lamps, interior, powertrain and accessory placement"
 scene["CAR006_features"]="Argentine Serie 2 coupe; hardtop; inset iodine lamps; Opus interior; red Chevrolet 250 inline-six schematic; wider lower stripe guide; no false hood scoops"
 scene["CAR006_source_policy"]="Argentine pages/publications only"
 
