@@ -1,5 +1,6 @@
 const DEFAULTS = Object.freeze({
   acceleration: 8.5,
+  reverseAcceleration: 4.5,
   braking: 13,
   dragPerFrame: 0.985,
   handbrakeDragPerFrame: 0.91,
@@ -33,8 +34,14 @@ export function stepDrivingSimulation(state, controls, deltaSeconds, tuning = {}
   const dt = Math.min(deltaSeconds, 0.05);
   let speed = state.speed;
 
-  if (controls.accelerate) speed += config.acceleration * dt;
-  if (controls.brake) speed = approach(speed, 0, config.braking * dt);
+  if (controls.accelerate) {
+    speed += config.acceleration * dt;
+  }
+  if (controls.brake) {
+    speed = speed > 0
+      ? approach(speed, 0, config.braking * dt)
+      : speed - config.reverseAcceleration * dt;
+  }
 
   if (!controls.accelerate && !controls.brake) {
     speed *= Math.pow(config.dragPerFrame, dt * 60);

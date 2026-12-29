@@ -20,19 +20,32 @@ test("accelerates and advances along the initial forward axis", () => {
   assert.equal(next.x, 0);
 });
 
-test("braking reduces forward or reverse speed toward zero without changing direction", () => {
+test("braking slows forward motion to zero", () => {
   const forward = stepDrivingSimulation(
     { ...createDrivingState(), speed: 0.2 },
     { brake: true },
     0.05,
   );
+  assert.equal(forward.speed, 0);
+});
+
+test("holding brake after stopping engages reverse", () => {
+  const reverse = stepDrivingSimulation(
+    createDrivingState(),
+    { brake: true },
+    0.05,
+  );
+  assert.equal(reverse.speed, -0.225);
+  assert.ok(reverse.z < 0);
+});
+
+test("brake input continues reverse motion when already moving backward", () => {
   const reverse = stepDrivingSimulation(
     { ...createDrivingState(), speed: -2 },
     { brake: true },
     0.05,
   );
-  assert.equal(forward.speed, 0);
-  assert.equal(reverse.speed, -1.35);
+  assert.equal(reverse.speed, -2.225);
 });
 
 test("caps forward and reverse speed", () => {
