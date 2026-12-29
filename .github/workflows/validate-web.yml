@@ -2,7 +2,7 @@ name: Validate GTBA Web prototype
 
 on:
   pull_request:
-    branches: [main, feat/web-adaptive-quality, feat/web-vehicle-glb-contract]
+    branches: [main, feat/web-adaptive-quality, feat/web-vehicle-glb-contract, feat/web-glb-runtime-loader]
     paths:
       - "Web/**"
       - ".github/workflows/validate-web.yml"
@@ -31,7 +31,7 @@ jobs:
       - name: Install dependencies
         working-directory: Web
         run: npm install --no-audit --no-fund
-      - name: Run adaptive quality and vehicle asset tests
+      - name: Run web prototype unit tests
         working-directory: Web
         run: npm test
       - name: Validate vehicle asset manifest
