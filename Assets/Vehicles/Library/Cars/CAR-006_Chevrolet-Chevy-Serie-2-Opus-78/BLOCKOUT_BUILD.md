@@ -11,7 +11,7 @@ Ejecutar desde la raíz del repositorio:
 blender --background --python scripts/blender/build_car006_chevy_opus78_blockout.py
 ```
 
-Antes de guardar/exportar, el generador comprueba la presencia de 23 componentes semánticos, cuatro neumáticos, exclusión de las guías de franja y estado `BLOCKOUT_NOT_APPROVED`. Esta comprobación se ejecuta dentro de Blender; todavía no sustituye la inspección visual.\n\nGenera el maestro editable:
+Antes de guardar/exportar, el generador comprueba la presencia de 23 componentes semánticos, cuatro neumáticos, exclusión de guías de franja y accesorios opcionales, y estado `BLOCKOUT_NOT_APPROVED`. Esta comprobación se ejecuta dentro de Blender; todavía no sustituye la inspección visual.\n\nGenera el maestro editable:
 Blender/CAR-006_Chevy_Serie2_Opus78_Blockout.blend
 
 Y la exportación preliminar:
@@ -29,7 +29,7 @@ Web/public/assets/vehicles/CAR-006_Chevy_Serie2_Opus78_BLOCKOUT.glb
 - Guías de franja inferior Opus separadas, excluidas del GLB preliminar.
 - Volúmenes inferiores simplificados.
 - Motor longitudinal Chevrolet 250 de seis cilindros en línea, bloque y tapa rojos esquemáticos, filtro de aire con propiedad documental 250 Plus, radiador, transmisión, diferencial, árbol y escape esquemáticos.
-- Accesorios opcionales separados: compresor de aire acondicionado, bomba de dirección asistida y antena eléctrica trasera izquierda.
+- Accesorios opcionales separados en la colección `09_OPTIONAL_EQUIPMENT`: compresor de aire acondicionado, bomba de dirección asistida y antena eléctrica trasera izquierda. Se conservan en el .blend, pero no se exportan en el GLB estándar.
 
 ## Precisión
 
