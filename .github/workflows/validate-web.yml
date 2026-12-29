@@ -34,6 +34,12 @@ jobs:
       - name: Run web prototype unit tests
         working-directory: Web
         run: npm test
+      - name: Install Chromium for browser tests
+        working-directory: Web
+        run: npx playwright install --with-deps chromium
+      - name: Run Playwright browser smoke tests
+        working-directory: Web
+        run: npm run test:e2e
       - name: Validate vehicle asset manifest
         working-directory: Web
         run: npm run validate:vehicles
