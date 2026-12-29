@@ -42,6 +42,10 @@ jobs:
           sudo apt-get install --yes blender python3-numpy
           blender --version
 
+      - name: Verify Blender Python NumPy dependency
+        run: |
+          blender --background --python-expr "import numpy; print('NumPy:', numpy.__version__)"
+
       - name: Generate editable Blender master and GLB
         run: |
           blender --background --factory-startup --python scripts/blender/build_car006_chevy_opus78_blockout.py
