@@ -2,13 +2,13 @@
 
 **Estado:** pipeline automatizado incorporado; ejecución con datos reales pendiente.  
 **Presupuesto:** ARS 0; fuentes y herramientas gratuitas.  
-**Objetivo:** preparar una base geográfica actual, verificable y trazable como soporte de una futura reconstrucción de Buenos Aires 1978, sin confundir épocas.
+**Objetivo:** preparar una base geográfica actual, verificable y trazable como soporte de una futura reconstrucción de Buenos Aires durante la década de 1970, sin confundir fechas ni épocas.
 
 ## 1. Alcance
 
 El área de trabajo inicial es el barrio administrativo actual de Palermo, usado como AOI reproducible. La zona jugable prioritaria dentro del barrio será Planetario – Rosedal – lagos – Av. del Libertador – Hipódromo; la extensión posterior contempla Costanera Norte.
 
-El polígono administrativo actual no demuestra el límite histórico del barrio en 1978. La delimitación fina del sector jugable deberá ajustarse con aerofotografía, planos y puntos de control.
+El polígono administrativo actual no demuestra los límites históricos del barrio durante la década de 1970. La delimitación fina del sector jugable deberá ajustarse con aerofotografía, planos y puntos de control.
 
 ## 2. Recursos oficiales identificados
 
@@ -67,7 +67,7 @@ Mantener categorías distintas:
 - `historical_hypothesis`: elementos plausibles aún no verificados.
 - `game_design`: decisiones artísticas o de jugabilidad.
 
-No proyectar calles, manzanas, lagos, costas, edificios o infraestructura actual sobre 1978 sin contrastar fuentes.
+No proyectar calles, manzanas, lagos, costas, edificios o infraestructura actual sobre la década de 1970 sin contrastar fuentes fechadas para cada sector.
 
 ## 7. Criterios de aceptación
 
@@ -87,7 +87,7 @@ El piloto GIS solo será VERDE cuando:
 - No existe todavía GeoPackage ni proyecto QGIS generado con datos reales.
 - No se midió origen Unreal ni error residual.
 - No se ha comprobado el uso comercial/redistribución del recurso de espacios verdes.
-- La cobertura y licencia del mosaico aerofotográfico de 1978 siguen pendientes.
+- La cobertura y licencia de los mosaicos aerofotográficos históricos siguen pendientes.
 - No hay proyecto Unreal compilable.
 
 **Estado global: PENDIENTE.** Los scripts y procedimientos están versionados, pero no equivalen a una ejecución con datos reales.
