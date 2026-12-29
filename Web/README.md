@@ -70,3 +70,8 @@ Las pruebas unitarias verifican la selección inicial de perfiles y los cambios 
 ## Integridad histórica
 
 No usar este placeholder para representar ningún modelo del Archivo Automotor Argentino. Las imágenes, fotografías, referencias históricas y visuales del proyecto GTBA deben proceder de páginas y archivos de Argentina. La escena geométrica actual es exclusivamente un banco de pruebas técnico.
+
+
+## Especificación multiplataforma
+
+Consultar [la especificación PC, Android e iPhone](../docs/web-adaptive-pc-mobile.md), que fija los criterios de adaptación y validación real. La calidad adaptativa ya está implementada en el prototipo, pero la compatibilidad física con equipos reales sigue pendiente de mediciones.

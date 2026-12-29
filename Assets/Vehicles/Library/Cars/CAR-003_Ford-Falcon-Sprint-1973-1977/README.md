@@ -129,3 +129,40 @@ No copiar fotografías ni usarlas como texturas; solo consulta y registro de ras
 
 ## Estado
 DOCUMENTADO para distinguir las dos etapas visuales y sus principales piezas. PENDIENTE para fijar geometría y detalles de unidad patrón. No crear una malla distinta por cambios de motor.
+
+
+## Referencias argentinas ampliadas (consulta 28-12-2026)
+
+Se contrastó la ficha con Todo Falcon, Test del Ayer, Targasport y los resultados de clasificados de MercadoLibre Argentina. Se incorpora un manifiesto nuevo en `References/manifest.csv`.
+
+### Identidad y cronología
+
+- Todo Falcon describe la línea de carrocería 1973–1977 y al Sprint como derivado de la carrocería Futura, con motor 221 SP de serie.
+- La cronología del propio sitio distingue hitos: primer Sprint producido el 02-05-1973 y presentación al mercado el 24-08-1973. Test del Ayer reproduce una nota de lanzamiento de *Corsa* de junio de 1973 y la prueba de época de octubre de 1973 indica lanzamiento al mercado en junio. Las fuentes no coinciden en la fecha comercial exacta; mantener mayo como producción inicial, junio como lanzamiento citado por prensa de época y agosto como presentación/acto registrado por Todo Falcon hasta conseguir documentación Ford primaria.
+- La presentación de prensa de agosto de 1973 se realizó en el restaurante Hostal del Lago, en los bosques de Palermo, según Todo Falcon. Es un dato contextual útil para ambientación, no prueba de una localización jugable exacta.
+
+### Especificación visual y mecánica que requiere atención
+
+Todo Falcon aporta una descripción detallada de la versión inicial: parrilla negra, giros naranjas, luces altas halógenas, franjas de capó y laterales, espejos deportivos sobre guardabarros, antena en techo, emblemas SP/Sprint/Falcon, salida de escape ovalada y llantas deportivas negras con aro que luego cambia. También describe interior negro, volante deportivo de tres rayos, tacómetro y relojes auxiliares.
+
+**Cambio importante respecto de la ficha preliminar:** Todo Falcon identifica dos referencias sucesivas de carburador Holley —RX-7217-A hasta diciembre de 1979 y RX-7234-A desde entonces—. La expresión del sitio puede referirse a dos modelos sucesivos, no a dos carburadores montados simultáneamente. No fijar todavía el número de cuerpos ni la pieza exacta del Sprint 1973: cotejar con la prueba de época y manual Ford. La ficha existente que dice “Holley de doble cuerpo” queda como dato pendiente de confirmación, no como especificación congelada.
+
+La misma fuente señala que a partir de 1976 se quitaron las franjas. Por ello, el objetivo visual CAR-003 sigue siendo el Sprint de primera etapa 1973–1975, no una unidad 1976–1977 ni el rediseño 1978.
+
+### Clasificados argentinos y criterio de uso
+
+El índice de MercadoLibre consultado mostró publicaciones declaradas Ford Falcon Sprint 1973 en Wilde (Avellaneda) y San Juan, y Sprint 1974 en Ezeiza. Son pistas para localizar unidades supervivientes, no evidencia de originalidad. No se inspeccionaron las galerías individuales. Las unidades actuales pueden estar modificadas o restauradas; cotejar cada rasgo con documentación histórica antes de incorporarlo al diseño.
+
+- Índice general: https://autos.mercadolibre.com.ar/ford/falcon/ford-falcon-sprint-3.6_SHORT%2AVERSION_2187804
+- Resultados GBA Sur: https://autos.mercadolibre.com.ar/falcon/bsas-gba-sur/hasta-1980/_SHORT%2AVERSION_2187804?filter=state
+
+### Estado
+
+- [x] Registrar fuentes argentinas y material de época.
+- [x] Registrar clasificados como pistas, sin afirmar inspección de fotos individuales.
+- [x] Identificar la diferencia de cronología y dejarla abierta.
+- [x] Identificar las referencias de carburador sucesivas sin fijar una interpretación no comprobada.
+- [ ] Obtener manual/folleto Ford Argentina 1973.
+- [ ] Verificar carburador, relaciones de caja, diferencial y frenos de la unidad patrón.
+- [ ] Inspeccionar vistas de una unidad 1973 original y documentar sus modificaciones.
+- [ ] Obtener permiso antes de reutilizar fotografías de terceros.
