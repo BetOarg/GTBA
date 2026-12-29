@@ -297,7 +297,6 @@ function updateCamera() {
 scene.activeCamera = cameras[0];
 statusNode.textContent = "Motor 3D listo · circuito de prueba";
 setCamera(0);
-void loadVehicleModel();
 
 function renderFrame() {
   const dt = Math.min(engine.getDeltaTime() / 1000, 0.05);
@@ -371,6 +370,7 @@ canvas.addEventListener("webglcontextrestored", () => {
 });
 
 resumeGame();
+void loadVehicleModel();
 window.addEventListener("resize", () => engine.resize());
 setCamera(0);
 
