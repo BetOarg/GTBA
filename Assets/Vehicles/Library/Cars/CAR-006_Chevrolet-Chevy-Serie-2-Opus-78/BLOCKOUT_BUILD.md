@@ -22,7 +22,7 @@ Web/public/assets/vehicles/CAR-006_Chevy_Serie2_Opus78_BLOCKOUT.glb
 - Carrocería cupé, capó, baúl y laterales.
 - Habitáculo hardtop, techo, pilares y cristales.
 - Puertas, manijas y espejos.
-- Cuatro ruedas con neumáticos, llantas y centros simplificados.
+- Cuatro ruedas con neumáticos, llantas, centros y pasos de rueda abiertos por booleano.
 - Parrilla, faros principales y faros auxiliares de iodo.
 - Paragolpes y ópticas traseras provisionales.
 - Tablero, consola, butacas y volante como volúmenes de blockout.
