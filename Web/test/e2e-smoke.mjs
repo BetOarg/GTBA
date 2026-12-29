@@ -50,9 +50,11 @@ try {
   desktop.on("pageerror", (error) => pageErrors.push(error.message));
   await desktop.goto("http://127.0.0.1:4173/", { waitUntil: "networkidle" });
   await desktop.locator("#renderCanvas").waitFor({ state: "visible" });
-  await desktop.waitForFunction(() =>
-    document.querySelector("#status")?.textContent.includes("Motor 3D listo"),
-  { timeout: 15000 });
+  await desktop.waitForFunction(
+    () => document.querySelector("#status")?.textContent.includes("Motor 3D listo"),
+    null,
+    { timeout: 15000 },
+  );
 
   await desktop.locator('[data-camera="2"]').click();
   assert.match(await desktop.locator("#cameraLabel").textContent(), /Seguimiento cercano/);
@@ -77,9 +79,11 @@ try {
   });
   mobile.on("pageerror", (error) => pageErrors.push(error.message));
   await mobile.goto("http://127.0.0.1:4173/", { waitUntil: "networkidle" });
-  await mobile.waitForFunction(() =>
-    document.querySelector("#status")?.textContent.includes("Motor 3D listo"),
-  { timeout: 15000 });
+  await mobile.waitForFunction(
+    () => document.querySelector("#status")?.textContent.includes("Motor 3D listo"),
+    null,
+    { timeout: 15000 },
+  );
   const accelerator = mobile.locator('[data-control="accelerate"]');
   const bounds = await accelerator.boundingBox();
   assert.ok(bounds, "The mobile accelerator should be visible.");
