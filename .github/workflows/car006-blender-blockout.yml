@@ -39,7 +39,7 @@ jobs:
       - name: Install Blender from Ubuntu repositories
         run: |
           sudo apt-get update
-          sudo apt-get install --yes blender
+          sudo apt-get install --yes blender python3-numpy
           blender --version
 
       - name: Generate editable Blender master and GLB
@@ -55,11 +55,12 @@ jobs:
           ls -lh Blender/CAR-006_Chevy_Serie2_Opus78_Blockout.blend Web/public/assets/vehicles/CAR-006_Chevy_Serie2_Opus78_BLOCKOUT.glb
 
       - name: Upload review artifacts
+        if: always()
         uses: actions/upload-artifact@v4
         with:
           name: car-006-opus-blockout
           path: |
             Blender/CAR-006_Chevy_Serie2_Opus78_Blockout.blend
             Web/public/assets/vehicles/CAR-006_Chevy_Serie2_Opus78_BLOCKOUT.glb
-          if-no-files-found: error
+          if-no-files-found: warn
           retention-days: 14
