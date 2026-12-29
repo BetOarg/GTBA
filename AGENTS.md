@@ -62,6 +62,3 @@ Registrar por separado cronología, origen industrial, mecánica, variantes, car
 
 ## Idioma
 Documentación principal en español rioplatense claro. Conservar nombres comerciales, términos técnicos y títulos originales de fuentes.
-
-## Auditoría visual de Peugeot y Torino
-Aplicar el archivo `docs/vehicles/PEUGEOT-TORINO-VISUAL-AUDIT.md` para CAR-039, CAR-040, CAR-054 y CAR-059. No crear mallas por diferencias mecánicas; registrar faltantes de referencia argentina y dejar en PENDIENTE toda pieza estética no demostrada.
