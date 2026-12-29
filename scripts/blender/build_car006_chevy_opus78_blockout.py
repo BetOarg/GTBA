@@ -188,7 +188,8 @@ soften(body,0.018)
 # Hood, rear deck, sill and hardtop greenhouse.
 # Front is +Z: place the hood between the windscreen/cabin and front fascia.
 box("CAR006_Hood",(0,0.91,3.18),(1.68,.13,1.18),"01_BODY",PAINT,.07)
-box("CAR006_Rear_Deck",(0,.89,-.56),(1.63,.12,.76),"01_BODY",PAINT,.06)
+# Rear deck spans from the backlight base toward the rear body end.
+box("CAR006_Rear_Deck",(0,.89,-.12),(1.63,.12,1.48),"01_BODY",PAINT,.06)
 for side,x in (("L",-.89),("R",.89)):
     box("CAR006_Rocker_"+side,(x,.43,1.35),(.08,.22,1.48),"01_BODY",PAINT,.02)
 cabin_profile=[(.91,.78),(1.34,1.02),(2.02,1.02),(2.46,.80),
