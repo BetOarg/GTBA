@@ -14,6 +14,7 @@ Aplicación web independiente para validar conducción 3D desde navegador. No re
 - Guía al usuario para girar el dispositivo a horizontal; márgenes compatibles con safe areas.
 - Circuito neutro de prueba con edificios geométricos; no es una reconstrucción de Buenos Aires.
 - Transformaciones de suelo, calzada, señalización y edificios estáticos congeladas después de asignar sus posiciones; el vehículo y las cámaras permanecen dinámicos.
+- Contrato versionado para futuros activos GLB históricos y manifiesto inicial de CAR-006 en estado `placeholder`.
 - Sin tráfico, peatones, misiones, audio, guardado ni física vehicular avanzada.
 - Sin despliegue público configurado.
 
@@ -36,15 +37,22 @@ npm run dev
 
 Abrir la URL local que indique Vite.
 
-## Pruebas y compilación
+## Pruebas, validación y compilación
 
 ```sh
 npm test
+npm run validate:vehicles
 npm run build
 npm run preview
 ```
 
-Las pruebas unitarias verifican la selección inicial de perfiles y los cambios graduales por rendimiento. La compilación genera `Web/dist/`; no subir ese directorio al repositorio. La congelación de transformaciones estáticas es una optimización de CPU de la escena; su impacto real en FPS debe medirse en dispositivos y no se considera una mejora cuantificada hasta contar con benchmarks.
+Las pruebas unitarias verifican la calidad adaptativa y el contrato del manifiesto de vehículos. El validador comprueba que no se declaren GLB inexistentes. La compilación genera `Web/dist/`; no subir ese directorio al repositorio. La congelación de transformaciones estáticas es una optimización de CPU de la escena; su impacto real en FPS debe medirse en dispositivos y no se considera una mejora cuantificada hasta contar con benchmarks.
+
+## Contrato de vehículos GLB
+
+La configuración vive en `src/vehicle-asset-manifest.json`. CAR-006 — Chevrolet Chevy Coupé Serie 2 Opus 78 — está registrado como `placeholder`, con `modelPath: null`. No hay todavía un GLB histórico aprobado ni cargador runtime conectado.
+
+Antes de cambiarlo a `ready`, el GLB debe existir en `public/assets/vehicles/`, ser autocontenido y superar la revisión de escala, ejes, origen, jerarquía, materiales, fidelidad histórica y derechos. Ver [contrato GLB](../docs/web-vehicle-glb-contract.md) y [expediente histórico CAR-006](../docs/vehicles/CAR-006-chevrolet-chevy-serie-2-opus-78.md).
 
 ## Controles
 
@@ -59,11 +67,11 @@ Las pruebas unitarias verifican la selección inicial de perfiles y los cambios 
 
 ## Próximos hitos
 
-1. Completar CI de la implementación adaptativa.
-2. Medir FPS sostenidos, memoria, temperatura y consumo en PC, Android y iPhone.
-3. Calibrar perfiles y umbrales con equipos reales de gama baja, media y alta.
-4. Validar orientación, multitouch, pausa/reanudación y recuperación WebGL en Safari iOS y navegadores Android.
-5. Integrar un GLB histórico solo después de validar el modelo y sus referencias argentinas.
+1. Medir FPS sostenidos, memoria, temperatura y consumo en PC, Android y iPhone.
+2. Calibrar perfiles y umbrales con equipos reales de gama baja, media y alta.
+3. Validar orientación, multitouch, pausa/reanudación y recuperación WebGL en Safari iOS y navegadores Android.
+4. Completar el expediente histórico, dimensional y de derechos de CAR-006 antes del blockout definitivo.
+5. Construir el maestro Blender, exportar GLB y revisarlo en navegador antes de conectar el cargador runtime.
 6. Sustituir el circuito neutro por sectores porteños cuando exista documentación visual argentina suficiente.
 7. Añadir tráfico, peatones, misiones, audio, guardado y física vehicular por etapas.
 
