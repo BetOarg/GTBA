@@ -2,7 +2,7 @@
 
 ## Objetivo
 
-Reconstruir Buenos Aires alrededor de 1978 con evidencia fechada y trazable. No se dará por histórica una geometría solo porque exista actualmente.
+Reconstruir aspectos de Buenos Aires durante la década de 1970 con evidencia fechada y trazable, admitiendo que distintas zonas y elementos pueden corresponder a años diferentes. No se dará por histórica una geometría solo porque exista actualmente.
 
 ## Fuentes a investigar
 
@@ -13,7 +13,9 @@ Reconstruir Buenos Aires alrededor de 1978 con evidencia fechada y trazable. No 
 - Fuentes institucionales sobre modificaciones de la Costanera, parques y trazado vial.
 - OpenStreetMap como referencia de datos actuales, nunca como fuente histórica suficiente.
 
-## Investigación específica del vuelo de 1978
+## Investigación de vuelos y fotografías aéreas históricas
+
+Las imágenes fechadas en un año concreto son fuentes para ese año y sector; no fijan la ambientación global del juego.
 
 Consultar el [informe de cartografía y aerofotografía de Buenos Aires 1978](investigacion-cartografica-1978.md), que registra la disponibilidad declarada de mosaicos del GCBA, las limitaciones de cobertura, las condiciones de uso, las fuentes complementarias y la propuesta de sector piloto.
 
@@ -44,5 +46,5 @@ Registrar:
 - Una fotografía histórica puede servir como referencia de modelado aunque no permita redistribuirla.
 - Distinguir fecha de captura de fecha de publicación.
 - No extrapolar una foto localizada a todo un barrio.
-- Registrar cambios de costa, parques, calles y edificios entre 1978 y la actualidad.
+- Registrar la fecha o intervalo de cada cambio de costa, parques, calles y edificios; no extrapolar una evidencia puntual al conjunto de la década.
 - Mantener las hipótesis separadas de las capas confirmadas.
