@@ -11,7 +11,7 @@ Ejecutar desde la raíz del repositorio:
 blender --background --python scripts/blender/build_car006_chevy_opus78_blockout.py
 ```
 
-Antes de guardar/exportar, el generador comprueba la presencia de 20 componentes semánticos, cuatro neumáticos, exclusión de las guías de franja y estado `BLOCKOUT_NOT_APPROVED`. Esta comprobación se ejecuta dentro de Blender; todavía no sustituye la inspección visual.\n\nGenera el maestro editable:
+Antes de guardar/exportar, el generador comprueba la presencia de 23 componentes semánticos, cuatro neumáticos, exclusión de las guías de franja y estado `BLOCKOUT_NOT_APPROVED`. Esta comprobación se ejecuta dentro de Blender; todavía no sustituye la inspección visual.\n\nGenera el maestro editable:
 Blender/CAR-006_Chevy_Serie2_Opus78_Blockout.blend
 
 Y la exportación preliminar:
