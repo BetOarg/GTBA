@@ -91,8 +91,39 @@ Estos ejemplos confirman que la plataforma devuelve resultados con imágenes y d
 
 No se incorporan en esta política fotos descargadas ni se afirma que se hayan inspeccionado los anuncios completos. Los resultados pueden cambiar o desaparecer; verificar nuevamente al iniciar cada ficha.
 
-## 8. Aplicación por familia
+## 8. Portales argentinos de clásicos y clubes de marca
+
+Estos portales quedan incorporados como fuentes de búsqueda permanentes. Revisar sus avisos, galerías, archivos de eventos, fichas de socios y enlaces a clubes; la disponibilidad y el contenido pueden cambiar.
+
+### Portales de vehículos clásicos y deportivos
+
+- **ArCar — Autos Antiguos Clásicos:** https://www.arcar.org/autosantiguos — clasificados por marca/modelo y archivo de publicaciones.
+- **Rosario Garage — Clásicos hasta 1980:** https://www.rosariogarage.com/Clasicos — clasificados de vehículos hasta 1980. El índice consultado mostró Falcon, Torino TSX, Dodge GTX, Chevy, C10, F-100, Unimog, Fiat y motocicletas.
+- **Lastra Auto Sport — Autos Clásicos y Sport:** https://lastraautosport.com.ar/ofrecidos/2-autos-clasicos-y-sport — inventario de clásicos ofrecidos y vendidos. El índice consultado incluyó Torino 380, Falcon, Baqueano, Fiat 1500 Coupé y otros modelos.
+- **Autos&Clubes — Clubes y asociaciones:** https://autosyclubes.com.ar/clubes/ — directorio organizado por marcas: Chevrolet-GM, Citroën, Dodge, Fiat, Ford, IKA, Mercedes-Benz, Peugeot, Rastrojero-IAME-IME, Renault, SIAM, Torino, entre otras. Verificar cada enlace antes de considerarlo activo.
+
+### Clubes y comunidades de modelos
+
+- **Ford Falcon — Todo Falcon:** https://todofalcon.com.ar/ — archivo específico con anatomía, fotografías y detalles de versiones fabricadas entre 1962 y 1991, efemérides, sonidos y enlaces al Falcon Club Argentino. Fuente prioritaria para comparar cambios por año y variante.
+- **Torino — Club Amigos del Torino (CAT):** https://www.clubamigosdeltorino.com.ar/ — club dedicado a preservar características, historia comercial/deportiva y documentación de época; su sección de eventos contiene archivos multimedia: https://clubamigosdeltorino.com.ar/eventos.php.
+- **Torino — Torinos Unidos de Argentina:** agrupación localizada mediante Autos&Clubes; referencia de contacto publicada en https://autosyclubes.com.ar/torinos-unidos-de-argentina-vuelve-a-las-reuniones-presenciales/. El enlace social citado allí debe verificarse antes de usarlo.
+- **Dodge — Club Dodge de la República Argentina:** https://www.facebook.com/ClubDodgeArgentina/ — canal social citado por Autos&Clubes. Se documentan reuniones y presencia de Polara, GTX, Coronado, RT, Valiant, D100/D200 y Dodge 1500. Facebook puede limitar el acceso; usar también el archivo de reuniones: https://autosyclubes.com.ar/reunion-de-septiembre-del-club-dodge-2/.
+- **Chevrolet — Chevrolet Club Buenos Aires / Club Amigos del Chevrolet:** https://www.chevroletba.com/ — historia, reuniones, socios y fotografías de vehículos Chevrolet argentinos. La historia institucional identifica su origen en una convocatoria a propietarios de modelos fabricados en Argentina entre 1960 y 1978: https://www.chevroletba.com/historia/. Consultar galerías y fichas de socios, verificando la variante y año de cada unidad.
+- **Ford — Club Taunus Argentina, Zona de Clubes:** https://www.clubtaunus.com.ar/Zona_Clubes.htm — directorio histórico de clubes argentinos, con referencias a agrupaciones Falcon y clubes multimarca. Los datos de contacto antiguos son pistas, no garantía de vigencia.
+- **Clubes Chevrolet-GM — directorio complementario:** https://autosyclubes.com.ar/clubes-chevrolet-gm-argentina/ — lista agrupaciones Chevrolet/GM argentinas para ampliar la búsqueda.
+- **Club Amigos del Ford A (CAFA):** https://www.clubamigosforda.com.ar/ — referencia para vehículos anteriores a la ventana principal y para estudiar preservación, restauración y encuentros; no es fuente específica de versiones Falcon de los años setenta.
+
+### Cómo usar material de clubes
+
+1. Priorizar galerías de socios, autos identificados, encuentros, restauraciones documentadas y archivos de eventos con fecha.
+2. Cuando sea posible, pedir al club o al propietario permiso para utilizar fotografías como referencia de trabajo y registrar las condiciones.
+3. Identificar si la foto muestra un auto original, restaurado, modificado, de competición o réplica.
+4. Una foto de un encuentro actual sirve para geometría visible de la unidad fotografiada, pero no prueba por sí sola que cada detalle corresponda a la configuración de fábrica.
+5. Aprovechar el conocimiento de socios y restauradores como testimonio experto, citando persona/club, fecha y alcance; contrastar los recuerdos con documentación de época.
+6. Los enlaces de redes sociales y directorios se revisan periódicamente. No inventar sitios oficiales ni atribuir una agrupación a un club sin verificarlo.
+
+## 9. Aplicación por familia
 
 La política se aplica a todas las familias del catálogo. La ausencia de resultados en una búsqueda no demuestra que no existan unidades o fotografías: probar denominaciones alternativas, apodos locales, nombres de carroceros y términos de época. No abrir rondas de investigación de motos ni carroceros pequeños mientras esas líneas estén pausadas por decisión del proyecto.
 
-**Regla de cierre:** MercadoLibre Argentina es una fuente visual complementaria de unidades supervivientes; la especificación histórica final se establece mediante cotejo con documentación argentina. Ninguna publicación de venta, por sí sola, convierte una modificación actual en equipamiento original de 1978.
+**Regla de cierre:** MercadoLibre Argentina, los clasificados nacionales y las comunidades de marca son fuentes visuales complementarias. Los clubes pueden aportar contexto histórico y testimonios de especialistas; los clasificados aportan unidades supervivientes. La especificación histórica final se establece mediante cotejo con documentación argentina. Ninguna publicación de venta ni restauración actual, por sí sola, convierte una modificación en equipamiento original de 1978.
