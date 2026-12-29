@@ -173,7 +173,8 @@ for axle_z in (Z_REAR,Z_FRONT):
 soften(body,0.018)
 
 # Hood, rear deck, sill and hardtop greenhouse.
-box("CAR006_Hood",(0,0.91,2.23),(1.68,.13,1.08),"01_BODY",PAINT,.07)
+# Front is +Z: place the hood between the windscreen/cabin and front fascia.
+box("CAR006_Hood",(0,0.91,3.18),(1.68,.13,1.18),"01_BODY",PAINT,.07)
 box("CAR006_Rear_Deck",(0,.89,-.56),(1.63,.12,.76),"01_BODY",PAINT,.06)
 for side,x in (("L",-.89),("R",.89)):
     box("CAR006_Rocker_"+side,(x,.43,1.35),(.08,.22,1.48),"01_BODY",PAINT,.02)
@@ -216,7 +217,6 @@ for side,sgn in (("L",-1),("R",1)):
     cyl_z("CAR006_Headlamp_"+side,(sgn*.59,.78,Z_FRONT_END+.045),.105,.035,"03_FASCIA",LAMP)
     cyl_z("CAR006_Iodine_Aux_Lamp_"+side,(sgn*.23,.78,Z_FRONT_END+.05),.075,.04,"03_FASCIA",LAMP)
     box("CAR006_Tail_Lamp_"+side,(sgn*.64,.77,Z_REAR_END-.025),(.24,.16,.045),"03_FASCIA",RED,.02)
-    sphere("CAR006_Side_Reflector_"+side,(sgn*.925,.67,2.95),(.018,.035,.07),"03_FASCIA",RED)
 
 # Separate guide only: Opus lower stripe is documented as wider, exact art/width still pending.
 for side,sgn in (("L",-1),("R",1)):
