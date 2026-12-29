@@ -87,3 +87,14 @@ La inspección directa de `scripts/vehicle_glb.py`, los generadores y `scripts/b
 **Convención canónica fijada:** Blender local `+X` adelante, `+Y` izquierda, `+Z` arriba. glTF usa `+Y` arriba y sus cámaras miran hacia `-Z`; el frente del vehículo exportado queda hacia `-Z` y su lado izquierdo hacia `-X`. La conversión correcta es `(x, y, z) → (-y, z, -x)`; es una rotación propia (determinante `+1`), sin reflexión. La prueba automatizada exige que la rueda izquierda quede en `-X` glTF y el eje delantero hacia `-Z`.
 
 El andamiaje de la Chevy se alinea con esta convención: eje trasero en `X=0`, eje delantero en `X=batalla`, y trochas sobre el eje `Y`. Esto corrige la orientación del plano de referencia, pero no crea geometría del vehículo ni valida Blender/Unreal. La validación automatizada del código queda pendiente de CI tras este commit.
+
+## 7. Corrección de la sección 6 — 29-12-2026
+
+La sección 6 tomó la dirección de las **cámaras** glTF (−Z) como si fuera el frente de los **modelos**. La norma dice lo contrario: el frente de un modelo mira a +Z y su derecha es −X (https://registry.khronos.org/glTF/specs/2.0/glTF-2.0.html#coordinate-system-and-units). El [contrato web](../web-vehicle-glb-contract.md) también pide +Z, así que los blockouts habrían aparecido mirando hacia atrás en el prototipo.
+
+- **Se mantiene** la convención de trabajo: +X adelante, +Y izquierda, +Z arriba.
+- **Cambia** la exportación: `(x, y, z) → (y, z, x)`. Frente en +Z e izquierda en +X, sin espejo.
+- **Ojo en Blender:** si el auto se modela con el frente en +X, la exportación glTF común de Blender lo deja en +X. Hay que girarlo antes de exportar; al importar el resultado correcto, el frente se ve en −Y.
+- El interior del Falcon tenía el volante y los pedales a la derecha. Pasaron a la izquierda.
+
+La prueba automática controla las tres cosas: frente, lado izquierdo y volante. Los GLB generados antes del 29-12-2026 hay que rehacerlos. Unreal sigue sin probarse.

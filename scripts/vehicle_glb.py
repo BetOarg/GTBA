@@ -11,10 +11,11 @@ from pathlib import Path
 import numpy as np
 import trimesh
 
-# Blender local: +X adelante, +Y izquierda, +Z arriba.
-# glTF: +Y arriba; sus cámaras miran hacia -Z. El frente pasa a -Z
-# y la izquierda a -X. Es una rotación propia, sin reflexión.
-SOURCE_TO_GLTF = np.array([[0, -1, 0, 0], [0, 0, 1, 0], [-1, 0, 0, 0], [0, 0, 0, 1]], dtype=float)
+# (x, y, z) del generador -> (y, z, x) de glTF. Es una rotación pura, sin espejo.
+# El frente queda en +Z y la izquierda en +X, como piden glTF 2.0 (sección 3.4)
+# y docs/web-vehicle-glb-contract.md. Que las cámaras glTF miren hacia -Z no
+# cambia el frente de los modelos.
+SOURCE_TO_GLTF = np.array([[0, 1, 0, 0], [0, 0, 1, 0], [1, 0, 0, 0], [0, 0, 0, 1]], dtype=float)
 
 
 def build_scene(parts, metadata: dict | None = None) -> trimesh.Scene:

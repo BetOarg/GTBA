@@ -16,6 +16,8 @@ ARCHIVE = ROOT / "archivo-automotor-argentino"
 
 ROW = re.compile(r"^\| ([A-Z]{3}-\d{3}) \|.*\| `([^`]+)` \| `([^`]+)` \|\s*$", re.M)
 COUNT = re.compile(r"^\*\*Registros actuales:\*\* (\d+)", re.M)
+SUMMARY = re.compile(r"\]\(Library/([^)]+)\) — (\d+) registros")
+ASSET_ID = re.compile(r"\b(?:CAR|TAX|BUS|TRK|UTL|EMG|MOT|AGR)-\d{3}\b")
 LINK = re.compile(r"\]\(([^)#\s]+)")
 RIGHTS = re.compile(r"licencia|derecho|copyright|redistribu", re.I)
 DOSSIER = re.compile(r"^([A-Z]{3}-\d{3})_")
@@ -72,9 +74,19 @@ def validate(
         if asset_id not in seen:
             errors.append(f"{asset_id}: falta en los índices de Library")
 
+    summary = library.parent / "README.md"
+    if summary.exists() and library == LIBRARY:
+        for target, count in SUMMARY.findall(summary.read_text(encoding="utf-8")):
+            listed = len(ROW.findall((library / target).read_text(encoding="utf-8")))
+            if int(count) != listed:
+                errors.append(f"Assets/Vehicles/README.md: {target} dice {count} registros y lista {listed}")
+
     for folder in (library, *extra):
         for path in sorted(folder.rglob("*.md")):
-            for link in LINK.findall(path.read_text(encoding="utf-8")):
+            text = path.read_text(encoding="utf-8")
+            for asset_id in sorted(set(ASSET_ID.findall(text)) - set(catalog)):
+                errors.append(f"{path.name} ({path.parent.name}): cita {asset_id}, que no existe en el catálogo")
+            for link in LINK.findall(text):
                 if not link.startswith(("http://", "https://", "mailto:")) and not (path.parent / link).exists():
                     errors.append(f"{path.name} ({path.parent.name}): enlace roto {link}")
     return errors

@@ -1,12 +1,12 @@
-# GTBA — Buenos Aires 1978
+# GTBA — Buenos Aires en la década de 1970
 
-**GTBA** es un videojuego de conducción arcade y mundo abierto ambientado en la Ciudad de Buenos Aires de 1978.
+**GTBA** es un videojuego de conducción arcade y mundo abierto ambientado en la Ciudad de Buenos Aires durante la década de 1970.
 
 El proyecto busca reconstruir una ciudad históricamente documentada y jugable, con vehículos de época, tráfico, exploración, carreras y misiones. El mundo tendrá ambientaciones de día y de noche, manteniendo la continuidad geográfica entre barrios.
 
 ## Dirección del proyecto
 
-- **Escenario:** Buenos Aires, Argentina, alrededor de 1978.
+- **Escenario:** Buenos Aires, Argentina, durante la década de 1970 (1970–1979), sin fijar un año único.
 - **Eje geográfico:** mundo urbano continuo entre el Estadio Monumental (Belgrano/Bajo Belgrano, límite con Núñez) y La Bombonera, incluyendo Caminito y Vuelta de Rocha; conecta Belgrano, Palermo, Costanera Norte, Recoleta, Retiro, Centro y San Telmo.
 - **Zonas destacadas:** San Telmo, Microcentro, Retiro, Recoleta, Palermo, Bosques de Palermo, lagos, Rosedal, Costanera Norte, Belgrano y Núñez.
 - **Motor elegido:** Unreal Engine 5.
@@ -15,7 +15,7 @@ El proyecto busca reconstruir una ciudad históricamente documentada y jugable, 
 
 ## Prioridad industrial y parque vehicular
 
-La investigación y producción de vehículos prioriza la industria nacional argentina: modelos fabricados, ensamblados bajo licencia, carrozados o transformados localmente. El Archivo Automotor Argentino asociado tiene como ventana principal la década de 1970 (1970–1979) e incluye también modelos de décadas anteriores cuando sean relevantes para reconstruir el parque de esa década. No se exige prueba individual de circulación en Buenos Aires para incorporar cada modelo de época correspondiente al mercado argentino; la presencia de unidades concretas se documenta por separado y no se presume sin evidencia. Los importados quedan como referencias secundarias. El juego GTBA mantiene su ambientación específica en 1978, pero ese año no limita el alcance histórico del archivo.
+La investigación y producción de vehículos prioriza la industria nacional argentina: modelos fabricados, ensamblados bajo licencia, carrozados o transformados localmente. El Archivo Automotor Argentino asociado tiene como ventana principal la década de 1970 (1970–1979) e incluye también modelos de décadas anteriores cuando sean relevantes para reconstruir el parque de esa década. No se exige prueba individual de circulación en Buenos Aires para incorporar cada modelo de época correspondiente al mercado argentino; la presencia de unidades concretas se documenta por separado y no se presume sin evidencia. Los importados quedan como referencias secundarias. El juego GTBA mantiene una ambientación amplia en los años setenta; los años concretos se conservan únicamente cuando identifican cronologías o variantes históricas verificables.
 
 ## Principios
 
@@ -59,12 +59,12 @@ El lanzador descarga cuatro recursos oficiales seleccionados (calles, manzanas c
 
 Después se procesan con `requirements-gis.txt` y `scripts/prepare_palermo_gis.py`; los pasos completos están en [la guía GIS](docs/descarga-badata-gis.md). No exportar geometría a Unreal hasta validar CRS, escala y origen local.
 
-Las capas descargadas son contemporáneas y sirven como referencia espacial, no como prueba de la ciudad de 1978.
+Las capas descargadas son contemporáneas y sirven como referencia espacial, no como prueba de la configuración urbana de un año concreto de la década de 1970.
 
 ## Documentación
 
 - [Visión y diseño del juego](docs/vision-del-juego.md)
-- [Mapa y sectores de Buenos Aires 1978](docs/mapa-buenos-aires-1978.md)
+- [Mapa y sectores de Buenos Aires durante los años setenta](docs/mapa-buenos-aires-1978.md)
 - [Arquitectura técnica](docs/arquitectura.md)
 - [Plan de implementación Unreal](docs/unreal/plan-implementacion-vertical-slice.md)
 - [Pipeline Blender → Unreal](docs/unreal/pipeline-blender-vehiculos.md)
@@ -111,4 +111,4 @@ Consultar CONTRIBUTING.md antes de proponer cambios. Los archivos pesados se ges
 
 ## Nota histórica
 
-La denominación “Buenos Aires 1978” define el período de referencia, no garantiza por sí sola que cada edificio, calle, costa, parque, vehículo o elemento urbano esté reconstruido con exactitud. Cada afirmación histórica deberá contar con una fuente o quedar identificada como hipótesis/decisión artística.
+La denominación del proyecto refiere a Buenos Aires durante la década de 1970; no garantiza por sí sola que cada edificio, calle, costa, parque, vehículo o elemento urbano esté reconstruido con exactitud. Cada afirmación histórica deberá contar con una fuente o quedar identificada como hipótesis/decisión artística.

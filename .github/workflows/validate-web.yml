@@ -7,7 +7,7 @@ on:
       - "Web/**"
       - ".github/workflows/validate-web.yml"
   push:
-    branches: ["feature/gtba-web-prototype-spec"]
+    branches: [main, "feature/gtba-web-prototype-spec"]
     paths:
       - "Web/**"
       - ".github/workflows/validate-web.yml"

@@ -6,7 +6,7 @@
 - Registro: CAR-016, sedán Fiat 128 Europa argentino de cuatro puertas.
 - No confundir con CAR-015, Fiat 128 Berlina de primera serie (1971–1978), ni con el posterior Fiat 128 Súper Europa (rediseño profundo desde 1983).
 - El restyling Europa se presentó durante 1978. El ACA publicó una invitación de Fiat Concord a la Avant-Première con fecha 10-10-1978 en Autoclub n.º 100, diciembre de 1978. Para Buenos Aires 1978, tratarlo como modelo de aparición tardía: no llenar automáticamente todo el parque de 1978 con Europas; la Berlina anterior debe seguir siendo frecuente durante buena parte del año.
-- Este registro es únicamente sedán. La versión Familiar/rural es una carrocería de cinco puertas distinta y permanece separada (CAR-118).
+- Este registro es únicamente sedán. La versión Familiar/rural es una carrocería de cinco puertas distinta y permanece separada. Todavía no tiene fila ni ID en el catálogo: PENDIENTE.
 - Versiones sedán iniciales: Europa C 1100 y Europa CL 1300. No aplicar CL5 (caja de cinco marchas) a 1978: se documenta como incorporación de 1982.
 
 ## 2. Cambios exteriores
