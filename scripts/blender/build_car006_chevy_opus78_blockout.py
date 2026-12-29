@@ -44,7 +44,7 @@ root["asset_state"] = "BLOCKOUT_NOT_APPROVED"
 root["coordinate_contract"] = "+Y up; front +Z; width X; origin rear axle on ground"
 root["dimension_source"] = "Test del Ayer Argentine Serie 2 road test, 1973; provisional family datum only"
 root["dimension_warning"] = "Not verified as Opus '78 factory dimensions"
-root["estimated_geometry"] = "wheel radius/width, overhangs, body stations, cabin/glass, lamps, wheels, interior and details"
+root["estimated_geometry"] = "wheel radius/width, overhangs, body stations, cabin/glass, lamps, wheels, interior, powertrain and optional accessories"
 root["reference_policy"] = "Argentine sources only; no reference photos, logos or protected decals embedded"
 
 collections = {}
@@ -301,6 +301,30 @@ scene["CAR006_dimensions"]="1973 Argentine Serie 2 provisional family datum; Opu
 scene["CAR006_estimates"]="wheel dimensions, overhangs, body loft, cabin, glass, trim, lamps and interior"
 scene["CAR006_features"]="Argentine Serie 2 coupe; hardtop; inset iodine lamps; Opus interior; red Chevrolet 250 inline-six schematic; wider lower stripe guide; no false hood scoops"
 scene["CAR006_source_policy"]="Argentine pages/publications only"
+
+# Validate required semantic parts before writing any deliverable.
+required_objects = (
+    "CAR006_Body_Main", "CAR006_Hood", "CAR006_Rear_Deck",
+    "CAR006_Windshield", "CAR006_Rear_Window",
+    "CAR006_Grille", "CAR006_Front_Bumper", "CAR006_Rear_Bumper",
+    "CAR006_Dashboard", "CAR006_Centre_Console",
+    "CAR006_Rear_Seat_Back", "CAR006_Steering_Wheel",
+    "CAR006_Engine_Block", "CAR006_Engine_Cylinder_Head",
+    "CAR006_Air_Cleaner_Canister", "CAR006_Radiator",
+    "CAR006_Transmission", "CAR006_Rear_Differential",
+    "CAR006_Drive_Shaft", "CAR006_Exhaust_Muffler_L",
+)
+missing_objects = [name for name in required_objects if bpy.data.objects.get(name) is None]
+tyre_objects = [o for o in bpy.data.objects if o.name.startswith("CAR006_Tyre_")]
+if missing_objects:
+    raise RuntimeError("CAR-006 missing required objects: " + ", ".join(missing_objects))
+if len(tyre_objects) != 4:
+    raise RuntimeError("CAR-006 expected four tyres, found " + str(len(tyre_objects)))
+if any(o.get("export", True) for o in collections["06_STRIPE_GUIDES"].objects):
+    raise RuntimeError("CAR-006 stripe guides must remain excluded from GLB")
+if root.get("asset_state") != "BLOCKOUT_NOT_APPROVED":
+    raise RuntimeError("CAR-006 approval state must remain BLOCKOUT_NOT_APPROVED")
+print("CAR-006 semantic validation passed:", len(required_objects), "required parts;", len(tyre_objects), "tyres.")
 
 # Save editable Blender master.
 os.makedirs(os.path.dirname(BLEND),exist_ok=True)
