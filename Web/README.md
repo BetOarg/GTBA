@@ -7,7 +7,7 @@ Aplicación web independiente para validar conducción 3D desde navegador. No re
 - Escena de prueba 3D con Babylon.js.
 - Vehículo geométrico temporal para validar escala, cámaras e input. **No es una Chevy ni un modelo histórico.**
 - Cinco vistas: conductor, cabina de prueba, seguimiento cercano, seguimiento lejano y lateral.
-- Conducción simplificada con teclado y botones táctiles.
+- Conducción arcade desacoplada del renderizado: aceleración, frenado progresivo, arrastre, freno de mano y dirección suavizada; parámetros provisionales, no física realista.
 - Calidad adaptativa inicial con perfiles Bajo/Medio/Alto y ajuste gradual de resolución interna según FPS.
 - HUD con perfil de calidad activo, pausa manual y suspensión/reanudación al cambiar de pestaña.
 - Entrada táctil con punteros simultáneos; controles de acelerar, frenar, dirección y freno de mano.
@@ -15,7 +15,7 @@ Aplicación web independiente para validar conducción 3D desde navegador. No re
 - Circuito neutro de prueba con edificios geométricos; no es una reconstrucción de Buenos Aires.
 - Transformaciones de suelo, calzada, señalización y edificios estáticos congeladas después de asignar sus posiciones; el vehículo y las cámaras permanecen dinámicos.
 - Contrato versionado y cargador runtime para activos GLB históricos; CAR-006 permanece en estado `placeholder`.
-- Sin tráfico, peatones, misiones, audio, guardado ni física vehicular avanzada.
+- Sin tráfico, peatones, misiones, audio, guardado, colisiones ni simulación física vehicular realista.
 - Sin despliegue público configurado.
 
 La calidad adaptativa y la interfaz móvil son una primera implementación técnica en revisión. Los umbrales requieren calibración en hardware real; no se declara compatibilidad validada con Android/iPhone hasta realizar pruebas en dispositivos físicos.
@@ -46,7 +46,7 @@ npm run build
 npm run preview
 ```
 
-Las pruebas unitarias verifican la calidad adaptativa, el manifiesto y el cargador runtime de vehículos. El validador comprueba que no se declaren GLB inexistentes. La compilación genera `Web/dist/`; no subir ese directorio al repositorio. La congelación de transformaciones estáticas es una optimización de CPU de la escena; su impacto real en FPS debe medirse en dispositivos y no se considera una mejora cuantificada hasta contar con benchmarks.
+Las pruebas unitarias verifican la calidad adaptativa, el manifiesto, el cargador GLB y el núcleo de conducción arcade. El validador comprueba que no se declaren GLB inexistentes. La compilación genera `Web/dist/`; no subir ese directorio al repositorio. La congelación de transformaciones estáticas es una optimización de CPU de la escena; su impacto real en FPS debe medirse en dispositivos y no se considera una mejora cuantificada hasta contar con benchmarks.
 
 ## Contrato de vehículos GLB
 
@@ -73,7 +73,7 @@ Antes de cambiarlo a `ready`, el GLB debe existir en `public/assets/vehicles/`, 
 4. Completar el expediente histórico, dimensional y de derechos de CAR-006 antes del blockout definitivo.
 5. Construir el maestro Blender, exportar un GLB revisado y cambiar CAR-006 a `ready` solo después de validar escala, ejes, origen, fidelidad y derechos.
 6. Sustituir el circuito neutro por sectores porteños cuando exista documentación visual argentina suficiente.
-7. Añadir tráfico, peatones, misiones, audio, guardado y física vehicular por etapas.
+7. Evolucionar la dinámica de conducción con pruebas de jugabilidad y colisiones antes de añadir tráfico, peatones, misiones, audio y guardado.
 
 ## Integridad histórica
 
