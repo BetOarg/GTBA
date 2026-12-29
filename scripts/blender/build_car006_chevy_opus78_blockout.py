@@ -1,0 +1,249 @@
+# GTBA CAR-006 — Chevy Serie 2 Opus '78 complete low-poly blockout
+# Run from repository root:
+# blender --background --python scripts/blender/build_car006_chevy_opus78_blockout.py
+# Generates editable .blend and review GLB. Not a production-ready historical reconstruction.
+# Coordinates: +Y up, front +Z, width X; origin at rear axle station on ground plane.
+# 1973 Serie 2 dimensions below are provisional family references, NOT Opus '78 factory dimensions.
+# Wheel sizes, body stations, glass, cabin and all detail proportions are authoring estimates.
+import bpy, math, os
+from mathutils import Vector
+
+ID = "CAR-006"
+ROOT = "CAR006_Chevy_Serie2_Opus78_BLOCKOUT"
+BLEND = os.path.abspath("Blender/CAR-006_Chevy_Serie2_Opus78_Blockout.blend")
+GLB = os.path.abspath("Web/public/assets/vehicles/CAR-006_Chevy_Serie2_Opus78_BLOCKOUT.glb")
+
+# Provisional dimensions transcribed from an Argentine 1973 Serie 2 road test.
+LENGTH, WIDTH, HEIGHT = 4.860, 1.843, 1.398
+WHEELBASE, FRONT_TRACK, REAR_TRACK = 2.819, 1.5116, 1.509
+# Explicit modelling estimates, not sourced factory measurements.
+WHEEL_R, WHEEL_W = 0.335, 0.205
+FRONT_OVERHANG = REAR_OVERHANG = (LENGTH - WHEELBASE) / 2
+Z_REAR, Z_FRONT = 0.0, WHEELBASE
+Z_REAR_END, Z_FRONT_END = -REAR_OVERHANG, WHEELBASE + FRONT_OVERHANG
+
+scene = bpy.context.scene
+scene.unit_settings.system = "METRIC"
+scene.unit_settings.length_unit = "METERS"
+scene.unit_settings.scale_length = 1.0
+
+# Remove only an earlier generated CAR006 collection/object set.
+for obj in list(bpy.data.objects):
+    if obj.name.startswith("CAR006_") or obj.name == ROOT:
+        bpy.data.objects.remove(obj, do_unlink=True)
+for col in list(bpy.data.collections):
+    if col.name.startswith("CAR006_"):
+        bpy.data.collections.remove(col)
+
+root = bpy.data.objects.new(ROOT, None)
+scene.collection.objects.link(root)
+root.empty_display_type = "PLAIN_AXES"
+root.empty_display_size = 0.24
+root["vehicle_id"] = ID
+root["asset_state"] = "BLOCKOUT_NOT_APPROVED"
+root["coordinate_contract"] = "+Y up; front +Z; width X; origin rear axle on ground"
+root["dimension_source"] = "Test del Ayer Argentine Serie 2 road test, 1973; provisional family datum only"
+root["dimension_warning"] = "Not verified as Opus '78 factory dimensions"
+root["estimated_geometry"] = "wheel radius/width, overhangs, body stations, cabin/glass, lamps, wheels, interior and details"
+root["reference_policy"] = "Argentine sources only; no reference photos, logos or protected decals embedded"
+
+collections = {}
+for n in ("01_BODY","02_GLASS","03_FASCIA","04_WHEELS","05_INTERIOR","06_STRIPE_GUIDES","07_UNDERBODY"):
+    c = bpy.data.collections.new("CAR006_" + n)
+    scene.collection.children.link(c)
+    collections[n] = c
+
+def mat(name, color, metallic=0.0, rough=0.55):
+    m = bpy.data.materials.new(name)
+    m.diffuse_color = (*color, 1)
+    m.use_nodes = True
+    p = m.node_tree.nodes.get("Principled BSDF")
+    if p:
+        p.inputs["Base Color"].default_value = (*color, 1)
+        p.inputs["Metallic"].default_value = metallic
+        p.inputs["Roughness"].default_value = rough
+    return m
+
+PAINT=mat("CAR006_Unspecified_Blockout_Paint",(0.42,0.12,0.07),0.2,0.34)
+GLASS=mat("CAR006_Tinted_Glass",(0.12,0.22,0.27),0.25,0.25)
+RUBBER=mat("CAR006_Rubber",(0.025,0.025,0.028),0,0.85)
+CHROME=mat("CAR006_Chrome",(0.55,0.57,0.60),0.75,0.25)
+DARK=mat("CAR006_Dark_Grille",(0.025,0.03,0.035),0.05,0.7)
+LAMP=mat("CAR006_Lamp",(0.85,0.80,0.64),0.1,0.22)
+RED=mat("CAR006_Red_Lamp",(0.55,0.025,0.02),0.05,0.3)
+TRIM=mat("CAR006_Interior",(0.13,0.11,0.095),0,0.72)
+STRIPE=mat("CAR006_Opus_Stripe_GUIDE_ONLY",(0.8,0.68,0.25),0,0.6)
+
+def link(obj, group, material=None):
+    for c in list(obj.users_collection): c.objects.unlink(obj)
+    collections[group].objects.link(obj)
+    obj.parent=root
+    obj["vehicle_id"]=ID
+    obj["asset_state"]="BLOCKOUT_ESTIMATE"
+    if material:
+        obj.data.materials.clear()
+        obj.data.materials.append(material)
+    return obj
+
+def soften(obj, amount=0.025):
+    b=obj.modifiers.new("Blockout_soft_edges","BEVEL"); b.width=amount; b.segments=2
+    obj.modifiers.new("Weighted_normals","WEIGHTED_NORMAL")
+    return obj
+
+def box(name, loc, size, group, material, edge=0.02):
+    bpy.ops.mesh.primitive_cube_add(size=1, location=loc)
+    o=bpy.context.object; o.name=name; o.dimensions=size
+    bpy.ops.object.transform_apply(location=False, rotation=False, scale=True)
+    link(o,group,material)
+    if edge: soften(o,edge)
+    return o
+
+def sphere(name, loc, scale, group, material):
+    bpy.ops.mesh.primitive_uv_sphere_add(segments=20, ring_count=12, location=loc)
+    o=bpy.context.object; o.name=name; o.scale=scale
+    bpy.ops.object.transform_apply(location=False, rotation=False, scale=True)
+    link(o,group,material)
+    for p in o.data.polygons: p.use_smooth=True
+    return o
+
+def cyl_x(name, loc, radius, depth, group, material, vertices=32):
+    bpy.ops.mesh.primitive_cylinder_add(vertices=vertices, radius=radius, depth=depth,
+                                        location=loc, rotation=(0,math.pi/2,0))
+    o=bpy.context.object; o.name=name; link(o,group,material); soften(o,0.006)
+    return o
+
+def torus_x(name, loc, major, minor, group, material):
+    bpy.ops.mesh.primitive_torus_add(major_radius=major,minor_radius=minor,
+        major_segments=36,minor_segments=10,location=loc,rotation=(0,math.pi/2,0))
+    o=bpy.context.object; o.name=name; link(o,group,material)
+    for p in o.data.polygons: p.use_smooth=True
+    return o
+
+def mesh(name, verts, faces, group, material):
+    me=bpy.data.meshes.new(name+"_mesh"); me.from_pydata(verts,[],faces); me.materials.append(material); me.update()
+    o=bpy.data.objects.new(name,me); collections[group].objects.link(o); o.parent=root
+    o["vehicle_id"]=ID; o["asset_state"]="BLOCKOUT_ESTIMATE"
+    return o
+
+def extrude_yz(name, profile, half_width, group, material):
+    n=len(profile)
+    verts=[(-half_width,y,z) for y,z in profile]+[(half_width,y,z) for y,z in profile]
+    faces=[tuple(range(n-1,-1,-1)),tuple(range(n,2*n))]
+    for i in range(n):
+        j=(i+1)%n; faces.append((i,j,n+j,n+i))
+    return mesh(name,verts,faces,group,material)
+
+# Main body loft; hand-authored visual stations, not scan-derived dimensions.
+stations=[
+ (Z_REAR_END,0.73,0.43,0.78,0.82),(-0.72,0.86,0.35,0.91,0.96),
+ (0.25,0.91,0.32,0.94,0.99),(1.25,0.91,0.32,0.94,0.99),
+ (2.55,0.90,0.33,0.92,0.97),(Z_FRONT_END,0.76,0.43,0.80,0.84)]
+verts=[]
+for z,w,low,belt,shoulder in stations:
+    sec=[(-w*.91,low),(w*.91,low),(w,low+.11),(w,belt-.07),
+         (w*.94,shoulder),(-w*.94,shoulder),(-w,belt-.07),(-w,low+.11)]
+    verts.extend([(x,y,z) for x,y in sec])
+faces=[tuple(range(7,-1,-1))]
+for r in range(len(stations)-1):
+    for i in range(8):
+        a=r*8+i; b=r*8+(i+1)%8
+        faces.append((a,b,(r+1)*8+(i+1)%8,(r+1)*8+i))
+faces.append(tuple((len(stations)-1)*8+i for i in range(8)))
+body=mesh("CAR006_Body_Main",verts,faces,"01_BODY",PAINT)
+body["note"]="Estimated coupe body envelope for silhouette review; not dimensionally approved."
+soften(body,0.02)
+
+# Hood, rear deck, sill and hardtop greenhouse.
+box("CAR006_Hood",(0,0.91,2.23),(1.68,.13,1.08),"01_BODY",PAINT,.07)
+box("CAR006_Rear_Deck",(0,.89,-.56),(1.63,.12,.76),"01_BODY",PAINT,.06)
+for side,x in (("L",-.89),("R",.89)):
+    box("CAR006_Rocker_"+side,(x,.43,.88),(.08,.22,2.30),"01_BODY",PAINT,.02)
+cabin_profile=[(.91,.78),(1.34,1.02),(2.02,1.02),(2.46,.80),
+               (2.34,1.27),(2.15,1.37),(1.56,1.39),(1.33,1.31)]
+cabin=extrude_yz("CAR006_Hardtop_Greenhouse",cabin_profile,.72,"01_BODY",PAINT)
+cabin["note"]="Estimated hardtop greenhouse profile; check pillar slopes and roof against Argentine Opus imagery."
+box("CAR006_Roof",(0,1.34,1.76),(1.43,.12,.78),"01_BODY",PAINT,.055)
+
+# Windshield and rear window polygons; side glass and door/window guides.
+extrude_yz("CAR006_Windshield",[(1.10,2.25),(1.28,2.02),(1.25,1.91),(1.08,2.12)],.665,"02_GLASS",GLASS)
+extrude_yz("CAR006_Rear_Window",[(1.10,.98),(1.28,.78),(1.22,.65),(1.02,.84)],.66,"02_GLASS",GLASS)
+for side,x in (("L",-.735),("R",.735)):
+    mesh("CAR006_Side_Glass_"+side,[(x,1.08,1.12),(x,1.08,2.20),(x,1.28,2.04),(x,1.30,1.35)],[(0,1,2,3)],"02_GLASS",GLASS)
+    box("CAR006_Window_Divider_"+side,(x,1.19,1.72),(.025,.22,.025),"02_GLASS",CHROME,.004)
+    for z in (.62,1.70):
+        box("CAR006_Door_Seam_"+side+"_"+str(z),(x*1.25,.69,z),(.012,.34,.012),"01_BODY",DARK,.002)
+    box("CAR006_Door_Handle_"+side,(x*1.27,.82,1.18),(.025,.035,.16),"03_FASCIA",CHROME,.008)
+    sphere("CAR006_Mirror_"+side,(x*1.25,1.00,2.05),(.11,.07,.13),"03_FASCIA",CHROME)
+
+# Four wheel assemblies; dimensions explicitly estimated.
+for axle,z,track in (("Rear",Z_REAR,REAR_TRACK),("Front",Z_FRONT,FRONT_TRACK)):
+    for side,sgn in (("L",-1),("R",1)):
+        x=sgn*track/2; label=axle+"_"+side
+        cyl_x("CAR006_Tyre_"+label,(x,WHEEL_R,z),WHEEL_R,WHEEL_W,"04_WHEELS",RUBBER,48)
+        torus_x("CAR006_Tire_Sidewall_"+label,(x+sgn*WHEEL_W*.48,WHEEL_R,z),WHEEL_R*.78,.045,"04_WHEELS",RUBBER)
+        cyl_x("CAR006_Rim_"+label,(x+sgn*WHEEL_W*.54,WHEEL_R,z),WHEEL_R*.63,.035,"04_WHEELS",CHROME)
+        cyl_x("CAR006_Hub_"+label,(x+sgn*WHEEL_W*.57,WHEEL_R,z),WHEEL_R*.18,.045,"04_WHEELS",DARK)
+        for k in range(8):
+            a=2*math.pi*k/8
+            yy=WHEEL_R+math.sin(a)*WHEEL_R*.42
+            zz=z+math.cos(a)*WHEEL_R*.42
+            box("CAR006_Spoke_"+label+"_"+str(k),(x+sgn*WHEEL_W*.59,yy,zz),(.025,.025,WHEEL_R*.78),"04_WHEELS",CHROME,.003)
+
+# Front/rear fascia. ACA period note identifies inset iodine auxiliaries for Serie 2.
+box("CAR006_Grille",(0,.79,Z_FRONT_END+.015),(1.05,.22,.045),"03_FASCIA",DARK,.02)
+box("CAR006_Front_Bumper",(0,.48,Z_FRONT_END+.09),(1.76,.13,.12),"03_FASCIA",CHROME,.03)
+box("CAR006_Rear_Bumper",(0,.48,Z_REAR_END-.08),(1.76,.13,.12),"03_FASCIA",CHROME,.03)
+for side,sgn in (("L",-1),("R",1)):
+    cyl_x("CAR006_Headlamp_"+side,(sgn*.59,.78,Z_FRONT_END+.045),.105,.035,"03_FASCIA",LAMP)
+    cyl_x("CAR006_Iodine_Aux_Lamp_"+side,(sgn*.23,.78,Z_FRONT_END+.05),.075,.04,"03_FASCIA",LAMP)
+    box("CAR006_Tail_Lamp_"+side,(sgn*.64,.77,Z_REAR_END-.025),(.24,.16,.045),"03_FASCIA",RED,.02)
+    sphere("CAR006_Side_Reflector_"+side,(sgn*.925,.67,2.95),(.018,.035,.07),"03_FASCIA",RED)
+
+# Separate guide only: Opus lower stripe is documented as wider, exact art/width still pending.
+for side,sgn in (("L",-1),("R",1)):
+    box("CAR006_Opus_Stripe_GUIDE_"+side,(sgn*.916,.56,.98),(.012,.09,2.35),"06_STRIPE_GUIDES",STRIPE,.002)
+
+# Simplified underbody and visible interior masses.
+box("CAR006_Underbody",(0,.31,1.30),(1.42,.16,2.72),"07_UNDERBODY",DARK,.035)
+box("CAR006_Front_Axle_Guide",(0,.34,Z_FRONT),(1.48,.08,.10),"07_UNDERBODY",CHROME,.012)
+box("CAR006_Rear_Axle_Guide",(0,.34,Z_REAR),(1.48,.08,.10),"07_UNDERBODY",CHROME,.012)
+box("CAR006_Dashboard",(0,.98,2.04),(1.22,.22,.20),"05_INTERIOR",TRIM,.03)
+box("CAR006_Centre_Console",(0,.62,1.45),(.25,.20,.82),"05_INTERIOR",TRIM,.03)
+for row,z in (("Front",1.48),("Rear",.35)):
+    for side,sgn in (("L",-1),("R",1)):
+        x=sgn*.40
+        box("CAR006_Seat_Cushion_"+row+"_"+side,(x,.69,z),(.53,.18,.58 if row=="Front" else .45),"05_INTERIOR",TRIM,.07)
+        if row=="Front":
+            box("CAR006_Seat_Back_"+side,(x,.91,z+.18),(.53,.46,.16),"05_INTERIOR",TRIM,.07)
+cyl_x("CAR006_Steering_Wheel",(-.39,1.02,1.94),.19,.035,"05_INTERIOR",DARK)
+box("CAR006_Steering_Column",(-.39,.90,1.94),(.07,.07,.28),"05_INTERIOR",CHROME,.012)
+
+# Non-final stripe guide deliberately excluded from GLB.
+for o in collections["06_STRIPE_GUIDES"].objects: o["export"]=False
+scene["CAR006_status"]="BLOCKOUT_NOT_APPROVED"
+scene["CAR006_dimensions"]="1973 Argentine Serie 2 provisional family datum; Opus 78-specific dimensions unverified"
+scene["CAR006_estimates"]="wheel dimensions, overhangs, body loft, cabin, glass, trim, lamps and interior"
+scene["CAR006_features"]="Argentine Serie 2 coupe; hardtop; inset iodine lamps; wider lower Opus stripe guide; no false hood scoops"
+scene["CAR006_source_policy"]="Argentine pages/publications only"
+
+# Save editable Blender master.
+os.makedirs(os.path.dirname(BLEND),exist_ok=True)
+os.makedirs(os.path.dirname(GLB),exist_ok=True)
+bpy.ops.object.select_all(action="DESELECT")
+root.select_set(True)
+bpy.context.view_layer.objects.active=root
+bpy.ops.wm.save_as_mainfile(filepath=BLEND)
+
+# Export body, glass, fascia, wheels, interior and underbody; stripe guides excluded.
+export=[]
+for key in ("01_BODY","02_GLASS","03_FASCIA","04_WHEELS","05_INTERIOR","07_UNDERBODY"):
+    export.extend(list(collections[key].objects))
+bpy.ops.object.select_all(action="DESELECT")
+for o in export: o.select_set(True)
+if export:
+    bpy.context.view_layer.objects.active=export[0]
+    bpy.ops.export_scene.gltf(filepath=GLB,export_format="GLB",use_selection=True,export_apply=True,export_yup=True)
+print("CAR-006 complete low-poly blockout generated.")
+print("BLEND:",BLEND)
+print("GLB:",GLB)
+print("WARNING: dimensions and geometry remain provisional; review in Blender before use.")
