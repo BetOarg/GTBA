@@ -44,6 +44,7 @@ root["asset_state"] = "BLOCKOUT_NOT_APPROVED"
 root["coordinate_contract"] = "+Y up; front +Z; width X; origin rear axle on ground"
 root["dimension_source"] = "Test del Ayer Argentine Serie 2 road test, 1973; provisional family datum only"
 root["dimension_warning"] = "Not verified as Opus '78 factory dimensions"
+root["documented_opus_equipment"] = "iodine auxiliary lamps; 220 km/h speedometer; Norman cassette stereo; rear speakers; red Chevrolet 250 Plus engine description; optional power steering, air conditioning, automatic transmission and electric antenna"
 root["estimated_geometry"] = "wheel radius/width, overhangs, body stations, cabin/glass, lamps, wheels, interior, powertrain and optional accessories"
 root["reference_policy"] = "Argentine sources only; no reference photos, logos or protected decals embedded"
 
