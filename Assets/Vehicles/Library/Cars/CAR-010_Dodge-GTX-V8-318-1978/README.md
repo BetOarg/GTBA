@@ -127,3 +127,39 @@ Fotos, folletos y textos de terceros se usan solo para consulta. No se copió ni
 - [ ] Trochas, neumáticos y voladizos: empezar por la ficha FIA.
 - [ ] Vistas frontal, trasera, laterales, interior y vano motor de una unidad 1978.
 - [ ] Foto porteña fechada entre 1977 y 1979.
+
+## 13. Ampliación de referencias argentinas (consulta 28-12-2026)
+
+Se agregaron cinco registros en `References/manifest.csv`: dos fuentes editoriales argentinas, un índice de clasificados de MercadoLibre Argentina, un material audiovisual del Club Dodge de la República Argentina y una nota argentina sobre actividad del club.
+
+### Hallazgos históricos que sí se pueden sostener
+
+- Targasport describe el lanzamiento de la GTX a fines de 1970, primero con Slant Six y luego con V8 318 mexicano de 212 HP; identifica la evolución de 1973 con parrilla plástica/chapa, nuevas butacas, tapizados y consola, y 230 HP a 4.400 rpm. También señala motores importados de Canadá desde 1974. Es una fuente secundaria argentina y no sustituye una ficha Chrysler Fevre específica de 1978.
+- Autocosmos (07-11-2024) confirma que la línea Dodge argentina fue fabricada por Chrysler-Fevre entre 1968 y 1979, distingue Polara, Coronado, RT y GTX, y caracteriza la GTX como coupé de dos puertas sin marco de ventanillas. Resume las cifras de 212/230 CV según procedencia del V8 y la caja manual de cuatro marchas al piso.
+- El material del canal oficial del Club Dodge presenta una conversación sobre la historia de las coupés Dodge en Argentina con socios del club. Se incorpora como fuente de contexto y posible vía para consulta experta, no como dato técnico primario.
+
+### MercadoLibre Argentina: límites de la búsqueda
+
+El índice consultado mostró GTX declaradas 1970, 1971, 1973 y 1974 en Quilmes, José C. Paz, Pilar, Río Cuarto y otras localidades. El extracto no mostró una unidad declarada 1978. No se inspeccionaron anuncios individuales ni galerías fotográficas; por tanto, no se atribuye a esas publicaciones ninguna cota, detalle de carrocería ni pieza específica de la unidad patrón 1978.
+
+Índice: https://autos.mercadolibre.com.ar/coleccion/dodge-gtx-2-puertas
+
+### Consecuencias para el modelo 1978
+
+- Mantener como identidad objetivo la GTX V8 318 argentina, hardtop de dos puertas, distinta de la GTX Slant Six inicial, la RT y la Polara Coupé.
+- El rediseño de 1973 sirve como base visual posterior a la primera GTX, pero todavía falta una referencia visual fechada de 1978 para congelar parrilla, insignias, molduras, llantas, butacas y consola.
+- La procedencia canadiense del motor V8 desde 1974 está respaldada por la fuente secundaria consultada, pero no determina por sí sola el carburador, compresión, calibración ni potencia exacta de una unidad 1978.
+- La homologación FIA 1615 sigue siendo una referencia dimensional/técnica de base 1971; no debe presentarse como especificación completa del año 1978.
+- No se incorporaron fotografías, texturas, emblemas ni archivos audiovisuales al repositorio.
+
+### Estado de referencia
+
+- [x] Incorporar fuentes argentinas de historia y evolución de la GTX.
+- [x] Incorporar una vía de contacto/consulta con el Club Dodge.
+- [x] Registrar el índice de MercadoLibre con su alcance y limitaciones.
+- [x] Mantener separadas las fuentes de 1970/1971/1973/1976 de la configuración objetivo 1978.
+- [ ] Localizar y revisar una unidad superviviente declarada 1978.
+- [ ] Obtener folleto, manual o ficha de Chrysler-Fevre Argentina 1978.
+- [ ] Inspeccionar vistas exteriores e interiores de una unidad 1978.
+- [ ] Confirmar carburador, compresión, caja, diferencial, butacas y consola para el año.
+- [ ] Solicitar permiso antes de reutilizar fotografías de clubes o publicaciones.
