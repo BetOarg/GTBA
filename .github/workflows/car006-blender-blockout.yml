@@ -5,6 +5,7 @@ on:
     branches:
       - main
       - model/car006-full-vehicle-blockout
+      - fix/car006-lados-y-habitaculo
     paths:
       - "scripts/blender/build_car006_chevy_opus78_blockout.py"
       - "scripts/blender/setup_chevy_opus78_reference_scene.py"
