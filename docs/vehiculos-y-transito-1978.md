@@ -1,16 +1,16 @@
-# Vehículos y tránsito — Buenos Aires, 1978
+# Vehículos y tránsito — Buenos Aires, década de 1970
 
 **Estado:** especificación de diseño e investigación inicial. No implica que los modelos 3D, físicas, sonidos o IA estén implementados.
 
 ## Objetivo
 
-Construir una circulación urbana reconocible de Buenos Aires alrededor de 1978. La fidelidad buscada es visual, sonora y funcional; el mapa puede ser aproximado. El tráfico no debe parecer una exhibición de autos clásicos: debe reproducir una mezcla verosímil de vehículos particulares, taxis, colectivos, utilitarios, camiones y motocicletas.
+Construir una circulación urbana reconocible de Buenos Aires durante la década de 1970. La composición podrá combinar vehículos y elementos de distintos años de la década cuando sus cronologías sean compatibles y estén documentadas. La fidelidad buscada es visual, sonora y funcional; el mapa puede ser aproximado. El tráfico no debe parecer una exhibición de autos clásicos: debe reproducir una mezcla verosímil de vehículos particulares, taxis, colectivos, utilitarios, camiones y motocicletas.
 
 ## Regla histórica fundamental
 
 Distinguir tres fechas:
 1. **Año de fabricación/lanzamiento:** cuándo se produjo o presentó el vehículo.
-2. **Presencia en circulación en 1978:** un modelo discontinuado podía seguir trabajando como taxi, colectivo o auto particular.
+2. **Relación con el parque automotor de la década de 1970:** un modelo discontinuado podía seguir trabajando como taxi, colectivo o auto particular.
 3. **Variante exacta:** carrocería, parrilla, ópticas, paragolpes, interiores, llantas, emblemas y accesorios deben corresponder al año/versión elegidos.
 
 No asignar porcentajes de aparición como si fueran estadísticas históricas sin consultar fuentes primarias. Las frecuencias iniciales del juego serán parámetros artísticos y se ajustarán con fotografías, anuarios y registros.
@@ -83,7 +83,7 @@ Representar la identidad visual porteña de taxi negro con techo amarillo, reloj
 - Mercedes-Benz LO 1112 como unidad veterana todavía en servicio cuando la evidencia fotográfica lo justifique.
 
 **Unidades veteranas / frecuencia baja y validación por línea**
-- Mercedes-Benz LO 911: chasis de generación anterior; validar supervivencia en servicio en 1978.
+- Mercedes-Benz LO 911: chasis de generación anterior; validar pertinencia como vehículo veterano durante los setenta.
 - Chevrolet C-60 con motorización Bedford: confirmar denominación comercial, chasis y motor de la variante local.
 - Ford B-600 / F-600 carrozados.
 - Bedford y otros chasis antiguos que siguieran en servicio, documentados por fotografías fechadas.
