@@ -75,3 +75,9 @@ No usar este placeholder para representar ningún modelo del Archivo Automotor A
 ## Especificación multiplataforma
 
 Consultar [la especificación PC, Android e iPhone](../docs/web-adaptive-pc-mobile.md), que fija los criterios de adaptación y validación real. La calidad adaptativa ya está implementada en el prototipo, pero la compatibilidad física con equipos reales sigue pendiente de mediciones.
+
+## Tráfico web (prototipo)
+
+La escena web incluye cuatro vehículos de tráfico cinemático en dos carriles. La simulación es independiente de la física del jugador, limita velocidad y aplica seguimiento básico para evitar aproximaciones excesivas. Los vehículos se reciclan al superar los límites del circuito de prueba.
+
+Este tráfico es un bloque técnico: no representa todavía densidad, reglas, semáforos, colectivos ni comportamiento histórico de Buenos Aires. Los modelos son geométricos temporales y no deben confundirse con vehículos argentinos documentados.
