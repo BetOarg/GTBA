@@ -18,6 +18,7 @@ import vehicleManifest from "./vehicle-asset-manifest.json";
 import { attachVehicleAsset, findVehicleAsset } from "./vehicle-assets.js";
 import "./style.css";
 import { createAdaptiveQuality } from "./adaptive-quality.js";
+import { createDrivingState, stepDrivingSimulation } from "./driving-physics.js";
 
 const canvas = document.querySelector("#renderCanvas");
 const statusNode = document.querySelector("#status");
@@ -265,8 +266,7 @@ document.querySelectorAll("[data-control]").forEach((button) => {
   button.addEventListener("lostpointercapture", (event) => releasePointer(event.pointerId));
 });
 
-let speed = 0;
-let steering = 0;
+let drivingState = createDrivingState();
 const forward = new Vector3();
 const right = new Vector3();
 const up = new Vector3(0, 1, 0);
