@@ -252,7 +252,15 @@ for i in range(6):
     cyl_y("CAR006_Spark_Plug_Guide_"+str(i),(.22,.80,zc),.018,.09,"08_POWERTRAIN",CHROME,16)
 box("CAR006_Intake_Manifold",(.22,.68,2.48),(.18,.12,.78),"08_POWERTRAIN",CHROME,.025)
 box("CAR006_Exhaust_Manifold",(-.27,.55,2.48),(.13,.13,.82),"08_POWERTRAIN",DARK,.02)
-cyl_y("CAR006_Air_Cleaner_Canister",(0,.835,2.48),.16,.055,"08_POWERTRAIN",ENGINE_RED,40)
+air_cleaner=cyl_y("CAR006_Air_Cleaner_Canister",(0,.835,2.48),.16,.055,"08_POWERTRAIN",ENGINE_RED,40)
+air_cleaner["historical_inscription"]="250 Plus"
+air_cleaner["note"]="Inscription reported in Argentine Opus descriptions; lettering mesh not generated."
+# Optional comfort/accessory equipment: schematic, not asserted on every car.
+box("CAR006_AC_Compressor_Optional",(.36,.48,2.72),(.18,.16,.22),"08_POWERTRAIN",CHROME,.025)
+box("CAR006_Power_Steering_Pump_Optional",(-.36,.49,2.70),(.16,.16,.18),"08_POWERTRAIN",CHROME,.025)
+# Electrically operated rear-left antenna, shown retracted/short for blockout.
+box("CAR006_Electric_Antenna_Base_Optional",(-.76,.84,-.76),(.07,.07,.10),"03_FASCIA",CHROME,.018)
+box("CAR006_Electric_Antenna_Optional",(-.76,1.02,-.76),(.018,.32,.018),"03_FASCIA",CHROME,.008)
 box("CAR006_Radiator",(0,.56,3.55),(.94,.48,.12),"08_POWERTRAIN",DARK,.025)
 box("CAR006_Fan_Shroud",(0,.58,3.43),(.58,.46,.045),"08_POWERTRAIN",CHROME,.025)
 box("CAR006_Transmission",(0,.48,1.55),(.42,.30,.62),"08_POWERTRAIN",DARK,.04)
