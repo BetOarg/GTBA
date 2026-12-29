@@ -120,3 +120,35 @@ Fotos, folletos y textos de terceros se usan solo para consulta. No se copió ni
 - [ ] Vistas frontal, trasera, laterales, interior y vano motor de una TSX 1978.
 - [ ] Definir si la rueda exterior era de serie u opcional.
 - [ ] Foto porteña fechada entre 1977 y 1979.
+
+## 12. Referencias argentinas añadidas (consulta 28-12-2026)
+
+Se amplió `References/manifest.csv` con cinco entradas nuevas: dos anuncios individuales de MercadoLibre Argentina, un índice de búsqueda de TSX, una fuente histórica argentina y un directorio de clubes Torino.
+
+### Lo que aportan los anuncios
+
+- **MLA-2375580985:** el vendedor declara una TSX 1978 gris, dos puertas, radicada en CABA, 85.000 km y motor Torino de 200 CV. También declara aire acondicionado y dirección hidráulica. Son datos del vendedor, no una ficha de fábrica. La galería no fue inspeccionada fotografía por fotografía.
+- **MLA-2265066049:** otra publicación con descripción extensa de una unidad declarada TSX 1978 restaurada. El vendedor menciona carburador 40-40, encendido electrónico, apoyacabezas traseros, aire acondicionado y dirección hidráulica. Estos elementos deben tratarse como configuración de esa unidad restaurada y no incorporarse al modelo histórico sin cotejo. La descripción del vendedor no prueba que todo sea original.
+- El índice de búsqueda también devolvió una TSX declarada 1977 en Lanús. Se registra como pista de búsqueda, no como inspección del anuncio.
+
+**Advertencia técnica:** la ficha histórica de esta variante adopta un carburador Carter ABD 2053-S de doble boca. La mención de un 40-40 en una unidad restaurada constituye una diferencia que debe mantenerse aislada de la especificación objetivo hasta conseguir documentación o evidencia visual verificable. Del mismo modo, aire acondicionado, dirección hidráulica y soporte de rueda de auxilio aparecen documentados como opcionales en la nota histórica de Archivo de autos; no deben configurarse automáticamente como equipo estándar.
+
+### Contraste histórico argentino
+
+La nota de Archivo de autos publicada el 22-12-2025 reproduce un recorte de *La Nación* del 19-04-1976 y distingue el inicio de fabricación (03-06-1975) de la presentación pública/comercial de 1976. También enumera opcionales y cambios de equipamiento. Esta fuente refuerza la cronología y ayuda a separar equipamiento opcional de serie.
+
+- Archivo de autos: https://archivodeautos.blogspot.com/2025/12/torino-tsx-presentado-en-el-ano-1976.html
+- MercadoLibre Argentina, anuncio declarado 1978: https://auto.mercadolibre.com.ar/MLA-2375580985-torino-tsx-restaurada-a-nueva-aire-acondicionado-direccion-_JM
+- MercadoLibre Argentina, anuncio de unidad restaurada: https://auto.mercadolibre.com.ar/MLA-2265066049-torino-tsx-restaurada-a-nueva-aire-acondicionado-direccion-_JM
+- Índice de búsqueda TSX: https://listado.mercadolibre.com.ar/torino-tsx
+- Directorio de clubes Torino: https://autosyclubes.com.ar/clubes-torino-argentina/
+
+### Estado de referencia
+
+- [x] Añadir publicaciones argentinas al manifiesto con IDs nuevos.
+- [x] Diferenciar datos declarados por vendedores de datos históricos.
+- [x] Registrar expresamente que no se inspeccionaron las fotografías individuales.
+- [x] Señalar discrepancias de equipamiento sin cambiar la especificación objetivo.
+- [ ] Inspeccionar directamente la galería de cada anuncio cuando el acceso lo permita.
+- [ ] Conseguir permiso o licencia compatible antes de cualquier reutilización de fotografías.
+- [ ] Cotejar la unidad patrón 1978 con folleto/manual Renault Argentina.
