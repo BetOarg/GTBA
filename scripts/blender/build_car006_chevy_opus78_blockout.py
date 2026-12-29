@@ -90,10 +90,11 @@ def soften(obj, amount=0.025):
     obj.modifiers.new("Weighted_normals","WEIGHTED_NORMAL")
     return obj
 
-def box(name, loc, size, group, material, edge=0.02):
+def box(name, loc, size, group, material, edge=0.02, rotation=None):
     bpy.ops.mesh.primitive_cube_add(size=1, location=loc)
     o=bpy.context.object; o.name=name; o.dimensions=size
     bpy.ops.object.transform_apply(location=False, rotation=False, scale=True)
+    if rotation is not None: o.rotation_euler=rotation
     link(o,group,material)
     if edge: soften(o,edge)
     return o
@@ -156,13 +157,26 @@ for r in range(len(stations)-1):
 faces.append(tuple((len(stations)-1)*8+i for i in range(8)))
 body=mesh("CAR006_Body_Main",verts,faces,"01_BODY",PAINT)
 body["note"]="Estimated coupe body envelope for silhouette review; not dimensionally approved."
-soften(body,0.02)
+# Boolean wheel-arch openings keep the four tyres visible under the fenders.
+for axle_z in (Z_REAR,Z_FRONT):
+    bpy.ops.mesh.primitive_cylinder_add(vertices=48, radius=WHEEL_R+0.075, depth=2.2,
+        location=(0,WHEEL_R,axle_z), rotation=(0,math.pi/2,0))
+    cutter=bpy.context.object
+    cutter.name="CAR006_TEMP_WheelArchCutter"
+    mod=body.modifiers.new("CAR006_WheelArchCut","BOOLEAN")
+    mod.operation="DIFFERENCE"
+    mod.solver="EXACT"
+    mod.object=cutter
+    bpy.context.view_layer.objects.active=body
+    bpy.ops.object.modifier_apply(modifier=mod.name)
+    bpy.data.objects.remove(cutter,do_unlink=True)
+soften(body,0.018)
 
 # Hood, rear deck, sill and hardtop greenhouse.
 box("CAR006_Hood",(0,0.91,2.23),(1.68,.13,1.08),"01_BODY",PAINT,.07)
 box("CAR006_Rear_Deck",(0,.89,-.56),(1.63,.12,.76),"01_BODY",PAINT,.06)
 for side,x in (("L",-.89),("R",.89)):
-    box("CAR006_Rocker_"+side,(x,.43,.88),(.08,.22,2.30),"01_BODY",PAINT,.02)
+    box("CAR006_Rocker_"+side,(x,.43,1.35),(.08,.22,1.48),"01_BODY",PAINT,.02)
 cabin_profile=[(.91,.78),(1.34,1.02),(2.02,1.02),(2.46,.80),
                (2.34,1.27),(2.15,1.37),(1.56,1.39),(1.33,1.31)]
 cabin=extrude_yz("CAR006_Hardtop_Greenhouse",cabin_profile,.72,"01_BODY",PAINT)
@@ -192,7 +206,7 @@ for axle,z,track in (("Rear",Z_REAR,REAR_TRACK),("Front",Z_FRONT,FRONT_TRACK)):
             a=2*math.pi*k/8
             yy=WHEEL_R+math.sin(a)*WHEEL_R*.42
             zz=z+math.cos(a)*WHEEL_R*.42
-            box("CAR006_Spoke_"+label+"_"+str(k),(x+sgn*WHEEL_W*.59,yy,zz),(.025,.025,WHEEL_R*.78),"04_WHEELS",CHROME,.003)
+            box("CAR006_Spoke_"+label+"_"+str(k),(x+sgn*WHEEL_W*.59,yy,zz),(.025,.025,WHEEL_R*.78),"04_WHEELS",CHROME,.003,(-a,0,0))
 
 # Front/rear fascia. ACA period note identifies inset iodine auxiliaries for Serie 2.
 box("CAR006_Grille",(0,.79,Z_FRONT_END+.015),(1.05,.22,.045),"03_FASCIA",DARK,.02)
