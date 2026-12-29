@@ -4,7 +4,7 @@
 
 ## 1. Objetivo
 
-Simular tránsito urbano de Buenos Aires de 1978 con comportamiento legible y económico. El jugador debe percibir colectivos, taxis, autos particulares, utilitarios y peatones sin exigir física completa a cada actor.
+Simular tránsito urbano de Buenos Aires durante la década de 1970 con comportamiento legible y económico. Los vehículos, carrocerías y configuraciones deben conservar sus años documentados; la escena no se ata a un único año. El jugador debe percibir colectivos, taxis, autos particulares, utilitarios y peatones sin exigir física completa a cada actor.
 
 ## 2. Red de circulación
 
