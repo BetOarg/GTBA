@@ -58,6 +58,7 @@ Registrar por separado cronología, origen industrial, mecánica, variantes, car
 5. Hacer cambios pequeños y revisables en la rama de trabajo.
 6. Validar enlaces, formato, IDs, CSV/JSON y pruebas aplicables.
 7. Cerrar con archivos modificados, commit/HEAD, pruebas ejecutadas, estado VERDE/ROJO/PENDIENTE/BLOQUEADO y limitaciones.
+9. Cada nuevo dossier de vehículo debe incluir CLAUDE_HANDOFF.md en su carpeta. Debe resumir restricciones del proyecto, archivos fuente, evidencia confirmada y límites, decisiones de variantes, derechos, pendientes y pasos concretos para que Claude u otro agente continúe sin rehacer ni contradecir el trabajo. Actualizarlo cuando cambie una decisión o aparezca evidencia nueva.
 8. No fusionar PR, publicar releases, gastar dinero ni realizar acciones externas irreversibles sin autorización expresa.
 
 ## Idioma
