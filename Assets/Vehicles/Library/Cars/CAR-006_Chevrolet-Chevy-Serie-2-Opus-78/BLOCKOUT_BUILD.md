@@ -25,7 +25,7 @@ Web/public/assets/vehicles/CAR-006_Chevy_Serie2_Opus78_BLOCKOUT.glb
 - Cuatro ruedas con neumáticos, llantas, centros y pasos de rueda abiertos por booleano.
 - Parrilla, faros principales y faros auxiliares de iodo.
 - Paragolpes y ópticas traseras provisionales.
-- Tablero, consola, butacas y volante como volúmenes de blockout.
+- Tablero y frente de instrumentos esquemáticos, apertura para pasacasete, consola central, butacas delanteras, asiento trasero, paneles de puerta, apoyabrazos y volante como volúmenes de blockout.
 - Guías de franja inferior Opus separadas, excluidas del GLB preliminar.
 - Volúmenes inferiores simplificados.
 
@@ -61,3 +61,15 @@ No cambiar CAR-006 a ready en esta etapa.
 ## Corrección de revisión geométrica
 
 En la revisión estática del generador se corrigió la ubicación longitudinal del capó: el frente del vehículo es +Z y el capó debe quedar delante del parabrisas, entre el habitáculo y la parrilla. También se retiraron los reflectores laterales genéricos que no estaban respaldados por una referencia visual inequívoca de esta versión. Esto no reemplaza la inspección en Blender.
+
+
+## Interior Opus: alcance de esta iteración
+
+Se ampliaron los volúmenes interiores para representar los cambios documentados en publicaciones argentinas: butacas anatómicas, tapizados nuevos, asiento trasero rediseñado, apoyabrazos laterales, tablero y consola revisados con espacio para pasacasete. El frente de instrumentos, la posición de mandos y los tapizados son esquemáticos: la fuente textual no permite deducir su geometría exacta ni el patrón de costuras. No asignar color de tapizado o disposición exacta de instrumentos sin evidencia fotográfica directa.
+
+Fuentes:
+- Archivo de autos, presentación de la gama y equipamiento: https://archivodeautos.wordpress.com/2025/09/22/presentacion-de-la-gama-chevy-1978-en-argentina/
+- Test del Ayer, transcripción de Revista Corsa 595: https://testdelayer.blogspot.com/2025/04/noticias-de-ayer-presentacion-de-la.html
+- Leiva G1991 Vehicles, recopilación de datos e imágenes de la Opus 78: https://leivag1991vehicles.blogspot.com/2023/08/1390-chevrolet-chevy-opus-78-coupe.html
+
+La última referencia es una composición editorial con imágenes de varios autores y montajes; no tomar sus fotomontajes como una vista fotográfica integral ni como evidencia de ensamblaje original.
