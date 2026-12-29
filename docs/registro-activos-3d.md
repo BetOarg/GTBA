@@ -1,4 +1,4 @@
-# Registro de activos 3D — GTBA / Buenos Aires 1978
+# Registro de activos 3D — GTBA / Buenos Aires, década de 1970
 
 **Estado general: PENDIENTE.** Este documento define qué producir y cómo validar los activos. No afirma que existan modelos 3D terminados ni que las referencias fotográficas tengan permiso de reutilización.
 
@@ -9,7 +9,7 @@
 3. Un chasis de colectivo no define por sí solo el vehículo: cada carrocería requiere una variante visual separada.
 4. No usar modelos genéricos gratuitos como sustitutos finales de Falcon, Torino, Chevy, LO 1114, etc. Pueden servir para probar escala, cámara, tráfico y rendimiento.
 5. No descargar ni integrar modelos, fotografías, logotipos o sonidos sin verificar licencia y derechos de uso comercial.
-6. El año de referencia es 1978; modelos antiguos solo como vehículos veteranos supervivientes.
+6. El marco temporal es la década de 1970; cada modelo conserva su cronología y variante documentadas, y también se consideran vehículos anteriores que formaban parte del parque de la época.
 7. Priorizar modelado propio en Blender, con referencias históricas y revisión visual.
 
 ## Niveles de producción
@@ -87,7 +87,7 @@ Copiar esta plantilla para cada modelo o variante:
 - Estado: PENDIENTE / INVESTIGANDO / BLOCKOUT / MODELADO / TEXTURAS / RIG-FÍSICA / AUDIO / VALIDADO.
 - Año/intervalo de producción:
 - Año/variante representada:
-- Estado de circulación en 1978: contemporáneo / veterano superviviente / no válido.
+- Relación temporal con la década: contemporáneo / modelo anterior aún pertinente / fuera de período / pendiente.
 - Tipo: automóvil / taxi / colectivo / camión / utilitario / pick-up / otro.
 - Chasis:
 - Carrocería:
@@ -154,7 +154,7 @@ No usar estos packs para representar Falcon, Chevy, Torino, colectivos argentino
 
 ## Investigación complementaria de flota especial
 
-Consultar [Investigación de vehículos de emergencia](investigacion-vehiculos-emergencia.md). La evidencia disponible confirma antecedentes de Falcon patrullero en Buenos Aires, Rambler Cross Country ambulancia en Argentina y autobombas MAN-Metz en el entorno metropolitano; no confirma por sí sola las variantes exactas en servicio durante 1978.
+Consultar [Investigación de vehículos de emergencia](investigacion-vehiculos-emergencia.md). La evidencia disponible confirma antecedentes de Falcon patrullero en Buenos Aires, Rambler Cross Country ambulancia en Argentina y autobombas MAN-Metz en el entorno metropolitano; no confirma por sí sola las variantes exactas en servicio durante toda la década de 1970.
 
 ## Criterios de aceptación de un activo
 
@@ -173,10 +173,10 @@ Consultar [Investigación de vehículos de emergencia](investigacion-vehiculos-e
 
 ## Registro maestro de vehículos reservados para etapas posteriores
 
-**Regla de alcance:** esta sección conserva todos los modelos y variantes aportados para el proyecto, aunque no estén en el primer lote de producción. Que un vehículo figure aquí significa que no se pierde del plan; no significa que ya esté modelado, que su presencia exacta en Buenos Aires en 1978 esté probada ni que deba aparecer con alta frecuencia.
+**Regla de alcance:** esta sección conserva todos los modelos y variantes aportados para el proyecto, aunque no estén en el primer lote de producción. Que un vehículo figure aquí significa que no se pierde del plan; no significa que ya esté modelado, que su presencia exacta en Buenos Aires durante toda la década de 1970 esté probada ni que deba aparecer con alta frecuencia.
 
 **Estados de evidencia:**
-- **Candidato 1978:** compatible con el período, variante local aún por cerrar.
+- **Candidato de la década de 1970:** compatible con el período, variante local aún por cerrar.
 - **Veterano a documentar:** modelo anterior; requiere prueba de circulación en 1978.
 - **Servicio especial:** patrullero, ambulancia o bomberos; requiere referencias de flota, decoración y equipamiento.
 - **Validación pendiente:** año, denominación, variante o presencia local por confirmar.

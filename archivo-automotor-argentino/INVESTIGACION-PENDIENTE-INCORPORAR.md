@@ -4,7 +4,7 @@
 
 Desde el 25-12-2026, la inclusión de un vehículo de época **no requiere una prueba individual de circulación en CABA/AMBA**. Los modelos correspondientes a la época y al mercado argentino se consideran candidatos válidos para el inventario de vehículos que pudieron formar parte del parque de Buenos Aires.
 
-La prioridad es la industria nacional: fabricación, ensamble/licencia, carrozado y transformación local. Se conserva la cobertura secundaria de importados ya registrados, sin abrir nuevas líneas extensas mientras haya familias nacionales relevantes pendientes. La ventana principal es 1970–1979; también se incluyen modelos anteriores cuando sean relevantes para reconstruir el parque de la década. GTBA conserva su ambientación jugable específica en 1978, pero ese año no limita el archivo.
+La prioridad es la industria nacional: fabricación, ensamble/licencia, carrozado y transformación local. Se conserva la cobertura secundaria de importados ya registrados, sin abrir nuevas líneas extensas mientras haya familias nacionales relevantes pendientes. La ventana principal es 1970–1979; también se incluyen modelos anteriores cuando sean relevantes para reconstruir el parque de la década. GTBA se ambienta en Buenos Aires durante la década de 1970, sin fijar un año canónico; ese marco no limita el archivo.
 
 Registrar por separado cronología, origen industrial, mecánica, variantes, carrocerías, disponibilidad comercial y referencias visuales. La evidencia porteña concreta puede enriquecer una ficha, pero su ausencia **no bloquea la inclusión**. No afirmar como hecho documentado la presencia de una unidad específica si no existe evidencia que lo respalde. Este criterio reemplaza cualquier instrucción anterior que exigiera fotos, patentamientos o pruebas locales para incorporar cada modelo.
 
@@ -19,7 +19,7 @@ Registrar por separado cronología, origen industrial, mecánica, variantes, car
 
 ## Modelos clásicos solicitados para ampliar la biblioteca (23-12-2026)
 
-Estos modelos se incorporan al plan de trabajo con fichas separadas. La presencia concreta y frecuencia en CABA/AMBA durante 1978 debe documentarse por separado: fabricación o comercialización nacional no prueba por sí sola circulación habitual en Buenos Aires.
+Estos modelos se incorporan al plan de trabajo con fichas separadas. La presencia concreta y frecuencia en CABA/AMBA durante la década de 1970 debe documentarse por separado: fabricación o comercialización nacional no prueba por sí sola circulación habitual en Buenos Aires.
 
 ### Peugeot
 - **Peugeot 403 sedán** (CAR-027 ya existente): modelo histórico prioritario. Ensamblaje argentino iniciado en 1958 y fabricación local desde 1960; continuidad hasta 1965. Para GTBA 1978 tratarlo como veterano superviviente, no como producción contemporánea. No duplicar el registro.
@@ -44,7 +44,7 @@ Estos modelos se incorporan al plan de trabajo con fichas separadas. La presenci
 
 ## Cotejo documental: Peugeot 403 y Fiat clásicos (23-12-2026)
 
-Esta sección registra hechos comprobados en fuentes de fábrica o fuentes históricas consultadas. No equivale a prueba de circulación de cada unidad en CABA durante 1978.
+Esta sección registra hechos comprobados en fuentes de fábrica o fuentes históricas consultadas. No equivale a prueba de circulación de cada unidad en CABA durante la década de 1970.
 
 ### Peugeot 403
 - I.A.F.A. comenzó el ensamblaje argentino en 1958 y la fabricación local en Berazategui en 1960. La producción continuó bajo SAFRA/SAFRAR hasta 1965, cuando fue reemplazado por el 404.
@@ -93,7 +93,7 @@ Esta sección registra hechos comprobados en fuentes de fábrica o fuentes hist�
 - No trasladar insignias SS a un RS ni suponer que todo Chevrolet 400 con motor 250 es un SS.
 - Referencia de época y contexto: https://www.motordigital.com.ar/revista/017.pdf#page=34
 
-### Prioridad GTBA 1978
+### Prioridad de investigación GTBA — década de 1970
 1. Taunus Coupé GT: modelo vigente en 1978, con versión SP todavía no correspondiente a ese año.
 2. Dodge GTX V8 / RT: coupés nacionales vigentes; confirmar configuración y detalles visuales exactos de 1978.
 3. Chevrolet 400 SS / RS: supervivientes de una gama discontinuada; circulación local en 1978 pendiente de fotografías fechadas o registros.

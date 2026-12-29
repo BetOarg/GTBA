@@ -1,7 +1,7 @@
 # Alcance del inventario de vehículos de Buenos Aires durante la década de 1970
 
 ## Objetivo
-Registrar los vehículos terrestres motorizados que circularon en la Ciudad de Buenos Aires y el área metropolitana entre el 1 de enero de 1970 y el 31 de diciembre de 1979. La fecha de fabricación no limita la inclusión: también se documentan vehículos de décadas anteriores si existe evidencia de que seguían circulando en Buenos Aires durante los años setenta. El catálogo sirve como archivo histórico reutilizable y como fuente para distintos proyectos, entre ellos GTBA, cuya ambientación jugable específica corresponde a 1978.
+Registrar los vehículos terrestres motorizados que circularon en la Ciudad de Buenos Aires y el área metropolitana entre el 1 de enero de 1970 y el 31 de diciembre de 1979. La fecha de fabricación no limita la inclusión: también se documentan vehículos de décadas anteriores si existe evidencia de que seguían circulando en Buenos Aires durante los años setenta. El catálogo sirve como archivo histórico reutilizable y como fuente para distintos proyectos, entre ellos GTBA, ambientado en Buenos Aires durante la década de 1970 sin fijar un año único.
 
 ## Prioridad y criterio de procedencia industrial
 
@@ -43,7 +43,7 @@ La existencia en el mercado argentino no demuestra circulación en Buenos Aires.
 - Para los modelos anteriores a 1970, registrar su condición en la década: parque activo, transporte público, trabajo/servicio, unidad ocasional, superviviente o estático. No inferir que eran habituales.
 - Los modelos lanzados en 1970–1979 deben fecharse por variante y año para evitar mezclar restylings o generaciones.
 - Los modelos posteriores a 1979 quedan fuera del inventario principal; si se conservan por continuidad histórica, deben ir identificados en un apéndice 1980+.
-- GTBA utiliza un subconjunto temporal concreto de 1978; no imponer ese filtro al archivo general.
+- GTBA utiliza como marco jugable toda la década de 1970; no imponer un año único ni ese filtro al archivo general.
 
 ## Transporte público
 Separar colectivo convencional, ómnibus integral y trolebús. No considerar intercambiables un chasis y una carrocería: documentar fabricante, modelo de chasis, carrocero, año aproximado, línea/empresa y localidad cuando sea posible. Las combinaciones no confirmadas permanecen como hipótesis.

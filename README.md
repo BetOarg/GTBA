@@ -1,12 +1,12 @@
-# GTBA — Buenos Aires 1978
+# GTBA — Buenos Aires en la década de 1970
 
-**GTBA** es un videojuego de conducción arcade y mundo abierto ambientado en la Ciudad de Buenos Aires de 1978.
+**GTBA** es un videojuego de conducción arcade y mundo abierto ambientado en la Ciudad de Buenos Aires durante la década de 1970.
 
 El proyecto busca reconstruir una ciudad históricamente documentada y jugable, con vehículos de época, tráfico, exploración, carreras y misiones. El mundo tendrá ambientaciones de día y de noche, manteniendo la continuidad geográfica entre barrios.
 
 ## Dirección del proyecto
 
-- **Escenario:** Buenos Aires, Argentina, alrededor de 1978.
+- **Escenario:** Buenos Aires, Argentina, durante la década de 1970 (1970–1979), sin fijar un año único.
 - **Eje geográfico:** mundo urbano continuo entre el Estadio Monumental (Belgrano/Bajo Belgrano, límite con Núñez) y La Bombonera, incluyendo Caminito y Vuelta de Rocha; conecta Belgrano, Palermo, Costanera Norte, Recoleta, Retiro, Centro y San Telmo.
 - **Zonas destacadas:** San Telmo, Microcentro, Retiro, Recoleta, Palermo, Bosques de Palermo, lagos, Rosedal, Costanera Norte, Belgrano y Núñez.
 - **Motor elegido:** Unreal Engine 5.
@@ -15,7 +15,7 @@ El proyecto busca reconstruir una ciudad históricamente documentada y jugable, 
 
 ## Prioridad industrial y parque vehicular
 
-La investigación y producción de vehículos prioriza la industria nacional argentina: modelos fabricados, ensamblados bajo licencia, carrozados o transformados localmente. El Archivo Automotor Argentino asociado tiene como ventana principal la década de 1970 (1970–1979) e incluye también modelos de décadas anteriores cuando sean relevantes para reconstruir el parque de esa década. No se exige prueba individual de circulación en Buenos Aires para incorporar cada modelo de época correspondiente al mercado argentino; la presencia de unidades concretas se documenta por separado y no se presume sin evidencia. Los importados quedan como referencias secundarias. El juego GTBA mantiene su ambientación específica en 1978, pero ese año no limita el alcance histórico del archivo.
+La investigación y producción de vehículos prioriza la industria nacional argentina: modelos fabricados, ensamblados bajo licencia, carrozados o transformados localmente. El Archivo Automotor Argentino asociado tiene como ventana principal la década de 1970 (1970–1979) e incluye también modelos de décadas anteriores cuando sean relevantes para reconstruir el parque de esa década. No se exige prueba individual de circulación en Buenos Aires para incorporar cada modelo de época correspondiente al mercado argentino; la presencia de unidades concretas se documenta por separado y no se presume sin evidencia. Los importados quedan como referencias secundarias. La ambientación jugable de GTBA abarca la década de 1970; el Archivo Automotor Argentino conserva además su alcance documental propio.
 
 ## Principios
 
@@ -59,12 +59,12 @@ El lanzador descarga cuatro recursos oficiales seleccionados (calles, manzanas c
 
 Después se procesan con `requirements-gis.txt` y `scripts/prepare_palermo_gis.py`; los pasos completos están en [la guía GIS](docs/descarga-badata-gis.md). No exportar geometría a Unreal hasta validar CRS, escala y origen local.
 
-Las capas descargadas son contemporáneas y sirven como referencia espacial, no como prueba de la ciudad de 1978.
+Las capas descargadas son contemporáneas y sirven como referencia espacial, no como prueba automática de la configuración urbana de ningún año de la década de 1970.
 
 ## Documentación
 
 - [Visión y diseño del juego](docs/vision-del-juego.md)
-- [Mapa y sectores de Buenos Aires 1978](docs/mapa-buenos-aires-1978.md)
+- [Mapa y sectores de Buenos Aires en los setenta](docs/mapa-buenos-aires-1978.md)
 - [Arquitectura técnica](docs/arquitectura.md)
 - [Plan de implementación Unreal](docs/unreal/plan-implementacion-vertical-slice.md)
 - [Pipeline Blender → Unreal](docs/unreal/pipeline-blender-vehiculos.md)
@@ -81,11 +81,11 @@ Las capas descargadas son contemporáneas y sirven como referencia espacial, no 
 - [Fichas de vehículos prioritarios](docs/unreal/fichas-vehiculos-prioritarios.md)
 - [Blockout Palermo/Libertador](docs/unreal/blockout-palermo-libertador.md)
 - [Investigación y fuentes históricas](docs/investigacion-historica.md)
-- [Investigación cartográfica y aerofotográfica de 1978](docs/investigacion-cartografica-1978.md)
+- [Investigación cartográfica y aerofotográfica histórica](docs/investigacion-cartografica-1978.md)
 - [Investigación del corredor Monumental–Bombonera (1970–1979)](docs/investigacion-corredor-monumental-bombonera-1970-1979.md)
 - [Atlas histórico de estadios y entornos (1970–1979)](docs/unreal/atlas-historico-estadios-1970-1979.md)
 - [Hallazgos adicionales de fuentes históricas (diciembre de 2026)](docs/hallazgos-fuentes-historicas-dic-2026.md)
-- [Fuentes visuales históricas 1970–1978 y descarga local](docs/fuentes-visuales-historicas-1978.md)
+- [Fuentes visuales históricas de la década de 1970 y descarga local](docs/fuentes-visuales-historicas-1978.md)
 - [Catálogo CSV de referencias visuales](GIS/Sources/historical-reference-images.csv)
 - [Descargador integral de GIS y referencias históricas](scripts/download_all_research_data.ps1)
 - [Descargador PowerShell de imágenes históricas con licencia abierta](scripts/download_historical_references.ps1)
@@ -111,4 +111,4 @@ Consultar CONTRIBUTING.md antes de proponer cambios. Los archivos pesados se ges
 
 ## Nota histórica
 
-La denominación “Buenos Aires 1978” define el período de referencia, no garantiza por sí sola que cada edificio, calle, costa, parque, vehículo o elemento urbano esté reconstruido con exactitud. Cada afirmación histórica deberá contar con una fuente o quedar identificada como hipótesis/decisión artística.
+La denominación “Buenos Aires en la década de 1970” define un marco temporal amplio, no un año único. No garantiza por sí sola que cada edificio, calle, costa, parque, vehículo o elemento urbano esté reconstruido con exactitud. Cada afirmación histórica deberá contar con una fuente o quedar identificada como hipótesis/decisión artística.

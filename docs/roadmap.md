@@ -24,7 +24,7 @@ Los estados iniciales son **PENDIENTE**. No hay funcionalidades de juego impleme
 - [ ] Abrir/revisar el proyecto QGIS y validar geometrías, cobertura y atributos.
 - [ ] Confirmar licencias de recursos concretos y permisos de uso comercial/redistribución.
 - [ ] Definir origen local Unreal y puntos de control físicos identificables.
-- [ ] Comparar la base contemporánea con aerofotografía/planos de 1978.
+- [ ] Comparar la base contemporánea con cartografía y aerofotografía histórica de distintos años de la década de 1970.
 - [ ] Medir alineación y error residual.
 - [ ] Ejecutar exportación local y prueba de escala en Unreal.
 
@@ -69,7 +69,7 @@ Los estados iniciales son **PENDIENTE**. No hay funcionalidades de juego impleme
 - [ ] Completar inventario de evidencias y permisos por sector: Belgrano, Palermo, Recoleta, Retiro, Centro, San Telmo y La Boca.\n  - [x] Recoleta: inventario IIAC de Plaza Francia fechado 23-08-1977; permiso de reproducción pendiente.\n  - [x] Monumental: registro DiFilm 1978 de la aproximación por Figueroa Alcorta; uso de fotogramas protegido.\n  - [x] La Boca: registros DiFilm 1973 para Vuelta de Rocha y Caminito; uso de fotogramas protegido.\n  - [x] Archivo IIAC: reportaje River/Boca, 27-09-1979; 27 fotos, acceso digital y permiso de reproducción pendientes.\n  - [x] MBQM/ACUMAR: localizar fondos y serie Caminito para consultas de piezas individuales.\n  - [ ] Conseguir planos/fotos con derechos compatibles y puntos de control medibles para todos los sectores.
 - [ ] Obtener y contrastar cartografía histórica georreferenciable y puntos de control para el corredor completo.
 - [ ] Reconstruir geometría histórica de calles, manzanas, parques, costa y accesos con fuentes trazables.
-- [ ] Crear grafo vial continuo 1978, validando sentidos, carriles, intersecciones y señalización con evidencia.
+- [ ] Crear grafo vial continuo para la ambientación de la década de 1970, validando sentidos, carriles, intersecciones y señalización con fuentes argentinas fechadas. No fijar un único año para todo el escenario.
 - [ ] Construir blockout urbano continuo y sus variantes temporales donde existan cambios fechados.
 
 **Aceptación:** recorrido continuo desde el Monumental hasta La Bombonera, incluyendo Caminito y Vuelta de Rocha, con geometría y grafo vial trazables, estados temporales documentados y rendimiento medido.
@@ -85,7 +85,7 @@ Los estados iniciales son **PENDIENTE**. No hay funcionalidades de juego impleme
 - [ ] Ciclo día/noche y clima.
 - [ ] Audio ambiental de época.
 
-**Especificación de vehículos y tráfico:** [Vehículos y tránsito — Buenos Aires, 1978](vehiculos-y-transito-1978.md).
+**Especificación de vehículos y tráfico:** [Vehículos y tránsito — Buenos Aires, década de 1970](vehiculos-y-transito-1978.md).
 
 **Plan de Unreal:** [Implementación del vertical slice](unreal/plan-implementacion-vertical-slice.md).
 

@@ -31,7 +31,7 @@ Construir el primer entorno con un conjunto pequeño de piezas reutilizables, en
 | Mobiliario | banco, cesto, refugio/parada simplificada | ambientación | P2 |
 | Edificios | esquina baja, frente residencial, bloque de fondo | escala urbana | P0/P1 |
 
-Las piezas no fijan por sí mismas el aspecto exacto de 1978. El diseño final de carteles, refugios, luminarias y mobiliario debe apoyarse en fotografías con derechos compatibles o quedar como interpretación artística.
+Las piezas no fijan por sí mismas el aspecto histórico de toda la década de 1970. El diseño final de carteles, refugios, luminarias y mobiliario debe apoyarse en fotografías con derechos compatibles o quedar como interpretación artística.
 
 ## Convenciones de modelado
 
@@ -92,5 +92,5 @@ La documentación oficial de Unreal recomienda reducir mallas/materiales únicos
 
 - Versión exacta de Unreal y toolchain.
 - Dimensiones reales del tramo piloto y su sistema de coordenadas.
-- Referencias visuales reutilizables para mobiliario, señalética y fachadas de 1978.
+- Referencias visuales reutilizables para mobiliario, señalética y fachadas porteñas fechadas durante la década de 1970.
 - Prueba de rendimiento real en el equipo objetivo.

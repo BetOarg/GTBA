@@ -1,4 +1,4 @@
-# Investigación cartográfica y aerofotográfica — Buenos Aires 1978
+# Investigación cartográfica y aerofotográfica histórica — Buenos Aires, década de 1970
 
 **Proyecto:** GTBA  
 **Última verificación:** 22-12-2026  
@@ -32,7 +32,7 @@ Se identificó además un dataset público de **tiles de fotografía aérea de 2
 - La ficha pública consultada no acredita un servicio XYZ/TMS del mosaico histórico 1978.
 - No se debe construir una URL de tiles por conjetura ni extraer tiles de una interfaz visual sin verificar condiciones técnicas y de licencia.
 
-**Decisión técnica:** el servicio de 2017 puede servir para pruebas de visualización, georreferenciación comparativa y control del pipeline. Para la reconstrucción histórica se necesita el producto 1978 o fuentes históricas independientes.
+**Decisión técnica:** el servicio de 2017 puede servir para pruebas de visualización, georreferenciación comparativa y control del pipeline. Para reconstruir la década se necesitan productos históricos fechados de distintos años o fuentes argentinas independientes; el producto de 1978 es solo una de esas referencias.
 
 ## 3. Institución, URL, fecha, CRS, resolución, precio y licencia
 
@@ -181,4 +181,4 @@ La imagen de Pasaje Seaver/Plaza Tedín documenta una zona concreta de Retiro y 
 | 5. Comparación con cartografía actual | **PENDIENTE DE EJECUCIÓN** — protocolo definido |
 | 6. Sector piloto y controles | **PARCIAL** — sector propuesto; controles sin coordenadas validadas |
 
-El issue no debe cerrarse mientras los puntos 4 y 5 no tengan evidencia cartográfica y los permisos del mosaico 1978 no estén claros. Si la autorización no se obtiene, se deberá construir la geometría con fuentes alternativas de licencia compatible y documentar las incertidumbres.
+La investigación comparativa no debe cerrarse mientras los puntos 4 y 5 no tengan evidencia cartográfica suficiente y los permisos de cada mosaico o fotografía histórica utilizada no estén claros. Si la autorización no se obtiene, se deberá construir la geometría con fuentes alternativas de licencia compatible y documentar las incertidumbres.
