@@ -301,26 +301,13 @@ setCamera(0);
 function renderFrame() {
   const dt = Math.min(engine.getDeltaTime() / 1000, 0.05);
   adaptiveQuality.update(dt);
-  const acceleration = input.accelerate ? 8.5 : 0;
-  const braking = input.brake ? 13 : 0;
-  if (acceleration > 0) speed += acceleration * dt;
-  if (braking > 0) speed -= Math.sign(speed || 1) * braking * dt;
-  if (!input.accelerate && !input.brake) speed *= Math.pow(0.985, dt * 60);
-  if (input.handbrake) speed *= Math.pow(0.91, dt * 60);
-  speed = Math.max(-5.5, Math.min(28, speed));
+  drivingState = stepDrivingSimulation(drivingState, input, dt);
+  drivingState.x = Math.max(-7.3, Math.min(7.3, drivingState.x));
+  drivingState.z = Math.max(-94, Math.min(94, drivingState.z));
+  vehicle.position.set(drivingState.x, vehicle.position.y, drivingState.z);
+  vehicle.rotation.y = drivingState.yaw;
 
-  const steerInput = Number(input.right) - Number(input.left);
-  steering += (steerInput - steering) * Math.min(1, dt * 7);
-  if (Math.abs(speed) > 0.15) {
-    vehicle.rotation.y += steering * Math.min(1, Math.abs(speed) / 5) * Math.sign(speed) * dt * 0.78;
-  }
-  const yaw = vehicle.rotation.y;
-  vehicle.position.x += Math.sin(yaw) * speed * dt;
-  vehicle.position.z += Math.cos(yaw) * speed * dt;
-  vehicle.position.x = Math.max(-7.3, Math.min(7.3, vehicle.position.x));
-  vehicle.position.z = Math.max(-94, Math.min(94, vehicle.position.z));
-
-  speedNode.textContent = String(Math.round(Math.abs(speed) * 3.6));
+  speedNode.textContent = String(Math.round(Math.abs(drivingState.speed) * 3.6));
   updateCamera();
   scene.render();
 }

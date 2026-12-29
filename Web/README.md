@@ -51,7 +51,7 @@ Las pruebas unitarias verifican la selección inicial de perfiles y los cambios 
 | Acción | PC | Pantalla táctil |
 |---|---|---|
 | Acelerar | W / Flecha arriba | Acelerar |
-| Frenar / reversa | S / Flecha abajo | Freno |
+| Frenar / reversa | S / Flecha abajo | Freno y reversa |
 | Girar | A-D / flechas izquierda-derecha | ◀ ▶ |
 | Freno de mano | Espacio | Mano |
 | Cambiar cámara | 1–5 | Barra de cámaras |
