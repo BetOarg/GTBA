@@ -85,6 +85,10 @@ Estos ejemplos confirman que la plataforma devuelve resultados con imágenes y d
 - **Peugeot clásicos:** https://autos.mercadolibre.com.ar/coleccion/peugeot/1947-1972/ — el índice mostró, entre otros, Peugeot 403 declarados 1965 en Capital Federal y 1952 en Lomas de Zamora, además de Peugeot 404.
 - **Peugeot hasta 1988:** https://autos.mercadolibre.com.ar/coleccion/peugeot/hasta-1988/ — el índice mostró Peugeot 504 declarado 1978 en Moreno y Peugeot 404 declarados 1974 en Avellaneda y Capital Federal.
 
+- **Ford Falcon Sprint modelo 1973:** https://autos.mercadolibre.com.ar/ford/falcon/bsas-gba-sur/hasta-1980/_SHORT%2AVERSION_2187804?filter=state — el índice mostró una publicación declarada Ford Falcon 1973 3.6 Sprint en Wilde (Avellaneda), además de otras variantes Falcon; la ficha individual debe abrirse y cotejarse antes de usar sus detalles.
+- **IKA-Renault Torino TSX / Torino 1978:** https://autos.mercadolibre.com.ar/coleccion/_BRAND_17814495 — el índice mostró “Torino Tsx Restaurada A Nueva Aire Acondicionado Direccion”, declarado 1978, en Capital Federal. El título declara restauración, por lo que no debe tratarse como configuración original sin cotejo.
+- **Fiat 1100:** https://autos.mercadolibre.com.ar/coleccion/fiat/hasta-1963/ — el índice mostró publicaciones Fiat 1100 declaradas 1962 y 1963, útiles como referencias de supervivientes para el modelo veterano.
+
 No se incorporan en esta política fotos descargadas ni se afirma que se hayan inspeccionado los anuncios completos. Los resultados pueden cambiar o desaparecer; verificar nuevamente al iniciar cada ficha.
 
 ## 8. Aplicación por familia
