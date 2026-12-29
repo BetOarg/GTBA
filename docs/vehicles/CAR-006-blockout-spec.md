@@ -128,3 +128,8 @@ Consultar `docs/vehicles/CAR-006-reference-audit.md` antes de modelar detalles. 
 ## 13. Instrumental y audio
 
 Se añadieron el estéreo de casete Norman y dos parlantes traseros como volúmenes esquemáticos, de acuerdo con la descripción argentina del equipamiento Opus. El velocímetro lleva el dato documental de escala hasta 220 km/h como metadato del objeto; no se generó una gráfica de tablero final. Posiciones, dimensiones y aspecto permanecen pendientes de contraste fotográfico.
+
+
+## 14. Comprobación semántica del generador
+
+Antes de guardar y exportar, el script exige 23 objetos clave, exactamente cuatro neumáticos, guías de franja excluidas y el estado `BLOCKOUT_NOT_APPROVED`. Si falta una pieza requerida, se detiene con un error explícito. Esta prueba valida la construcción nominal del blockout, no su fidelidad visual ni el funcionamiento mecánico.
