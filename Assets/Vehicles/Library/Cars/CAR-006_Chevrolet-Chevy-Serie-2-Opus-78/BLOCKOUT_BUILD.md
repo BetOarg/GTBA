@@ -11,7 +11,9 @@ Ejecutar desde la raíz del repositorio:
 blender --background --python scripts/blender/build_car006_chevy_opus78_blockout.py
 ```
 
-Antes de guardar/exportar, el generador comprueba la presencia de 23 componentes semánticos, cuatro neumáticos, exclusión de guías de franja y accesorios opcionales, y estado `BLOCKOUT_NOT_APPROVED`. Esta comprobación se ejecuta dentro de Blender; todavía no sustituye la inspección visual.\n\nGenera el maestro editable:
+Antes de guardar/exportar, el generador comprueba la presencia de 23 componentes semánticos, cuatro neumáticos, exclusión de guías de franja y accesorios opcionales, y estado `BLOCKOUT_NOT_APPROVED`. Esta comprobación se ejecuta dentro de Blender; todavía no sustituye la inspección visual.
+
+Genera el maestro editable:
 Blender/CAR-006_Chevy_Serie2_Opus78_Blockout.blend
 
 Y la exportación preliminar:
@@ -91,9 +93,30 @@ El estéreo Norman y los dos parlantes traseros se representan como volúmenes e
 
 Se añadió `.github/workflows/car006-blender-blockout.yml`. En pushes a la rama de trabajo y en PR contra `main`, instala Blender desde los repositorios de Ubuntu, ejecuta el generador, comprueba que los archivos .blend y .glb no estén vacíos y publica ambos como artefactos de revisión durante 14 días. El workflow no modifica ni commitea los binarios al repositorio.
 
-La existencia de este workflow no implica que ya haya corrido ni que haya generado artefactos. Verificar el resultado real de GitHub Actions antes de afirmar que el modelo fue generado.
+La existencia del workflow no implica por sí sola que se hayan generado artefactos. El run #8 de la rama base terminó correctamente y publicó el .blend y el GLB del generador anterior. Ese resultado no valida los cambios geométricos posteriores de la PR #46.
 
 
 ### Ajuste detectado en la primera ejecución de CI
 
-Blender 5.0.1 instaló y ejecutó el generador. La validación semántica pasó (23 componentes y cuatro neumáticos) y se guardó el .blend, pero el exportador glTF no pudo importar NumPy en el Python integrado de Blender. Se añadió `python3-numpy` a la instalación de CI y se configuró la carga de artefactos aun cuando una etapa falle. La exportación GLB queda pendiente de confirmar en la siguiente ejecución.
+La primera ejecución con Blender 5.0.1 pasó la validación semántica (23 componentes y cuatro neumáticos), pero falló la exportación GLB por falta de NumPy. Se añadió `python3-numpy` y la comprobación de importación. El run #8 posterior terminó correctamente y verificó ambos archivos. La PR #46 incorpora correcciones geométricas adicionales; se amplió el trigger de push para que su rama también ejecute este workflow. La validación de esa revisión queda pendiente hasta ver un run nuevo.
+
+
+## Corrección de lados, techo y habitáculo — 29-12-2026
+
+Al ejecutar el generador, medir el resultado y mirarlo en imágenes aparecieron estos errores, ya corregidos:
+
+- **Volante a la derecha.** En glTF, con el frente en +Z, la izquierda del auto es +X. El script usaba −X. Se invirtieron todas las piezas con lado (L/R, volante, instrumentos, escape, antena y accesorios).
+- **Techo parado.** El perfil del habitáculo tenía cruzados alto y largo: llegaba a 2,46 m de altura. Se reemplazó por techo, pilares A y C y vidrios inclinados.
+- **Interior.** Las butacas delanteras miraban hacia atrás, el volante estaba acostado dentro del tablero y la carrocería maciza tapaba todo. El asiento trasero quedaba fuera de la cabina.
+- **Largo.** Los paragolpes se sumaban a los 4,86 m. Ahora están incluidos.
+
+El generador ahora mide ancho, alto y largo (sin espejos, tolerancia de 3 cm), apoyo en el suelo, lados y orden de las piezas. Si algo no cierra, se detiene antes de guardar.
+
+Las nuevas posiciones de pilares, vidrios y asientos son **estimaciones**, no cotas. Sigue siendo `BLOCKOUT_NOT_APPROVED`.
+
+Pendiente:
+
+- Comprobar con fotos argentinas del motor 250 de qué lado va cada múltiple. Hoy están en lados opuestos.
+- Agregar el torpedo: hoy la parte trasera del motor se ve debajo del tablero.
+- Dar a cada rueda un único nodo con pivote: neumático, llanta, centro y rayos están sueltos.
+- Contrastar la silueta con material de la Opus '78.
