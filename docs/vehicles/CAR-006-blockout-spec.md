@@ -123,3 +123,8 @@ Se agregaron como objetos separados y opcionales el compresor de aire acondicion
 ## 12. Procedencia visual
 
 Consultar `docs/vehicles/CAR-006-reference-audit.md` antes de modelar detalles. Esa auditoría documenta que una composición argentina de imágenes del Opus utiliza como base una Nova III norteamericana y un rodado atribuido a Oldsmobile 442; esa composición no es una fotografía de una Chevy Opus. No utilizarla como plantilla geométrica. La ficha también separa una unidad argentina conservada/restaurada y avisos actuales de venta, que no certifican equipamiento original.
+
+
+## 13. Instrumental y audio
+
+Se añadieron el estéreo de casete Norman y dos parlantes traseros como volúmenes esquemáticos, de acuerdo con la descripción argentina del equipamiento Opus. El velocímetro lleva el dato documental de escala hasta 220 km/h como metadato del objeto; no se generó una gráfica de tablero final. Posiciones, dimensiones y aspecto permanecen pendientes de contraste fotográfico.
