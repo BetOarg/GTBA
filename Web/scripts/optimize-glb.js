@@ -41,7 +41,7 @@ export async function optimizeGlb(inputArg, outputArg) {
   );
 
   const outputBytes = await io.writeBinary(document);
-  if (outputBytes.length < 20 || outputBytes.toString("ascii", 0, 4) !== "glTF") {
+  if (outputBytes.length < 20 || Buffer.from(outputBytes).toString("ascii", 0, 4) !== "glTF") {
     throw new Error("glTF Transform no produjo una salida GLB válida.");
   }
 
