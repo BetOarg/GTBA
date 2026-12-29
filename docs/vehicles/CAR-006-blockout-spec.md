@@ -96,3 +96,14 @@ Nombres semánticos estables: `CAR006_Body`, `CAR006_Hood`, `CAR006_Trunk`, `CAR
 ## 8. Estado de implementación
 
 No se ha creado todavía el archivo Blender ni el GLB. Esta especificación define el proceso y evita que se presenten dimensiones inferidas o un blockout genérico como reconstrucción histórica terminada.
+
+
+## 9. Generador de blockout completo
+
+Se añadió el generador procedural `scripts/blender/build_car006_chevy_opus78_blockout.py`. Produce una carrocería cupé, greenhouse hardtop, cristales, cuatro conjuntos de ruedas, frente, parrilla, faros, faros auxiliares, paragolpes, ópticas traseras provisionales, volúmenes de interior y guías separadas de la franja Opus.
+
+**Clasificación:** blockout completo de proporciones para revisión, no reconstrucción histórica aprobada. Las cotas de largo/ancho/alto/batalla/trochas se usan como datum provisional de una prueba argentina Serie 2 de 1973; no están certificadas para Opus '78. Radio y ancho de rueda, voladizos, secciones de carrocería, cristales, interior y detalles son estimaciones de autoría, marcadas como tales en los objetos y en la escena.
+
+El script está preparado para generar un maestro editable y un GLB de revisión al ejecutarse en Blender. Los archivos binarios no se consideran generados ni validados hasta que el script se ejecute realmente. No cambiar el manifiesto ni el estado del activo a `ready`.
+
+Comando de ejecución y lista de validación: `Assets/Vehicles/Library/Cars/CAR-006_Chevrolet-Chevy-Serie-2-Opus-78/BLOCKOUT_BUILD.md`.
