@@ -9,7 +9,7 @@
     "preview": "vite preview --host 0.0.0.0",
     "test": "node --test",
     "validate:vehicles": "node scripts/validate-vehicle-assets.js",
-    "test:e2e": "node test/e2e-smoke.mjs"
+    "test:e2e": "node scripts/e2e-smoke.mjs"
   },
   "dependencies": {
     "@babylonjs/core": "^8.0.0",
