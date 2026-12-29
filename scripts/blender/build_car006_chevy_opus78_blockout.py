@@ -48,7 +48,7 @@ root["estimated_geometry"] = "wheel radius/width, overhangs, body stations, cabi
 root["reference_policy"] = "Argentine sources only; no reference photos, logos or protected decals embedded"
 
 collections = {}
-for n in ("01_BODY","02_GLASS","03_FASCIA","04_WHEELS","05_INTERIOR","06_STRIPE_GUIDES","07_UNDERBODY"):
+for n in ("01_BODY","02_GLASS","03_FASCIA","04_WHEELS","05_INTERIOR","06_STRIPE_GUIDES","07_UNDERBODY","08_POWERTRAIN"):
     c = bpy.data.collections.new("CAR006_" + n)
     scene.collection.children.link(c)
     collections[n] = c
@@ -72,6 +72,7 @@ DARK=mat("CAR006_Dark_Grille",(0.025,0.03,0.035),0.05,0.7)
 LAMP=mat("CAR006_Lamp",(0.85,0.80,0.64),0.1,0.22)
 RED=mat("CAR006_Red_Lamp",(0.55,0.025,0.02),0.05,0.3)
 TRIM=mat("CAR006_Interior",(0.13,0.11,0.095),0,0.72)
+ENGINE_RED=mat("CAR006_Engine_Red",(0.48,0.035,0.025),0.12,0.5)
 STRIPE=mat("CAR006_Opus_Stripe_GUIDE_ONLY",(0.8,0.68,0.25),0,0.6)
 
 def link(obj, group, material=None):
@@ -240,6 +241,27 @@ for side,sgn in (("L",-1),("R",1)):
 box("CAR006_Underbody",(0,.31,1.30),(1.42,.16,2.72),"07_UNDERBODY",DARK,.035)
 box("CAR006_Front_Axle_Guide",(0,.34,Z_FRONT),(1.48,.08,.10),"07_UNDERBODY",CHROME,.012)
 box("CAR006_Rear_Axle_Guide",(0,.34,Z_REAR),(1.48,.08,.10),"07_UNDERBODY",CHROME,.012)
+
+# Simplified Chevrolet 250 inline-six powertrain, based on Argentine Opus descriptions.
+# Mechanical dimensions and exact accessory placement are schematic estimates.
+box("CAR006_Engine_Block",(0,.56,2.48),(.60,.34,.98),"08_POWERTRAIN",ENGINE_RED,.055)
+box("CAR006_Engine_Cylinder_Head",(0,.755,2.48),(.62,.12,1.02),"08_POWERTRAIN",ENGINE_RED,.035)
+box("CAR006_Valve_Cover",(0,.825,2.48),(.32,.045,.88),"08_POWERTRAIN",CHROME,.025)
+for i in range(6):
+    zc=2.08+i*.16
+    cyl_y("CAR006_Spark_Plug_Guide_"+str(i),(.22,.80,zc),.018,.09,"08_POWERTRAIN",CHROME,16)
+box("CAR006_Intake_Manifold",(.22,.68,2.48),(.18,.12,.78),"08_POWERTRAIN",CHROME,.025)
+box("CAR006_Exhaust_Manifold",(-.27,.55,2.48),(.13,.13,.82),"08_POWERTRAIN",DARK,.02)
+cyl_y("CAR006_Air_Cleaner_Canister",(0,.835,2.48),.16,.055,"08_POWERTRAIN",ENGINE_RED,40)
+box("CAR006_Radiator",(0,.56,3.55),(.94,.48,.12),"08_POWERTRAIN",DARK,.025)
+box("CAR006_Fan_Shroud",(0,.58,3.43),(.58,.46,.045),"08_POWERTRAIN",CHROME,.025)
+box("CAR006_Transmission",(0,.48,1.55),(.42,.30,.62),"08_POWERTRAIN",DARK,.04)
+box("CAR006_Rear_Differential",(0,.30,0.0),(.42,.34,.30),"08_POWERTRAIN",CHROME,.045)
+cyl_z("CAR006_Drive_Shaft",(0,.34,.78),.055,1.20,"08_POWERTRAIN",CHROME,20)
+# Exhaust route and muffler are visual guides only; routing/diameter await underbody references.
+cyl_z("CAR006_Exhaust_Pipe_L",(-.48,.25,.55),.035,2.0,"08_POWERTRAIN",CHROME,16)
+cyl_z("CAR006_Exhaust_Muffler_L",(-.48,.25,-.55),.09,.48,"08_POWERTRAIN",DARK,24)
+cyl_z("CAR006_Exhaust_Tailpipe_L",(-.48,.25,-.96),.035,.36,"08_POWERTRAIN",CHROME,16)
 # Interior layout follows Argentine descriptions of the Opus '78 redesign.
 # Dashboard, centre console and cassette aperture are separate reviewable pieces.
 box("CAR006_Dashboard",(0,.98,2.04),(1.30,.22,.20),"05_INTERIOR",TRIM,.035)
@@ -269,7 +291,7 @@ for o in collections["06_STRIPE_GUIDES"].objects: o["export"]=False
 scene["CAR006_status"]="BLOCKOUT_NOT_APPROVED"
 scene["CAR006_dimensions"]="1973 Argentine Serie 2 provisional family datum; Opus 78-specific dimensions unverified"
 scene["CAR006_estimates"]="wheel dimensions, overhangs, body loft, cabin, glass, trim, lamps and interior"
-scene["CAR006_features"]="Argentine Serie 2 coupe; hardtop; inset iodine lamps; wider lower Opus stripe guide; no false hood scoops"
+scene["CAR006_features"]="Argentine Serie 2 coupe; hardtop; inset iodine lamps; Opus interior; red Chevrolet 250 inline-six schematic; wider lower stripe guide; no false hood scoops"
 scene["CAR006_source_policy"]="Argentine pages/publications only"
 
 # Save editable Blender master.
@@ -282,7 +304,7 @@ bpy.ops.wm.save_as_mainfile(filepath=BLEND)
 
 # Export body, glass, fascia, wheels, interior and underbody; stripe guides excluded.
 export=[]
-for key in ("01_BODY","02_GLASS","03_FASCIA","04_WHEELS","05_INTERIOR","07_UNDERBODY"):
+for key in ("01_BODY","02_GLASS","03_FASCIA","04_WHEELS","05_INTERIOR","07_UNDERBODY","08_POWERTRAIN"):
     export.extend(list(collections[key].objects))
 bpy.ops.object.select_all(action="DESELECT")
 for o in export: o.select_set(True)
