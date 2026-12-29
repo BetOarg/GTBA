@@ -59,12 +59,12 @@ El lanzador descarga cuatro recursos oficiales seleccionados (calles, manzanas c
 
 Después se procesan con `requirements-gis.txt` y `scripts/prepare_palermo_gis.py`; los pasos completos están en [la guía GIS](docs/descarga-badata-gis.md). No exportar geometría a Unreal hasta validar CRS, escala y origen local.
 
-Las capas descargadas son contemporáneas y sirven como referencia espacial, no como prueba de la ciudad de 1978.
+Las capas descargadas son contemporáneas y sirven como referencia espacial, no como prueba de la configuración urbana de un año concreto de la década de 1970.
 
 ## Documentación
 
 - [Visión y diseño del juego](docs/vision-del-juego.md)
-- [Mapa y sectores de Buenos Aires 1978](docs/mapa-buenos-aires-1978.md)
+- [Mapa y sectores de Buenos Aires durante los años setenta](docs/mapa-buenos-aires-1978.md)
 - [Arquitectura técnica](docs/arquitectura.md)
 - [Plan de implementación Unreal](docs/unreal/plan-implementacion-vertical-slice.md)
 - [Pipeline Blender → Unreal](docs/unreal/pipeline-blender-vehiculos.md)
@@ -111,4 +111,4 @@ Consultar CONTRIBUTING.md antes de proponer cambios. Los archivos pesados se ges
 
 ## Nota histórica
 
-La denominación “Buenos Aires 1978” define el período de referencia, no garantiza por sí sola que cada edificio, calle, costa, parque, vehículo o elemento urbano esté reconstruido con exactitud. Cada afirmación histórica deberá contar con una fuente o quedar identificada como hipótesis/decisión artística.
+La denominación del proyecto refiere a Buenos Aires durante la década de 1970; no garantiza por sí sola que cada edificio, calle, costa, parque, vehículo o elemento urbano esté reconstruido con exactitud. Cada afirmación histórica deberá contar con una fuente o quedar identificada como hipótesis/decisión artística.
