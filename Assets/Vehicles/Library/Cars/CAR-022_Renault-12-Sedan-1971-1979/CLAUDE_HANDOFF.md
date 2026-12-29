@@ -91,3 +91,10 @@ Si no aparece una referencia, deja constancia expresa de la búsqueda y resultad
 - No se incorporaron imágenes de terceros sin derechos.
 - No se cambió el catálogo ni ningún ID.
 - Estado sigue `research` hasta resolver los faltantes y superar validación de activo.
+
+
+## Criterio 3D visual actualizado
+- Separar modelos por diferencias estéticas verificables, no por cilindrada, potencia, carburación, caja u otros cambios mecánicos invisibles.
+- Mantener y actualizar 3D_VISUAL_VARIANTS.md.
+- Para el TL estándar 1978, declarar SIN REFERENCIA VISUAL ARGENTINA SUFICIENTE hasta localizar fotos argentinas identificables; no usar Alpine o unidades 1980s como sustitutos.
+- Preferir carrocería base compartida con kits para cambios menores; mallas separadas para chapa/carrocería distinta.
