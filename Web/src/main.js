@@ -13,12 +13,14 @@ import {
   Vector3,
 } from "@babylonjs/core";
 import "./style.css";
+import { createAdaptiveQuality } from "./adaptive-quality.js";
 
 const canvas = document.querySelector("#renderCanvas");
 const statusNode = document.querySelector("#status");
 const speedNode = document.querySelector("#speed");
 const cameraLabel = document.querySelector("#cameraLabel");
 const errorNode = document.querySelector("#error");
+const qualityNode = document.querySelector("#qualityLabel");
 
 const engine = new Engine(canvas, true, {
   preserveDrawingBuffer: false,
@@ -26,6 +28,7 @@ const engine = new Engine(canvas, true, {
   adaptToDeviceRatio: true,
 });
 const scene = new Scene(engine);
+const adaptiveQuality = createAdaptiveQuality(engine, qualityNode);
 scene.clearColor = new Color4(0.56, 0.69, 0.76, 1);
 
 new HemisphericLight("skyLight", new Vector3(0, 1, 0), scene).intensity = 0.82;
@@ -55,20 +58,24 @@ const interior = material("interior", "#292d30");
 const ground = MeshBuilder.CreateGround("ground", { width: 260, height: 260 }, scene);
 ground.position.y = -0.08;
 ground.material = concrete;
+ground.freezeWorldMatrix();
 
 const road = MeshBuilder.CreateGround("testRoad", { width: 18, height: 190 }, scene);
 road.position.y = 0.005;
 road.material = asphalt;
+road.freezeWorldMatrix();
 
 for (let z = -88; z <= 88; z += 12) {
   const dash = MeshBuilder.CreateBox("centerLine", { width: 0.16, height: 0.025, depth: 5 }, scene);
   dash.position.set(0, 0.035, z);
   dash.material = lanePaint;
+  dash.freezeWorldMatrix();
 }
 for (const x of [-9, 9]) {
   const edge = MeshBuilder.CreateBox("roadEdge", { width: 0.18, height: 0.04, depth: 190 }, scene);
   edge.position.set(x, 0.025, 0);
   edge.material = lanePaint;
+  edge.freezeWorldMatrix();
 }
 
 // Neutral blockout buildings provide scale only; they are not historical Buenos Aires assets.
@@ -80,6 +87,7 @@ for (let i = 0; i < 18; i += 1) {
     const building = MeshBuilder.CreateBox("testBlock", { width, depth, height }, scene);
     building.position.set(side * (15 + (i % 2) * 4), height / 2 - 0.05, -82 + i * 9.5);
     building.material = i % 2 === 0 ? buildingA : buildingB;
+    building.freezeWorldMatrix();
   }
 }
 
@@ -165,10 +173,26 @@ const keyMap = {
   KeyD: "right", ArrowRight: "right",
   Space: "handbrake",
 };
+const pressedKeys = new Set();
+const pointersByAction = new Map();
+
+function refreshInput(action) {
+  const heldByKeyboard = [...pressedKeys].some((code) => keyMap[code] === action);
+  const heldByTouch = (pointersByAction.get(action)?.size ?? 0) > 0;
+  input[action] = heldByKeyboard || heldByTouch;
+}
+
+function clearInputs() {
+  pressedKeys.clear();
+  pointersByAction.clear();
+  Object.keys(input).forEach((action) => { input[action] = false; });
+}
+
 window.addEventListener("keydown", (event) => {
   const action = keyMap[event.code];
   if (action) {
-    input[action] = true;
+    pressedKeys.add(event.code);
+    refreshInput(action);
     event.preventDefault();
   }
   if (/^[1-5]$/.test(event.key)) setCamera(Number(event.key) - 1);
@@ -176,23 +200,32 @@ window.addEventListener("keydown", (event) => {
 window.addEventListener("keyup", (event) => {
   const action = keyMap[event.code];
   if (action) {
-    input[action] = false;
+    pressedKeys.delete(event.code);
+    refreshInput(action);
     event.preventDefault();
   }
 });
-window.addEventListener("blur", () => Object.keys(input).forEach((key) => { input[key] = false; }));
+window.addEventListener("blur", clearInputs);
 
 document.querySelectorAll("[data-control]").forEach((button) => {
   const action = button.dataset.control;
-  const release = () => { input[action] = false; };
+  function releasePointer(pointerId) {
+    const pointers = pointersByAction.get(action);
+    pointers?.delete(pointerId);
+    if (pointers?.size === 0) pointersByAction.delete(action);
+    refreshInput(action);
+  }
   button.addEventListener("pointerdown", (event) => {
     event.preventDefault();
-    input[action] = true;
+    const pointers = pointersByAction.get(action) ?? new Set();
+    pointers.add(event.pointerId);
+    pointersByAction.set(action, pointers);
+    refreshInput(action);
     button.setPointerCapture?.(event.pointerId);
   });
-  button.addEventListener("pointerup", release);
-  button.addEventListener("pointercancel", release);
-  button.addEventListener("lostpointercapture", release);
+  button.addEventListener("pointerup", (event) => releasePointer(event.pointerId));
+  button.addEventListener("pointercancel", (event) => releasePointer(event.pointerId));
+  button.addEventListener("lostpointercapture", (event) => releasePointer(event.pointerId));
 });
 
 let speed = 0;
@@ -228,8 +261,9 @@ scene.activeCamera = cameras[0];
 statusNode.textContent = "Motor 3D listo · circuito de prueba";
 setCamera(0);
 
-engine.runRenderLoop(() => {
+function renderFrame() {
   const dt = Math.min(engine.getDeltaTime() / 1000, 0.05);
+  adaptiveQuality.update(dt);
   const acceleration = input.accelerate ? 8.5 : 0;
   const braking = input.brake ? 13 : 0;
   if (acceleration > 0) speed += acceleration * dt;
@@ -252,8 +286,53 @@ engine.runRenderLoop(() => {
   speedNode.textContent = String(Math.round(Math.abs(speed) * 3.6));
   updateCamera();
   scene.render();
+}
+
+let renderLoopActive = false;
+let userPaused = false;
+const pauseToggle = document.querySelector("#pauseToggle");
+
+function resumeGame() {
+  if (renderLoopActive || document.hidden || userPaused) return;
+  engine.resize();
+  engine.runRenderLoop(renderFrame);
+  renderLoopActive = true;
+  statusNode.textContent = "Motor 3D listo · circuito de prueba";
+  pauseToggle.textContent = "Pausar";
+}
+function pauseGame(message = "En pausa · vuelve a la pestaña para continuar") {
+  clearInputs();
+  if (renderLoopActive) {
+    engine.stopRenderLoop(renderFrame);
+    renderLoopActive = false;
+  }
+  statusNode.textContent = message;
+}
+
+pauseToggle.addEventListener("click", () => {
+  userPaused = !userPaused;
+  if (userPaused) pauseGame("Pausa manual");
+  else resumeGame();
+  pauseToggle.textContent = userPaused ? "Continuar" : "Pausar";
 });
 
+document.addEventListener("visibilitychange", () => {
+  if (document.hidden) pauseGame("Pestaña en segundo plano");
+  else resumeGame();
+});
+window.addEventListener("pagehide", () => pauseGame("Sesión suspendida"));
+window.addEventListener("pageshow", resumeGame);
+
+canvas.addEventListener("webglcontextlost", (event) => {
+  event.preventDefault();
+  pauseGame();
+  statusNode.textContent = "Gráficos suspendidos · recuperando WebGL…";
+});
+canvas.addEventListener("webglcontextrestored", () => {
+  resumeGame();
+});
+
+resumeGame();
 window.addEventListener("resize", () => engine.resize());
 setCamera(0);
 
