@@ -13,6 +13,7 @@ Para GTBA se aceptan únicamente páginas y publicaciones argentinas como fuente
 | Fuente argentina | Fecha / contexto | Evidencia aprovechable | Vistas o zonas útiles | Límites |
 |---|---|---|---|---|
 | [Revista Autoclub n.º 94, Automóvil Club Argentino](https://www.autoclub.org.ar/digital/autoclub/AutoClub_094_Dic77.pdf#page=57) | Diciembre de 1977; nota contemporánea “Novedades en la línea Chevy”, p. impresa 56 (PDF p. 57) | Fotografía en blanco y negro de una Chevy desde el frente y en ángulo. El texto confirma faros auxiliares de yodo embutidos en la parrilla para Malibú y cupé Serie 2 de la línea 1978. | Frente, lectura general de parrilla y ubicación de faros auxiliares; vista frontal en tres cuartos. | No permite extraer cotas, geometría exacta de parrilla ni detalles de la parte trasera. La foto es pequeña y monocromática. |
+| [Archivo de autos — La línea Chevrolet Chevy de General Motors Argentina para el año 1978](https://archivodeautos.wordpress.com/2021/05/03/la-linea-chevrolet-chevy-de-general-motors-argentina-para-el-ano-1978/) | Publicación argentina de 2021 que reproduce fotografías de Clarín (12/10/1977), La Nación (17/10/1977) y La Prensa (07/11/1977) | La página incluye una vista exterior lateral/frontal de la cupé Serie 2, una composición de vistas de la gama y una composición interior con tablero, volante, consola, butacas y panel de puerta. El artículo identifica expresamente las fechas y diarios de origen. | Exterior: perfil y proporciones generales de la cupé en foto de época. Interior: distribución general de tablero, instrumental, consola central, butacas y panel de puerta como referencia de la línea 1978. | Las reproducciones son monocromáticas y de resolución limitada. La composición interior no permite confirmar con certeza que cada pieza fotografiada corresponda específicamente a la cupé Serie 2 y no a otro integrante de la gama. La vista trasera incluida en la composición de gama tampoco se asigna inequívocamente a la cupé. No usar para cotas ni detalles finos. |
 | [Archivo de autos — El Opus ’78 de Chevrolet](https://archivodeautos.blogspot.com/2014/08/el-opus-78-de-chevrolet.html) | Publicidad de revista Gente, 27 de octubre de 1977 | Aviso de época a doble página que presenta la gama Opus ’78. Distingue Super y Malibú sedanes de la cupé Serie 2. | Referencia visual principal de identidad de gama; revisar las vistas de la cupé en el aviso original. | La reproducción web no sustituye un escaneo de alta resolución ni garantiza escala. No medir proporciones desde una imagen sin corrección de perspectiva. |
 | [Archivo de autos — Presentación de la gama Chevy 1978](https://archivodeautos.blogspot.com/2025/09/presentacion-de-la-gama-chevy-1978-en.html) | Recorte de Clarín del 12 de octubre de 1977 | Corrobora la presentación local y las mejoras de la línea: butacas, tapizados, plazas traseras, apoyabrazos, tablero/consola, pasacasete y faros auxiliares. | Interior y equipamiento como guía de investigación; contexto de lanzamiento. | El texto no aporta por sí solo un plano del tablero ni medidas interiores. |
 | [Archivo de autos — Chevrolet Chevy Serie 2 de General Motors Argentina](https://archivodeautos.blogspot.com/2020/09/chevrolet-chevy-serie-2-de-general.html) | Publicidad argentina de 1977 reproducida en la nota | Documenta la continuidad de la gráfica lateral de la Serie 2 hacia 1978 y enlaza con la campaña Opus ’78. | Lateral, tratamiento de franja y comparación de continuidad 1977–78. | No asumir que todo detalle gráfico de 1977 se mantuvo sin cambios; cotejar con el aviso Opus ’78. |
@@ -27,13 +28,16 @@ Para GTBA se aceptan únicamente páginas y publicaciones argentinas como fuente
 - Faros auxiliares de yodo embutidos en la parrilla, compartidos por Malibú y cupé Serie 2 según la nota contemporánea del ACA.
 - La franja inferior más ancha se registra como rasgo de la versión Opus en la reseña argentina de Carburando; su perfil exacto queda sujeto a cotejo visual.
 - El aviso de época a doble página es una referencia prioritaria para separar la cupé Serie 2 de los dos sedanes de la gama.
+- Existe ahora una referencia visual parcial del habitáculo de la gama Chevy 1978 (tablero, consola, butacas y panel de puerta) en la publicación de Archivo de autos de 2021. Su asignación específica a la cupé Serie 2 no está confirmada; usarla solo como orientación provisional de arquitectura interior compartida, no como plantilla final.
+- La publicación de 2021 incorpora una vista trasera de un integrante de la gama, pero la carrocería no queda identificada inequívocamente como cupé Serie 2. No usar esa imagen para fijar la cola de CAR-006.
 
 ### Datos que siguen pendientes
 
 - Medidas generales, batalla, trochas, diámetros de rueda y cotas de carrocería.
 - Vistas ortogonales limpias y de alta resolución de frente, lateral y cola.
+- Vista trasera inequívoca de la cupé Serie 2 Opus ’78.
 - Perfil exacto de la franja Opus, diseño final de llantas, paragolpes y terminaciones.
-- Geometría del interior, tablero, consola, butacas y tapizados.
+- Geometría interior específica de la cupé, tablero, consola, butacas y tapizados; la referencia de 2021 es parcial y su asignación de variante no es concluyente.
 - Confirmación fotográfica de cada detalle que no aparezca de forma legible en las fuentes listadas.
 
 No trasladar automáticamente dimensiones, prestaciones o componentes de una prueba de Serie 2 1973 a Opus ’78. Tampoco completar zonas ocultas con detalles de modelos Chevrolet extranjeros.
@@ -44,8 +48,8 @@ Cada referencia nueva debe incluir: URL de una fuente argentina, fecha o context
 
 ## Estado
 
-- Registro documental: **completado para las fuentes actualmente verificadas**.
-- Cobertura de vistas: **parcial** (frente/3-4 y lateral con respaldo; trasera e interior sin referencia visual suficiente).
+- Registro documental: **actualizado con una referencia visual argentina adicional**.
+- Cobertura de vistas: **parcial** (frente/3-4, lateral y habitáculo parcial; trasera de la cupé sin confirmación inequívoca).
 - Plano dimensional: **pendiente**.
 - Archivo Blender y GLB: **no creados**.
 - Asset CAR-006: permanece en estado `placeholder`; no declarar `ready` hasta disponer de un GLB real revisado.
