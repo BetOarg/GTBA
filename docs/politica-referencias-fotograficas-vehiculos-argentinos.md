@@ -1,0 +1,94 @@
+# Política de referencias fotográficas de vehículos argentinos
+
+**Alcance:** todo el Archivo Automotor Argentino de GTBA: automóviles, taxis, colectivos, camiones, pick-ups, utilitarios, motocicletas, vehículos especiales, tractores y maquinaria.
+
+**Fecha de adopción:** 28-12-2026.
+
+## 1. Fuentes y jurisdicción
+
+- La investigación histórica y visual del proyecto debe priorizar exclusivamente páginas y fuentes argentinas.
+- **MercadoLibre Argentina** se incorpora como fuente complementaria permanente de fotografías de vehículos supervivientes: https://www.mercadolibre.com.ar/ y sus búsquedas/categorías de vehículos en `autos.mercadolibre.com.ar` y `vehiculos.mercadolibre.com.ar`.
+- MercadoLibre no reemplaza archivos históricos, documentación de fábrica, revistas de época, manuales, catálogos ni fuentes técnicas argentinas. Se usa para observar unidades existentes y sus detalles visibles.
+- Las búsquedas se realizan por marca, modelo, variante, año y carrocería; ampliar términos cuando una denominación comercial no devuelva resultados.
+- La disponibilidad de publicaciones cambia. Un resultado de búsqueda es una pista de investigación, no una referencia permanente ni garantía de que el anuncio siga activo.
+
+## 2. Qué puede aportar una publicación
+
+Usar las fotografías disponibles para estudiar, cuando sean visibles:
+- silueta y proporciones aparentes;
+- frente, trasera, laterales y vistas 3/4;
+- ópticas, parrilla, paragolpes, molduras, emblemas y llantas;
+- ruedas, neumáticos, pasos de rueda y altura aparente;
+- interior, tablero, volante, asientos, tapizados y paneles;
+- vano motor, baúl, bajos y detalles de carrocería.
+
+Comparar varias unidades y varios ángulos antes de tomar una decisión de modelado. Registrar qué partes se observan realmente y cuáles quedan ocultas. No inferir cotas exactas a partir de una fotografía sin escala o referencia dimensional.
+
+## 3. Advertencia sobre originalidad
+
+Una unidad superviviente puede haber sido restaurada, modificada, reconstruida, repintada, equipada con piezas de otra versión o adaptada para competición. Por eso:
+- el año y la variante publicados son **declaraciones del vendedor**, no hechos verificados;
+- una pieza visible no se considera automáticamente original de fábrica;
+- accesorios, llantas, espejos, ópticas, tapizados, motor, tablero y colores requieren cotejo;
+- las modificaciones evidentes se anotan y no se trasladan al modelo histórico sin corroboración;
+- no mezclar componentes de años, series o carrocerías diferentes.
+
+Para fijar la especificación de la variante representada, cotejar con fuentes argentinas históricas y técnicas: publicaciones contemporáneas, manuales, folletos, archivos, museos, revistas y documentación del fabricante. Cuando no haya corroboración, marcar el rasgo como **PENDIENTE** o **HIPÓTESIS**.
+
+## 4. Registro obligatorio por publicación
+
+Cada referencia de MercadoLibre se documentará en el manifiesto de referencias del vehículo, con estos campos (siempre que sean visibles):
+
+| Campo | Qué registrar |
+|---|---|
+| ID de referencia | Identificador estable dentro del manifiesto |
+| Plataforma | MercadoLibre Argentina |
+| URL | Enlace directo al anuncio; si no está disponible, enlace exacto a la búsqueda utilizada |
+| Título publicado | Copia literal del título |
+| Marca/modelo/variante declarados | Sin normalizar silenciosamente el texto del vendedor |
+| Año declarado | Año que figura en la publicación; no asumir que es año-modelo |
+| Ubicación general | Ciudad/localidad y provincia si aparecen; no registrar domicilio ni datos personales |
+| Fecha de consulta | Fecha en que se inspeccionó la publicación |
+| Vistas disponibles | Frontal, trasera, lateral, 3/4, interior, motor, bajos u otras |
+| Detalles observables | Descripción breve, sin inferencias |
+| Posibles modificaciones | Restauración, repintado, accesorios no originales, cambios mecánicos o dudas |
+| Cotejo histórico | Fuentes argentinas usadas para verificar la variante |
+| Derechos/uso | Estado de licencia y limitaciones; por defecto, todos los derechos reservados |
+
+No inventar datos ausentes. Si solo se vio el resultado de búsqueda y no se abrió el anuncio, registrar explícitamente **resultado de búsqueda no inspeccionado**; no afirmar que se revisaron sus fotografías individuales.
+
+## 5. Derechos de autor y uso en GTBA
+
+- Una fotografía accesible públicamente no es una fotografía libre.
+- No descargar, copiar, incorporar al repositorio, redistribuir ni usar directamente en el juego fotografías de vendedores sin autorización o licencia compatible.
+- La referencia puede orientar un modelado original, siempre que se respeten los derechos aplicables y no se calque una fotografía protegida.
+- Registrar autoría cuando esté disponible, URL, fecha de consulta y condiciones de uso. No publicar datos personales del vendedor.
+- Si el anuncio desaparece, conservar el registro textual y marcar el enlace como no disponible; no sustituirlo por otra publicación sin crear una nueva referencia.
+
+## 6. Flujo de trabajo recomendado
+
+1. Identificar ID, modelo, variante y año objetivo en el catálogo maestro.
+2. Buscar publicaciones argentinas en MercadoLibre con varias combinaciones de términos.
+3. Abrir anuncios relevantes y registrar únicamente lo que se pueda observar.
+4. Comparar varias unidades supervivientes para separar rasgos comunes de modificaciones particulares.
+5. Contrastar la identidad y los detalles de fábrica con fuentes históricas/técnicas argentinas.
+6. Anotar contradicciones, límites y nivel de confianza en la ficha del vehículo.
+7. Actualizar el manifiesto de referencias sin borrar entradas anteriores ni reutilizar IDs.
+8. Modelar geometría propia; mantener cotas no verificadas como pendientes.
+
+## 7. Ejemplos de búsquedas localizadas el 28-12-2026
+
+Estos ejemplos confirman que la plataforma devuelve resultados con imágenes y datos de publicación. Son **pistas de búsqueda**, no validaciones de originalidad ni inspecciones completas de cada unidad:
+
+- **Chevrolet Chevy Coupé Opus 1978:** https://autos.mercadolibre.com.ar/coleccion/chevy-coupe-opus — el índice mostró una publicación titulada “Coupe Chevy Opus 1978 En Excelente Estado. Titular”, declarada 1978, ubicada en Luján, y otra Chevy SS Serie 2 declarada 1978 en Capital Federal.
+- **Chevrolet de colección, filtro 1978:** https://autos.mercadolibre.com.ar/coleccion/chevrolet/1978/ — el índice mostró la publicación de la Chevy Opus 1978 en Luján.
+- **Peugeot clásicos:** https://autos.mercadolibre.com.ar/coleccion/peugeot/1947-1972/ — el índice mostró, entre otros, Peugeot 403 declarados 1965 en Capital Federal y 1952 en Lomas de Zamora, además de Peugeot 404.
+- **Peugeot hasta 1988:** https://autos.mercadolibre.com.ar/coleccion/peugeot/hasta-1988/ — el índice mostró Peugeot 504 declarado 1978 en Moreno y Peugeot 404 declarados 1974 en Avellaneda y Capital Federal.
+
+No se incorporan en esta política fotos descargadas ni se afirma que se hayan inspeccionado los anuncios completos. Los resultados pueden cambiar o desaparecer; verificar nuevamente al iniciar cada ficha.
+
+## 8. Aplicación por familia
+
+La política se aplica a todas las familias del catálogo. La ausencia de resultados en una búsqueda no demuestra que no existan unidades o fotografías: probar denominaciones alternativas, apodos locales, nombres de carroceros y términos de época. No abrir rondas de investigación de motos ni carroceros pequeños mientras esas líneas estén pausadas por decisión del proyecto.
+
+**Regla de cierre:** MercadoLibre Argentina es una fuente visual complementaria de unidades supervivientes; la especificación histórica final se establece mediante cotejo con documentación argentina. Ninguna publicación de venta, por sí sola, convierte una modificación actual en equipamiento original de 1978.

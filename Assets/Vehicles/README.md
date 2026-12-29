@@ -46,6 +46,7 @@ El maestro detallado no se degrada para cumplir el presupuesto del juego: las ve
 - Taxi, patrullero, ambulancia y autobomba requieren evidencia de configuración y librea.
 - Registrar procedencia, fecha y licencia de cada referencia. No redistribuir fotos protegidas sin permiso.
 - Distinguir medidas verificadas, medidas publicadas aún no cotejadas y aproximaciones artísticas.
+- Aplicar la [política de referencias fotográficas argentinas](../../docs/politica-referencias-fotograficas-vehiculos-argentinos.md), que incorpora MercadoLibre Argentina como fuente visual complementaria para todas las familias.
 
 ## Pipeline de producción
 
