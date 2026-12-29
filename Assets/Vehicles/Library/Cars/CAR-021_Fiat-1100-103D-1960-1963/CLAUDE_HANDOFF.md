@@ -76,3 +76,10 @@ Fuentes principales:
 - No se han modificado filas ni IDs del catálogo.
 - No se han incorporado fotos protegidas.
 - Estado permanece `research` hasta que la documentación y el activo superen sus validaciones.
+
+
+## Criterio 3D visual actualizado
+- Separar modelos por diferencias estéticas verificables, no por cilindrada, potencia, carburación, caja u otros cambios mecánicos invisibles.
+- Mantener y actualizar 3D_VISUAL_VARIANTS.md.
+- Para posibles cambios de parrilla/faros/cola 1962–63, declarar SIN REFERENCIA VISUAL ARGENTINA SUFICIENTE hasta localizar documentación visual argentina; no inventar variantes.
+- Preferir una carrocería base compartida con kits menores; mallas separadas solo si se acredita una modificación de chapa/carrocería.
