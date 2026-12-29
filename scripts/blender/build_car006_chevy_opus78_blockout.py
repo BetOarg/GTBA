@@ -118,6 +118,19 @@ def cyl_z(name, loc, radius, depth, group, material, vertices=32):
     o=bpy.context.object; o.name=name; link(o,group,material); soften(o,0.006)
     return o
 
+def torus_y(name, loc, major, minor, group, material):
+    bpy.ops.mesh.primitive_torus_add(major_radius=major,minor_radius=minor,
+        major_segments=36,minor_segments=10,location=loc,rotation=(math.pi/2,0,0))
+    o=bpy.context.object; o.name=name; link(o,group,material)
+    for p in o.data.polygons: p.use_smooth=True
+    return o
+
+def cyl_y(name, loc, radius, depth, group, material, vertices=32):
+    bpy.ops.mesh.primitive_cylinder_add(vertices=vertices, radius=radius, depth=depth,
+        location=loc, rotation=(math.pi/2,0,0))
+    o=bpy.context.object; o.name=name; link(o,group,material); soften(o,0.006)
+    return o
+
 def torus_x(name, loc, major, minor, group, material):
     bpy.ops.mesh.primitive_torus_add(major_radius=major,minor_radius=minor,
         major_segments=36,minor_segments=10,location=loc,rotation=(0,math.pi/2,0))
@@ -226,16 +239,29 @@ for side,sgn in (("L",-1),("R",1)):
 box("CAR006_Underbody",(0,.31,1.30),(1.42,.16,2.72),"07_UNDERBODY",DARK,.035)
 box("CAR006_Front_Axle_Guide",(0,.34,Z_FRONT),(1.48,.08,.10),"07_UNDERBODY",CHROME,.012)
 box("CAR006_Rear_Axle_Guide",(0,.34,Z_REAR),(1.48,.08,.10),"07_UNDERBODY",CHROME,.012)
-box("CAR006_Dashboard",(0,.98,2.04),(1.22,.22,.20),"05_INTERIOR",TRIM,.03)
-box("CAR006_Centre_Console",(0,.62,1.45),(.25,.20,.82),"05_INTERIOR",TRIM,.03)
-for row,z in (("Front",1.48),("Rear",.35)):
-    for side,sgn in (("L",-1),("R",1)):
-        x=sgn*.40
-        box("CAR006_Seat_Cushion_"+row+"_"+side,(x,.69,z),(.53,.18,.58 if row=="Front" else .45),"05_INTERIOR",TRIM,.07)
-        if row=="Front":
-            box("CAR006_Seat_Back_"+side,(x,.91,z+.18),(.53,.46,.16),"05_INTERIOR",TRIM,.07)
-cyl_x("CAR006_Steering_Wheel",(-.39,1.02,1.94),.19,.035,"05_INTERIOR",DARK)
-box("CAR006_Steering_Column",(-.39,.90,1.94),(.07,.07,.28),"05_INTERIOR",CHROME,.012)
+# Interior layout follows Argentine descriptions of the Opus '78 redesign.
+# Dashboard, centre console and cassette aperture are separate reviewable pieces.
+box("CAR006_Dashboard",(0,.98,2.04),(1.30,.22,.20),"05_INTERIOR",TRIM,.035)
+box("CAR006_Dashboard_Fascia",(0,.91,1.94),(1.22,.12,.055),"05_INTERIOR",DARK,.012)
+box("CAR006_Instrument_Binnacle",(-.39,1.00,1.90),(.42,.19,.12),"05_INTERIOR",TRIM,.025)
+for i,xg in enumerate((-.52,-.39,-.26)):
+    cyl_z("CAR006_Gauge_"+str(i),(xg,.98,1.855),.045,.018,"05_INTERIOR",CHROME,24)
+box("CAR006_Cassette_Opening",(0,.91,1.895),(.34,.055,.035),"05_INTERIOR",CHROME,.006)
+box("CAR006_Centre_Console",(0,.67,1.43),(.30,.24,.78),"05_INTERIOR",TRIM,.035)
+box("CAR006_Console_Face",(0,.80,1.63),(.24,.025,.30),"05_INTERIOR",DARK,.012)
+box("CAR006_Console_Cassette",(0,.817,1.70),(.16,.018,.045),"05_INTERIOR",CHROME,.004)
+box("CAR006_Floor_Carpet",(0,.43,1.23),(1.30,.06,1.85),"05_INTERIOR",DARK,.025)
+for side,sgn in (("L",-1),("R",1)):
+    x=sgn*.40
+    box("CAR006_Seat_Cushion_Front_"+side,(x,.66,1.48),(.58,.20,.62),"05_INTERIOR",TRIM,.09)
+    box("CAR006_Seat_Back_Front_"+side,(x,.91,1.70),(.58,.48,.18),"05_INTERIOR",TRIM,.09)
+    box("CAR006_Door_Panel_"+side,(sgn*.82,.66,1.16),(.07,.38,.98),"05_INTERIOR",TRIM,.025)
+    box("CAR006_Door_Armrest_"+side,(sgn*.78,.80,1.16),(.12,.07,.55),"05_INTERIOR",CHROME,.025)
+# Redesigned, wider rear bench and backrest; upholstery pattern remains unassigned.
+box("CAR006_Rear_Seat_Cushion",(0,.61,.37),(1.12,.18,.52),"05_INTERIOR",TRIM,.075)
+box("CAR006_Rear_Seat_Back",(0,.83,.12),(1.12,.42,.20),"05_INTERIOR",TRIM,.075)
+torus_y("CAR006_Steering_Wheel",(-.39,1.04,2.02),.19,.014,"05_INTERIOR",DARK)
+cyl_y("CAR006_Steering_Column",(-.39,.91,2.02),.035,.28,"05_INTERIOR",CHROME)
 
 # Non-final stripe guide deliberately excluded from GLB.
 for o in collections["06_STRIPE_GUIDES"].objects: o["export"]=False
