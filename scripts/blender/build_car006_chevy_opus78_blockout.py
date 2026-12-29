@@ -261,7 +261,7 @@ bpy.ops.object.select_all(action="DESELECT")
 for o in export: o.select_set(True)
 if export:
     bpy.context.view_layer.objects.active=export[0]
-    bpy.ops.export_scene.gltf(filepath=GLB,export_format="GLB",use_selection=True,export_apply=True,export_yup=True)
+    bpy.ops.export_scene.gltf(filepath=GLB,export_format="GLB",use_selection=True,export_apply=True,export_yup=False)
 print("CAR-006 complete low-poly blockout generated.")
 print("BLEND:",BLEND)
 print("GLB:",GLB)
