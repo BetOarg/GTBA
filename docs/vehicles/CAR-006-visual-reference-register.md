@@ -55,3 +55,11 @@ Cada referencia nueva debe incluir: URL de una fuente argentina, fecha o context
 - Plano dimensional: **pendiente**.
 - Archivo Blender y GLB: **no creados**.
 - Asset CAR-006: permanece en estado `placeholder`; no declarar `ready` hasta disponer de un GLB real revisado.
+
+
+## Referencia adicional para inspección
+
+- **[Test del Ayer — Chevy Serie 2 Opus 78 de Gastón Amato](https://testdelayer.blogspot.com/2016/05/chevy-serie-2-opus-78-de-gaston-amato.html)** (23-05-2016): galería de una unidad identificada en el aviso de venta como modelo 1978 Opus SS 250 Plus, ubicada en Mar del Plata. El aviso declara que la pintura había sido repintada aproximadamente ocho años antes y que el interior estaba restaurado, pero aún sin instalar; el instrumental Orlan Rover también estaba pendiente de colocación.
+- **Cotejo visual de la imagen recuperada:** una fotografía permite observar un recorte del lateral de la cupé: puerta, ventanilla lateral trasera, molduras cromadas, rueda trasera y parte de la franja inferior con la inscripción «SERIE 2». Es útil como referencia de lectura lateral y proporción relativa de esos elementos en esa unidad. No constituye una vista ortogonal ni muestra el vehículo completo.
+- **No cubre:** frente, cola completa, interior instalado, cotas ni geometría de la carrocería. La publicación indica que hay más fotos, pero esta inspección solo confirma la toma descrita; no se debe afirmar cobertura de otras vistas sin revisarlas individualmente.
+- **Límite de autenticidad:** la identificación de modelo y la originalidad son declaraciones del aviso/vendedor. La pintura fue repintada y el interior, aunque restaurado, estaba sin montar. No tratar color, acabado, rueda o piezas visibles como especificación universal de fábrica. No medir desde esta perspectiva ni copiar imágenes al repositorio.
