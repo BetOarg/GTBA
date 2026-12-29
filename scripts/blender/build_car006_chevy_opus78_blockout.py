@@ -302,8 +302,9 @@ box("CAR006_Rear_Seat_Back",(0,.83,.12),(1.12,.42,.20),"05_INTERIOR",TRIM,.075)
 torus_y("CAR006_Steering_Wheel",(-.39,1.04,2.02),.19,.014,"05_INTERIOR",DARK)
 cyl_y("CAR006_Steering_Column",(-.39,.91,2.02),.035,.28,"05_INTERIOR",CHROME)
 
-# Non-final stripe guide deliberately excluded from GLB.
+# Non-final stripe guide and optional equipment stay out of the default GLB.
 for o in collections["06_STRIPE_GUIDES"].objects: o["export"]=False
+for o in collections["09_OPTIONAL_EQUIPMENT"].objects: o["export"]=False
 scene["CAR006_status"]="BLOCKOUT_NOT_APPROVED"
 scene["CAR006_dimensions"]="1973 Argentine Serie 2 provisional family datum; Opus 78-specific dimensions unverified"
 scene["CAR006_estimates"]="wheel dimensions, overhangs, body loft, cabin, glass, trim, lamps, interior, powertrain and accessory placement"
@@ -330,8 +331,7 @@ if len(tyre_objects) != 4:
     raise RuntimeError("CAR-006 expected four tyres, found " + str(len(tyre_objects)))
 if any(o.get("export", True) for o in collections["06_STRIPE_GUIDES"].objects):
     raise RuntimeError("CAR-006 stripe guides must remain excluded from GLB")
-optional_names = {o.name for o in collections["09_OPTIONAL_EQUIPMENT"].objects}
-if optional_names.intersection({o.name for o in export}):
+if any(o.get("export", True) for o in collections["09_OPTIONAL_EQUIPMENT"].objects):
     raise RuntimeError("CAR-006 optional equipment must remain outside the default GLB")
 if root.get("asset_state") != "BLOCKOUT_NOT_APPROVED":
     raise RuntimeError("CAR-006 approval state must remain BLOCKOUT_NOT_APPROVED")
