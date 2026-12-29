@@ -112,6 +112,11 @@ def cyl_x(name, loc, radius, depth, group, material, vertices=32):
     o=bpy.context.object; o.name=name; link(o,group,material); soften(o,0.006)
     return o
 
+def cyl_z(name, loc, radius, depth, group, material, vertices=32):
+    bpy.ops.mesh.primitive_cylinder_add(vertices=vertices, radius=radius, depth=depth, location=loc)
+    o=bpy.context.object; o.name=name; link(o,group,material); soften(o,0.006)
+    return o
+
 def torus_x(name, loc, major, minor, group, material):
     bpy.ops.mesh.primitive_torus_add(major_radius=major,minor_radius=minor,
         major_segments=36,minor_segments=10,location=loc,rotation=(0,math.pi/2,0))
@@ -194,8 +199,8 @@ box("CAR006_Grille",(0,.79,Z_FRONT_END+.015),(1.05,.22,.045),"03_FASCIA",DARK,.0
 box("CAR006_Front_Bumper",(0,.48,Z_FRONT_END+.09),(1.76,.13,.12),"03_FASCIA",CHROME,.03)
 box("CAR006_Rear_Bumper",(0,.48,Z_REAR_END-.08),(1.76,.13,.12),"03_FASCIA",CHROME,.03)
 for side,sgn in (("L",-1),("R",1)):
-    cyl_x("CAR006_Headlamp_"+side,(sgn*.59,.78,Z_FRONT_END+.045),.105,.035,"03_FASCIA",LAMP)
-    cyl_x("CAR006_Iodine_Aux_Lamp_"+side,(sgn*.23,.78,Z_FRONT_END+.05),.075,.04,"03_FASCIA",LAMP)
+    cyl_z("CAR006_Headlamp_"+side,(sgn*.59,.78,Z_FRONT_END+.045),.105,.035,"03_FASCIA",LAMP)
+    cyl_z("CAR006_Iodine_Aux_Lamp_"+side,(sgn*.23,.78,Z_FRONT_END+.05),.075,.04,"03_FASCIA",LAMP)
     box("CAR006_Tail_Lamp_"+side,(sgn*.64,.77,Z_REAR_END-.025),(.24,.16,.045),"03_FASCIA",RED,.02)
     sphere("CAR006_Side_Reflector_"+side,(sgn*.925,.67,2.95),(.018,.035,.07),"03_FASCIA",RED)
 
