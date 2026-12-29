@@ -27,7 +27,7 @@ Web/public/assets/vehicles/CAR-006_Chevy_Serie2_Opus78_BLOCKOUT.glb
 - Paragolpes y ópticas traseras provisionales.
 - Tablero y frente de instrumentos esquemáticos, apertura para pasacasete, consola central, butacas delanteras, asiento trasero, paneles de puerta, apoyabrazos y volante como volúmenes de blockout.
 - Guías de franja inferior Opus separadas, excluidas del GLB preliminar.
-- Volúmenes inferiores simplificados.
+- Volúmenes inferiores simplificados.\n- Motor longitudinal Chevrolet 250 de seis cilindros en línea, bloque y tapa rojos esquemáticos, filtro de aire con propiedad documental 250 Plus, radiador, transmisión, diferencial, árbol y escape esquemáticos.\n- Accesorios opcionales separados: compresor de aire acondicionado, bomba de dirección asistida y antena eléctrica trasera izquierda.
 
 ## Precisión
 
@@ -73,3 +73,10 @@ Fuentes:
 - Leiva G1991 Vehicles, recopilación de datos e imágenes de la Opus 78: https://leivag1991vehicles.blogspot.com/2023/08/1390-chevrolet-chevy-opus-78-coupe.html
 
 La última referencia es una composición editorial con imágenes de varios autores y montajes; no tomar sus fotomontajes como una vista fotográfica integral ni como evidencia de ensamblaje original.
+
+
+## Auditoría de procedencia visual
+
+Se agregó `docs/vehicles/CAR-006-reference-audit.md`. La auditoría diferencia el recorte contemporáneo de Clarín reproducido por Archivo de autos, una unidad Opus conservada publicada por Test del Ayer y composiciones digitales secundarias. En particular, la publicación de Leiva G1991 Vehicles declara que su imagen compuesta parte de una Nova III norteamericana y usa un rodado de Oldsmobile 442; no usar ese montaje como fotografía de una Chevy argentina ni como plantilla de carrocería o llantas.
+
+Las llantas del blockout siguen genéricas. Los avisos actuales de venta describen unidades particulares y modificaciones; no se usan para certificar el equipamiento de fábrica.
