@@ -19,6 +19,7 @@ import { attachVehicleAsset, findVehicleAsset } from "./vehicle-assets.js";
 import "./style.css";
 import { createAdaptiveQuality } from "./adaptive-quality.js";
 import { createDrivingState, stepDrivingSimulation } from "./driving-physics.js";
+import { createTrafficState, stepTrafficSimulation } from "./traffic-simulation.js";
 
 const canvas = document.querySelector("#renderCanvas");
 const statusNode = document.querySelector("#status");
@@ -271,6 +272,22 @@ const forward = new Vector3();
 const right = new Vector3();
 const up = new Vector3(0, 1, 0);
 const cameraTarget = new Vector3();
+const trafficState = createTrafficState(4, { worldStart: -60, worldEnd: 70 });
+const trafficMeshes = trafficState.map((agent) => {
+  const root = new TransformNode(`trafficVehicle-${agent.id}`, scene);
+  const paint = material(`trafficPaint-${agent.id}`, ["#667b87", "#8c493c", "#a89b78", "#53695a"][agent.id], 0.6);
+  const shell = MeshBuilder.CreateBox(`trafficBody-${agent.id}`, { width: 1.82, height: 0.68, depth: 4.05 }, scene);
+  shell.parent = root;
+  shell.position.y = 0.78;
+  shell.material = paint;
+  const roof = MeshBuilder.CreateBox(`trafficCabin-${agent.id}`, { width: 1.48, height: 0.72, depth: 1.85 }, scene);
+  roof.parent = root;
+  roof.position.set(0, 1.43, -0.25);
+  roof.material = glass;
+  root.position.set(agent.lane === 0 ? -4.5 : 4.5, 0, agent.z);
+  return root;
+});
+
 
 function updateCamera() {
   const yaw = vehicle.rotation.y;
@@ -302,6 +319,11 @@ function renderFrame() {
   const dt = Math.min(engine.getDeltaTime() / 1000, 0.05);
   adaptiveQuality.update(dt);
   drivingState = stepDrivingSimulation(drivingState, input, dt);
+  const nextTraffic = stepTrafficSimulation(trafficState, dt);
+  for (let index = 0; index < trafficState.length; index += 1) {
+    trafficState[index] = nextTraffic[index];
+    trafficMeshes[index].position.z = nextTraffic[index].z;
+  }
   drivingState.x = Math.max(-7.3, Math.min(7.3, drivingState.x));
   drivingState.z = Math.max(-94, Math.min(94, drivingState.z));
   vehicle.position.set(drivingState.x, vehicle.position.y, drivingState.z);
