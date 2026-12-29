@@ -29,3 +29,10 @@
 6. Ejecutar validadores de CSV y catálogo.
 7. No declarar ready hasta modelo propio, GLB validado, importación Unreal y QA visual/técnico.
 8. Actualizar este handoff cuando aparezca nueva evidencia o se modifique una decisión.
+
+
+## Criterio 3D visual actualizado
+- Separar modelos por diferencias estéticas verificables, no por cilindrada, potencia, carburación, caja u otros cambios mecánicos invisibles.
+- Mantener y actualizar 3D_VISUAL_VARIANTS.md.
+- Si falta una referencia visual argentina, marcar SIN REFERENCIA VISUAL ARGENTINA SUFICIENTE y PENDIENTE; no inferir detalles.
+- Preferir carrocería base compartida con kits para cambios menores; mallas separadas para chapa/carrocería distinta.
