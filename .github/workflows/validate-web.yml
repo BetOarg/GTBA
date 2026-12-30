@@ -2,12 +2,12 @@ name: Validate GTBA Web prototype
 
 on:
   pull_request:
-    branches: [main, feat/web-adaptive-quality, feat/web-vehicle-glb-contract, feat/web-glb-runtime-loader]
+    branches: [main, feat/web-adaptive-quality, feat/web-vehicle-glb-contract, feat/web-glb-runtime-loader, feat/web-boulevard-chase-camera]
     paths:
       - "Web/**"
       - ".github/workflows/validate-web.yml"
   push:
-    branches: ["feature/gtba-web-prototype-spec"]
+    branches: ["feature/gtba-web-prototype-spec", "feat/web-boulevard-chase-camera"]
     paths:
       - "Web/**"
       - ".github/workflows/validate-web.yml"
