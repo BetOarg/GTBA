@@ -65,10 +65,74 @@ ground.position.y = -0.08;
 ground.material = concrete;
 ground.freezeWorldMatrix();
 
-const road = MeshBuilder.CreateGround("testRoad", { width: 18, height: 190 }, scene);
+const road = MeshBuilder.CreateGround("testRoad", { width: 22, height: 190 }, scene);
 road.position.y = 0.005;
 road.material = asphalt;
 road.freezeWorldMatrix();
+
+const grass = material("urbanGrass", "#65765a");
+const treeBark = material("treeBark", "#66503d");
+const foliage = material("foliage", "#54734d");
+const lampMetal = material("streetLampMetal", "#697477", 0.5);
+const lampGlow = material("streetLampGlow", "#e6d5a4", 0.3);
+
+// Four-lane boulevard blockout with sidewalks and planted verges.
+for (const side of [-1, 1]) {
+  const sidewalk = MeshBuilder.CreateGround("sidewalk", { width: 6, height: 190 }, scene);
+  sidewalk.position.set(side * 14, 0.015, 0);
+  sidewalk.material = concrete;
+  sidewalk.freezeWorldMatrix();
+
+  const verge = MeshBuilder.CreateGround("plantedVerge", { width: 3.5, height: 190 }, scene);
+  verge.position.set(side * 19, -0.005, 0);
+  verge.material = grass;
+  verge.freezeWorldMatrix();
+
+  const curb = MeshBuilder.CreateBox("sidewalkCurb", { width: 0.22, height: 0.22, depth: 190 }, scene);
+  curb.position.set(side * 11.15, 0.12, 0);
+  curb.material = lanePaint;
+  curb.freezeWorldMatrix();
+}
+
+// Dashed lane separators in addition to the central divider.
+for (const x of [-3.6, 3.6]) {
+  for (let z = -88; z <= 88; z += 12) {
+    const dash = MeshBuilder.CreateBox("laneSeparator", { width: 0.12, height: 0.025, depth: 5 }, scene);
+    dash.position.set(x, 0.035, z);
+    dash.material = lanePaint;
+    dash.freezeWorldMatrix();
+  }
+}
+
+// Repeating street furniture gives the blockout a readable urban scale.
+for (let z = -78; z <= 78; z += 26) {
+  for (const side of [-1, 1]) {
+    const pole = MeshBuilder.CreateCylinder("streetLampPole", { diameter: 0.12, height: 7.2, tessellation: 10 }, scene);
+    pole.position.set(side * 10.4, 3.6, z);
+    pole.material = lampMetal;
+    pole.freezeWorldMatrix();
+
+    const arm = MeshBuilder.CreateBox("streetLampArm", { width: 1.45, height: 0.10, depth: 0.10 }, scene);
+    arm.position.set(side * 9.8, 7.05, z);
+    arm.material = lampMetal;
+    arm.freezeWorldMatrix();
+
+    const fixture = MeshBuilder.CreateBox("streetLampFixture", { width: 0.62, height: 0.16, depth: 0.28 }, scene);
+    fixture.position.set(side * 9.15, 6.98, z);
+    fixture.material = lampGlow;
+    fixture.freezeWorldMatrix();
+
+    const trunk = MeshBuilder.CreateCylinder("streetTreeTrunk", { diameter: 0.34, height: 2.8, tessellation: 8 }, scene);
+    trunk.position.set(side * 20.2, 1.4, z + 8);
+    trunk.material = treeBark;
+    trunk.freezeWorldMatrix();
+
+    const crown = MeshBuilder.CreateSphere("streetTreeCrown", { diameter: 4.2, segments: 8 }, scene);
+    crown.position.set(side * 20.2, 4.0, z + 8);
+    crown.material = foliage;
+    crown.freezeWorldMatrix();
+  }
+}
 
 for (let z = -88; z <= 88; z += 12) {
   const dash = MeshBuilder.CreateBox("centerLine", { width: 0.16, height: 0.025, depth: 5 }, scene);
@@ -76,7 +140,7 @@ for (let z = -88; z <= 88; z += 12) {
   dash.material = lanePaint;
   dash.freezeWorldMatrix();
 }
-for (const x of [-9, 9]) {
+for (const x of [-11, 11]) {
   const edge = MeshBuilder.CreateBox("roadEdge", { width: 0.18, height: 0.04, depth: 190 }, scene);
   edge.position.set(x, 0.025, 0);
   edge.material = lanePaint;
@@ -86,11 +150,11 @@ for (const x of [-9, 9]) {
 // Neutral blockout buildings provide scale only; they are not historical Buenos Aires assets.
 for (let i = 0; i < 18; i += 1) {
   for (const side of [-1, 1]) {
-    const width = 5 + (i % 3) * 1.4;
-    const depth = 5 + (i % 4);
-    const height = 5 + ((i * 7) % 15);
+    const width = 7 + (i % 3) * 2;
+    const depth = 7 + (i % 4) * 1.5;
+    const height = 9 + ((i * 7) % 22);
     const building = MeshBuilder.CreateBox("testBlock", { width, depth, height }, scene);
-    building.position.set(side * (15 + (i % 2) * 4), height / 2 - 0.05, -82 + i * 9.5);
+    building.position.set(side * (28 + (i % 2) * 3), height / 2 - 0.05, -82 + i * 9.5);
     building.material = i % 2 === 0 ? buildingA : buildingB;
     building.freezeWorldMatrix();
   }
@@ -146,12 +210,16 @@ const cameras = [
   new FollowCamera("farFollowCamera", new Vector3(0, 7, -14), scene),
   new FreeCamera("sideCamera", new Vector3(5, 2.7, -1), scene),
 ];
-cameras[2].radius = 7;
-cameras[2].heightOffset = 2.7;
+cameras[2].radius = 10;
+cameras[2].heightOffset = 4.0;
 cameras[2].rotationOffset = 180;
-cameras[3].radius = 13;
-cameras[3].heightOffset = 5;
+cameras[2].cameraAcceleration = 0.06;
+cameras[2].maxCameraSpeed = 30;
+cameras[3].radius = 16;
+cameras[3].heightOffset = 6.5;
 cameras[3].rotationOffset = 180;
+cameras[3].cameraAcceleration = 0.05;
+cameras[3].maxCameraSpeed = 35;
 cameras[2].lockedTarget = body;
 cameras[3].lockedTarget = body;
 cameras.forEach((camera) => {
@@ -294,9 +362,9 @@ function updateCamera() {
   }
 }
 
-scene.activeCamera = cameras[0];
-statusNode.textContent = "Motor 3D listo · circuito de prueba";
-setCamera(0);
+scene.activeCamera = cameras[2];
+statusNode.textContent = "Motor 3D listo · avenida urbana en blockout";
+setCamera(2);
 
 function renderFrame() {
   const dt = Math.min(engine.getDeltaTime() / 1000, 0.05);
@@ -321,7 +389,7 @@ function resumeGame() {
   engine.resize();
   engine.runRenderLoop(renderFrame);
   renderLoopActive = true;
-  statusNode.textContent = "Motor 3D listo · circuito de prueba";
+  statusNode.textContent = "Motor 3D listo · avenida urbana en blockout";
   pauseToggle.textContent = "Pausar";
 }
 function pauseGame(message = "En pausa · vuelve a la pestaña para continuar") {
@@ -359,7 +427,7 @@ canvas.addEventListener("webglcontextrestored", () => {
 resumeGame();
 void loadVehicleModel();
 window.addEventListener("resize", () => engine.resize());
-setCamera(0);
+setCamera(2);
 
 window.addEventListener("error", (event) => {
   errorNode.hidden = false;
